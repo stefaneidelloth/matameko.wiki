@@ -1,12 +1,11 @@
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
-  1.1 [[Einleitung|GFK#einleitung]]<br>
-  1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
-  1.3 [[Favoriten|GFK#favoriten]]<br>
-  1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
-  1.5 [[Termine|GFK#termine]]<br>
-  1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
-  1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
-
+&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
+&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
+&nbsp;1.3 [[Favoriten|GFK#favoriten]]<br>
+&nbsp;1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
+&nbsp;1.5 [[Termine|GFK#termine]]<br>
+&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
+&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
 3 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
 4 [[Wunschkarte|GFK#wunschkarte]]<br>
@@ -14,11 +13,11 @@
 6 [[Videos|]]<br>
 7 [[Audios|]]<br>
 8 [[GFK-Wortschatz|]]<br>
-   8.1 [[Grundwortschatz|]]<br>
-   8.2 [[Satzbausteine|]]<br>
-   8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
-   8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
-   8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
+&nbsp;8.1 [[Grundwortschatz|]]<br>
+&nbsp;8.2 [[Satzbausteine|]]<br>
+&nbsp;8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
+&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
+&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
 
 9 [[Gefühle wahrnehmen|]]<br>
 10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
