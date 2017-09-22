@@ -333,8 +333,12 @@ In der ersten Spalte wird der Begriff genannt und in den weiteren Spalten werden
 
 400px 400px
 Bildquelle: http://anvc.svenhartenstein.de
-Inhaltsverzeichnis
-Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
+
+[[Inhaltsverzeichnis|GFK]]
+
+
+
+## Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
 
 
 [[Inhaltsverzeichnis|GFK]]
