@@ -1,3 +1,5 @@
+Gehe zur [[Deutschen Version|Home]]
+
 Welcome to www.matameko.de !
 
 The meaning of matameko comes from the German words
