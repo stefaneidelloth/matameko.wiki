@@ -6,6 +6,7 @@
   1.5 [[Termine|GFK#termine]]<br>
   1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
   1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
+
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
 3 [[Vier Möglichkeiten|]]<br>
 4 [[Wunschkarte|GFK#wunschkarte]]<br>
@@ -18,6 +19,7 @@
    8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
    8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
    8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
+
 9 [[Gefühle wahrnehmen|]]<br>
 10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
 11 [[Übersetzungen Wolfssprache => Giraffensprache|]]<br>
