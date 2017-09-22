@@ -13,6 +13,6 @@ Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinde
 Über die Navigation rechts gelangst du zu den Inhalten. Es gibt eine bunte Sammlung
 zur [[Gewaltfreien Kommunikation|GFK]] (GFK) und [[Berührungs- und Bewegungskünsten|BerührungsKünste]].
 
-Sonnige Grüße,
+Sonnige Grüße,<br>
 Stefan<br>
 [info@matameko.de](mailto:info@matameko.de)
