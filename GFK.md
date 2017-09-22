@@ -60,56 +60,52 @@ Bildquelle: http://anvc.svenhartenstein.de
 ** "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
 ** "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
 
+[[Inhaltsverzeichnis|GFK]]
 
 # Audios, Videos und Texte
 
-    Als Einstieg in die GFK kannst du z.B. diese kostenlosen Audio-Dateien anhören, vielleicht bei einem Spaziergang oder auf dem Weg zur Arbeit:
-        peace_talks_rosenberg75 (Englisch, Radiosendung mit Marshall Rosenberg)
-        Bitte hilf mir endlich (Deutsch, Radiosendung von Kati Engelmann aus der Reihe Kommunikation , SWR2 Leben)
-        GFK - Vortrag - Teil 1, GFK - Vortrag - Teil 2 (Deutsch, Vortrag von Klaus Karstädt und Friederike Kahlau, www.k-training.de)
-    Auf YouTube gibt es viele Videos, auch welche mit Marshall Rosenberg.
-    Eine kleine Video-Sammlung kannst du direkt weiter unten auf matameko anschauen
-    Hier gibt es noch eine GFK-Video-Seite: http://gfkvideos.blogspot.com
-    Es gibt natürlich auch viele Texte. Hier kannst du das erste Kapitel des Buchs "Gewaltfreie Kommunikation" lesen (auf Englisch,"Nonviolent Communication: A Language of Compassion"): http://www.cnvc.org/node/393
-    Viele Bücher über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de
-    Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: Übersicht
-    Hier gibt es ein englisches Manual zu einem GFK-Workshop: pdf-Manual (12 MB, von www.wordsthatwork.us)
-    Hier ist ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de
-    Einen wöchentlichen Newsletter mit GFK-Tipps gibt es hier: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
-    Hier kann man gewaltfreie eCards verschicken und Bedürfnisse und Gefühle raten: www.gewaltfreierleben.de
+* Als **Einstieg in die GFK** kannst du z. B. diese kostenlosen Audio-Dateien anhören, vielleicht bei einem Spaziergang oder auf dem Weg zur Arbeit:
+** [peace_talks_rosenberg75](http://www.goodradioshows.org/ramFiles/Podcast/PeaceTalksRosenberg75.mp3) (Englisch, Radiosendung mit Marshall Rosenberg)
+** [Bitte hilf mir endlich](http://mp3-download.swr.de/swr2/leben/2009/05-20/swr2leben20090520_versteckte_aggression.6444m.mp3) (Deutsch, Radiosendung von Kati Engelmann aus der Reihe Kommunikation , SWR2 Leben)
+** [GFK - Vortrag - Teil 1](http://www.k-training.de/flash/GFK_Vortrag_Teil_1.mp3), [GFK - Vortrag - Teil 2](http://www.k-training.de/flash/GFK_Vortrag_Teil_2.mp3) (Deutsch, Vortrag von Klaus Karstädt und Friederike Kahlau, www.k-training.de)
+* Auf [YouTube](http://www.youtube.com/results?search_query=gewaltfreie+kommunikation&search_type=&aq=f) gibt es viele **Videos**, auch welche mit Marshall Rosenberg.
+* Eine kleine **Video-Sammlung** kannst du direkt [[weiter unten|GFK#videos]] auf matameko anschauen
+* Hier gibt es noch eine GFK-Video-Seite: http://gfkvideos.blogspot.com
+* Es gibt natürlich auch viele **Texte**. Hier kannst du das erste Kapitel des Buchs "Gewaltfreie Kommunikation" lesen (auf Englisch,"Nonviolent Communication: A Language of Compassion"): http://www.cnvc.org/node/393
+* Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de
+* Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: [[Übersicht|http://books.google.com/books?hl=de&q=nonviolent+communication&btnG=Nach+B%C3%BCchern+suchen]]
+* Hier gibt es ein englisches Manual zu einem GFK-Workshop: [pdf-Manual](http://web.me.com/ikelasater/Resources/Mediation_PDF_Documents_files/Participant%20manual%20RF%2013%20Oct%2009-1.pdf) (12 MB, von www.wordsthatwork.us)
+* Hier ist ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de
+* Einen wöchentlichen **Newsletter** mit GFK-Tipps gibt es hier: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
+* Hier kann man gewaltfreie **eCards** verschicken und Bedürfnisse und Gefühle raten: www.gewaltfreierleben.de
 
-Inhaltsverzeichnis
-Favoriten
+[[Inhaltsverzeichnis|GFK]]
 
-    Für mich persönlich waren diese DVDs und diese 5 AudioCDs (beginnend mit "Giraffe Fuel for Life") von Marshall Rosenberg bisher die hilfreichsten Literaturquellen.
-    Viele Bücher, Hörbücher und auch DVDs über GFK lassen sich über öffentliche Bibliotheken ausleihen (Fernleihe, falls sie nicht direkt verfügbar sind: www.portal.hebis.de).
+# Favoriten
 
-Inhaltsverzeichnis
-Foren & Chats
+Für mich persönlich waren diese [DVDs](http://www.bookbutler.de/movie/compare?ean=4026411350189) und diese 5 [AudioCDs](http://www.cnvc.org/de/bookstore/nvc-cds/dvds/nvc-cdsdvds) (beginnend mit "Giraffe Fuel for Life") von Marshall Rosenberg bisher die hilfreichsten Literaturquellen.
 
-    Auf www.gewaltfrei-im-norden.de hast du die Möglichkeit, dich mit GFK-Begeisterten auszutauschen.
-    Ein noch direkterer Austausch ist über Skype möglich: "NVC Hotline" als Kontakt hinzufügen und eine Textnachricht mit dem Inhalt "menu" schicken. Dann erscheint ein Menü, über das du mit einem Gesprächspartner verbunden wirst.
+Viele Bücher, Hörbücher und auch DVDs über GFK lassen sich über öffentliche Bibliotheken ausleihen (Fernleihe, falls sie nicht direkt verfügbar sind: www.portal.hebis.de).
 
-Inhaltsverzeichnis
-Termine
+[[Inhaltsverzeichnis|GFK]]
 
-    Eine Landkarte mit Orten und Terminen für Übungsgruppen und Ausbildungen zur GFK kannst du hier finden: www.gfk-termine.de
+# Foren & Chats
 
-Inhaltsverzeichnis
-Verwandte Modelle
+Auf www.gewaltfrei-im-norden.de hast du die Möglichkeit, dich mit GFK-Begeisterten auszutauschen.
+Ein noch direkterer Austausch ist über Skype möglich: "NVC Hotline" als Kontakt hinzufügen und eine Textnachricht mit dem Inhalt "menu" schicken. Dann erscheint ein Menü, über das du mit einem Gesprächspartner verbunden wirst.
 
-    Verwandt mit der Gewaltfreien Kommunikation ist die Methode ESPERE von Jacques Salomé, die auch als "Einfühlsame Kommunikation" bezeichnet wird.
-    Die Methode ESPERE ist hauptsächlich in Ländern verbreitet, in denen Französisch gesprochen wird. Die deutschsprachigen ESPERE-Bücher haben meine Bedürfnisse nach Effizienz und Sinn leider nicht so gut erfüllen können wie die DVDs über GFK von Marshall Rosenberg. Wenn du dich für ESPERE interessierst, empfehle ich dir direkt mit dem Übungsbuch von Monika Wilke einzusteigen, da das Hauptwerk von Jacques Salomé meiner Meinung nach nicht sehr viel Konkretes über die Praxis der Methode aussagt (was nach dem Autor auch nicht die Absicht des Hauptwerks ist; es beschreibt eher die Entstehungsgeschichte).
-    Eine Methode der Selbstreflexion ist Naikan. Sie kommt aus dem Japanischen und bedeutet „Innenschau“. Naikan wurde in den fünfziger Jahren vom Japaner Ishin Yoshimoto entwickelt und im japanischen Strafvollzug erprobt. Die Methode basiert auf drei Fragen in Bezug auf die Beziehung zu einer weiteren Person:
-        Was hat diese Person für mich getan?
-        Was habe ich für diese Person getan?
-        Welche Schwierigkeiten habe ich dieser Person bereitet?
-    The Work von Byron Katie ist ein weiterer Tipp für die Unterstützung von inneren Prozessen. Diese Methode beschäftig sich mit folgenden Fragen in Bezug auf eigene Gedanken:
-        Ist das wahr?
-        Kannst du mit absoluter Sicherheit wissen, dass das wahr ist?
-        Was geschieht, wenn du diesen Gedanken glaubst?
-        Wer wärst du ohne den Gedanken?
-    Ein Literatur-Klassiker zum Thema Kommunikation ist die Buchreihe Miteinander Reden von Friedmann Schulz von Thun. In der GFK gibt es das Modell der "Giraffenohren" und "Wolfsohren", die jeweils nach innen oder außen gerichtet sein können. Das Modell der vierdimensionalen Botschaften nach Friedmann Schulz von Thun kann uns auch dabei unterstützen, dem Gegenüber differenziert zuzuhören. Das Modell der Werte- und Entwicklungsquadrate kann z.B. bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweilen Werte beharren. Hier gibt es Kurzbeschreibungen aller Kommunikationsmodelle nach Friedmann Schulz von Thun: http://www.schulz-von-thun.de/mod.html
+[[Inhaltsverzeichnis|GFK]]
+
+# Termine
+
+Eine Landkarte mit Orten und Terminen für Übungsgruppen und Ausbildungen zur GFK kannst du hier finden: www.gfk-termine.de
+
+[[Inhaltsverzeichnis|GFK]]
+
+# Verwandte Modelle
+
+Siehe [[Prozessarbeit]]
+
 
 Inhaltsverzeichnis
 Zweck der GFK
