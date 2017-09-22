@@ -1,30 +1,28 @@
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
   1.1 [[Einleitung|GFK#einleitung]]<br>
-  1.2 [[Audios, Videos und Texte|]]<br>
-  1.3 [[Favoriten|]]<br>
-  1.4 [[Foren & Chats|]]<br>
-  1.5 [[Termine|]]<br>
-  1.6 [[Verwandte Modelle|]]<br>
-  1.7 [[Zweck der GFK|]]<br>
-2 [[Zwei Teile und vier Schritte|]]<br>
+  1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
+  1.3 [[Favoriten|GFK#favoriten]]<br>
+  1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
+  1.5 [[Termine|GFK#termine]]<br>
+  1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
+  1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
+2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
 3 [[Vier Möglichkeiten|]]<br>
-4 [[Wunschkarte|]]<br>
-5 [[Vierdimensionale Botschaften|]]<br>
-6 [[Methode ESPERE|]]<br>
-7 [[GFK-Spiele|]]<br>
-8 [[Videos|]]<br>
-9 [[Audios|]]<br>
-10 [[GFK-Wortschatz|]]<br>
-   10.1 [[Grundwortschatz|]]<br>
-   10.2 [[Satzbausteine|]]<br>
-   10.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
-   10.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
-   10.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
-11 [[Gefühle wahrnehmen|]]<br>
-12 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
-13 [[Übersetzungen Wolfssprache => Giraffensprache|]]<br>
-14 [[Übersetzungen Wünsche => Bitten|]]<br>
-15 [[Sätze der Empathie|]]<br>
+4 [[Wunschkarte|GFK#wunschkarte]]<br>
+5 [[GFK-Spiele|]]<br>
+6 [[Videos|]]<br>
+7 [[Audios|]]<br>
+8 [[GFK-Wortschatz|]]<br>
+   8.1 [[Grundwortschatz|]]<br>
+   8.2 [[Satzbausteine|]]<br>
+   8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
+   8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
+   8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
+9 [[Gefühle wahrnehmen|]]<br>
+10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
+11 [[Übersetzungen Wolfssprache => Giraffensprache|]]<br>
+12 [[Übersetzungen Wünsche => Bitten|]]<br>
+13 [[Sätze der Empathie|]]<br>
 
 
 
