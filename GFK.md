@@ -1,25 +1,24 @@
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
-&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
-&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
-&nbsp;1.3 [[Favoriten|GFK#favoriten]]<br>
-&nbsp;1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
-&nbsp;1.5 [[Termine|GFK#termine]]<br>
-&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
-&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
+&nbsp;&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
+&nbsp;&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
+&nbsp;&nbsp;1.3 [[Favoriten|GFK#favoriten]]<br>
+&nbsp;&nbsp;1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
+&nbsp;&nbsp;1.5 [[Termine|GFK#termine]]<br>
+&nbsp;&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
+&nbsp;&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
 3 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
 4 [[Wunschkarte|GFK#wunschkarte]]<br>
-5 [[GFK-Spiele|]]<br>
-6 [[Videos|]]<br>
-7 [[Audios|]]<br>
-8 [[GFK-Wortschatz|]]<br>
-&nbsp;8.1 [[Grundwortschatz|]]<br>
-&nbsp;8.2 [[Satzbausteine|]]<br>
-&nbsp;8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|]]<br>
-&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|]]<br>
-&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
-
-9 [[Gefühle wahrnehmen|]]<br>
+5 [[GFK-Spiele|GFK#gfk-spiele]]<br>
+6 [[Videos|GFK#videos]]<br>
+7 [[Audios|GFK#audios]]<br>
+8 [[GFK-Wortschatz|GFK#gfk-wortschatz]]<br>
+&nbsp;&nbsp;8.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
+&nbsp;&nbsp;8.2 [[Satzbausteine|GFK#satzbausteine]]<br>
+&nbsp;&nbsp;8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
+9 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
 10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
 11 [[Übersetzungen Wolfssprache => Giraffensprache|]]<br>
 12 [[Übersetzungen Wünsche => Bitten|]]<br>
