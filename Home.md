@@ -1,4 +1,4 @@
-Go to [[English Version]]
+Go to [[English Version|Home]]
 
 Ein herzliches Willkommen auf www.matameko.de !
 ----
