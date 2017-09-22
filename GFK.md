@@ -1,36 +1,35 @@
-Einleitung und Quellenübersicht
-Einleitung
+# Einleitung und Quellenübersicht
+## Einleitung
 
-    Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de.
-    Auf dieser Seite gibt es kostenlose Informationen und Materialien zur Gewaltfreien Kommunikantion (GFK) nach Marshall Rosenberg.
-    Als ich das erste Mal von der GFK hörte dachte ich Was will mir jemand vom Militär schon über gewaltfreie Kommunikation erzählen? Als mir dann klar wurde, dass "Marshall" kein militärischer Titel, sondern ein jüdischer Vorname ist, habe ich mich verurteilt: Poah, den hab ich gleich in eine Schublade gesteckt. Das ist aber nicht nett von mir!
-    Diese Gedanken sind anschauliche Beispiele für gewalthaltige Kommunikation. :)
-    Dabei ist in diesen Sätzen viel Schönheit verborgen, nämlich die Schönheit meiner Bedürfnisse. Bei der wertschätzenden Kommunikation wird diese Schönheit ans Tageslicht gefördert und gefeiert. Der erste Satz bedeutet Ich brauche die Sicherheit, dass alles was ich lerne auch wirklich gut für mich ist. Und wenn ich weiter empathisch zuhöre, wird der zweite Satz zu Mir ist wertschätzender Umgang sehr wichtig.
-    Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte lieber sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder Wertschätzende Kommunikation zu betrachten sei. Der Titel Gewaltfreie Kommunikation seines ersten Buches hat sich als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen. Die meisten Menschen haben ja auch eine Idee davon, was "Gewalthaltige Kommunikation" sein könnte.
-    400px|
+* Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de.
+* Auf dieser Seite gibt es kostenlose Informationen und Materialien zur **Gewaltfreien Kommunikantion** (GFK) nach **Marshall Rosenberg**.
+* Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Militär schon über gewaltfreie Kommunikation erzählen?** Als mir dann klar wurde, dass "Marshall" kein militärischer Titel, sondern ein jüdischer Vorname ist, habe ich mich verurteilt: **Poah, den hab ich gleich in eine Schublade gesteckt. Das ist aber nicht nett von mir!**
+* Diese Gedanken sind anschauliche Beispiele für gewalthaltige Kommunikation. :)
+* Dabei ist in diesen Sätzen viel Schönheit verborgen, nämlich die Schönheit meiner Bedürfnisse. Bei der wertschätzenden Kommunikation wird diese Schönheit ans Tageslicht gefördert und gefeiert. Der erste Satz bedeutet **Ich brauche die Sicherheit, dass alles was ich lerne auch wirklich gut für mich ist.** Und wenn ich weiter empathisch zuhöre, wird der zweite Satz zu **Mir ist ein wertschätzender Umgang sehr wichtig.**
+* Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte lieber sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen. Die meisten Menschen haben ja auch eine Idee davon, was "Gewalthaltige Kommunikation" sein könnte.
+    
     Bildquelle: http://anvc.svenhartenstein.de
-    Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen:
-    Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
-    Die Gewaltfreie Kommunikation zeigt uns Wege auf, wie wir sehr genießen können, wenn es Menschen gut geht.
-    Sie zeigt uns, wie wir willentlich zum Wohlbefinden beitragen können.
-    Wie viel Wertschätzung und Empathie es in meinem Alltag gibt, ist mit meiner Sprache verknüpft.
+* Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen:
+* Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
+* Die Gewaltfreie Kommunikation zeigt uns Wege auf, wie wir sehr genießen können, wenn es Menschen gut geht.
+* Sie zeigt uns, wie wir willentlich zum Wohlbefinden beitragen können.
+* Wie viel **Wertschätzung und Empathie** es in meinem Alltag gibt, ist mit meiner **Sprache** verknüpft.
+* Eine Grundannahme des Modells der Gewaltfreien Kommunikation ist es, dass alle Menschen die gleichen **Bedürfnisse** haben. Die gemeinsamen Bedürfnisse bilden die Basis unserer Verständigung.
+* Die zweite Grundannahme besteht darin, dass diese Bedürfnisse nicht in Konflikt zueinander stehen.
+* Die unterschiedlichen Wege oder **Strategien**, mit denen wir versuchen unsere Bedürfnisse zu erfüllen, können allerdings zu Konflikten führen.
+* Wenn wir es schaffen, uns auf der Ebene unserer Bedürfnisse zu verbinden (anstatt auf der Strategie-Ebene), wird uns die Erfüllung unserer Bedürfnisse leichter fallen.
 
-    Eine Grundannahme des Modells der Gewaltfreien Kommunikation ist es, dass alle Menschen die gleichen Bedürfnisse haben. Die gemeinsamen Bedürfnisse bilden die Basis unserer Verständigung.
-    Die zweite Grundannahme besteht darin, dass diese Bedürfnisse nicht in Konflikt zueinander stehen.
-    Die unterschiedlichen Wege oder Strategien, mit denen wir versuchen unsere Bedürfnisse zu erfüllen, können allerdings zu Konflikten führen.
-    Wenn wir es schaffen, uns auf der Ebene unserer Bedürfnisse zu verbinden (anstatt auf der Strategie-Ebene), wird uns die Erfüllung unserer Bedürfnisse leichter fallen.
+* Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe **Wolfssprache** und **Giraffensprache**. Die Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann.
+* In Rollenspielen werden oft entsprechende Handpuppen eingesetzt, um die Kommunikationsunterschiede zu verdeutlichen.
+* Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [[http://www.amazon.de/Marshall-Rosenberg-Einf%C3%BChrung-Gewaltfreie-Kommunikation/dp/B000NG74IM/ref=sr_1_1?ie=UTF8&qid=1343390614&sr=8-1|DVDs]] zur Einführung in die GFK.)
+* Mir ist wichtig zu sagen, dass ein Wolf kein "schlechtes Tier" ist, wie es manchmal in Märchen dargestellt wird.
+* Und es gibt auch unter den Menschen keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
+** "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
+** "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
+** "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
 
-    Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe Wolfssprache und Giraffensprache. Die Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann.
-    In Rollenspielen werden oft entsprechende Handpuppen eingesetzt, um die Kommunikationsunterschiede zu verdeutlichen.
-    Das finde ich manchmal sehr witzig, besonders wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe DVDs zur Einführung in die GFK.)
-    Mir ist wichtig zu sagen, dass ein Wolf kein "schlechtes Tier" ist, wie es manchmal in Märchen dargestellt wird.
-    Und es gibt auch unter den Menschen keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
-        "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
-        "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
-        "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
 
-Inhaltsverzeichnis
-Audios, Videos und Texte
+# Audios, Videos und Texte
 
     Als Einstieg in die GFK kannst du z.B. diese kostenlosen Audio-Dateien anhören, vielleicht bei einem Spaziergang oder auf dem Weg zur Arbeit:
         peace_talks_rosenberg75 (Englisch, Radiosendung mit Marshall Rosenberg)
