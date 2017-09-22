@@ -16,13 +16,13 @@
 &nbsp;&nbsp;8.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
 &nbsp;&nbsp;8.2 [[Satzbausteine|GFK#satzbausteine]]<br>
 &nbsp;&nbsp;8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
-&nbsp;&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
-&nbsp;&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|]]<br>
+&nbsp;&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
 9 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
-10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|]]<br>
-11 [[Übersetzungen Wolfssprache => Giraffensprache|]]<br>
-12 [[Übersetzungen Wünsche => Bitten|]]<br>
-13 [[Sätze der Empathie|]]<br>
+10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
+11 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
+12 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
+13 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 
 
 
