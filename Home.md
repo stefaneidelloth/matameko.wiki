@@ -1,4 +1,4 @@
-=> [[English Version]]
+Go to [[English Version]]
 
 Ein herzliches Willkommen auf www.matameko.de !
 ----
@@ -11,8 +11,8 @@ Ein herzliches Willkommen auf www.matameko.de !
 und Du bist eingeladen, an diesem "Open-Source-Wiki-Projekt" mitzuwirken
 Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinden beitragen.
 Über die Navigation rechts gelangst du zu den Inhalten. Es gibt eine bunte Sammlung
-zur [[GFK|Gewaltfreien Kommunikaiton]] (GFK) und [[BerührungsKünste|Berührungs- und Bewegungskünsten]].<br>
+zur [[Gewaltfreien Kommunikation|GFK]] (GFK) und [[Berührungs- und Bewegungskünsten|BerührungsKünste]].
 
-Sonnige Grüße,<br>
+Sonnige Grüße,
 Stefan<br>
 [info@matameko.de](mailto:info@matameko.de)
