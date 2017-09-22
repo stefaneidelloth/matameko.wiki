@@ -14,6 +14,6 @@ contribute to your well-being.
 The navigation on the right guides you to several topics. There is already
 a potpourri about [[Nonviolent Communication|NVC]] (NVC) and Shiatsu.
 
-Sunny regards,
-Stefan
-[info@matameko.de]
+Sunny regards,<br>
+Stefan<br>
+info@matameko.de
