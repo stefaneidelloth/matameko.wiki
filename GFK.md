@@ -21,7 +21,7 @@
 
 * Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe **Wolfssprache** und **Giraffensprache**. Die Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann.
 * In Rollenspielen werden oft entsprechende Handpuppen eingesetzt, um die Kommunikationsunterschiede zu verdeutlichen.
-* Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [[http://www.amazon.de/Marshall-Rosenberg-Einf%C3%BChrung-Gewaltfreie-Kommunikation/dp/B000NG74IM/ref=sr_1_1?ie=UTF8&qid=1343390614&sr=8-1|DVDs]] zur Einführung in die GFK.)
+* Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [DVDs](http://www.amazon.de/Marshall-Rosenberg-Einf%C3%BChrung-Gewaltfreie-Kommunikation/dp/B000NG74IM/ref=sr_1_1?ie=UTF8&qid=1343390614&sr=8-1)  zur Einführung in die GFK.)
 * Mir ist wichtig zu sagen, dass ein Wolf kein "schlechtes Tier" ist, wie es manchmal in Märchen dargestellt wird.
 * Und es gibt auch unter den Menschen keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
 ** "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
