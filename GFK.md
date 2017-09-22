@@ -8,7 +8,7 @@
 * Dabei ist in diesen Sätzen viel Schönheit verborgen, nämlich die Schönheit meiner Bedürfnisse. Bei der wertschätzenden Kommunikation wird diese Schönheit ans Tageslicht gefördert und gefeiert. Der erste Satz bedeutet **Ich brauche die Sicherheit, dass alles was ich lerne auch wirklich gut für mich ist.** Und wenn ich weiter empathisch zuhöre, wird der zweite Satz zu **Mir ist ein wertschätzender Umgang sehr wichtig.**
 * Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte lieber sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen. Die meisten Menschen haben ja auch eine Idee davon, was "Gewalthaltige Kommunikation" sein könnte.
     
-![Less arguments thanks to NVC](http://anvc.svenhartenstein.de/cartoons/anvc_less-arguments-thanks-to-nvc_de.png)
+![Less arguments thanks to NVC](http://anvc.svenhartenstein.de/cartoons/anvc_less-arguments-thanks-to-nvc_de.png)<br>
 Bildquelle: http://anvc.svenhartenstein.de
 
 * Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen:
