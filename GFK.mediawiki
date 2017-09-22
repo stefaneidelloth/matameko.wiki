@@ -1,3 +1,5 @@
+{{>toc}}
+
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
 &nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
 &nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
