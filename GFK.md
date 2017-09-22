@@ -9,6 +9,7 @@
 * Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte lieber sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen. Die meisten Menschen haben ja auch eine Idee davon, was "Gewalthaltige Kommunikation" sein könnte.
     
 ![](http://anvc.svenhartenstein.de/en/25/)
+
     Bildquelle: http://anvc.svenhartenstein.de
 * Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen:
 * Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
