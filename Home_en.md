@@ -1,14 +1,15 @@
 Gehe zur [[Deutschen Version|Home]]
 
 Welcome to www.matameko.de !
+----
 
 The meaning of matameko comes from the German words
-----
+
 * **Ma**ssage (massage)
 * **Ta**nz (dance)
 * **Me**ditation (meditation)
 * **Ko**mmunikation (communication)
-----
+
 and you are invited to participate in this open source wiki project!
 The contens of matameko is freely available and is intended to
 contribute to your well-being.
