@@ -9,9 +9,9 @@ Ein herzliches Willkommen auf www.matameko.de !
 * **Ko**mmunikation
 ----
 und Du bist eingeladen, an diesem "Open-Source-Wiki-Projekt" mitzuwirken
-Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinden beitragen.
-Über die Navigation rechts gelangst du zu den Inhalten. Es gibt eine bunte Sammlung
-zur [[Gewaltfreien Kommunikation|GFK]] (GFK) und [[Berührungs- und Bewegungskünsten|BerührungsKünste]].
+Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinden beitragen.<br>
+Über die Navigation rechts gelangst du zu den Inhalten.<br> 
+Es gibt eine bunte Sammlung zur [[Gewaltfreien Kommunikation|GFK]] (GFK) und [[Berührungs- und Bewegungskünsten|BerührungsKünste]].
 
 Sonnige Grüße,<br>
 Stefan<br>
