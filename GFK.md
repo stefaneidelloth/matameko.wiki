@@ -8,7 +8,7 @@
   1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
 
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
-3 [[Vier Möglichkeiten|]]<br>
+3 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
 4 [[Wunschkarte|GFK#wunschkarte]]<br>
 5 [[GFK-Spiele|]]<br>
 6 [[Videos|]]<br>
