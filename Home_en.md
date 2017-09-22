@@ -16,4 +16,4 @@ a potpourri about [[Nonviolent Communication|NVC]] (NVC) and Shiatsu.
 
 Sunny regards,
 Stefan
-[info@matameko.de](mailto: info@matameko.de)
+[info@matameko.de]
