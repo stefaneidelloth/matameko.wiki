@@ -15,4 +15,4 @@ zur [[GFK|Gewaltfreien Kommunikaiton]] (GFK) und [[BerührungsKünste|Berührung
 
 Sonnige Grüße,<br>
 Stefan<br>
-[info@matameko.de](mailto:info@matameko.de)info@matameko.de
+[info@matameko.de](mailto:info@matameko.de)
