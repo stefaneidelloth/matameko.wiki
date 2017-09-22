@@ -1,5 +1,5 @@
 1 Einleitung und Quellenübersicht<br>
-  1.1 [[GFK#einleitung|Einleitung]]<br>
+  1.1 [[Einleitung|GFK#einleitung]]<br>
   1.2 Audios, Videos und Texte<br>
   1.3 Favoriten<br>
   1.4 Foren & Chats<br>
