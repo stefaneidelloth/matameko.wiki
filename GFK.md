@@ -103,16 +103,17 @@ Eine Landkarte mit Orten und Terminen für Übungsgruppen und Ausbildungen zur G
 
 Siehe [[Prozessarbeit]]
 
+[[Inhaltsverzeichnis|GFK]]
 
-Inhaltsverzeichnis
-Zweck der GFK
+# Zweck der GFK
 
-    Am Ende dieser Einleitung der wahrscheinlich wichtigste Hinweis zur GFK: Der Zweck/das Ziel der Gewaltfreien (einfühlsamen, wertschätzenden) Kommunikation ist es, eine einfühlsame Verbindung mit sich selbst und anderen herzustellen und diese Verbindung aufrecht zu erhalten.
+Am Ende dieser Einleitung der wahrscheinlich wichtigste Hinweis zur GFK: Der Zweck/das Ziel der Gewaltfreien (einfühlsamen, wertschätzenden) Kommunikation ist es, eine einfühlsame Verbindung mit sich selbst und anderen herzustellen und diese Verbindung aufrecht zu erhalten.
 
-Inhaltsverzeichnis
-Zwei Teile und vier Schritte
+[[Inhaltsverzeichnis|GFK]]
 
-    Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge der GFK anzuwenden und trotzdem Gewalt auszuüben.
+# Zwei Teile und vier Schritte
+
+* Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge der GFK anzuwenden und trotzdem Gewalt auszuüben.
     Entscheidend ist, was in uns lebendig ist, während wir kommunizieren und nicht die Mechanik dessen was wir sagen.
     Um die GFK zu üben, kann es hilfreich sein, an die sogenannten zwei Teile und die vier Schritte der GFK zu denken:
         Zwei Teile der GFK:
@@ -135,8 +136,9 @@ Zwei Teile und vier Schritte
 Bildquelle: http://anvc.svenhartenstein.de
 
 
-Inhaltsverzeichnis
-Vier Möglichkeiten
+[[Inhaltsverzeichnis|GFK]]
+
+# Vier Möglichkeiten
 
 Wenn wir Feedback von jemanden bekommen, das uns nicht gefällt, haben wir (mindestens) vier Möglichkeiten, damit umzugehen:
 
@@ -178,40 +180,9 @@ Bildquelle: Friedmann Schulz von Thun, http://www.schulz-von-thun.de/mod-komquad
 
     Und hier ist eine Vorlesung von Friedmann Schulz von Thun an der Uni Hamburg: Abschiedsvorlesung
 
-Inhaltsverzeichnis
-Methode ESPERE
+[[Inhaltsverzeichnis|GFK]]
 
-    Der Begriff ESPERE (Ecologie Spécifique Pour une Ecologie Relationelle) stammt von Jacques Salomé und bedeutet übersetzt etwa Die besondere Energie für eine freundliche Beziehungsumwelt (Quelle: Übungsbuch Einfühlsame Kommunikation, Monika Wilke).
-    Bei dieser Methode werden unter anderem die Kategorien "Emotion" und "Gefühl" unterschieden. In ESPERE sind "Gefühle" tief verankerte Empfindungen, die über einen längeren Zeitraum Teil einer Persönlichkeit darstellen. "Emotionen" sind bei ESPERE dagegen eher von kurzer Dauer und decken sich mit dem Gefühls-Begriff in der GFK.
-
-    Ein ESPERE-Beziehungssystem besteht immer aus drei Komponenten:
-        Es gibt z.B. mich selbst,
-        es gibt einen anderen Menschen und
-        es gibt die Beziehung zwischen uns.
-
-    Die Beziehung wird also als eigenständiges Element aufgefasst und kann z.B. durch einen Beziehungsschal symbolisiert werden, der zwei Menschen verbindet.
-
-File:Espere.png
-
-    In der Beziehung trage ich die Verantwortung für meine Seite des Schals; nicht mehr und nicht weniger.
-    Von meiner Seite aus kann ich die Beziehung nähren und ich kann auf meiner Seite aktiv handeln.
-    Auf der anderen Seite einzugreifen, "auch das andere Ende des Schals halten zu wollen", kann Beziehungen lähmen und könnte gar als "Beziehungs-Terrorismus" aufgefasst werden.
-    Wenn man von einer Seite aus Beobachtungen macht, ist es wichtig die Beziehung oder das Verhalten der anderen Person nicht mit der Person selbst zu verwechseln.
-    Die positiven Gefühle die ich für eine Person habe sind keine direkte Garantie für eine hohe Beziehungsqualität.
-    Die Gefühle zirkulieren auf der jeweiligen Seite des Schals, verbleiben dort, sind etwas das sich in der jeweiligen Person abspielt.
-    Die über den Beziehungsschal ausgetauschten Botschaften beeinflussen die Beziehungsqualität.
-
-    Um auszudrücken, was in uns lebendig ist, schlägt die Metode ESPERE die Verwendung von Symbolen vor. Ich kann einen Gegenstand in die Hand nehmen und zu meinem Gegenüber sagen: "Das hier steht für die Angst die ich momentan habe". Ich bin nicht die Angst und die Angst ist nicht ich, aber sie ist ein Teil von mir. "Und dieser andere Gegenstand steht für den Wunsch dir nahe zu sein." usw.
-    So ist es manchmal einfacher, die Aufmerksamkeit vom Gegenüber auf das zu richten, was uns gerade an unserer Aussage wichtig ist. Die Wahrscheinlichkeit aneinander vorbei zu sprechen sinkt.
-
-    Gerade für Kinder bietet die externe Visualisierung eine Möglichkeit, Gefühle und Bedürfnisse auszudrücken, indem sie intuitiv mit den entsprechenden Gegenständen umgehen. Man kann einem Kind z.B. eine "Rückgabe-Streichholzschachtel" schenken und das Kind bitten, die Schachtel in Situationen zu verwenden, in denen es den Eindruck hat beleidigt zu werden: "Der Satz, den du gerade gesagt hast, war nicht gut für mich. Ich möchte ihn dir symbolisch zurückgeben." Damit kann es dem Kind gelingen, aus der Machtlosigkeit gegenüber Verletzungen herauszutreten.
-
-    Stell dir vor, dass ich dieser Pfefferstreuer bin und du der Salzstreuer. Wenn ich heute nicht mit dir zum Spielplatz gehe, sondern zuhause ein Bad nehme und ein Buch lese, dann hat das etwas mit dem Pfefferstreuer zu tun und nicht mit dem Salzstreuer. Ich tue das für mich, nicht gegen dich.
-
-    Wenn sich Eltern scheiden lassen und ihrem kleinen Kind die Situation erklären möchten, können sie z.B. zusammen mit den Kind ein Bild malen. Auf dem Bild gibt es Personen und Schale in verschiedenen Farben. So ist es möglich zwischen der Paarbeziehung und der Beziehung als Eltern zu unterscheiden. Es macht einen Unterschied einem Kind zu sagen: "Ich trenne mich von deinem Vater" oder: "Ich trenne mich von meinem Mann und ich werde als Mutter weiterhin für dich da sein". Im ersten Fall könnte das Kind denken, dass es die Ursache für die Scheidung sei, da sich die Mutter ja von seinem Vater trennt. (Die Sätze lassen sich natürlich auch aus der Sicht des Vaters formulieren.) Mit dem Bild kann dem Kind erklärt werden, dass durch die Scheidung die Paarbeziehung (z.B. blauer Schal) und nicht die Beziehung als Eltern (z.B. grüner Schal) zwischen Vater und Mutter beendet wird.
-
-Inhaltsverzeichnis
-GFK-Spiele
+# GFK-Spiele
 
     Kostenlose GFK-Spielesammlung
     Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen schon viele Materialien, wie z.B. Gefühls- und Bedürfniskarten frei zum Download zur Verfügung.
@@ -224,8 +195,9 @@ GFK-Spiele
         Spiele von Klaus Karstädt
         www.mut-fabrik.de
 
-Inhaltsverzeichnis
-Videos
+[[Inhaltsverzeichnis|GFK]]
+
+# Videos
 
     Marshall Rosenberg über GFK:
     Teil 1: http://www.youtube.com/watch?v=-dpk5Z7GIFs (10 min)
@@ -247,8 +219,9 @@ Videos
     Hier gibt es ein Filmprojekt, dass sich mit den Unterschieden und Gemeinsamkeiten verschiedener Glaubensrichtungen auseinandersetzt:
     Beyond belief
 
-Inhaltsverzeichnis
-Audios
+[[Inhaltsverzeichnis|GFK]]
+
+# Audios
 
     Die folgende Datei ist eine Aufzeichnung einer Radiosendung mit Marshall Rosenberg:
     02/2005: (30.8Mb) peace_talks_rosenberg75.mp3 (Englisch)
@@ -316,11 +289,13 @@ Audios
         10/12/01: (144Kb) most important need of all
 
 Quelle: http://www.cnvc.org/en/what-nvc/nvc-sound-bytes/nvc-sound-bytes
-Inhaltsverzeichnis
-GFK-Wortschatz
-Grundwortschatz
 
-    Manchmal fällt es mir schwer, passende Worte für meine Bedürfnisse und Gefühle zu finden.
+[[Inhaltsverzeichnis|GFK]]
+
+# GFK-Wortschatz
+## Grundwortschatz
+
+Manchmal fällt es mir schwer, passende Worte für meine Bedürfnisse und Gefühle zu finden.
     Deshalb habe ich für die folgende Tabelle jeweils 32 Begriffe ausgewählt, um einen GFK-Grundwortschatz aufzubauen:
         Bedürfnisse
         Gefühle bei erfüllten Bedürfnissen
@@ -338,14 +313,16 @@ Grundwortschatz
     Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
 
-Inhaltsverzeichnis
-Satzbausteine
+[[Inhaltsverzeichnis|GFK]]
+
+## Satzbausteine
 
 
-Inhaltsverzeichnis
-Wortschatz für den Ausdruck von Bedürfnissen
+[[Inhaltsverzeichnis|GFK]]
 
-    In der ersten Spalte wird der Begriff genannt und in den weiteren Spalten werden Möglichkeiten zur Sortierung aufgeführt.
+## Wortschatz für den Ausdruck von Bedürfnissen
+
+In der ersten Spalte wird der Begriff genannt und in den weiteren Spalten werden Möglichkeiten zur Sortierung aufgeführt.
     Auf der Suche nach einem passenden Wort kann die Sortierung nach der gewünschten Kategorie hilfreich sein, dazu:
         Alle Spalten markieren
         Menü "Daten => Sortieren..."
@@ -360,12 +337,14 @@ Inhaltsverzeichnis
 Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
 
 
-Inhaltsverzeichnis
-Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen
+[[Inhaltsverzeichnis|GFK]]
+
+## Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen
 
 
-Inhaltsverzeichnis
-Gefühle wahrnehmen
+[[Inhaltsverzeichnis|GFK]]
+
+## Gefühle wahrnehmen
 
     Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann.
     Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein.
@@ -380,8 +359,9 @@ Gefühle wahrnehmen
     Um solche Prozesse darzustellen kann z.B. eine Körperkarte helfen auf der ein Spielstein bewegt wird.
     Wenn unklar ist welches Gefühl gerade vorliegt kann die Gefühlstabelle zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper "eine Resonanz zeigt".
 
-Inhaltsverzeichnis
-Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
+[[Inhaltsverzeichnis|GFK]]
+
+## Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
 
     "Das Täter-Ding ist häufig mit drin."
     "Nicht überall wo Gefühl drauf steht ist auch Gefühl drin."
@@ -397,19 +377,23 @@ Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
     Wenn ich denke, dass ich ausgenutzt werde ("Ich habe das Gefühl dass du immer meine Großzügigkeit ausnutzt!") , fühle ich mich vielleicht frustriert oder verärgert ("Wenn ich sehe dass du zehn meiner Plätzchen isst und für mich nur noch zwei übrig bleiben, bin ich frustriert weil ich Rücksichtnahme und Wertschätzung brauche. Sagst du mir jetzt bitte, ob du bereit bist mich das nächste Mal zu fragen, wenn du dir etwas von mir nehmen möchtest?"
 
 
-Inhaltsverzeichnis
-Übersetzungen Wolfssprache => Giraffensprache
+[[Inhaltsverzeichnis|GFK]]
+
+## Übersetzungen Wolfssprache => Giraffensprache
 
     Hier entsteht ein Wörterbuch Wolf-Giraffe, moralistische Urteile/Diagnosen => Werturteile/Bedürfnisse ...
     Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
+[[Inhaltsverzeichnis|GFK]]
 
-Inhaltsverzeichnis
-Übersetzungen Wünsche => Bitten
+## Übersetzungen Wünsche => Bitten
 
 Hier entsteht ein Wörterbuch Wünsche-Bitten ... Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
-Inhaltsverzeichnis
-Sätze der Empathie
+
+[[Inhaltsverzeichnis|GFK]]
+
+## Sätze der Empathie
 
 Hier sammle ich Sätze mit denen erfolgreich Empathie ausgedrückt wurde.
-Inhaltsverzeichnis 
+
+[[Inhaltsverzeichnis|GFK]]
