@@ -1,31 +1,30 @@
-
-    1 Einleitung und Quellenübersicht
-        1.1 [[GFK#Einleitung|Einleitung]]
-        1.2 Audios, Videos und Texte
-        1.3 Favoriten
-        1.4 Foren & Chats
-        1.5 Termine
-        1.6 Verwandte Modelle
-        1.7 Zweck der GFK
-    2 Zwei Teile und vier Schritte
-    3 Vier Möglichkeiten
-    4 Wunschkarte
-    5 Vierdimensionale Botschaften
-    6 Methode ESPERE
-    7 GFK-Spiele
-    8 Videos
-    9 Audios
-    10 GFK-Wortschatz
-        10.1 Grundwortschatz
-        10.2 Satzbausteine
-        10.3 Wortschatz für den Ausdruck von Bedürfnissen
-        10.4 Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
-        10.5 Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen
-    11 Gefühle wahrnehmen
-    12 Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
-    13 Übersetzungen Wolfssprache => Giraffensprache
-    14 Übersetzungen Wünsche => Bitten
-    15 Sätze der Empathie
+1 Einleitung und Quellenübersicht
+  1.1 [[GFK#einleitung|Einleitung]]
+  1.2 Audios, Videos und Texte
+  1.3 Favoriten
+  1.4 Foren & Chats
+  1.5 Termine
+  1.6 Verwandte Modelle
+  1.7 Zweck der GFK
+2 Zwei Teile und vier Schritte
+3 Vier Möglichkeiten
+4 Wunschkarte
+5 Vierdimensionale Botschaften
+6 Methode ESPERE
+7 GFK-Spiele
+8 Videos
+9 Audios
+10 GFK-Wortschatz
+   10.1 Grundwortschatz
+   10.2 Satzbausteine
+   10.3 Wortschatz für den Ausdruck von Bedürfnissen
+   10.4 Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
+   10.5 Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen
+11 Gefühle wahrnehmen
+12 Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
+13 Übersetzungen Wolfssprache => Giraffensprache
+14 Übersetzungen Wünsche => Bitten
+15 Sätze der Empathie
 
 
 
