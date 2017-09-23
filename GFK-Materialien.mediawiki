@@ -55,7 +55,7 @@
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Abläufe ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Ablaeufe.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Ablaeufe_120px.png">
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Ablaeufe.pdf Ablaeufe.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Ablaeufe.svg Ablaeufe.svg]
@@ -64,3 +64,43 @@
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
+=== Spielfeld-Karten ===
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeldkarten.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeldkarten.pdf Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeldkarten.svg Spielfeldkarten.svg]
+|-
+|}
+
+[[GFK-Materialien|Inhaltsverzeichnis]]
+
+=== Zielkarten, Bereitschaftstachometer & Kreiselwürfel ===
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Tachometer.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Zielkarten&Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Zielkarten&Wuerfel.svg Zielkarten&Wuerfel.svg]
+|-
+|}
+
+[[GFK-Materialien|Inhaltsverzeichnis]]
+
+=== Spielfeld-Figuren&Häuser ===
+Startplätze für Spielfiguren und Spielhütchen:<br>
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Figuren.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Figuren&Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Figuren&Haeuser.svg Figuren&Haeuser.svg]
+|-
+|}
+
+[[GFK-Materialien|Inhaltsverzeichnis]]
+
+=== Körperkarte zur Lokalisierung von Gefühlen ===
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Koerperkarte.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
+|-
+|}
+
+[[GFK-Materialien|Inhaltsverzeichnis]]
