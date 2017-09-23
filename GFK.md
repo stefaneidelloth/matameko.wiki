@@ -1,6 +1,3 @@
-<span align="right">
-  <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
-</span>
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
 &nbsp;&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
 &nbsp;&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
@@ -8,7 +5,9 @@
 &nbsp;&nbsp;1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
 &nbsp;&nbsp;1.5 [[Termine|GFK#termine]]<br>
 &nbsp;&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
-&nbsp;&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
+&nbsp;&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br><span align="right">
+  <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
+</span>
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
 3 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
 4 [[Wunschkarte|GFK#wunschkarte]]<br>
