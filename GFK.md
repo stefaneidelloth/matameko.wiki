@@ -314,9 +314,8 @@ Drucken ist über das Menü "File => Print" möglich.
 
 Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
+Tabelle als Online-Spreadsheet:
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
-
-
 
 | Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich |wenn Bedürfnisse nicht erfüllt werden bin ich | 
 | ------------- |:-------------:|:-------------:|
@@ -350,82 +349,85 @@ https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e
 
 ## Satzbausteine
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4ge0bde409c8e24da095b8f87ddd97e260
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Wortschatz für den Ausdruck von Bedürfnissen
 
-In der ersten Spalte wird der Begriff genannt und in den weiteren Spalten werden Möglichkeiten zur Sortierung aufgeführt.
-    Auf der Suche nach einem passenden Wort kann die Sortierung nach der gewünschten Kategorie hilfreich sein, dazu:
-        Alle Spalten markieren
-        Menü "Daten => Sortieren..."
-        Option "Has header line" aktivieren.
-        Tabelle nach gewünschter Spalte sortieren lassen.
-    Auf folgender Seite gibt es Vorschläge, wie man Bedürfnisbegriffe umschreiben kann, um sie z.B. für Kinder verständlicher zu machen: http://mosaik.homepage.t-online.de/gfkbed2.htm
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g21af5dcaaf1c44989e1a805f352157b2
+
+Auf folgender Seite gibt es noch Vorschläge, wie man Bedürfnisse umschreiben kann, um sie z. B. für Kinder verständlicher zu machen: http://mosaik.homepage.t-online.de/gfkbed2.htm
 
 
-400px 400px
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Anvc_how-nvc-liberates_de.png"><br>
 Bildquelle: http://anvc.svenhartenstein.de
 
 [[Inhaltsverzeichnis|GFK]]
 
-
-
 ## Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g85eedf23664a470e9ef7c4ec36e23daf
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g579f644a776642b19f8008fc8f241bb9
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Gefühle wahrnehmen
 
-    Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann.
-    Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein.
-    Einige Beispiele, wie sich Gefühle bemerkbar machen können:
-        Trauer im Hals (Kloß im Hals)
-        Wut im Hals (Kloß im Hals)
-        Wut im Nacken (Verspannung)
-        Angst in den Händen (Schwitzehände)
-        Angst im unteren Bauch (Kribbeln)
-        Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
-    Wenn eine Person von ihren Gefühlen erzählt und Empathie erhält kann es sein, dass sich die Körperempfindung verändert. "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich aufgelöst."
-    Um solche Prozesse darzustellen kann z.B. eine Körperkarte helfen auf der ein Spielstein bewegt wird.
-    Wenn unklar ist welches Gefühl gerade vorliegt kann die Gefühlstabelle zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper "eine Resonanz zeigt".
+Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
+* Trauer im Hals (Kloß im Hals)
+* Wut im Hals (Kloß im Hals)
+* Wut im Nacken (Verspannung)
+* Angst in den Händen (Schwitzehände)
+* Angst im unteren Bauch (Kribbeln)
+* Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
+
+Wenn eine Person von ihren Gefühlen erzählt und Empathie erhält kann es sein, dass sich die Körperempfindung verändert. "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich aufgelöst."
+
+Um solche Prozesse darzustellen kann z. B. eine Körperkarte helfen auf der ein Spielstein bewegt wird. Wenn unklar ist welches Gefühl gerade vorliegt kann die Gefühlstabelle zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper "eine Resonanz zeigt".
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
 
-    "Das Täter-Ding ist häufig mit drin."
-    "Nicht überall wo Gefühl drauf steht ist auch Gefühl drin."
-    Ein Gefühl im Sinne der Gewaltfreien Kommunikation ist dagegen etwas das wir direkt wahrnehmen können.
-    Eine Diagnose ist etwas das wir denken.
-    Zur Unterscheidung von emotionalen Reaktionen und Verhalten:
-        "Darauf reagiere ich ..." => Beschreibung eines Gefühls
-        "Er/sie hat mich ..." => Beschreibung eines Verhaltens / einer Diagnose
-        Es gibt auch "Zwitter-Worte" die so wohl als Gefühl als auch als Verhalten verwendet werden, z.B. verletzt, beleidigt, gekränkt, enttäuscht.
-    Bei Sätzen wie "Darauf reagiere ich ... nicht wertgeschätzt, ... missverstanden, ..." zwickt es in der Logik. => Keine emotionale Reaktion sondern ein Verhalten wird ausgedrückt.
-    Worte können mehrere Bedeutungen haben. Ich kann z.B. in einem Moment Angst haben, mit Angst erfüllt, "ängstlich" sein. Der Begriff "ängstlich" kann aber auch bewertend im Sinne von "ängstliche Person" (Beschreibung eines Dauerzustands) gemeint sein. Dann wird der Begriff als Diagnose anstatt eines Gefühls verwendet.
-    Wir möchten bei der Gewaltfreien Kommunikation die Verantwortung für unsere Gefühle übernehmen: "Ich fühle mich weil ich ... brauche." anstatt von "Ich fühle mich weil du...".
-    Wenn ich denke, dass ich ausgenutzt werde ("Ich habe das Gefühl dass du immer meine Großzügigkeit ausnutzt!") , fühle ich mich vielleicht frustriert oder verärgert ("Wenn ich sehe dass du zehn meiner Plätzchen isst und für mich nur noch zwei übrig bleiben, bin ich frustriert weil ich Rücksichtnahme und Wertschätzung brauche. Sagst du mir jetzt bitte, ob du bereit bist mich das nächste Mal zu fragen, wenn du dir etwas von mir nehmen möchtest?"
+"Das Täter-Ding ist häufig mit drin.", "Nicht überall wo Gefühl drauf steht ist auch Gefühl drin."
 
+Ein Gefühl im Sinne der Gewaltfreien Kommunikation ist etwas das wir direkt wahrnehmen können.
+Eine Diagnose ist dagagen etwas das wir denken.
+
+Zur Unterscheidung von emotionalen Reaktionen und Verhalten:
+* "Darauf reagiere ich ..." => Beschreibung eines Gefühls
+* "Er/sie hat mich ..." => Beschreibung eines Verhaltens / einer Diagnose
+
+Es gibt auch "Zwitter-Worte" die so wohl als Gefühl als auch als Verhalten verwendet werden, z. B. verletzt, beleidigt, gekränkt, enttäuscht.
+
+Bei Sätzen wie "Darauf reagiere ich ... nicht wertgeschätzt, ... missverstanden, ..." zwickt es in der Logik. => Keine emotionale Reaktion sondern ein Verhalten wird ausgedrückt.
+
+Worte können mehrere Bedeutungen haben. Ich kann z. B. in einem Moment Angst haben, mit Angst erfüllt, "ängstlich" sein. Der Begriff "ängstlich" kann aber auch bewertend im Sinne von "ängstliche Person" (Beschreibung eines Dauerzustands) gemeint sein. Dann wird der Begriff als Diagnose anstatt eines Gefühls verwendet.
+
+Wir möchten bei der Gewaltfreien Kommunikation die Verantwortung für unsere Gefühle übernehmen:<br> 
+"Ich fühle mich weil ich ... brauche." anstatt von "Ich fühle mich weil du...".
+
+Wenn ich denke, dass ich ausgenutzt werde ("Ich habe das Gefühl dass du immer meine Großzügigkeit ausnutzt!") , fühle ich mich vielleicht frustriert oder verärgert ("Wenn ich sehe dass du zehn meiner Plätzchen isst und für mich nur noch zwei übrig bleiben, bin ich frustriert weil ich Rücksichtnahme und Wertschätzung brauche. Sagst du mir jetzt bitte, ob du bereit bist mich das nächste Mal zu fragen, wenn du dir etwas von mir nehmen möchtest?"
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Übersetzungen Wolfssprache => Giraffensprache
 
-    Hier entsteht ein Wörterbuch Wolf-Giraffe, moralistische Urteile/Diagnosen => Werturteile/Bedürfnisse ...
-    Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
+Hier entsteht ein Wörterbuch Wolf-Giraffe, moralistische Urteile/Diagnosen => Werturteile/Bedürfnisse ...<br>
+Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
 [[Inhaltsverzeichnis|GFK]]
 
 ## Übersetzungen Wünsche => Bitten
 
-Hier entsteht ein Wörterbuch Wünsche-Bitten ... Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
+Hier entsteht ein Wörterbuch Wünsche-Bitten ...<br> 
+Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
 [[Inhaltsverzeichnis|GFK]]
 
