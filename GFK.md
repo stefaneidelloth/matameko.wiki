@@ -185,7 +185,7 @@ Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
 Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen schon viele Materialien, wie z.B. Gefühls- und Bedürfniskarten frei zum Download zur Verfügung.
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Matameko.png"><br>    
 
-* Kommerzielle Spiele zur GFK gibt es z.B. hier:<br>
+* Kommerzielle Spiele zur GFK gibt es z. B. hier:<br>
 [The Non-Fault-Zone](http://www.thenofaultzone.com)<br>
 [GROK](http://www.groktheworld.com/)<br>
 [NVC Dance Floors](http://nvcdancefloors.com)<br>
@@ -197,25 +197,29 @@ Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen 
 
 # Videos
 
-    Marshall Rosenberg über GFK:
-    Teil 1: http://www.youtube.com/watch?v=-dpk5Z7GIFs (10 min)
+* Marshall Rosenberg über GFK:<br>
+Teil 1: http://www.youtube.com/watch?v=-dpk5Z7GIFs (10 min)<br>
 
-    Teil2: http://www.youtube.com/watch?v=XbgxFgAN7_w (6 min)
+Teil2: http://www.youtube.com/watch?v=XbgxFgAN7_w (6 min)<br>
 
-    Teil 3: http://www.youtube.com/watch?v=L8fbxPAXBPE (4 min)
-    Interview mit Marshall Rosenberg (83 min)
-    Teil1 http://www.youtube.com/watch?v=Eg3uInJ6kLo
-    Teil2 http://www.youtube.com/watch?v=smEXGNui2OQ
-    Teil3 http://www.youtube.com/watch?v=Ug5E8HNn2fg
-    Weitere Video-Sammlungen auf YouTube:
-    http://www.gfk-training.com/potpourri-gfk.html
-    http://www.youtube.com/results?search_type=search_playlists&search_query=gfk+nvc&uni=3
-    Folgende Videos stammen von http://www.baynvc.org/video.php und benötigen den QuickTimePlayerzum Abspielen.
-        Das Lernen von GFK und die Kraft von Empathie
-        GFK im Gefänginis und in Familien
-        Geschichten über GFK
-    Hier gibt es ein Filmprojekt, dass sich mit den Unterschieden und Gemeinsamkeiten verschiedener Glaubensrichtungen auseinandersetzt:
-    Beyond belief
+Teil 3: http://www.youtube.com/watch?v=L8fbxPAXBPE (4 min)<br>
+
+* Interview mit Marshall Rosenberg (83 min)<br>
+Teil1 http://www.youtube.com/watch?v=Eg3uInJ6kLo <br>
+Teil2 http://www.youtube.com/watch?v=smEXGNui2OQ <br>
+Teil3 http://www.youtube.com/watch?v=Ug5E8HNn2fg <br>
+
+* Weitere Video-Sammlungen auf YouTube:<br>
+http://www.gfk-training.com/potpourri-gfk.html<br>
+http://www.youtube.com/results?search_type=search_playlists&search_query=gfk+nvc&uni=3<br>
+
+*Folgende Videos stammen von http://www.baynvc.org/video.php und benötigen den QuickTimePlayerzum Abspielen.<br>
+[Das Lernen von GFK und die Kraft von Empathie](http://www.baynvc.org/video2007/skills_for_peace_lg.mov)
+[GFK im Gefänginis und in Familien](http://www.baynvc.org/video2006/speak_peace_2006.mov)
+[Geschichten über GFK](http://www.baynvc.org/video/NVC_Stories.s3.220K.mov)
+
+* Hier gibt es ein Filmprojekt, dass sich mit den Unterschieden und Gemeinsamkeiten verschiedener Glaubensrichtungen auseinandersetzt:<br>
+[Beyond belief](http://beyondbelieffilm.org/beyondbeliefclips.html)
 
 [[Inhaltsverzeichnis|GFK]]
 
