@@ -309,24 +309,17 @@ Die "schlechten" Gefühle sind dazu da, uns auf unsere unerfüllten Bedürfnisse
 
 Wenn wir unsere unerfüllten Bedürfnisse nicht wahrnehmen würden (wir z.B. kein Hungergefühl hätten), würden wir nicht überleben. Die obige Gefühls-Einteilung erinnert an diese wertschätzende Haltung.
     
-Die folgenden verlinkten Tabellen können über das Menü "Datei => Exportieren als..." auf dem eigenen Computer gespeichert werden.
-Drucken ist über das Menü "Datei => Drucken => Current Sheet" möglich.
+Die folgenden verlinkten Tabellen können über das Menü "File=> Export As..." auf dem eigenen Computer gespeichert werden.
+Drucken ist über das Menü "File => Print" möglich.
 
 Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
 
-| Tables        | Are           | Cool  |
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 
-|	         |wenn Bedürfnisse erfüllt |	wenn Bedürfnisse nicht |
+| Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich | wenn Bedürfnisse nicht erfüllt werden bin ich 
 | ------------- |:-------------:| -------------:|
-| Bedürfnisse     |werden bin ich	   |erfüllt werden bin ich     |
 | Bewegung	 |angeregt	               |angespannt|
 | emotionale  Sicherheit	|aufgedreht	   |ausgelaugt|
 | Empathie	 |ausgeruht	|besorgt|
