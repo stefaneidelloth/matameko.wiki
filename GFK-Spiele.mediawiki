@@ -1,4 +1,3 @@
-<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Matameko_110px.png">
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 
 == Einleitung == 
@@ -11,8 +10,6 @@ Viel Spaß beim Basteln und Spielen!
 <br>
 <br>
  "Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'.<br>Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein<br>anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten<br>spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen,<br>wenn er die Wahl hat."<br>Dr. Marshall B. Rosenberg
-
-
 
 == Spielanleitungen == 
 * Die folgenden Anleitungen funktionieren oft auch ohne extra Materialien. Die Materialien sind als Unterstützung für die Mitspieler gedacht.
