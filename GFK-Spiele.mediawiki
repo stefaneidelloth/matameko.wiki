@@ -7,8 +7,9 @@
 <br>
 Viel Spaß beim Basteln und Spielen!
 <br>
+<br>
 
-"Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'. Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen, wenn er die Wahl hat."
+>Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'. Die meisten Leute spielen 'Wer hat >Recht' und sie wissen nicht, dass es auch ein anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit >Leuten spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen, wenn er die Wahl hat.
 
 Dr. Marshall B. Rosenberg
 
