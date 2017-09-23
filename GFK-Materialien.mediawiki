@@ -13,7 +13,7 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf|Symbol-Karten_1.pdf] || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
+| [[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf|Symbol-Karten_1.pdf]] || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
 |-
 | [Symbol-Karten_2.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf) || [Media:Symbol-Karten_2.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg)
 |-
