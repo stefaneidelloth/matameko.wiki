@@ -1,8 +1,5 @@
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Matameko_110px.png">
-
-<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
-
-<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/nichts_falsches_tun.png">
+<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 
 == Einleitung == 
 * Diese Seite dient als Entwicklungsplattform für eine Open-Source-GFK-Spielesammlung. 
