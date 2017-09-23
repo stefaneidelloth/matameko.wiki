@@ -1,0 +1,540 @@
+== Meridiankarten&Merkhilfen == 
+* Die *.pdf Datei z.B. zweiseitig auf etwas dickeres Papier drucken.
+* Die *.svg Dateien wurden mit [http://www.inkscape.org Inkscape] erstellt und können den eigenen Bedürfnissen angepasst werden.
+
+[[Image: Meridiankarten.png]] [[Image: Merkhilfe.png]]
+
+{| class="wikitable"
+|-
+| [[Media: Meridiankarten&Merkhilfen.pdf]] || [[Media: Meridiankarten.svg]] || [[Media: Merkhilfen.svg]]
+|-
+| [[Media: Mu&Shu-Punkte.pdf]] || [[Media: Mu&Shu-Punkte.svg]]
+|-
+|}
+
+== Grober Verlauf der Meridiane == 
+Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht berücksichtigt): 
+=== Lunge === 
+* Beginnt 1 cun unterm Schlüsselbein, 8 Fingerbreit von Körpermitte,
+* verläuft über Vorderseite der Schulter,
+* entlang des radialen Bizepsrandes,
+* durch Beugefalte des Ellebbogens, radial neben Bizepssehne,
+* radial neben Pulstaststelle vor Handgelenk
+* über Daumenballen zwischen dunkler und heller Haut
+* Endpunkt am radialer Nagelwinkel des Daumens
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Dickdarm === 
+* Beginnt an radialem Nagelwinkel des Zeigefingers,
+* verläuft zu Mulde am Handgelenk („natürliche Schnupftabakdose“),
+* zu Mulde zwischen ulnarem Ende der Ellenbogenfalte und Ellenbogenknöchel,
+* über Oberarm zur Spitze des Deltamuskels (Oberarm zur Nase führen),
+* Mulde seitlich unter Schulterhöhe
+* über Schulter, Hals, Wange zum gegenüberliegenden Nasenflügel
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Magen === 
+* Beginnt mittig unter Augapfel,
+* verläuft über Mundwinkel zu „Beule vor Kieferwinkel“ (bei angespanntem Muskel)
+* ein Ast verläuft vor dem Ohr hoch bis zur „Geheimratsecke“
+* der Hauptverlauf geht über den Hals gerade nach unten zum Oberrand des Schlüsselbeins,
+* am Schlüsselbein entlang nach außen (bis senkrecht über Brustwarze).
+* Senkrecht nach unten bis ca. 1 cun unter Brustwarze, dann geht es
+* nach innen bis 2 cun von Körpermitte, weiter gerade nach unten bis zur Leiste,
+* nach außen auf Außenkante des Oberschenkels,
+* außen am Knie vorbei,
+* auf Fußgelenk zwischen zwei Sehnen,
+* zum fibularen Nagelwinkel des 2. Zehs
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Milz === 
+* Beginnt am tibularen Nagelwinkel des großen Zehs,
+* verläuft über die tibulare Seite des Fußes (Grenze zwischen heller und dunkler Haut),
+* vor dem Knöchel auf die Innenseite des Unterschenkels (3 cun über Knöchel, hinter Tibia),
+* gerade hoch bis zu Mulde unter Knie,
+* auf der Innenseite des großen Oberschenkelmuskels bis zur Leiste.
+* Verläuft gerade hoch in Richtung Brustwarze, bis zu einer Höhe 3 cun über Bauchnabel,
+* dann schräg nach außen unter die Brust (bis senkrecht unter Lu1),
+* gerade hoch bis 1 cun unter Lu1.
+* Wendet sich in spitzem Winkel nach unten und endet auf der Körperseite, etwa eine Handbreit unter Achsel.  
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Herz === 
+* Beginnt in Zentrum der Achselhöhle,
+* verläuft zu Grube zwischen Ellenbogenfalte und Innenknöchel des Ellenbogens,
+* gerade über den Unterarm bis  Handgelenksfalte, radial einer Sehne,
+* zwischen 4. und 5. Mittelhandknochen bis zu 
+* Endpunkt am radialen Nagelwinkel des kleinen Fingers.
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Dünndarm === 
+* Beginnt am ulnaren Nagelwinkel des kleinen Fingers und
+* folgt dem Rand des Handrückens, 
+* verläuft über den Unterarm zu Rinne in Ellenbogen (zw. Ellenbogenkopf und „Musikantenknochen“).
+* Verläuft weiter über den Oberarm zu Dü 9, der 1 cun über dem Ende der Achselfalte liegt.
+* Zackiger Verlauf: über Zentrum des Schulterblatts gerade nach oben zur Schulterblattkante
+*  Verlauf über Schulter und Hals zur Unterkante des Jochbeins,
+* endet vor Mitte des Tragus. 
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Blase === 
+* Beginnt am inneren Augenwinkel,
+* verläuft über Stirn und Schädel zum Nacken, wo er sich in zwei Äste aufteilt.
+* Der erste Ast verläuft am inneren Rand des Rückenstreckers, der zweite Ast am äußeren Rand. 
+* Beide Äste laufen übers Kreuzbein und den Oberschenkel und vereinen sich wieder in der Kniekehle. 
+* Von der Mitte der Kniekehle verläuft der Blasenmeridian über die Wade, hinter dem Außenknöchel vorbei zur kleinen Zehe.  
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Niere === 
+* Beginnt unter dem Fuß auf Mittellinie des Fußes. Der Startpunkt Ni1 liegt 1/3 von Zehengrundgelenk aus in Richtung Ferse.
+* Verläuft von dort aus schräg nach innen hinter den Innenknöchel. 
+* Schlägt eine Schleife um vor den Knöchel zu gelangen und verläuft dann schräg nach oben über den Knöchel hinweg hinters Wadenbein. 
+* Verläuft hoch zum Innenrand der Kniekehle (Ni10 zwischen zwei Sehnen) und weiter über die Innenseite des Oberschenkels.
+* Am Rumpf verläuft der Nieren* Meridian 0.5 cun seitlich der Mittellinie bis zu Ni21, der zwei Handbreit (6cun) oberhalb des Nabels liegt.  
+* Ni22 liegt etwas weiter außen (2 cun von der Körpermitte) und im 5. Zwischenrippenraum.
+* Die letzte Strecke verläuft wieder gerade nach oben bis unters Schlüsselbein. 
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Pericard === 
+* Beginnt 1 cun seitlich (lateral) der Brustwarze.
+* Schlägt einen Bogen auf die Innenseite des Oberarms und verläuft mittig über den Bizeps bis zur Ellenbogenfalte. 
+* Pe3 liegt in der Ellenbogenfalte, ulnar der Bizepssehne.   
+* Der Pericard* Meridian verläuft mittig über Unterarm  und Handgelenk, auch mittig über  die Handfläche und endet an der Spitze des Mittelfingers. 
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Dreifacher Wärmer === 
+* Beginnt am ulnaren Nagelwinkel des Ringfingers.
+* Verläuft wischen 4. und 5. Mittelhandknochen über den Handrücken und dann über den Unterarm zum Olecranon. 
+* Wandert gerade hoch bis in eine Mulde der Schulter, die entsteht wenn man den Arm anhebt (3E14). 
+* 3E15 liegt 1 cun hinter dem höchsten Punkt der Schulter (Gb21).
+* Von dort zieht der Dreifache Erwärmer hoch bis hinter das Ohrläppchen und umkurvt das Ohr bis nach vorne.  
+* Das letzte Stück verläuft gerade vom oberen Rand des Tragus zum äußeren Ende der Augenbraue.
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Gallenblase === 
+* Beginnt in Vertiefung, ca. 0.5 cun lateral des äußeren Augenwinkels.
+* Verläuft schräg nach unten zum unteren Ende des Tragus.
+* Von dort formt der Verlauf ein „Hörnchen“: Die Spitze des Hörnchens (Gb4) liegt in der Nähe der Geheimratsecke und das Ende des Hörnchens vor der Ohrspitze. 
+* In einem Bogen folgt der Meridan dem Knochenteil hinterm Ohr, bis zu einer Mulde am unteren Ende des Knochenteils. 
+* Er verläuft über den Schädel nach vorne bis 1 cun über die Mitte der Augenbraue und „zack“, wieder zurück bis an den hinteren Schädelrand,  etwa 2 cun von Körpermitte. 
+* Verläuft nach außen zum höchsten Punkt der Schulter und dann wie ein Rucksackträger um  die vordere Schulter herum bis 3 cun unter die Achsel (Gb22).
+* Von dort aus gibt es einen Zackigen Verlauf über die Körperseite: Gb23 liegt 1 cun vor Gb22 in Richtung Brustwarze. 
+* Gb24 liegt ein ganzes Stück unter der Brustwarze, im 7. Zwischenrippenraum. 
+* Gb25 liegt am Ende der zwölften Rippe. 
+* Von dort geht es wieder nach vorne zur Ecke des Beckenknochens (Gb29). 
+* Gb30 liegt am Po, auf 1/3 der Strecke zwischen Oberschenkelprominenz und Steißbein.
+* Am Bein verläuft der Gb* Meridian relativ gerade auf der „Hosennaht“, dann vor dem Außenknöchel vorbei und zum äußeren Nagelfalzwinkel des „Ringzehs“.  
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+=== Leber ===
+* Beginnt am äußeren Nagelwinkel der großen Zehe.
+* Verläuft zwischen 1. und 2. Mittelfußknochen auf dem Fußrücken und dann medial des Sehnenbündels übers Fußgelenk. 
+* Auf der Innenseite des Unterschenkels am Schienbein entlang, vor der Kniegelenksfalte bis hoch zur Leiste, Le12, 2.5 cun von Körpermitte.
+* Le13 befindet sich am Ende der 11. Rippe. 
+* Der Endpunkt Le14 ist im 6. Zwischenrippenraum, senkrecht unter der Brustwarze.
+
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== TCM-Lernkärtchen ==
+Fürs Lernen von Akupunkturpunkten nach dem Karteikastensystem.
+* Die *.pdf Dateien können zweiseitig ausgedruckt werden, am besten auf etwas dickeres Papier. Danach noch zuschneiden und fertig sind die Lernkärtchen!
+* Die [http://www.7zip.org *.zip] oder [http://ankisrs.net *.anki] Dateien enthalten Daten für die Lernsoftware [http://ankisrs.net Anki]. Anki zeigt die Karten auf dem Computer oder [http://code.google.com/p/ankidroid/wiki/Index auf dem Handy] an und verwaltet den Lernfortschritt automatisch in einer Datenbank.
+* Lerneinheiten mit Textantworten enthalten "txt" im Namen und Lerneinheiten mit Bildantworten "img".
+* Die meisten Bilder stammen von [http://www.tcm-info.ch www.tcm-info.ch]. Dort könnt ihr auch noch mehr Informationen zu den einzelnen Punkten finden.
+
+{| class="wikitable"
+|-
+| '''Name''' || '''.pdf mit Bildantwort''' || '''.pdf mit Textantwort''' || '''.anki mit Bildantwort (gezippt)''' || '''.anki mit Textantwort''' 
+|-
+| Fünf Elemente und Meridiane || x || [[Media: txt_Elemente.pdf]] || x || [[Media: txt_Elemente.anki]] 
+|-
+| Start-/Endpunkte || [[Datei: img_start-end.pdf]] || x || [[Media: img_start-end.zip]] || x 
+|-
+| Lunge || [[Media: img_Lu.pdf]] || [[Media: txt_Lu.pdf]] || [[Media: img_Lu.zip]] || [[Media: txt_Lu.anki]] 
+|-
+| Dickdarm || [[Media: img_Di.pdf]] || [[Media: txt_Di.pdf]] || [[Media: img_Di.zip]] || [[Media: txt_Di.anki]] 
+|-
+| Magen || [[Media: img_Ma.pdf]] || [[Media: txt_Ma.pdf]] || [[Media: img_Ma.zip]] || [[Media: txt_Ma.anki]] 
+|-
+| Milz || [[Media: img_Mi.pdf]] || [[Media: txt_Mi.pdf]] || [[Media: img_Mi.zip]] || [[Media: txt_Mi.anki]] 
+|-
+| Herz || [[Media: img_He.pdf]] || [[Media: txt_He.pdf]] || [[Media: img_He.zip]] || [[Media: txt_He.anki]] 
+|-
+| Dünndarm || [[Media: img_Dü.pdf]] || [[Media: txt_Dü.pdf]] || [[Media: img_Dü.zip]] || [[Media: txt_Dü.anki]] 
+|-
+| Blase || [[Media: img_Bl.pdf]] || [[Media: txt_Bl.pdf]] || [[Media: img_Bl.zip]] || [[Media: txt_Bl.anki]] 
+|-
+| Niere || [[Media: img_Ni.pdf]] || [[Media: txt_Ni.pdf]] || [[Media: img_Ni.zip]] || [[Media: txt_Ni.anki]] 
+|-
+| Perikard || [[Media: img_Pe.pdf]] || [[Media: txt_Pe.pdf]] || [[Media: img_Pe.zip]] || [[Media: txt_Pe.anki]] 
+|-
+| Dreifacher Erwärmer || [[Media: img_3E.pdf]] || [[Media: txt_3E.pdf]] || [[Media: img_3E.zip]] || [[Media: txt_3E.anki]] 
+|-
+| Gallenblase || [[Media: img_Gb.pdf]] || [[Media: txt_Gb.pdf]] || [[Media: img_Gb.zip]] || [[Media: txt_Gb.anki]] 
+|-
+| Leber || [[Media: img_Le.pdf]] || [[Media: txt_Le.pdf]] || [[Media: img_Le.zip]] || [[Media: txt_Le.anki]] 
+|-
+|}
+
+* Alle Lokalisationstexte als Excel-Datei: [[file:Lokalisation.xls]]
+
+* Weitere Hinweise zum Drucken:
+** Beim Ausdruck auf Papier oder Pappe den Drucker möglichst auf zweiseitigen Druck einstellen.
+** Kann der Drucker nur einseitig drucken, zunächst alle geraden Seiten ausgeben. Danach die Blätter um die Längsachse drehen und wieder in den Papierschacht legen. Dann die ungeraden Seiten drucken.
+** Das Ausschneiden der Kärtchen kann etwas Zeit brauchen ... ein Papierschneidegerät ist da eine sehr praktische Sache.
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Wortschatz zu den fünf Wandlungsphasen ==
+Hier ist eine Sammlung von Bedürfnissen und Gefühlen (siehe auch [[GFK]]), die nach den fünf Wandlungsphasen sortiert sind:
+{| class="wikitable"
+|-
+| [[Media: Wortschatz_Wandlungsphasen.rtf]]
+|-
+|}
+
+== Fragen & Antworten ==
+Siehe auch [[Shiatsu#Fragen & Antworten|Fragen & Antworten zu Shiatsu]]
+
+=== Was bedeutet „Meridiane“? === 
+Das System der Meridiane bildet eine Art Landkarte auf dem Körper, an der ich mich während einer Shiatsu-Anwendung orientieren kann. Nach der traditionellen chinesischen Medizin sind die Meridiane Leitbahnen, die den Körper mit Lebensenergie versorgen. Die Meridiane sind auch eine lebendige Verbindung zwischen den inneren Organen und der Körperoberfläche. Über die Meridiane kann man das Körperinnere beeinflussen. In einer erweiterten Bedeutung ist der Begriff „Meridian“ ein Synonym für „Funktionskreis“. Mit den Meridianen werden dann z.B. auch psychologische Aspekte assoziiert. 
+ 
+===  Was bedeutet „Qi“ === 
+Der Begriff Qi (auch Chi, japanisch: Ki) steht für ein Energiekonzept nach der traditionellen chinesischen Medizin. Qi wird als die Grundlage allen Lebens aufgefasst, ist die Lebensenergie. Störungen im Fluß des Qi sind die Ursachen von Krankheiten. Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff Qi wird auch öfters als Synonym für „Funktion“ eingesetzt (z.B. Abwehr-Funktion = Abwehr-Qi). 
+
+=== Was bedeutet Yin / Yang? === 
+Das Yin-Yang Konzept erlaubt es, die Welt in zwei Kategorien einzuteilen. Dabei entsteht keine statische Einteilung, sondern ein dynamisches Zusammenspiel zweier Komponenten, welches sich zyklisch wiederholt. Die chinesischen Schriftzeichen für Yin und Yang bedeuten „schattige Seite eines Berges“ und „sonnige Seite eines Berges“. Die Muskeln haben im Vergleich zur Haut Yin-Charakter und Yang-Charakter im Bezug auf die Knochen. Im besten Fall würden alle Lebewesen ein Gleichgewicht von Yin und Yang besitzen. Die Lehre von Yin-Yang enthält vier Aspekte, die meistens als Gesamtheit betrachtet werden:
+*Gegensätzlichkeit,
+*Abhängigkeit, 
+*Ergänzung und Begrenzung, 
+*Umwandlung. 
+
+=== Wie unterscheiden sich Yin- und Yang-Meridiane? === 
+*Yang Meridiane verlaufen bei nach oben gestreckten Armen von oben nach unten. Sie befinden sich auf der Rückseite des Körpers (Außnahme Magenmeridian) und der Außenseite. Den Yang-Meridianen werden Hohlorgane zugeordnet. Alle Yang-Meridiane verlaufen durch den Kopf.
+*Yin Meridiane verlaufen von unten nach oben und befinden sich auf der Innenseite/Vorderseite. Den Yin-Meridiane werden Speicherorgane zugeordnet. Alle Yin-Meridiane verlaufen durch den Brustkorb. 
+
+=== Wie sieht die grobe Verteilung der Meridiane in Querschnitten des Körpers aus? === 
+[[Image: Meridiane_Querschnitt.png|400px]]
+
+=== Gibt es einen Zusammenhang zwischen den Meridianen an den Beinen und den Meridianen an den Armen? === 
+Es gibt Paare von Meridianen, bei denen jeweils ein Meridian an den Armen und der andere an den Beinen verläuft, die als Zwillingsmeridiane bezeichnet werden. Man spricht auch von Energieschichten. Beispielsweise gehören Gb und 3E zur gleichen Energieschicht. Wenn der Körper beim Gallenblasen-Meridian angespannt ist, kommt es häufig vor, dass er auch am Dreifachen Erwärmer-Meridian angespannt ist. Wenn der 3E nicht zugänglich ist (z.B. im Gips) kann auch der Gb-Meridian verwendet werden um Einfluss zu nehmen. 
+
+=== Welche Meridiane beginnen an den Händen, im Gesicht, dem Brustkorb, den Füßen? === 
+* Hände: Di, 3E, Dü
+* Gesicht: Ma, Bl, Gb
+* Brustkorb: Lu, Pe, He
+* Füße: Mi, Le, Ni
+
+=== Welche Meridiane enden an den Händen, im Gesicht, am Brustkorb, den Füßen? === 
+* Hände: Lu, Pe, He
+* Gesicht: Di, 3E, Dü
+* Bustkorb: Ni, Mi, Le
+* Füße: Ma, Gb, Bl
+
+=== Welche Meridiane beginnen oder enden an den Händen? === 
+„LuDiPeDreHeDü“
+
+=== Welche Meridiane beginnen oder enden an den Füßen? === 
+„MiLeMaGaBl-Ni!“
+
+===  Wie kann man sich die Reihenfolge der Shu-Punkte merken? === 
+'''Lu'''stiges '''Pe'''rsönlich '''He'''rstellen und '''Le'''bendigen '''Ga'''rnelen '''Mi'''t '''Ma'''ndeln '''Dr'''ohen. '''Ni'''e '''Di'''e '''Dü'''se '''Bl'''asen!<br>(Zusätzliche Wirbel/Lücken in der Abfolge gibt es vor und nach „und“ und vor und nach „Die“)
+
+=== Wie kann man sich die Reihenfolge der Mu-Punkte merken ? === 
+(erst innen, dann außen)<br>
+'''Pe'''tra '''He'''cht '''Ma'''lt '''Dr'''ei '''Dü'''nne '''Bl'''auwale. '''Lu'''ftiger '''Le'''ckerbissen, '''Ga'''rniert '''Mi'''t '''Ni'''edlichen '''Di'''ckmachern
+
+=== Wie kann man sich die Reihenfolge der Organuhr merken? === 
+'''Lu'''mpen, '''Di'''e '''Ma'''n '''Mi'''ttags '''He'''izt, '''Dü'''rren '''Bl'''ass. '''Ni'''e '''Pe'''rsönlich '''Dr'''ei '''Ga'''leeren '''Le'''eren!
+
+=== Wie ist die Zuordnung der Mu (Bo) - Punkte? === 
+Lunge Lu1, Pericard KG17, Herz KG14, Leber Le14, Gallenblase Gb24, Milz Le13, Magen KG12, Dreifacher Wärmer KG5, Niere Gb25, Dickdarm Ma25, Dünndarm Kg4, Blase Kg3
+
+=== Wie ist die Zuordnung der Shu (Yu) - Punkte? === 
+
+=== Welcher Akupunkturpunkt am Arm entspricht Ma 36 am Bein? === 
+Der „Drei-Meilen-Punkt“ am Arm ist Di 10.
+
+=== Welche Punkte sind bei Schwangeren kontraindiziert / dürfen nur von Profis verwendet werden? === 
+Di 4, Mi 6, Mi 9, Bl 60, Bl 67, Ni 3, Gb 21, KG4, KG6, kein direkter Druck auf den Bauch
+
+=== Welches sind die drei Energiequellen des Menschen nach der traditionellen chinesischen Medizin? === 
+* Nahrung
+* Luft
+* ursprüngliche/vererbte/vorgeburtliche Energie
+
+=== Welches sind die fünf "krankmachenden klimatischen Faktoren"? === 
+Wind, Hitze, Trockenheit, Feuchtigkeit, Kälte 
+
+=== Welche Zang-Fu-Organe haben mit der Sexualität zu tun? === 
+* Nieren: Fortpflanzungstrieb, Nieren als Speicher der Essenz
+* Leber: stellt Blut für Schwellkörper zur Verfügung
+* Perikard: wird mit Sinnlichkeit und Lust assoziiert
+
+=== Welche chinesischen Seelenaspekte werden mit den fünf Wandlungsphasen assoziiert? ===  
+* Holz: Hun, Wanderseele, „Speicherbewusstsein“ in dem alle emotionalen Erinnerungen gespeichert werden
+* Feuer: Shen, Bewusstsein, repräsentiert unseren Wesenskern und unsere Aufmerksamkeit
+* Erde:  Yi, Ratio, Verstand
+* Metall: Po, Körper-Seele, verantwortlich körperliche Grundbedürfnisse und Instinkte
+* Wasser: Zhi, Willenskraft, Urkraft des Lebens, Überlebenswille
+
+== Modellbildung ==
+* Bei der Traditionellen Chinesischen Medizin (TCM) steht der Arzt vor der Herausforderung, das vorliegende "Disharmoniemuster" eines Patienten zu erkennen. Danach kann er dem Muster eine Therapie zuordnen. Wenn es gut läuft heilt die Therapie schließlich den Patienten / stellt das harmonische Gleichgewicht wieder her. Für eine wirksame Behandlung braucht es im Prinzip nur diese drei Schritte: Mustererkennung, Therapiezuordung, Therapieausführung.
+* Dabei spielt es in der TCM kaum eine Rolle, wieso die Therapie wirkt oder welche "inneren Rädchen sich im Patienten drehen." Die Bedeutung der theoretischen Modelle der TCM liegt vor allem im Lenken der Wahrnehmung des Arztes und dient dem schnellen Auffinden der Disharmoniemuster.
+* Die Modelle liefern keine quantitativen Aussagen und sind in ihren Anwendungsgebieten häufig stark eingeschränkt. Sie sind eher als Merkhilfen/Eselsbrücken/Assoziations-Sammlungen aufzufassen als Modelle im Sinne der Physik.
+* Dennoch sind sie sehr wertvolle Hilfsmittel. Auch "falsche" Modelle können einen Wert besitzen wenn sie Jahrhunderte lang angewendet wurden. Die Erfahrungen mit den Modellen, ihre Ausnahmen, Erweiterungen zur Verbesserung usw. sind sehr detailliert dokumentiert.
+* Das wichtigste Buch der TCM ist das Nei Jing. Alle späteren Beiträge kann man als Kommentare und Ergänzungen zu diesem Werk betrachten.
+* Zitate (teilweise geringfügig angepasst um sie lesbarer zu machen) :
+|| Alle relevanten Informationen, einschließlich der Symptome und
+generellen Charakteristika des Patienten, werden gesammelt und zusammengewoben, bis das,
+was die Chinesen ein „Muster der Disharmonie“ nennen, erkennbar wird …
+Die Frage nach der Ursache und Wirkung steht zweitrangig neben der
+Wahrnehmung des Gesamtmusters [1, Seite 15]. ||
+|| Nachdem der traditionelle chinesische Arzt ein bestimmtes Disharmoniemuster diagnostiziert hat,
+wählt er gewöhnlich unter etwa 500 klassischen Mitteln das entsprechende aus.
+Diese Verordnungen schlägt er in den großen klinischen Handbüchern nach,
+die neben den amtlichen Arzneimittelbüchern existieren. So ist der Arzt mit Wissen ausgestattet,
+das über viele Jahrhunderte medizinischer Geschichte erprobt ist [1, Seite 95] ||
+|| Da der Körper eines jeden Patienten spezifisch ist, beginnt der Arzt mit einem generellen Rezept,
+das sich auf die klassischen Texte stützt, und schneidet die Mixtur dann auf den jeweiligen
+Patienten zu, indem er verschiedene Kräuter heraus oder dazu nimmt beziehungsweise die
+Dosis der Substanzen verändert [1, Seite 96]. ||
+|| Den kaiserlichen medizinischen Gelehrten war durchaus bewusst, dass die Leitbahnen und die
+meisten anderen Bestandteile ihres medizinischen Systems bei einer Sezierung und Untersuchung
+des Körpers nicht zum Vorschein kommen [1, Seite 83]. ||
+|| Der Wert der chinesischen Theorie liegt in ihrer Organisation der Beobachtung,
+dem Herausarbeiten von Mustern, dem Aufdecken von Beziehungen und Qualitäten des Seins.
+Kann man eine poetische Vorstellung beweisen? Man kann sie teilen, sie benutzen.
+Man kann entscheiden, ob man sich damit beschäftigen will … [1, Seite 83]. ||
+|| Die westliche Medizin muss hinter einem Schleier von Symptomen nach einem pathologischen
+Mechanismus suchen und benötigt deshalb eine Theorie, die über die Arzt-Patient-Situation
+hinausgeht und auf ein zusätzliches Wissen zurückgreift. Der chinesische Arzt hingegen
+schaut selten weiter als bis zum Patienten selbst;
+die Theorie ist lediglich zur Führung der Wahrnehmung notwendig[1, Seite 45]. ||
+|| Das Nei Jing wird die Bibel der chinesischen Medizin genannt; der Rest der chinesichen Medizin
+kann mit der Bibelauslegung durch die Schriftgelehrten und Theologen verglichen werden [1, Seite 36]. ||
+|| Das Nei Jing ist mit seiner archaischen Sprache oft unklar und widersprüchlich und kann nur nach
+gründlicher Vorbereitung verstanden werden. Ohne die Kommentare und Modifikationen
+späterer Zeitalter würde das Nei Jing heute fast unverständlich sein [1, Seite 37]. ||
+|| Manche Menschen bewerten das traditionelle chinesische System wegen seines Alters oder
+aufgrund seines spirituellen und ganzheitlichen Charakters als „wahrer“. Mit dieser Einstellung
+läuft man jedoch Gefahr, aus einem rationalen Wissenskomplex ein
+religiöses Glaubenssystem zu machen [1, Seite 13]. ||
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Organe == 
+|| Die Erscheinung eines chinesischen Organs lässt sich nur
+durch seine Funktionen und Beziehungen definieren [1, Seite 65]. ||
+|| Die TCM kann „Organe“ identifizieren, die von der westlichen Medizin gar nicht wahrgenommen werden,
+z.B. den „Dreifachen Erwärmer“ und nimmt von Organen und Drüsen,
+die in der westlichen Medizin klar definiert sind – z.B. der Bauchspeicheldrüse oder den Nebennieren –
+keine Notiz [1, Seite 63]. ||
+|| Die Leber ist in der TCM zuallererst durch die mit ihr assoziierten Funktionen definiert,
+im Westen dagegen durch ihre physische Struktur [1, Seite 63]. ||
+|| Die TCM besitzt kennt kein Nervensystem und auch keine Definition des Hormonsystems.
+Dennoch werden die im Westen so genannten endokrinen Krankheiten durch die TCM behandelt. [1, Seite 13]. ||
+|| Die moderne westliche Medizin kennt den Begriff „Feuchtigkeit“ nicht, kann aber trotzdem das,
+was die TCM als „Feuchtigkeit der Milz“ beschreibt, behandeln [1, Seite 14]. ||
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Leitbahnen == 
+|| In der chinesischen Medizin wird keine strenge Unterscheidung zwischen Blutgefäßen und
+Leitbahnen getroffen, und man hält sich selten mit detaillierten physischen Lokalisierungen auf:
+Das Magen-Qi „fließt aufwärts“, das Blut „zirkuliert“ - aber meist ist nicht genau klar, wohin oder auf
+welchen inneren Bahnen sich die Substanzen sich nun eigentlich bewegen [1, Seite 53]. ||
+|| Der chinesische Begriff „jing-luo“ kann mit „Leitbahnen“ übersetzt werden. Das chinesische Schriftzeichen
+jing in jing-luo unterscheided sich von dem, welches die Grundsubstanz „Jing“ („Essenz“) bezeichnet.
+Jing heißt „durchgehen“ oder „der Faden eines Stoffes“; „luo“ heißt „etwas das verbindet oder anknüpft“
+beziehungsweise „ein Netz“. Die Leitbahnen stellen die Wege oder Kanäle dar, auf denen Qi und Blut
+durch den Körper befördert werden [1, Seite 90]. ||
+|| Das Nei Jing sagt: „Die Leitbahnen transportieren Qi und Blut, regulieren Yin und Yang,
+halten Sehnen und Knochen elastisch und fördern die Gelenke.“ [1, Seite 90] ||
+|| Eine französiche Übersetzung hatte das Wort „Meridian“
+in die Literatur eingeführt [1, Seite 124]. ||
+|| Manfred Porkert bezeichnet die Leitbahnen mit dem
+chinesisch-lateinischen Kunstwort "Sinarterien" [1, Seite 124]. ||
+|| In der Sammlung "Die Seidentücher aus dem Grabhügel Han Ma-wang" aus
+der Zeit vor dem Nei Jing werden nur 11 Leitbahnen beschrieben,
+die nicht zu einem System verbunden sind. Es werden keine Punkte erwähnt,
+nur die Leitbahnen, die als Einflusszonen dargestellt sind, die durch Moxibustion
+stimuliert werden können. Diese Dokumente lassen vermuten, dass die Leitbahnen
+vor den Punkten bekannt waren [1, Seite 124]. ||
+|| Der Brauch von vierzehn Leitbahnen zu sprechen begann mit
+Hua Shous Werk „Ausarbeitung der vierzehn Leitbahnen“ ,
+das 1341 n. Chr. veröffentlicht wurde [1, Seite 125]. ||
+|| Die älteste Beschreibung der Leitbahnen, jedoch ohne Reizpunkte,
+findet sich im Ling Shu, 3. Abschn., 10. Kap. [1, Seite 129]. ||<br>
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Akupunktur == 
+
+|| Die Anzahl der regulären Punkte wurde im Laufe der Zeit immer wieder
+revidiert und erhöht [1, Seite 125]. ||
+|| Ein kontrolliertes Experiment, in dem der Blutkreislauf von zwei Ratten
+in Reihe verbunden wurde, brachte den ersten Beweis,
+dass Akupunktur neurochemische Substanzen freisetzt [1, Seite 126]. ||
+|| Der Text "Systematischer Klassiker der Akupunktur" von Huang-fu Mi
+stellt das älteste noch existierende Akupunktur-Handbuch dar [1, Seite 89]. ||
+|| Die Lokalisierung der Reizpunkte ist in der zeitgenössischen Literatur
+normalerweise an der modernen Anatomie orientiert. ...
+Die klassische Literatur lokalisiert die Punkte mittels einfach zu
+beschreibender, aber präziser körperlicher Merkmale [1, Seite 93]. ||
+|| Selten werden die Punkte einzeln benutzt; normalerweise wird eine
+Kombination von Punkten ausgewählt. Eine typische Behandlung bringt
+etwa fünf bis fünfzehn Nadeln zum Einsatz [1, Seite 93]. ||
+<br>
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Heilkräuter == 
+
+|| Von der Tang-Dynastie (618-907 n. chr.) an entwickelte sich die Heilkräutertherapie eindeutig
+zum dominierenden Zweig der chinesischen Medizin. In früheren Zeitperioden scheint
+man sich mehr auf Akupunktur konzentriert zu haben.
+Das Nei Jing erwähnt z.B. nur zwei Kräuterrezepte [1, Seite 129] ||
+|| Die Wissenschaft der Heilkräuter nimmt aber tatsächlich die zentrale Stellung in der
+chinesischen Medizin ein. Während der letzten zwei Jahrtausende in China wurden in China
+wesentlich mehr Bücher dem Thema der Kräuterheilkunde als der Akupunktur gewidmet.
+Und obwohl die chinesischen Ärzte dazu tendieren, beide Techniken zu praktizieren,
+gibt es auf jeden Fall mehr Ärzte die nur Heilkräuter anwenden,
+als solche, die nur akupunktieren [1, Seite 95]. ||
+|| Auch die Heilkräuter werden selten einzeln gebraucht, sondern normalerweise
+in Rezepten mit fünf bis fünfzehn Substanzen kombiniert [1, Seite 95]. ||
+
+
+== Qi == 
+|| Weder klassische noch moderne chinesische Texte spekulieren über die Natur des Qi,
+noch versuchen sie, diese begreiflich zu machen.
+Qi wird vielmehr funktional verstanden: durch sein Wirken [1, Seite 47]. ||
+|| Das Qi kann in viele unterschiedliche Arten unterteilt werden. Ein Sinologe hat in der
+Literatur der letzten 2500 Jahre 32 unterschiedliche Kategorien gefunden [1, Seite 47]. ||
+|| Es gibt diagnostische Methoden zur Feststellung von Stärke und Funktion des Qi,
+und es gibt spezielle Behandlungen zur Behebung von Funktionsstörungen des Qi:
+mangelndes Qi wird „aufgefüllt“, übermäßiges Qi wird „abgeleitet“ oder „zerstreut“,
+der Qi-Fluß wird „reguliert“ [1, Seite 48]. ||
+<br>
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Sonstige Zitate ==
+
+Chinesiche Medizin beginnt und endet mit Yin und Yang und bewegt sich niemals
+außerhalb von Yin und Yang. Abzugrenzen, welche Organe bei den
+Mustern mitspielen, hilft lediglich der Feststellung, wo das Hauptgewicht
+der Yin-Yang-Disharmonie liegt [1, Seite 268].
+
+Die Überlegung geht immer davon aus, ob das Zeichen zum Beispiel einen Yin-Aspekt
+innerhalb einer Yang-Konfiguration darstellt, ein „trügerisches“ Zeichen ist, oder ob es
+vielleicht als Teil eines zweitrangigen Musters besteht, welches zum vorrangigen
+Muster keinen Bezug hat [1, Seite 272].
+
+Mit fast unglaublicher Widerborstigkeit fallen die wirklichen menschlichen
+Erkrankungen immer gerade in die von Mustern und Worten nicht
+abgedeckten Zwischenräume [1, Seite 275]
+
+Die Therapie dient dem Patienten auf zweifache Art: sie bringt seine
+Disharmonie zum Ausdruck und versucht, sie zu heilen [1, Seite 276].
+
+Die Menschen haben der Medizin schon immer übertriebene Erwartungen
+entgegengebracht - und auf den chinesischen Arzt können nur allzu leicht jene
+ihre Hoffnungen projizieren, die sich ein Allheilmittel, ein unfehlbares Elixier,
+einen geheimnisumwitterten Zaubertrank erhoffen, den das medizinische Establishment
+entweder nicht kennt oder den es zu unterdrücken sich verschworen hat [1, Seite 281].
+
+Die chinesische Medizin hat ihre eigenen blinden Flecke, weil sie nur
+äußerliche Zeichen sammelt, um eine Gesamtform wahrzunehmen [1, Seite 283].
+
+Vollständig und in sich geschlossen, ist die chinesische Medizin unfähig,
+sich etwas anzueignen, das ihren fundamentalen Schlussfolgerungen nicht entspricht.
+Neue Ideen und Substanzen können identifiziert und sogar zu einem gewissen
+Grad aufgenommen, die fundamentale Matrix aber niemals erweitert oder verändert werden.
+Also ist Vitamin B12 sehr Yang, Penicillin ist sehr Yin – aber es gibt eben nichts,
+das über Yin und Yang hinausgeht [1, Seite 284].
+
+Westliche Wissenschaft steht – im Gegensatz zum traditionellen chinesischen Denken –
+dem Neuen notwendigerweise aufgeschlossen gegenüber [1, Seite 288].
+
+Die Pulsuntersuchung stellt oft die wichtigste der Vier Untersuchungen dar und
+bildet auch häufig den kritischen Punkt zur Unterscheidung der Muster [1, Seite 331].
+
+Man muß sich darüber klar sein, daß die verschiedenen Pulsarten äußerst selten
+einzeln und für sich zu fühlen sind, sondern der Arzt normalerweise eine Kombination
+von zwei oder auch mehreren Pulsarten vorfindet [1, Seite 331].
+
+Weder die chinesischen Zungen- und Pulszeichen noch die anderen allgemeinen
+Zeichen, die in den Vier Untersuchungen hervorgehoben werden, befähigen einen
+westlichen Arzt dazu, eine Diagnose zu erstellen. Gleichermaßen besitzt eine
+westliche Krankheitskategorie kein genaues Gegenstück
+in der östlichen Medizintheorie [1, Seite 361].
+
+You Zen (ca. 350-270 v. Chr.) und seine Schüler systematisierten als erste die
+Fünf-Phasen-Theorie, die ursprünglich vor allem auf politische wie auf
+wissenschaftliche Phänomene angewandt wurde [1, Seite 392].
+
+Die Fünf-Phasen-Theorie unterlag auch nach ihrem Eingang in die
+chinesische Medizin fortwährenden Veränderungen, und erst ab der
+Song Dynastie (960-1279 n. Chr.) wurden die Beziehungen zwischen
+den Phasen dazu genutzt, Krankheitsätiologie und -prozesse zu erklären [1, Seite 394].
+
+Trotz der scheinbar erfolgreichen Verbindung von Fünf-Phasen- und
+Yin-Yang-Theorie führten die beiden Bezugssysteme doch immer wieder
+zu unterschiedlichen Interpretationen von Gesundheit und Krankheit [1, Seite 394].
+
+Diese Abweichungen in der Interpretation beruhen auf der Tatsache, dass
+die Fünf-Phasen-Therie Eins-zu-eins-Entsprechungen betont, die Yin-Yang-Theorie
+aber die Notwendigkeit des Verständnisses der Gesamtkonfiguration unterstreicht,
+von der jedes einzelne Teil abhängig ist [1, Seite 395].
+
+Die Fünf-Phasen-Theorie koppelt z.B. Herz mit Feuer, während in der
+traditionellen Medizin die Nieren als physiologische Grundlage des Feuers
+anderer Organe bezeichnet wird. In solch einem Fall werden die formalen
+Entsprechungen der Fünf-Phasen-Theorie schlicht und einfach ignoriert [1, Seite 395].
+
+Im besten Fall stellen die Zuordnungen eine brauchbare Art und Weise der
+Organisation wichtiger klinischer Situationen dar [1, Seite 397].
+
+Die Fünf Phasen werden hauptsächlich dazu gebraucht, klinische Prozesse
+und Beziehungen zu beschreiben und den begrifflichen Rahmen für die
+angemessene Behandlung zu liefern. Als erklärende Theorie stellt sie
+keine bindende Lehrmeinung dar [1, Seite 397].
+
+Ein Praktiker, der die Fünf-Phasen-Theorie immer und auf alle Fälle benutzen möchte,
+muss sie ein wenig zurecht pfuschen [1, Seite 399].
+
+Seit sie ins Leben gerufen wurde, war die Fünf-Phasen-Theorie Gegenstand der Kritik.
+Die Infragestellung … geht bis auf die mohistischen Zeitgenossen
+Zou Yens (viertes Jahrhundert vor Christus) zurück [1, Seite 401].
+
+Die Hauptschwierigkeit der Anwendung der Fünf-Phasen-Theorie in der
+Medizin liegt in ihrem Mangel an Folgerichtigkeit [1, Seite 403].
+
+Da die Abhängigkeit von der Tradition den Chinesen nicht erlaubte,
+die Fünf-Phasen-Theroie ganz und gar aufzugeben,
+machten sie von beiden Theorien Gebrauch [1, Seite 403].
+
+Tatsächlich stellt die Fünf-Phasen-Theorie ein wichtiges Hilfssystem von Symbolen dar,
+das zur Einschätzung und Diskussion klinischer Realität gebraucht wird [1, Seite 405].
+<br>
+[[TCM#toc|Inhaltsverzeichnis]]
+
+== Quellen ==
+[1] „Das große Buch der chinesischen Medizin“, Ted J. Kaptchuk, 2010
+
+== Herausforderung der Sprachfindung== 
+
+Für die Entwicklung der Modelle der traditionellen westlichen Medizin waren detaillierte anatomische Kenntnisse sehr wichtig. Dafür legten Naturwissenschaftler wie Andreas Vesalius den Grundstein.
+
+Bei der Entstehung der Modelle der **T**raditionellen **C**hinesischen **M**edizin (**TCM**) lag der Schwerpunkt dagegen eher auf Abläufe und funktionelle Zusammenhänge. Körperbereiche werden nicht nach ihrer Lage und innerem Aufbau sondern nach ihrer Funktion eingeordnet. So werden z.B. die Atemfunktion, das Riechen und der Schutz durch die Haut zu einem Funktionsblock zusammen gefasst.
+
+Der Sprachgebrauch für die Beschreibung der TCM-Modelle kann manchmal sehr verwirrend sein, da das Wort „Organ“ so wohl für ganze Funktionsblöcke als auch für einzelne Körperteile verwendet wird. Dies mag auch an der Übersetzung der östlichen Funktionskonzepte in westliche Anatomiebegriffe liegen. Der oben genannte Funktionsblock für Atmung, Geruchssinn und Schutz entspricht am ehesten dem westlichen Organ „Lunge“.
+
+Ähnlich unglücklich ist meiner Meinung nach die Wahl von Begriffen wie **Holz**, **Metall**, usw. um die Dynamik von Prozessen und Etappen von Abläufen zu beschreiben. Beim Erlernen der Modelle fürs Shiatsu und der TCM stehen wir immer wieder vor der Herausforderung bekannte Worte mit völlig **neuen Bedeutungen** zu versehen. Diese Schwierigkeit der Sprachfindung wird uns öfters begegnen, besonders wenn es um das Wort **Energie** geht. Die Vielfältigkeit dieses Begriffs macht die Eleganz mancher Modelle erst möglich. Dennoch halte ich es für sinnvoll das **Jokerwort** Energie nur dann einzusetzen wenn keine besseren Alternativen zur Verfügung stehen. In den **Naturwissenschaften** ist die Energie jene physikalische Größe, die aufgrund der **[[@http://de.wikipedia.org/wiki/Zeitinvarianz|Zeitinvarianz]] der Naturgesetze** erhalten bleibt. "Energie ist die **Fähigkeit**, [[@http://de.wikipedia.org/wiki/Arbeit_%28Physik%29|**Arbeit**]] zu verrichten" ist eine weniger allgemeine Definition. Im den Bereichen der **Körperarbeit und Philosophie** kann das Wort **Energie** jedoch völlig andere Bedeutungen repräsentieren. Die unterschiedlichen Begriffsdefinitionen führen leicht zu Missverständnissen. Im Sinne der TCM könnte man sagen, dass der Begriff der Energie all das umfasst, ohne das der Mensch nicht leben kann.
+
+== Aufnahme und Verbrauch von Energie == 
+
+Ich lade euch ein, euer Wissen über Anatomie für einen Moment zur Seite zu legen, und mit zu überlegen, woher ein Mensch seine Energie bezieht. Wir nehmen Energie über unsere Nahrung auf. Die Nahrung enthält z.B. Kohlenstoff. Wir nehmen auch Energie über die Atmung auf. Ohne Sauerstoff können wir den Kohlenstoff nicht verwerten. (Umgekehrt lässt sich auch sagen dass wir ohne den Kohlenstoff den Sauerstoff nicht verwerten könnten.) Bevor wir geboren werden nehmen wir Energie über den Kreislauf unserer Mutter auf. Noch etwas früher erhalten wir anscheinend auch Energie von unserem Vater: wenn unsere Vorfahren eine gute [[@http://de.wikipedia.org/wiki/Konstitution|Konstitution]]besitzen ist die Wahrscheinlichkeit hoch, dass wir auch in guter Verfassung sind. Nach diesem Gedanken liegt die Annahme nahe, dass diese "Erb-Energie" (z.B. in Form der Ordnung unserer DNA-Moleküle) mit der Zeit aufgebraucht wird. Wir leben nicht ewig. Um Energie im Körper und aus den Körper hinaus zu transportieren, z.B. in Form von Wärme, benötigen wir Wasser. Und um unsere seelischen Bedürfnisse zu erfüllen benötigen wir auch irgendwie Energie: wir tauschen mit unseren Mitmenschen Nähe, Geborgenheit, Wertschätzung usw. aus.
