@@ -143,12 +143,8 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 === Diagnosekarten ===
 {| class="wikitable"
-|-
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] 
-|| 
-[https://github.com/stefaneidelloth/matameko/blob/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
+|- 
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
 |-
 | Erweiterung
 |-
@@ -159,7 +155,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 === Werte-/Entwicklungs-Quadrate ===
 (Nach Schulz von Thun, "Miteinander reden:2")<br>
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat_120px.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
