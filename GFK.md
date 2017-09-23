@@ -204,7 +204,6 @@ Teil 3: http://www.youtube.com/watch?v=L8fbxPAXBPE (4 min)<br>
 
 * Interview mit Marshall Rosenberg (83 min)<br>
 Teil1 http://www.youtube.com/watch?v=Eg3uInJ6kLo <br>
-https://youtu.be/-dpk5Z7GIFs
 Teil2 http://www.youtube.com/watch?v=smEXGNui2OQ <br>
 Teil3 http://www.youtube.com/watch?v=Ug5E8HNn2fg <br>
 
@@ -213,9 +212,9 @@ http://www.gfk-training.com/potpourri-gfk.html<br>
 http://www.youtube.com/results?search_type=search_playlists&search_query=gfk+nvc&uni=3<br>
 
 * Folgende Videos stammen von http://www.baynvc.org/video.php und benötigen den QuickTimePlayerzum Abspielen.<br>
-[Das Lernen von GFK und die Kraft von Empathie](http://www.baynvc.org/video2007/skills_for_peace_lg.mov)
-[GFK im Gefänginis und in Familien](http://www.baynvc.org/video2006/speak_peace_2006.mov)
-[Geschichten über GFK](http://www.baynvc.org/video/NVC_Stories.s3.220K.mov)
+[Das Lernen von GFK und die Kraft von Empathie](http://www.baynvc.org/video2007/skills_for_peace_lg.mov)<br>
+[GFK im Gefänginis und in Familien](http://www.baynvc.org/video2006/speak_peace_2006.mov)<br>
+[Geschichten über GFK](http://www.baynvc.org/video/NVC_Stories.s3.220K.mov)<br>
 
 * Hier gibt es ein Filmprojekt, dass sich mit den Unterschieden und Gemeinsamkeiten verschiedener Glaubensrichtungen auseinandersetzt:<br>
 [Beyond belief](http://beyondbelieffilm.org/beyondbeliefclips.html)
