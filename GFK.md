@@ -24,7 +24,7 @@
 12 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
 13 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 
-
+[[_TOC_]]
 
 # Einleitung und Quellenübersicht
 ## Einleitung
