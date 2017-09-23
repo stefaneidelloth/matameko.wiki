@@ -104,7 +104,6 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Bedürfniskarten ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnisse.png">
 {| class="wikitable"
 |-
 | Grundwortschatz || 
@@ -121,7 +120,6 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Gefühlskarten ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
 {| class="wikitable"
 |-
 | Grundwortschatz || 
