@@ -1,6 +1,6 @@
-<p align="right">
+<span align="right">
   <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
-</p>
+</span>
 1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
 &nbsp;&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
 &nbsp;&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
