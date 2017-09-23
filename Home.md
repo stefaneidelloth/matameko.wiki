@@ -1,6 +1,6 @@
 Go to [[English Version|Home_en]]
 
-Ein herzliches Willkommen auf www.matameko.de !
+Ein herzliches Willkommen auf www.matameko.de ! ![matameko_logo](https://github.com/stefaneidelloth/matameko/blob/master/logo.png?raw=true)
 ----
 **matameko** steht für:
 * **Ma**ssage
