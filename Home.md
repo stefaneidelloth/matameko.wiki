@@ -1,5 +1,3 @@
-Go to [[English Version|Home_en]]
-
 Ein herzliches Willkommen auf www.matameko.de ! 
 ----
 **matameko** steht für:
