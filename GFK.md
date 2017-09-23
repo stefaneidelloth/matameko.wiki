@@ -34,7 +34,7 @@ Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Mi
 
 Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt selbst, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich allerdings als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen da sie eine Idee davon haben, was das Gegenteil, also "Gewalthaltige Kommunikation" sein könnte.
     
-![Less arguments thanks to NVC](http://anvc.svenhartenstein.de/cartoons/anvc_less-arguments-thanks-to-nvc_de.png)<br>
+<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Anvc_observing-without-evaluating_de.png"/>
 Bildquelle: http://anvc.svenhartenstein.de
 
 Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen. Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
