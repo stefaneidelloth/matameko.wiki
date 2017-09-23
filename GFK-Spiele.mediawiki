@@ -1,6 +1,6 @@
-<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 
 == Einleitung == 
+<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 * Diese Seite dient als Entwicklungsplattform für eine Open-Source-GFK-Spielesammlung. 
 * Alle Materialien und Anleitungen stehen kostenlos zur Verfügung und können den eigenen Bedürfnissen angepasst werden. 
 * Bitte gib bei Verwendung der Anleitungen oder Materialien [http://www.matameko.de www.matameko.de] als Quelle an.
