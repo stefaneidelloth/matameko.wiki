@@ -1,0 +1,22 @@
+Hallo und herzlich Willkommen auf der BerührungsKünste-Seite von [http://www.matameko.de www.matameko.de].
+[[Image: Beruehrungskuenste.png|rechts]]
+* Hier gibt es kostenlose Informationen und Lernmaterialien zur Körperarbeit, zu Berührungs- und Bewegungskünsten.
+* Ich möchte hier Informationen, die ich bei Seminaren und in der Literatur sammle, filtern und strukturieren.
+* Dabei interessieren mich folgende Fragen:
+** Welche Berührungen & Bewegungen sind für einen bestimmten Menschen die angenehmsten und wirksamsten?
+** Wie kann man die Empfindungen, die bei der Körpererabeit auftreten, ausdrücken und erklären/verstehen?
+** Was kann ich aus der Traditionellen Chinesichen Medizin (TCM) für die Körperarbeit lernen/übernehmen?
+** Welche Modelle stellt mir die westliche Medizin zur Verfügung?
+** Wo positionieren sich Shiatsu, Spiraldynamik, usw. mit ihren jeweiligen Modellen?
+** Welche Aspekte dieser Methoden möchte ich für meine Körperarbeit übernehmen (z.B. da sie meinen Bedarf nach Verständnis und Wirksamkeit erfüllen) und welche Aspekte möchte ich lieber nicht übernehmen?
+* Du kannst mir gerne deine Meinungen dazu schreiben und von deinen eigenen Erfahrungen berichten!
+
+Ich wünsche dir viel Spaß bei deeiner nächsten Session, unabhängig davon<br>ob es Massage, Shiatsu, Reiki, Yoga, Spiraldynamik, ect. ist und<br>unabhänig davon ob du gibst oder bekommst!
+
+Stefan
+
+* [[Shiatsu]]
+* [[ADEMA]]
+* [[TCM]]
+* [[Anatomie]]
+* [[Wortschatz Energie]]
