@@ -11,21 +11,16 @@ Viel Spaß beim Basteln und Spielen!
 
 ----
 "Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'. Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen, wenn er die Wahl hat."
-</pre>
+
 Dr. Marshall B. Rosenberg
 ----
 
 
 == Spielanleitungen == 
 * Die folgenden Anleitungen funktionieren oft auch ohne extra Materialien. Die Materialien sind als Unterstützung für die Mitspieler gedacht.
-* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Spielesammlung#Materialien|Materialien]].
+* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[Materialien|GFK-Spiele#materialien]].
 * Es gibt viele Anleitungen für einfache Spiele. 
-* Hast du Lust auf ein großes "GFK-Gesellschaftspiel"? Dann hast du hier die Möglichkeit bei der Entwicklung mitzuwirken: 
-** Es gibt schon zwei [[GFK-Spielesammlung#Symbolkarten|Spielfeld]]-Entwürfe für "GFK-Gesellschaftsspiele". 
-** Das erste Spielfeld besteht aus einer Din A4 Seite, die zweimal ausgedruckt das oben gezeigte 8x8-Spielfeld ergibt. Das Feld ähnelt einem Schachbrett. Einen Entwurf der Anleitung gibt es unter [[GFK-Spielesammlung#Matameko-Basic|Matameko-Basic]].
-** Das zweite [[GFK-Spielesammlung#Symbolkarten|Spielfeld]] kann aus quatratischen, verschiebbaren Kärtchen zusammen gelegt werden (siehe Bild unten).
-* Mit den [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]] können weitere Spielfelder erstellt werden
-** Du kannst die [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen
+* Du kannst die [[Symbolkarten|GFK-Spiele#symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen
 ** Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spielesammlung#Nie etwas falsch machen|Nie etwas falsch machen]].
 * Deine Ideen für weitere [[GFK-Spielesammlung#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie über "Bearbeiten" einfügen oder an [mailto:info@matameko.de info@matameko.de] schicken.<br><br>[[Image: spielfeld.PNG]]
 [[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
