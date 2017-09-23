@@ -158,3 +158,130 @@ Dr. Marshall B. Rosenberg
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
+
+=== Künstliche Intelligenz === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]]
+|-
+| Anleitung || 
+* In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
+* Eine Gruppe dieser Robotor wird auf einen noch recht unbekannten Planeten geschickt um ihn auszukundschaften.
+* Die Roboter sind mit künstlicher Intelligenz ausgestattet und sollen möglichst selbstständig Informationen über den Planeten sammeln.
+* Welche Gefühle und Bedürfnisse würden wir im Betriebssystem der Roboter verankern um ihr nachhaltiges Überleben in der entfernten Galaxie zu sichern? 
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Gefühle raten=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Gefhlskarten|Gefühlskarten]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
+* (Siehe auch Anleitung [[GFK-Spiele#Bedürfnisse raten|Bedürfnisse raten]])
+* Jede(r) SpielerIn zieht verdeckt eine Gefühlskarte.
+* Der Spieler selbst darf den Text der Karte nicht sehen, hält die Karte aber so, dass alle anderen ihn sehen können.
+* Dann werden von der Person, die die Karte trägt (und die den Begriff nicht weiß), Fragen an die Mitspieler gestellt.
+* Diese Fragen werden nur mit Ja oder Nein beantwortet.
+* Die Spielerin versucht das Gefühlswort oder ein passendes Synonym zu erraten. 
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Domino=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
+* Eine Person stellt sich in den Kreis und sagt "Ich bin das Bedürfnis ..."
+* Zwei weitere Personen, denen eine Strategie einfällt um dieses Beürfnis zu erfüllen, stellen sich neben die erste Person und sagen "Ich bin die Strategie ..."
+* Die erste Person darf sich dann eine der beiden Strategien aussuchen.
+* Die ausgesuchte Person bleibt stehen, die anderen beiden setzen sich hin.
+* Dann stellen sich zwei neue "Bedürfnisse" neben die Strategie und die Strategie wählt aus, welches Bedürfnis sie erfüllen möchte.
+* Das geht so lange weiter wie die Gruppe möchte.
+* Durch dieses Spiel wird klar, dass eine Strategie mehrere Bedürfnisse erfüllen kann und dass es für ein Bedürfnis mehrere Strategien gibt.
+|-
+| Varianten ||
+* Ähnlich kann das Spiel auch mit Gefühlen und Bedürfnissen gespielt werden.
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Ping Pong=== 
+{| class="wikitable"
+|-
+| Materialien || keine
+|-
+| Anleitung || 
+* Gruppe in zwei Mannschaften aufteilen (kann auch zu zweit gespielt werden).
+* Die Teilgruppen sagen abwechselnd Eigenschaftswörter/Bewertungen, so dass sich eine Wortkette ergibt.
+* Dazu betrachtet eine Mannschaft die Welt durch eine "rosarote Brille" und die andere Mannschaft "setzt sich graue Brillen auf die Nase". Beide Parteien versuchen sich ähnliche Situationen/Menschen vorzustellen, aber aus gegensätzlicher Richtung zu betrachten.
+* Jeder Begriff wird nur einmal verwendet.
+* Es werden keine negierten Begriffe wie "unaufdringlich", "uninteressiert" eingesetzt.
+* Es geht nicht darum, das Gegenteil eines Begriffes zu finden (z.B. dumm - intellektuell) sondern einen Begriff, der das gleiche Verhalten anders bewertet (z.B. dumm - pragmatisch).
+* Beispiel für eine Ping Pong - Wortkette: überempfindlich - ''vorsichtig'' - ängstlich - ''achtsam'' - gaffend - ''interessiert'' - aufdringlich - ''kontaktfreudig'' - ...
+* Um "den Ball möglichst lange in der Luft zu halten" sollten die Mitspieler versuchen ab und zu das Themenfeld zu ändern.
+* Nach der Hälfte der Spielzeit werden die Rollen der Gruppen getauscht. 
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Diagnosen übersetzen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Uebersetzen.png">
+* Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
+* Vom Stapel der Diagnosekarten wird eine Karte gezogen und auf den Tisch gelegt.
+* Die Gruppe überlegt gemeinsam, welche Gefühle zur Diagnose/Interpretation/Werturteil passen könnten und alle in Frage kommenden Gefühlskarten werden zur Diagnosekarte mit auf den Tisch gelegt.
+* Jede(r) TeilnehmerIn kann sich bei Bedarf während dieser Übung ein individuelles "Vokabelheft" anlegen.
+* Die Gruppe einigt sich auf einige wenige (z.B. drei) Gefühle, die dann weiter in Bedürfnisse übersetzt werden: die entsprechenden Bedürfniskarten werden zur "Wortwolke" dazugelegt.
+* Nachdem eine Diagnose in Gefühle und Bedürfnisse übersetzt wurde, werden die Karten wieder aufgenommen und die Übersetzung startet mit einer neuen Diagnosekarte.
+* Tauchen bestimmte Gefühle/Bedürfnisse bei den Übersetzungen besonders häufig auf? Gibt es von Person zu Person unterschiedliche Übersetzungsvorschläge?
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Vorwurfslotto=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Symbolkarten|Symbolkarten]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.png">
+* Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
+* Die Diagnosekarten werden in die Mitte der Gruppe gelegt. (Alternativ kann die Gruppe selbst Karten erstellen, auf denen sich Vorwürfe befinden.)
+* Die Vorwurfsfee zieht eine Diagnosekarte.
+* Anhand der Diagnosekarte denkt sich die Fee einen Vorwurf und eine dazu passende Situation aus.
+* Die Fee schildert die Situation und spricht den Vorwurf aus.
+* Die vier Mitspieler mit den Ohren-Karten antworten nacheinander entsprechend ihrer Karte auf den Vorwurf.
+* Dann verteilt die Fee die fünf Symbolkarten an fünf neue Mitspieler aus der Gruppe. 
+|-
+| Variante ||
+* Es wird vorher eine Ohrenkarte festgelegt, die für die gesamte Gruppe gilt.
+* Die Gruppe hört der Vorwurfsfee z.B. empathisch zu: "Bist du ... weil du ... brauchst?".
+* Personen mit Vorschlägen melden sich per Handzeichen und die Vorwurfsfee sucht sich jemanden für die Antwort aus.
+* Auf die Antwort kann die Vorwurfsfee wiederum spontan reagieren.
+* Nachdem alle (ausgedachten) Gefühle und Bedürfnisse der Vorwurfsfee gehört wurden, kommt der nächste Mitspieler als Vorwurfsfee in die Mitte und zieht eine neue Karte.
+* Nachdem eine Ohrenart durchgespielt wurde, kann die Ohrenart für die Gruppe gewechselt werden.
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Vier Schritte gehen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
+* Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
+* Jeder Mitspieler darf mit der Unterstützung der Gruppe die [[GFK#VierSchritte|vier Schritte]] der GFK durchlaufen um eine gewünschte Situation durchzuspielen.
+* Die Spielfigur startet auf der Beobachtungs-Karte.
+* Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
+* Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
