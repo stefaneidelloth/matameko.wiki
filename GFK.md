@@ -120,24 +120,21 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 * Ehrlich ausdrücken, was in mir lebendig ist.
 * Empathisch zuhören, was im Gegenüber lebendig ist.
 
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Zwei_Teile.png">
-
 **Vier Schritte der GFK:**
 * Beobachtung
 * Gefühl
 * Bedürfnis
 * Bitte
 
-<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
-
-
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Zwei_Teile.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
 
 Folgenden Satz kannst du als die **Grammatik der GFK** verstehen:
 **Wenn ich (1) beobachte fühle ich mich (2), weil ich (3) brauche. Würdest du bitte (4) ?**
 
 Weiter unten findest du Wortschatz-Listen und Satzbausteine um diese "GFK-Formel" mit Inhalt zu füllen und der jeweiligen Praxis-Situation anzupassen. Die "Grammatik der GFK" ist kein Allheilmittel. Sie ist als Einladung, Vorschlag, ditaktisches Hilfsmittel gedacht. Entscheidend ist wie gesagt nicht die Mechanik der Worte, sondern die Haltung die damit transportiert wird.
 
-
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Bgfk_weniger_streit.png">
 Bildquelle: http://anvc.svenhartenstein.de
 
 [[Inhaltsverzeichnis|GFK]]
