@@ -13,13 +13,13 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 {| class="wikitable"
 |-
-| [[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf|Symbol-Karten_1.pdf]] || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf Symbol-Karten_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg Symbol-Karten_1.svg]
 |-
-| [Symbol-Karten_2.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf) || [Media:Symbol-Karten_2.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf Symbol-Karten_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg Symbol-Karten_2.svg]
 |-
-| [Symbol-Karten_3.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_3.pdf) || [Media:Symbol-Karten_3.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_3.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_3.pdf Symbol-Karten_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_3.svg Symbol-Karten_3.svg]
 |-
-| [Symbol-Karten_4.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf) || [Media:Symbol-Karten_4.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf Symbol-Karten_4.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg Symbol-Karten_4.svg]
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
