@@ -1,0 +1,808 @@
+[[Image: matameko.png|250px|right]]
+
+[[Image:Spielfeld-gesamt.png|250px|right]]
+
+[[Image: nichts_falsches_tun.png|250px|right]]
+== Einleitung == 
+* Diese Seite dient als Entwicklungsplattform für eine Open-Source-GFK-Spielesammlung. 
+* Alle Materialien und Anleitungen stehen kostenlos zur Verfügung und können den eigenen Bedürfnissen angepasst werden. 
+* Bitte gib bei Verwendung der Anleitungen oder Materialien [http://www.matameko.de www.matameko.de] als Quelle an.
+* Die Basisidee dieser Seite ist es, einen "Baukasten" an Spielmaterialien für die GFK anzubieten.<br>Daraus lassen sich dann mit Kreativität beliebig viele Spiele entwickeln.
+<br>
+Viel Spaß beim Basteln und Spielen!
+<br>
+<br>
+ "Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'.<br>Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein<br>anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten<br>spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen,<br>wenn er die Wahl hat."<br>Dr. Marshall B. Rosenberg
+
+
+
+== Spielanleitungen == 
+* Die folgenden Anleitungen funktionieren oft auch ohne extra Materialien. Die Materialien sind als Unterstützung für die Mitspieler gedacht.
+* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Spielesammlung#Materialien|Materialien]].
+* Es gibt viele Anleitungen für einfache Spiele. 
+* Hast du Lust auf ein großes "GFK-Gesellschaftspiel"? Dann hast du hier die Möglichkeit bei der Entwicklung mitzuwirken: 
+** Es gibt schon zwei [[GFK-Spielesammlung#Symbolkarten|Spielfeld]]-Entwürfe für "GFK-Gesellschaftsspiele". 
+** Das erste Spielfeld besteht aus einer Din A4 Seite, die zweimal ausgedruckt das oben gezeigte 8x8-Spielfeld ergibt. Das Feld ähnelt einem Schachbrett. Einen Entwurf der Anleitung gibt es unter [[GFK-Spielesammlung#Matameko-Basic|Matameko-Basic]].
+** Das zweite [[GFK-Spielesammlung#Symbolkarten|Spielfeld]] kann aus quatratischen, verschiebbaren Kärtchen zusammen gelegt werden (siehe Bild unten).
+* Mit den [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]] können weitere Spielfelder erstellt werden
+** Du kannst die [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen
+** Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spielesammlung#Nie etwas falsch machen|Nie etwas falsch machen]].
+* Deine Ideen für weitere [[GFK-Spielesammlung#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie über "Bearbeiten" einfügen oder an [mailto:info@matameko.de info@matameko.de] schicken.<br><br>[[Image: spielfeld.PNG]]
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Bedürfnisse raten === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]] 
+|-
+| Anleitung || [[Image:Bedürfnisse.PNG|306px]]
+* Jeder Spieler zieht verdeckt eine Bedürfniskarte (oder auch mehrere, von denen dann eine Lieblingskarte gewählt wird).
+* Dann wird von einer Situation erzählt, in der das gezogene Bedürfnis erfüllt oder nicht erfüllt wird (dabei wird der Begriff auf der Karte nicht genannt).
+* Die Mitspieler versuchen das Bedürfniswort oder ein Bedürfnis mit gleicher Bedeutung zu erraten. 
+|-
+| Varianten ||
+* Welches Bedürfnis bin ich? [http://de.wikipedia.org/wiki/Wer_bin_ich%3F (Adaption eines bekannten Kinderspiels)]
+** Die Karte wird an die Stirn oder auf den Rücken geklebt.
+** Dann werden von der Person die die Karte trägt (und die den Begriff nicht weiß) Fragen an die Mitspieler gestellt.
+** Diese Fragen werden nur mit Ja oder Nein beantwortet.
+** Es gilt herauszufinden welcher Begriff auf der eigenen Karte steht.
+* Es gilt wieder herauszufinden welcher Begriff auf der eigenen Karte steht. Anstatt Fragen zu beantworten erzählen alle anderen Mitspieler von Situationen um das Bedürfnis zu beschreiben.
+* Das Bedürfnis kann anstatt mit Worten auch gemalt oder als Schauspiel dargestellt werden. 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Tag der Bedürfnisse === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Die Bedürfniskarten werden unter den Mitspielern aufgeteilt.
+* Ziel des Spieles ist es einen Tagesablauf zu beschreiben, an dem möglichst viele Bedürfnisse erfüllt werden.
+* Ein Spieler beginnt z.B. mit "Als ich heute morgen aufgestanden bin wurde mein Bedürfnis nach Bewegung erfüllt."
+* Die nächste Mitspielerin im Kreis wählt eine ihrer Karten und erzählt die Geschichte des Tagesablaufes weiter. Wenn ihr nichts einfällt kann die Gruppe ihr bei ihrer gewählten Karte helfen.
+* Wie viele Tage sind nötig, um alle Bedürfnisse zu erfüllen? 
+|-
+| Varianten ||
+* Jeder Mitspieler zieht mehrere Karten und lässt sich eine Kurzgeschichte oder einen Traumurlaub dazu einfallen. 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Bedürfniskartenempathie=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Die Spielanleitung für dieses Spiel stammt von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de hier] (Ein etwas gekürzter Beitrag von Kathleen Macferran)
+* Die Bedürfniskarten werden unter den MitspielerInnen verteilt.
+* Eine Person erzählt von einer Situation (Umstände und evtl. Gefühle) und die anderen hören zu (< 5 min).
+* Jede Person wählt von den Karten, die sie hat, eine Karte aus, von der sie vermutet, dass dieses Bedürfnis in der geschilderten Situation unerfüllt bzw.erfüllt war und legt diese offen ab.
+* Dazu kann die Person etwas sagen wie: "Warst du.... weil du .... brauchtest, wolltest, wert schätztest?", "... , ich frage mich, ob damals ... für dich wichtig war?" oder "..., hättest du dir gewünscht, dass ...verfügbar gewesen wäre?"
+* Der Sprecher erwiedert erst einmal nichts auf die individuellen Vermutungen.
+* Teilnehmer die keine passende Karte haben geben weiter zur nächsten Person im Kreis.
+* Wenn dann alle Karten vor dem Sprecher/der Sprecherin liegen, nimmt er/sie nacheinander die Karten auf, die das widerspiegeln, was er/sie in der Situation erlebt hat und erzählt auf welche Weise dieses Bedürfnis erfüllt bzw. unerfüllt war.
+* Die Sprecherin lässt all die Karten liegen, die für sie keine Bedeutung in Verbindung mit der Geschichte haben.
+* Der Sprecher kann um jede Karte bitten, die er gerne abgelegt gesehen hätte, die aber niemand gelegt hat.
+* Danach werden die Karten neu verteilt und die nächste Geschichte erzählt.
+|-
+| Diskussionsfragen für die Erfahrung des Sprechers/der Sprecherin: || 
+* Wie hat es sich angefühlt, deine Geschichte in dieser Weise gehört zu bekommen?
+* Hattest du den Eindruck, dass dich die Gruppe wirklich verstanden hat?
+* Wurden Bedürfnisse vermutet, die dich überrascht haben?
+* Hast du etwas über deine Geschichte erfahren, das du vorher nicht wusstest?
+* Fühlst du dich jetzt anders, wenn du an deine Geschichte denkst, als wie bevor die Gruppe deine Geschichte gehört hat? 
+|-
+| Diskussionsfragen für die Erfahrung der Zuhörer_innen || 
+* Hat es sich anders angefühlt, den Geschichten durch diesen Bedürfnisfilter zuzuhören? Wenn ja, wie?
+* War es einfach oder schwierig auf die Bedürfnisse zu hören?
+* Hast du mehr oder weniger Verbindung zum Sprecher/zur Sprecherin gefühlt im Vergleich zu der Art wie du gewöhnlicherweise zuhörst?
+* Denkst du, dass du ein größeres Verständnis für den Sprecher/die Sprechein hattest, als er/sie die Bedürfnisse identifiziert hat als wie wenn du vorher nur auf die Geschichte gehört hättest? 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Schaumbad === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis in dem er gerne baden möchte.
+* Die Person stellt sich vor, dass dieses Bedürfnis erfüllt sei und erzählt den anderen davon wie toll das wäre.
+* Dabei darf gerne übertrieben werden: bitte schäumen bis die Wanne überläuft.
+* Welche angenehmen Gefühle würden auftreten wenn dieses wunderschöne Bedürfnis erfüllt wäre?
+* Wie würde sich das auf meine Körperhaltung auswirken?
+* Wie würde sich mein Leben verändern wenn dieses Bedürfnis dauerhaft erfüllt wäre? 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Strategiebörse=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+|-
+| Anleitung || 
+* Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis das er gerne erfüllen möchte.
+* Für das Bedürfnis wird jeweils ein Poster mit Strategien erstellt, die das Bedürfnis erfüllen.
+* Welche Strategien fallen mir selbst ein? Welche weitere Strategien kennen die anderen Mitspieler?
+* Welches ist meine persönliche Lieblingsstrategie? Welche Lieblingsstrategie ergibt sich durch Abstimmung in der Gruppe?
+* Bei regelmäßigen Treffen können die Strategieposter im Raum aufgehängt und immer weiter ergänzt werden.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Bedürfnis-Charts=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+|-
+| Anleitung || 
+* Jeder Mitspieler überlegt sich eine Strategie/Handlung, z.B. jeden Tag zur Arbeit zu gehen.
+* Für die Strategie wird jeweils ein Poster mit Bedürfnissen erstellt, die durch die Strategie erfüllt werden.
+* Jeder Mitspieler darf fünf Wahlpunkte auf die Bedürfnisse verteilen.
+* Wie sehen die Bedürfnis-Charts aus, die sich daraus ergeben?
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Das Ja im Nein=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Die Gruppe überlegt sich eine Bitte an eine Einzelperson.
+* Eine Mitspielerin hört sich die Bitte an und antwortet mit Nein.
+* Dazu überlegt sie sich ein Bedürfnis dass sie sich mit dem Nein erfüllen möchte. Dieses Bedürfnis verrät sie allerdings nicht.
+* Die Aufgabe der Gruppe ist es herauszufinden welches Bedürfnis gerade ein Ja erhalten hat.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Künstliche Intelligenz === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]]
+|-
+| Anleitung || 
+* In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
+* Eine Gruppe dieser Robotor wird auf einen noch recht unbekannten Planeten geschickt um ihn auszukundschaften.
+* Die Roboter sind mit künstlicher Intelligenz ausgestattet und sollen möglichst selbstständig Informationen über den Planeten sammeln.
+* Welche Gefühle und Bedürfnisse würden wir im Betriebssystem der Roboter verankern um ihr nachhaltiges Überleben in der entfernten Galaxie zu sichern? 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Gefühle raten=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]]
+|-
+| Anleitung || [[Image:Gefuehle.png]]
+* (Siehe auch Anleitung [[GFK-Spielesammlung#Bedürfnisse raten|Bedürfnisse raten]])
+* Jede(r) SpielerIn zieht verdeckt eine Gefühlskarte.
+* Der Spieler selbst darf den Text der Karte nicht sehen, hält die Karte aber so, dass alle anderen ihn sehen können.
+* Dann werden von der Person, die die Karte trägt (und die den Begriff nicht weiß), Fragen an die Mitspieler gestellt.
+* Diese Fragen werden nur mit Ja oder Nein beantwortet.
+* Die Spielerin versucht das Gefühlswort oder ein passendes Synonym zu erraten. 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Domino=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
+* Eine Person stellt sich in den Kreis und sagt "Ich bin das Bedürfnis ..."
+* Zwei weitere Personen, denen eine Strategie einfällt um dieses Beürfnis zu erfüllen, stellen sich neben die erste Person und sagen "Ich bin die Strategie ..."
+* Die erste Person darf sich dann eine der beiden Strategien aussuchen.
+* Die ausgesuchte Person bleibt stehen, die anderen beiden setzen sich hin.
+* Dann stellen sich zwei neue "Bedürfnisse" neben die Strategie und die Strategie wählt aus, welches Bedürfnis sie erfüllen möchte.
+* Das geht so lange weiter wie die Gruppe möchte.
+* Durch dieses Spiel wird klar, dass eine Strategie mehrere Bedürfnisse erfüllen kann und dass es für ein Bedürfnis mehrere Strategien gibt.
+|-
+| Varianten ||
+* Ähnlich kann das Spiel auch mit Gefühlen und Bedürfnissen gespielt werden.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Ping Pong=== 
+{| class="wikitable"
+|-
+| Materialien || keine
+|-
+| Anleitung || 
+* Gruppe in zwei Mannschaften aufteilen (kann auch zu zweit gespielt werden).
+* Die Teilgruppen sagen abwechselnd Eigenschaftswörter/Bewertungen, so dass sich eine Wortkette ergibt.
+* Dazu betrachtet eine Mannschaft die Welt durch eine "rosarote Brille" und die andere Mannschaft "setzt sich graue Brillen auf die Nase". Beide Parteien versuchen sich ähnliche Situationen/Menschen vorzustellen, aber aus gegensätzlicher Richtung zu betrachten.
+* Jeder Begriff wird nur einmal verwendet.
+* Es werden keine negierten Begriffe wie "unaufdringlich", "uninteressiert" eingesetzt.
+* Es geht nicht darum, das Gegenteil eines Begriffes zu finden (z.B. dumm - intellektuell) sondern einen Begriff, der das gleiche Verhalten anders bewertet (z.B. dumm - pragmatisch).
+* Beispiel für eine Ping Pong - Wortkette: überempfindlich - ''vorsichtig'' - ängstlich - ''achtsam'' - gaffend - ''interessiert'' - aufdringlich - ''kontaktfreudig'' - ...
+* Um "den Ball möglichst lange in der Luft zu halten" sollten die Mitspieler versuchen ab und zu das Themenfeld zu ändern.
+* Nach der Hälfte der Spielzeit werden die Rollen der Gruppen getauscht. 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Diagnosen übersetzen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Diagnosekarten|Diagnosekarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || [[Image:uebersetzen.png]]
+* Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
+* Vom Stapel der Diagnosekarten wird eine Karte gezogen und auf den Tisch gelegt.
+* Die Gruppe überlegt gemeinsam, welche Gefühle zur Diagnose/Interpretation/Werturteil passen könnten und alle in Frage kommenden Gefühlskarten werden zur Diagnosekarte mit auf den Tisch gelegt.
+* Jede(r) TeilnehmerIn kann sich bei Bedarf während dieser Übung ein individuelles "Vokabelheft" anlegen.
+* Die Gruppe einigt sich auf einige wenige (z.B. drei) Gefühle, die dann weiter in Bedürfnisse übersetzt werden: die entsprechenden Bedürfniskarten werden zur "Wortwolke" dazugelegt.
+* Nachdem eine Diagnose in Gefühle und Bedürfnisse übersetzt wurde, werden die Karten wieder aufgenommen und die Übersetzung startet mit einer neuen Diagnosekarte.
+* Tauchen bestimmte Gefühle/Bedürfnisse bei den Übersetzungen besonders häufig auf? Gibt es von Person zu Person unterschiedliche Übersetzungsvorschläge?
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Vorwurfslotto=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Diagnosekarten|Diagnosekarten]], [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]]
+|-
+| Anleitung || [[Image:Vorwurfslotto.PNG]]
+* Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
+* Die Diagnosekarten werden in die Mitte der Gruppe gelegt. (Alternativ kann die Gruppe selbst Karten erstellen, auf denen sich Vorwürfe befinden.)
+* Die Vorwurfsfee zieht eine Diagnosekarte.
+* Anhand der Diagnosekarte denkt sich die Fee einen Vorwurf und eine dazu passende Situation aus.
+* Die Fee schildert die Situation und spricht den Vorwurf aus.
+* Die vier Mitspieler mit den Ohren-Karten antworten nacheinander entsprechend ihrer Karte auf den Vorwurf.
+* Dann verteilt die Fee die fünf Symbolkarten an fünf neue Mitspieler aus der Gruppe. 
+|-
+| Variante ||
+* Es wird vorher eine Ohrenkarte festgelegt, die für die gesamte Gruppe gilt.
+* Die Gruppe hört der Vorwurfsfee z.B. empathisch zu: "Bist du ... weil du ... brauchst?".
+* Personen mit Vorschlägen melden sich per Handzeichen und die Vorwurfsfee sucht sich jemanden für die Antwort aus.
+* Auf die Antwort kann die Vorwurfsfee wiederum spontan reagieren.
+* Nachdem alle (ausgedachten) Gefühle und Bedürfnisse der Vorwurfsfee gehört wurden, kommt der nächste Mitspieler als Vorwurfsfee in die Mitte und zieht eine neue Karte.
+* Nachdem eine Ohrenart durchgespielt wurde, kann die Ohrenart für die Gruppe gewechselt werden.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Vier Schritte gehen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || [[Image:Vier_Schritte_gehen.png]]
+* Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
+* Jeder Mitspieler darf mit der Unterstützung der Gruppe die [[GFK#VierSchritte|vier Schritte]] der GFK durchlaufen um eine gewünschte Situation durchzuspielen.
+* Die Spielfigur startet auf der Beobachtungs-Karte.
+* Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
+* Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Dankbarkeit ausdrücken=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || [[Image:Dankbarkeit.png]]
+* Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
+* Die Spielfigur startet auf der Beobachtungs-Karte: Was ist konkret geschehen, das mein Leben bereichert hat?
+* Als nächstes wandert die Spielfigur auf die Gefühlskarte: Wie fühle ich mich jetzt, in dem Moment in dem ich die Dankbarkeit ausdrücke?
+* Auf der Bedürfniskarte drücke ich aus, welche meiner Bedürfnisse durch die beobachtete Handlung erfüllt wurden.
+* Durch diese Art uns auszudrücken bekommt unser Gegenüber die Gelegenheit unsere Dankbarkeit voll auszukosten.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Nie etwas falsch machen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || [[Image: nichts_falsches_tun.png]]
+* Mit der Spielfigur auf der Beobachtungskarte wird beschrieben um welche Handlung es geht.
+* Die Spielfigur rückt weiter und stellt dem inneren Entscheider Fragen: "Liebe(r) innere(r) EntscheiderIn, wolltest du mit dieser Handlung mein Bedürfnis nach .... erfüllen?"
+* Nachdem das Bedürfnis des Entscheiders geklärt ist geht die Figur weiter und fragt die innere ErzieherIn: "Liebe(r) innere(r) ErzieherIn, wurde durch die gewählte Strategie dein Bedürfnis nach .... nicht erfüllt?.
+* Kommen wir mit den Bedürfnissen der EntscheiderIn und der ErzieherIn nicht in Kontakt, neigen wir zu verurteilenden Gedanken, Schuld, Scham, Depression, Ärger: "Ich bin egoistisch", "Ich bin eine schlechte Mutter", ...
+* Dann verlässt die Spielfigur kurz die Hauptstraße und parkt für die Zeit die es braucht z.B. auf der Wolfsohrenkarte. (Das Spielfeld kann bei Bedarf natürlich auch noch mit zusätzlichen Karten erweitert werden.) Wenn das Urteil ect. gehört wurde, führt der Weg der Spielfigur zurück zur entsprechenden Bedürfniskarte.
+* Wenn beide Bedürfnisse klar sind, ergeben sich daraus Strategien zur gleichzeitigen Erfüllung beider Bedürfnisse.
+* Die Mitspieler können bei der Suche nach den Bedürfnissen und bei der Strategieentwicklung unterstützen.
+* Bei Bedarf kann der Spieler danach noch sich oder einer anderen Person eine Bitte stellen.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Schuldspiel=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
+* Ein/e Spieler/in denkt an eine Situation, in welcher er/sie dachte dass sie an etwas schuld sei und sich deshalb ängstlich, enttäuscht, traurig, frustriert, ärgerlich, ... gefühlt hat.
+* Der/die Spieler/in sagt:" Wenn ich den Eindruck habe dass ich schuldig bin, erzähle ich mir selbst, dass ich ... sollte/nicht sollte."
+* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Hattest du den Eindruck dass du schuldig warst, weil du ... brauchst, willst, wert schätzt?" und legen die entsprechende Karte vor dem Spieler ab.
+* Danach sagt die Person, welche Bedürfnisse für ihn/sie am meisten auf die Situation zutreffen.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Ärgerspiel=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
+* Das Spiel ist ähnlich wie das Schuldspiel, nur diesmal geht das "Sollte" eher nach außen als nach innen.
+* Ein/e Spieler/in denkt an eine Situation, in welcher er/sie ärgerlich war.
+* Die Spielerin sagt:" Wenn ich verärgert bin, denke ich mir: "Du solltest/solltest nicht ...!!", z.B. "Du solltest mich nicht anschreien", "Du solltest einen anderen Mitspieler wählen", ...
+* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Bist du ärgerlich (oder anderes Gefühl) weil du ... brauchst, willst, schätzt? und legen die entsprechende Karte vor dem Spieler ab.
+* Danach sagt die Person, welche Bedürfnisse für ihn/sie am besten auf die Situation zutreffen.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Pempathie=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Liste mit "Pempathie-Möglichkeiten"
+|-
+| Anleitung || 
+* In diesem Rollenspiel erzählt ein Mitspieler von einer Situation (fiktiv oder real), in der ein Bedürfnis nicht erfüllt wurde.
+* Die anderen Mitspieler bemühen sich dann nacheinander dem Erzähler/der Erzählerin "Pempathie" (Gegenteil von Empathie) zu geben.
+* Dazu sind besonders folgende Möglichkeiten geeignet (aus "Gewaltfreie Kommunikation" von Marshall B. Rosenberg, S. 114):
+** Ratschläge („Ich finde, Du solltest...“, „Warum hast Du nicht?“)
+** Noch eins draufsetzen („Das ist ja noch gar nichts. Hör erst mal, was ''mir'' passiert ist.")
+** Belehren („Das kann sich in eine ganz positive Erfahrung verwandeln, wenn Du nur...“)
+** Trösten („Das war nicht Dein Fehler, Du hast Dein Bestes getan.“)
+** Geschichten zum Besten geben („Das erinnert mich an die Zeit...“)
+** Über den Mund fahren („Komm, lach mal wieder, lass Dich nicht so hängen“)
+** Bemitleiden („Ach, Du Armer...“)
+** Verhören („Wann hat das angefangen?“)
+** Erklärungen abgeben („Ich hätte ja angerufen, aber...“)
+** Verbessern (''So'' ist das nicht gewesen...)
+* Um die Wolfsshow so richtig auszukosten kann das gerne auch mit überzogener Mimik und Gestik dargestellt werden. :-)
+* Danach wird in der Gruppe nach konstruktiveren Alternativen gesucht:
+* Was könnte der Person wirklich dabei helfen,
+** bei sich selbst zu bleiben,
+** auszudrücken was in ihr lebendig ist,
+** zu ihren Gefühlen und Bedürfnissen vorzudringen?
+* Welche Gefühle und Bedürfnisse könnten hinter den Äußerungen der Helfer stecken?
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Fahrradfahrer-Empathie=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Schreibzeug
+|-
+| Anleitung || 
+* Hier geht es wieder um ein Rollenspiel.
+* Der Spielleiter beschreibt dazu eine Situation in der sich zwei "Wölfe" A und B begegnen. Die Personen A und B kennen sich nicht und sprechen auch während der Begegnung nicht miteinander.
+** Beispiel für die Situation: Auf einem Radweg gibt es zwei Fahrradfahrer. Der Fahrradfahrer A überholt den Fahrradfahrer B. B sieht noch eine Weile die Rückseite von A, bis dieser schließlich nicht mehr zu sehen ist.
+* Die Mitspieler werden zufällig in zwei Gruppen A und B aufgeteilt (z.B. nach Größe oder Geburtstag aufstellen und mit 1, 2, 1, 2, 1, ... durchzählen).
+* Die Gruppen sammeln dann Ideen (evtl. in getrennten Räumen), was in der zugeordneten "Wolfs-Person" während und nach der Begegnung vor sich gehen könnte.
+** A: "Hah, die lahme Ente hab ich total versägt. Der wird mich bestimmt bewundern ...wie schnell ich doch fahren kann!"
+** B: "Was war denn das für ein Idiot !? Der hätte wenigstens mal klingeln können...und wenn der so rast bekommt der doch garnichts von der Landschaft mit."
+* Danach werden die Mitspieler neu aufgeteilt, diesmal in Zweiergruppen mit je einem Vertreter von A und B.
+* Ein Mitspieler schildert die Situation aus der entsprechenden Wolfs-Perspektive. Der andere Mitspieler "setzt die Giraffenohren auf" und hört dem Wolf einfühlsam zu (spiegeln der Gefühle und Bedürfnisse).
+* Dann werden die Rollen vertauscht.
+* Zuletzt erfolgt eine Nachbesprechung in der Runde.
+* Welche Situation gibt es noch, in denen so ein "Kopfkino" laufen könnte? 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Filmbesprechung=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
+|-
+| Anleitung || 
+* Die Gruppe schaut zusammen einen Film / Filmausschnitt oder jemand liest eine Geschichte vor.
+* Die Gruppe bespricht ob in dem Film/der Geschichte Gewaltszenen vorkommen.
+* Die Gruppe wählt eine Person und eine Szene aus dem Film aus.
+* Die Bedürfnis- und Gefühlskarten werden verteilt.
+* Wie haben sich die Personen wohl gefühlt, was haben sie gebraucht? Jeder Mitspieler legt seine Karten in die Mitte, die zu der Person und Szene passen.
+* Wie hätten die Protagonisten des Films als Giraffen vorgehen können?
+* Hätten sich Gewaltszenen vermeiden lassen?
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Geschenke als Verpackung=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], symbolischer Gegenstand
+|-
+| Anleitung || 
+* Dieses Spiel ist dazu gedacht die Freude am Schenken zu feiern.
+* Geschenke können wir als "Verpackungen" von Geschenken betrachten, die wir uns durch das Schenken selbst machen.
+* Durch das Schenken können wir unser eigenes Bedürfnis erfüllen, das Leben (von jemand anderen) zu bereichern.
+* Manchmal schenken wir Dinge, die uns selbst gefallen. Durch das Schenken können wir dann auch feiern, wie die Gegenstände unser eigenes Leben bereichert haben.
+* Die Mitspieler bringen zu einem Treffen der Gruppe ein Geschenk mit (z.B. Briefmarke, schöner Stein ect.). Das kann an einem bestimmten Termin für alle oder auch spontan durch eine einelne Person geschehen.
+* Dabei geht es nicht um den materiellen Wert sondern um den symbolischen Wert des Gegenstands:
+* Der Gegenstand dient als "Verpackung" von Gefühlen und Bedürfnissen.
+* Der Mitspieler kann den Gegenstand einem anderen (evtl. ausgelosten) Mitspieler schenken oder z.B. für die Dauer des Treffens in die Mitte der Gruppe legen.
+* Dazu wird erzählt wofür der Gegenstand eine Verpackung ist.
+* Beispiel : "Ich schenke euch für heute Nachmittag diese Murmel. Dadurch kann ich mich daran erinnern, wie schön es war in meiner Kindheit mit den Nachbarn auf der Straße zu spielen."
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Wertequadrate=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
+|-
+| Anleitung || [[Image: Wertequadrat.png]]
+* Es wird eine Bedürfniskarte gezogen oder jemand schlägt ein Bedürfnis/einen Wert vor.
+* Das Bedürfnis/der Wert dient als Ausgangspunkt für die Erstellung eines [http://www.schulz-von-thun.de/mod-wertquad.html Werte- und Entwicklungsquadrates].
+* Ein Wert kann nur dann zu seiner konstruktiven Wirkung gelangen, wenn er in Balance zu einem positivem Geschwisterwert steht (Helwig und Schulz von Thun).
+* Ohne diese Balance verkommt der Wert zu einer entwertenten Übertreibung.
+* Zu einem Wert kann es mehrere Geschwisterwerte geben. Der Wert ist dann in mehrere Wertequadrate eingebunden.
+* Manchmal haben wir eine gewisse Vorstellung von einem Wert, aber das passende Wort fällt uns nicht ein.
+* Bei diesem Spiel dürft ihr eurer Kreativität freien Lauf lassen und eigene Wortneuschöpfungen kreieren oder auch Umschreibungen für Werte formulieren, für die es vielleicht noch gar keine passenden Einzelwörter gibt.
+* Ein Wertequadrat stellt Beziehungen zwischen vier Begriffen dar. (Einige Beispiele gibt es hier: [[GFK-Spielesammlung#Wertequadratekarten|Werte-/Entwicklungs-Quadrate]]).
+* Die obere horizontale Verbindung zwischen den beiden Werten stellt ein positives Spannungs - oder Ergänzungsverhältnis dar.
+* Die untere horizontale Beziehung stellt eine Überkompensation dar, die auftreten kann wenn man einem der "Unwerte" entfliehen möchte.
+* Die vertikalen Beziehungen stehen von oben nach unten für entwertende Übertreibungen.
+* Die diagonalen Verbindungen stellen Gegensätze und Entwicklungsmöglichkeiten dar.
+* Nachdem jeder Spieler sein Wertequadrat erstellt hat kann ein Austausch mit den anderen Mitspielern erfolgen.
+* Die Spieler können sich auch gegenseitig beim Erstellen unterstützen.
+* Was war beim Erstellen des Quadrats in dir lebendig?
+* Für welchen der zwei positiven Werte würdest du lieber den "Anwalt" spielen? 
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Geh nicht kaputt===
+{| class="wikitable"
+|-
+| Materialien || Schreibzeug/Flipchart
+|-
+| Anleitung ||
+* Die Inspiration für dieses Spiel kommt vom Lied [http://toni-kater.de/wp-content/uploads/2011/09/Toni_Kater_Geh_nicht_kaputt.mp3 Geh nicht kaputt] von Toni Kater: [http://www.toni-kater.de www.toni-kater.de]
+* Es werden Sätze formuliert: "Geh nicht kaputt an ...", z.B.
+** Geh nicht kaputt an Langeweile
+** Geh nicht kaputt an deinem Geld
+** Geh nicht kaputt an deinen Gedanken
+* Welchen dieser Sätze möchtest du gerne den anderen Mitspielern mit auf den Weg geben?
+* Welchen dieser Sätze würdest du gerne selbst hören?
+* Oder anders gefragt: Was hält dich davon ab, dich noch lebendiger zu fühlen?
+* In Kleingruppen werden Sätze gesammelt und davon fünf ausgewählt.
+* Im Plenum werden die ausgewählten Sätze auf einem Flipchart gesammelt.
+* Welche unerfüllten Bedürfnisse stecken hinter den "Kaputtmachern" (z.B. Langeweile => Abwechslung) ?
+* Wurden diese Bedürfnisse schon einmal erfüllt? Wie hat sich das dann angefühlt? 
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+===Matameko-Basic=== 
+[[Image:Spielfeld-gesamt.png]]
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Spielesammlung#Spielfeld|Spielfeld]], [[GFK-Spielesammlung#Spielkarten|Spielkarten]], [[GFK-Spielesammlung#Spielmarken|Spielmarken]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfiguren]], [[GFK-Spielesammlung#Zielkarten, Bereitschaftstachometer & Kreiselwürfel|Würfel]]
+|-
+| Einleitung || 
+* Dies ist als ein Brett- und Kartenspiel gedacht, das die Grundbegriffe der GFK einführt. 
+* Die Anleitung ist noch im Entstehen.
+* Bei der Basisversion von Matameko liegt das Augenmerk auf der Freude am Spielen. 
+* GFK-Lernziele könnten später noch zunehmend mit in die Spielregeln integriert werden.
+* Die Spielregeln sind als Einladung und Anregung gedacht. Sie können natürlich den Bedürfnissen der Spieler angepasst werden.
+|-
+| 1.Vorbereitungen ||
+* Die Spielkarten (60 Stück) werden gemischt und verdeckt auf das Spielfeld gelegt. Die vier mittleren Felder bleiben frei.
+* Zwei Sorten Spielmarken (kleine Zubehörkarten, grün, lila) werden bereit gelegt. Die unterschiedlichen Symbole auf den Spielmarken haben in dieser Basisversion des Spiels keine Bedeutung.
+* Jeder Spieler erhält vier Spielfiguren (gleicher Farbe).
+* Jeder Spieler wählt ein Giraffe-Wolf-Bild am Rand des Spielfelds als Startposition und setzt dort seine Spielfiguren ab. 
+|-
+| 2.Spielzüge ||
+* Ein Spielzug besteht aus drei Etappen:
+** Ermitteln der Anzahl der Aktionspunkte
+** Aufdecken einer Spielkarte
+** Umsetzung der Aktionspunkte
+* Nachdem ein Spieler einen Spielzug beendet hat, kommt der nächste Spieler im Kreis zum Zug.
+* Wenn keine Spielkarte mehr aufgedeckt werden kann (siehe Aufdecken), ist das Brettspiel beendet.
+* Während der Spielzüge werden die Spielmarken aufs Spielfeld verteilt und eingesammelt.
+* Während der Spielzüge gilt es möglichst viele Spielmarken aufzusammeln. 
+|-
+| 3.Abschluss || 
+* Sieger des Brettsspieles ist, wer am meisten Spielmarken einsammeln konnte (wenn ihr einen Sieger ermitteln möchtet).
+* Danach werden die Spielmarken gegen Wortschatzkarten eingetauscht:
+** grün => Bedürfniskarte
+** lila => Gefühlskarte
+* Jeder Spieler sortiert seine Karten so, dass möglichst viele Paare aus zueinander passenden Bedürfnissen und Gefühlen entstehen.
+* Dann dürfen die Spieler mit Hilfe der Karten kleine Geschichten erzählen:
+** Eine Beobachtung ausdenken die zu einem Bedürfnis-Gefühl-Paar passt und der Gruppe schildern.
+** Das Gefühl und das Bedürfnis mit einbringen.
+** Eventuell noch eine Bitte formulieren, deren Erfüllung das Leben schöner machen könnte.
+* Beispiele.:
+** "Verbindung", "erfreut": "Wir sitzen seit zwei Stunden zu viert in diesem Raum und spielen zusammen. Ich freue mich weil dadurch mein Bedürfnis nach Verbindung erfüllt ist."
+** "Ordnung", "frustriert": "Dein leerer Jogurtbecher steht seit drei Stunden auf dem Tisch. Ich bin gerade frustriert weil ich mehr Ordung in der Küche brauche. Magst du den Becher in den gelben Sack tun?"
+* Bei Bedarf werden die Karten im Kreis weitergegeben. So können neue Kartenpaare gebildet und noch mehr Geschichten erzählt werden. Um noch mehr Kombinationen zu erhalten, werden die Karten schließlich untereinander ausgetauscht.
+* Danach kann in einer Abschlussrunde jeder erzählen, was in ihm/ihr gerade lebendig ist.
+* Bitte betrachtet die Weiterentwicklung der Spielesammlung auch als Teil des Spiels. Gibt es Ideen für neue Spielregeln? Ihr könnt eure Vorschläge gerne am Ende dieser Seite hinzufügen oder sie an [mailto:matameko@web.de matameko@web.de] schicken. 
+|-
+| Aktionspunkte ||
+* Die Anzal der Aktionspunkte für einen Spielzug wird mit einem Würfel ermittelt.
+* Die Aktionspunkte können nach dem Aufdecken auf vier Aktionen verteilt werden:
+** Spielkarte aufdecken (1 Aktionspunkt je Spielkarte)
+** Spielkarten einsetzen (1 Aktionspunkt je Spielkarte, in Sonderfällen kein Aktionspunkt nötig)
+** Spielfiguren bewegen (1 Aktionspunkt pro Figur und Schritt)
+** Spielmarken auflesen (1 Aktionspunkt je gesammelter Spielmarke)
+* Es müssen nicht alle Aktionspunkte eingesetzt werden.
+|-
+| Spielkarte aufdecken || 
+* Das Aufdecken einer Spielkarte kostet einen Aktionspunkt.
+* Eine Spielkarte kann nur aufgedeckt werden, wenn sie nicht belegt ist und der Spieler weniger als vier schon aufgedeckte Spielkarten besitzt.
+* Wenn der Spieler genug Aktionspunkte besitzt, kann er eine aufgedeckte Karte sofort einsetzen.
+* Sonst hebt er sie für spätere Spielzüge auf. Dazu legt er sie vor sich ab (so dass sie von den anderen gesehen werden kann.) * Ein Spieler darf maximal vier aufgedeckte Spielkarten besitzen. 
+|-
+| Spielkarte einsetzen || 
+* Das Einsetzen einer Spielkarte kostet normalerweise einen Aktionspunkt (Ausnahmen siehe unten).
+* Die Karten können wie folgt eingesetzt werden:
+|-
+| [[Image: insel.png]] || '''Insel''' <br> Die Karte bleibt aufgedeckt auf dem Spielfeld liegen. Diese Karte verbraucht einen Aktionspunkt für das Aufdecken aber keinen Aktionspunkt für das automatische sofortige Einsetzen/Ablegen.
+|-
+| [[Image: plus.png]]  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
+Der Einsatz dieser Karte kostet selbst keinen Aktionspunkt. Der Spieler kann z.B. eine Figur unter Einsatz dieser Karte und zweier Aktionspunkte dreimal bewegen.
+|-
+| [[Image: Verschieben.png]] || '''Verschieben von Spielkarten'''  <br> Eine Reihe Spielkarten (ohne Unterbrechung nebeneinander liegend) wird auf dem Spielfeld um ein Feld horizontal oder vertikal verschoben. Das ist nur möglich, wenn in Verschiebungsrichtung vorher ein Feld frei ist. Die Karten können nicht aus dem 8x8 Spielfeldmuster hinaus geschoben werden. Spielmarken und Spielfiguren auf Spielkarten werden mit verschoben.
+|-
+| [[Image: move.png]]  || '''Verschieben von Spielmarken'''  <br> Drei Spielmarken (die kleinsten Karten) können um jeweils ein Feld verschoben werden. Es ist auch möglich eine Marke mehrmals zu verschieben. 
+|-
+| [[Image: loeschen.png]] || '''Entfernen einer Spielkarte'''  <br> Eine Spielkarte, die nicht durch Spielfiguren oder Spielmarken belegt ist, wird aus dem Spiel entfernt.
+|-
+| Sonstige Spielkarten <br>[[Image: beobachtung.png]]<br>[[Image: strategie.png]]<br>[[Image: gefuehl.png]]<br>[[Image: aktion.png]]<br>[[Image: beduerfnis.png]]<br>[[Image: entscheidung.png]]<br>[[Image: bitte.png]]|| '''Spielmarken verteilen''' 
+* Die anderen Spielkarten werden nicht unterschieden (um diese Basisversion des Spiels einfach zu gestalten). 
+* Beim Einsatz jeder dieser Spielmarken werden je eine grüne und eine lila Spielmarke auf dem Spielfeld verteilt. 
+* Die grüne Marke wird auf einer Spielkarte abgelegt. 
+* Die lila Spielmarke wird auf ein Feld ohne Spielkarte ("Lücke") gelegt. 
+* Spielmarken dürfen auf keine Felder abgelegt werden, auf denen sich Spielfiguren befinden.
+* Spielmarken dürfen nur direkt neben den Spielfiguren anderer Spieler und nicht neben den eigenen Spielfiguren abgelegt werden. 
+* Wenn das nicht möglich ist, dürfen die Marken auf jenen Feldern abgelegt werden, die den anderen Spielfiguren am nähesten sind.
+* Schließlich dürfen die Karten auch neben eigenen Spielfiguren abgelegt werden, wenn es nicht anders möglich ist.
+|-
+| Spielfigur bewegen ||
+* Für einen Aktionspunkt kann eine Spielfigur auf eine waagrecht oder senkrecht direkt benachbarte Spielkarte bewegt werden. 
+|-
+| Spielmarken auflesen || 
+* Das Auflesen einer Spielmarke kostet einen Aktionspunkt.
+* Grüne Spielmarken können aufgelesen werden, wenn sie auf Spielkarten liegen, die vom aktiven Spieler besetzt sind.
+* Lila Spielmarken können aufgelesen werden, wenn ein benachbartes Feld vom aktiven Spieler besetzt ist. 
+|}
+
+
+Matameko-Zusatzregeln
+{| class="wikitable"
+|-
+| Aktionspunkte || 
+* Als Alternative zum Würfel kann eine feste Anzahl an Aktionspunkten festgelegt werden, z.B. 4.
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+== Materialien == 
+* Die folgenden Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
+* Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
+* Gib bei Verwendung der Materialien oder Anleitungen bitte [http://www.matameko.de www.matameko.de] als Quelle an. 
+* Sehr schöne Ergebnisse lassen sich durch Ausdruck auf etwas dickeres Papier (z.B. 160 g/m^2; Karton ist für viele Drucker zu dick) und Lamination erreichen.
+* Die laminierten Blätter können anschließend zerschnitten werden, so dass sehr haltbare Spielkarten entstehen. 
+* Die Lamination ist natürlich kein "muss", sondern nur ein Tipp für jene, die so ein Gerät zur Verfügung haben.
+* Die Bedürfnis- und Gefühlskarten zur leichteren Unterscheidung z.B. auf farbiges Tonpapier drucken.
+* Für die Kreiselwürfel einen kurzen Bleistift durch die Mitte stecken. Alternativ die Kompassnadel mit einer Reißzwecke und einigen Lagen Pappe anheften (Das Würfelprinzip ist dann wie beim "Flaschendrehen").
+* Für die pyramidenförmigen Spielhütchen ist nach dem Ausmalen und Ausschneiden noch etwas Falt- und Klebearbeit nötig.
+* Wer schon passende Spielfiguren hat, kann diese natürlich auch verwenden (Figuren von Mensch ärgere dich nicht, Geburtstagskerzen-Halter, Kieselsteinchen, ...).
+
+=== Symbolkarten ===
+[[Image:Vier_Schritte_gehen.png]]
+{| class="wikitable"
+|-
+| [[Media:Symbol-Karten_1.pdf]] || [[Media:Symbol-Karten_1.svg]]
+|-
+| [[Media:Symbol-Karten_2.pdf]] || [[Media:Symbol-Karten_2.svg]]
+|-
+| [[Media:Symbol-Karten_3.pdf]] || [[Media:Symbol-Karten_3.svg]]
+|-
+| [[Media:Symbol-Karten_4.pdf]] || [[Media:Symbol-Karten_4.svg]]
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Spielfeld ===
+[[Image:Spielfeld-gesamt.png|200px]]
+{| class="wikitable"
+|-
+| [[Media:Spielfeld.pdf]] || [[Media: Spielfeld.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Spielkarten ===
+[[Image: spielkarten.png|200px]]
+{| class="wikitable"
+|-
+| [[Media:Spielkarten.pdf]] || [[Media:Spielkarten.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Spielmarken ===
+[[Image: spielmarken.png|150px]]
+{| class="wikitable"
+|-
+| [[Media: Spielmarken.pdf]] || [[Media: Spielmarken.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Abläufe ===
+[[Image: abläufe.png|200px]]
+{| class="wikitable"
+|-
+| [[Media:Ablaeufe.pdf]] || [[Media: Ablaeufe.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Spielfeld-Karten ===
+[[Image: spielfeldkarten.png]]
+{| class="wikitable"
+|-
+| [[Media: Spielfeldkarten.pdf]] || [[Media: Spielfeldkarten.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Zielkarten, Bereitschaftstachometer & Kreiselwürfel ===
+[[Image: tachometer.png|200px]]
+{| class="wikitable"
+|-
+| [[Media: Zielkarten&Wuerfel.pdf]] || [[Media:Zielkarten&Wuerfel.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Spielfeld-Figuren&Häuser ===
+Startplätze für Spielfiguren und Spielhütchen:<br>
+[[Image: figuren.png|200px]]
+{| class="wikitable"
+|-
+| [[Media: Figuren&Häuser.pdf]] || [[Media: Figuren&Häuser.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Körperkarte zur Lokalisierung von Gefühlen ===
+[[Image: körperkarte.png|150px]]
+{| class="wikitable"
+|-
+| [[Media: Gefuehle_lokalisieren.pdf]] || [[Media: Gefuehle_lokalisiern.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Bedürfniskarten ===
+[[Image:Bedürfnisse.PNG|200px]]
+{| class="wikitable"
+|-
+| Grundwortschatz || [[Media:Bedürfnisse_Grundwortschatz_1.pdf]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.pdf]] || [[Media:Bedürfnisse_Grundwortschatz_1.svg]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.svg]]
+|-
+| Erweiterung 
+|}
+[[GFK#Wortschatz für den Ausdruck von Bedürfnissen|Tabelle: Wortschatz Bedürfnisse]]<br>
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Gefühlskarten ===
+[[Image:Gefuehle.png|200px]]
+{| class="wikitable"
+|-
+| Grundwortschatz || [[Media:Gefühle_erfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.pdf]] || [[Media:Gefühle_erfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.svg]]
+|-
+| Erweiterung
+|-
+|}
+[[GFK#Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|Tabellen: Wortschatz Gefühle]]<br>
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Diagnosekarten ===
+{| class="wikitable"
+|-
+| Grundwortschatz || [[Media:Diagnosen_Grundwortschatz_1.pdf]]<br>[[Media:Diagnosen_Grundwortschatz_2.pdf]] || [[Media:Diagnosen_Grundwortschatz_1.svg]]<br>[[Media:Diagnosen_Grundwortschatz_2.svg]]
+|-
+| Erweiterung
+|-
+|}
+[[GFK#Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|Tabelle: Diagnosen]]<br>
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+=== Werte-/Entwicklungs-Quadrate ===
+(Nach Schulz von Thun, "Miteinander reden:2")<br>
+[[Image: Wertquadrat.png|150px]]
+{| class="wikitable"
+|-
+| [[Media:Wertequadrate_1.pdf]] || [[Media:Wertequadrate_1.svg]]
+|-
+| [[Media:Wertequadrate_2.pdf]] || [[Media:Wertequadrate_2.svg]]
+|-
+| [[Media:Wertequadrate_3.pdf]] || [[Media:Wertequadrate_3.svg]]
+|-
+|}
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+==Einige generelle Gedanken zur Entwicklung einer GFK-Spielesammlung== 
+
+* Möglichkeiten um Variationen im Spiel zu erzeugen; unterschiedliche Arten von:
+** Karten
+** Spielfeldern
+** Würfel/Zufalls-Entscheidungen
+** Figuren/Steine
+** Zugmöglichkeiten
+* Verschiedene Arten von Karten:
+** Beobachtungen
+** Gefühle
+** Bedürfnisse
+** Diagonosen
+** Bitten
+** Aktionen
+** Symbolkarten
+* Karten-Workflow = Spielidee (noch sehr unklar)
+** Bedürfnisse sind Geschenke, etwas Wertvolles => Bedürfnisse werden z.B. aus "Schatzkiste" gezogen?
+** Die Erfüllung von Bedürfnissen ist ein Ziel => Bedürfnisfelder als Zielfelder auf Spielfeld?
+** Aktion durch Bedürfnis motiviert; Bedürfnis wird durch Aktionskarte erfüllt oder nicht erfüllt
+** Nach Bedürfniskarte Gefühls-Karte ausspielen
+** Wege wie bei einem Flussdiagramm oder ein Labyrinth
+* Modularer Aufbau des Spiels; Spiel beliebig erweiterbar
+** Spielfeld wird aus Spielfeldkarten oder Symbolkarten (siehe [[GFK-Spiel#Materialien|Materialien]]) aufgebaut
+** Entweder statisches Spielfeld oder dynamisches Spielfeld; beim dynamischen Spielfeld werden die Spielfeldkarten während des Spiels verschoben (z.B. eine ganze Reihe nach links)
+** Spiele mit einzelnen Materialien (z.B. nur Bedürfniskarten) und Spiele bei denen mehrere Arten von Materialien kombiniert werden (z.B. "GFK-Brettspiel")
+* Mögliche Materialien/Herstellungsverfahren (Einfache Realisierung/Herstellung ist wichtig)
+** Bedruckte Pappe/Papier
+** Durchsichtige Folie
+** Ausschneiden
+** Kleben
+** (Einlaminieren)
+** Alltagsgegenstände
+*** Becher
+*** Streichhölzer
+*** Geldstücke
+*** Stifte
+*** Büroklammern
+* Mögliche Punktesystem/Zählarten
+** Strichliste
+** Coins/Murmeln ect. sammeln
+** Karten mit unterschiedlichen Wertigkeiten
+** Objekte stabeln, z.B. Hütchen
+** Position auf Spielfeld
+** Besetzung von Spielfeld-Gebieten
+** Kein Punktesystem im klassischen Sinne => Kein Gewinner?
+** Memnoon-Karten als Währung?
+* Mögliche Geschicklichkeitskomponenten
+** Koordination
+*** Finger/Hände/Ellenbogen/Zunge/Nase... nach Vorgabe bewegen
+*** Spiegelverkehrt / mit links
+*** Zielen, z.B. Murmel mit Finger in Tor kicken
+** Gedächtnis
+** Reaktionszeit/Schnelligkeit
+** Zeichnen/Malen
+* Mögliche Strategiekomponenten
+** Kombination von Karten, Spielsteinen, ect.
+** Veränderung des Spielfelds
+
+* Die Prinzipien der GFK im Spiel abbilden
+** Symbolkarten für alle wichtigen GFK-Begriffe/Prozesse
+** Die vier Schritte als ein sich wiederholender Baustein fürs Spielfeld
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+== Notizen ==
+----
+Um den Fachkräften und den Kindern und Jugendlichen diese Entscheidungsmöglichkeiten
+bewusst zu machen, gibt es verschiedene Methoden, so z. B. den „House-
+Checkup“ oder: „My way“. Man streift mit einzelnen Personen durch das Haus und dokumentiert
+ihre Kommentare zu den einzelnen Entscheidungs- und Nutzungsmöglichkeiten
+(ideal auf Video). Anschließend wird in der Auswertung eine Prioritätenliste
+erstellt, darüber wo Entscheidungsmöglichkeiten schon gut sind und wo sie verbessert
+werden können.
+Führt man diesen „House-Checkup“ mit mehreren einzelnen Personen durch, kann man
+die Ergebnisse schließlich zu einer Art Brettspiel zusammenfügen unter dem Titel „Du
+bestimmst“. Ein Plan des Hauses wird als Spielplan genommen und mit Würfeln wird
+der Weg durch das Haus bestimmt. An jedem Entscheidungsort gibt es Ereigniskarten
+über die dort möglichen Entscheidungen. Ebenfalls werden offene Ereigniskarten vorgehalten,
+auf denen Wünsche für weitere Entscheidungsmöglichkeiten notiert werden.
+www.aba-fachverband.org/.../DKHW_Sturzenhecker_Partizipation_OKJA_c3_1.pdf
+----
+Ereigniskarten, die den drohenden Rauswurf in ein lohnendes Vorrücken verwandeln
+oder gar den Angreifer in sein Starthaus zurückschicken.
+----
+http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de
+----
+[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
