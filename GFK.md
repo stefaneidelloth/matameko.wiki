@@ -127,13 +127,16 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 * Bitte
 
 <img  src="https://github.com/stefaneidelloth/matameko/blob/master/images/Zwei_Teile.png">
+
 <br>
+<br>
+
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
 
 <br>
 <br>
 
-**Grammatik der GFK:**
+**Grammatik der GFK:**<br>
 Folgenden Satz kannst du als die "Grammatik der GFK" verstehen:<br>
 **Wenn ich (1) beobachte fühle ich mich (2), weil ich (3) brauche. Würdest du bitte (4) ?**
 
