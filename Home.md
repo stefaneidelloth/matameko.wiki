@@ -1,12 +1,12 @@
 Go to [[English Version|Home_en]]
 
-Ein herzliches Willkommen auf www.matameko.de ! ![matameko_logo](https://github.com/stefaneidelloth/matameko/blob/master/logo.png?raw=true)
+Ein herzliches Willkommen auf www.matameko.de ! 
 ----
 **matameko** steht für:
 * **Ma**ssage
 * **Ta**nz
 * **Me**ditation
-* **Ko**mmunikation
+* **Ko**mmunikation ![matameko_logo](https://github.com/stefaneidelloth/matameko/blob/master/logo.png?raw=true)
 
 und Du bist eingeladen, an diesem "Open-Source-Wiki-Projekt" mitzuwirken
 Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinden beitragen.<br>
