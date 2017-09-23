@@ -349,12 +349,12 @@ Dr. Marshall B. Rosenberg
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
-* Das Spiel ist ähnlich wie das Schuldspiel, nur diesmal geht das "Sollte" eher nach außen als nach innen.
+* Das Spiel ist ähnlich wie das Schuldspiel, nur diesmal geht das 'Sollte' eher nach außen als nach innen.
 * Ein/e Spieler/in denkt an eine Situation, in welcher er/sie ärgerlich war.
 
 * Die Spielerin sagt: "Wenn ich verärgert bin, denke ich mir: 'Du solltest/solltest nicht ...!!'", z. B. "Du solltest mich nicht anschreien", "Du solltest einen anderen Mitspieler wählen", ...
 
-* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Bist du ärgerlich (oder anderes Gefühl) weil du ... brauchst, willst, schätzt? und legen die entsprechende Karte vor der Spielerin ab.
+* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Bist du ärgerlich (oder anderes Gefühl) weil du ... brauchst, willst, schätzt?" und legen die entsprechende Karte vor der Spielerin ab.
 * Danach sagt die Person, welche Bedürfnisse für ihn/sie am besten auf die Situation zutreffen.
 |}
 
@@ -566,7 +566,7 @@ Dr. Marshall B. Rosenberg
 |-
 | <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Insel.png"> || '''Insel''' <br> Die Karte bleibt aufgedeckt auf dem Spielfeld liegen. Diese Karte verbraucht einen Aktionspunkt für das Aufdecken aber keinen Aktionspunkt für das automatische sofortige Einsetzen/Ablegen.
 |-
-| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Pplus.png">  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Plus.png">  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
 Der Einsatz dieser Karte kostet selbst keinen Aktionspunkt. Der Spieler kann z.B. eine Figur unter Einsatz dieser Karte und zweier Aktionspunkte dreimal bewegen.
 |-
 | <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Verschieben.png"> || '''Verschieben von Spielkarten'''  <br> Eine Reihe Spielkarten (ohne Unterbrechung nebeneinander liegend) wird auf dem Spielfeld um ein Feld horizontal oder vertikal verschoben. Das ist nur möglich, wenn in Verschiebungsrichtung vorher ein Feld frei ist. Die Karten können nicht aus dem 8x8 Spielfeldmuster hinaus geschoben werden. Spielmarken und Spielfiguren auf Spielkarten werden mit verschoben.
