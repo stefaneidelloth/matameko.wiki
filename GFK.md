@@ -352,7 +352,7 @@ https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e
 
 ## Satzbausteine
 
-Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4ge0bde409c8e24da095b8f87ddd97e260
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4gafe72b0367614fd8bd15c8c5f560cdd9
 
 [[Inhaltsverzeichnis|GFK]]
 
