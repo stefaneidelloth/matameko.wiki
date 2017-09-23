@@ -398,12 +398,14 @@ Um solche Prozesse darzustellen kann z. B. eine Körperkarte helfen auf der ein 
 
 ## Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g578e8a64b2c040839ed78fb6c8535901
+
 "Das Täter-Ding ist häufig mit drin.", "Nicht überall wo Gefühl drauf steht ist auch Gefühl drin."
 
 Ein Gefühl im Sinne der Gewaltfreien Kommunikation ist etwas das wir direkt wahrnehmen können.
 Eine Diagnose ist dagagen etwas das wir denken.
 
-Zur Unterscheidung von emotionalen Reaktionen und Verhalten:
+Zur Unterscheidung von emotionalen Reaktionen/Gefühlen und Verhalten:
 * "Darauf reagiere ich ..." => Beschreibung eines Gefühls
 * "Er/sie hat mich ..." => Beschreibung eines Verhaltens / einer Diagnose
 
@@ -425,6 +427,8 @@ Wenn ich denke, dass ich ausgenutzt werde ("Ich habe das Gefühl dass du immer m
 Hier entsteht ein Wörterbuch Wolf-Giraffe, moralistische Urteile/Diagnosen => Werturteile/Bedürfnisse ...<br>
 Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4gb811bad6ad6149c08a09e2c48bfdd746
+
 [[Inhaltsverzeichnis|GFK]]
 
 ## Übersetzungen Wünsche => Bitten
@@ -432,10 +436,14 @@ Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 Hier entsteht ein Wörterbuch Wünsche-Bitten ...<br> 
 Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g11bb5e1bac824351953b2066d1243153
+
 [[Inhaltsverzeichnis|GFK]]
 
 ## Sätze der Empathie
 
 Hier sammle ich Sätze mit denen erfolgreich Empathie ausgedrückt wurde.
+
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g8fc554199a16468cb25d4e881cd09bcb
 
 [[Inhaltsverzeichnis|GFK]]
