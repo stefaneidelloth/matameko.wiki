@@ -8,22 +8,23 @@
 &nbsp;&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
 &nbsp;&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
 2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
-3 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
-4 [[Wunschkarte|GFK#wunschkarte]]<br>
-5 [[GFK-Spiele|GFK#gfk-spiele]]<br>
-6 [[Videos|GFK#videos]]<br>
-7 [[Audios|GFK#audios]]<br>
-8 [[GFK-Wortschatz|GFK#gfk-wortschatz]]<br>
-&nbsp;&nbsp;8.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
-&nbsp;&nbsp;8.2 [[Satzbausteine|GFK#satzbausteine]]<br>
-&nbsp;&nbsp;8.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
-&nbsp;&nbsp;8.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen]]<br>
-&nbsp;&nbsp;8.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
-9 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
-10 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
-11 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
-12 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
-13 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
+3 [[Grammatik der GFK|GFK#grammatik-der-gfk]]<br>
+4 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
+5 [[Wunschkarte|GFK#wunschkarte]]<br>
+6 [[GFK-Spiele|GFK#gfk-spiele]]<br>
+7 [[Videos|GFK#videos]]<br>
+8 [[Audios|GFK#audios]]<br>
+9 [[GFK-Wortschatz|GFK#gfk-wortschatz]]<br>
+&nbsp;&nbsp;9.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
+&nbsp;&nbsp;9.2 [[Satzbausteine|GFK#satzbausteine]]<br>
+&nbsp;&nbsp;9.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+10 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
+11 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
+12 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
+13 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
+14 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 
 # Einleitung und Quellenübersicht
 ## Einleitung
