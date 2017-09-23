@@ -7,7 +7,7 @@ Go to [[English Version|https://github.com/stefaneidelloth/matameko_en/wiki]]<br
 * [[GFK-Spiele]]<br>
 * [[GFK-Rollenspiele]]<br>
 
-[[BerührungsKünste]]<br>
+[[Körperarbeit]]<br>
 * [[Shiatsu]]
 * [[ADEMA]]
 * [[TCM]]
