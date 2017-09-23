@@ -160,17 +160,3 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
-=== Werte-/Entwicklungs-Quadrate ===
-(Nach Schulz von Thun, "Miteinander reden:2")<br>
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat_120px.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_2.pdf Wertequadrate_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_2.svg Wertequadrate_2.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_3.pdf Wertequadrate_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_3.svg Wertequadrate_3.svg]
-|-
-|}
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
