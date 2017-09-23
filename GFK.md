@@ -318,8 +318,8 @@ https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e
 
 
 
-| Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich | wenn Bedürfnisse nicht erfüllt werden bin ich 
-| ------------- |:-------------:| -------------:|
+| Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich |wenn Bedürfnisse nicht erfüllt werden bin ich | 
+| ------------- |:-------------:|:-------------:|
 | Bewegung	 |angeregt	               |angespannt|
 | emotionale  Sicherheit	|aufgedreht	   |ausgelaugt|
 | Empathie	 |ausgeruht	|besorgt|
