@@ -28,7 +28,7 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
 {| class="wikitable"
 |-
-| [Spielfeld.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeld.pdf) || [Spielfeld.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeld.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeld.pdf Spielfeld.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeld.svg Spielfeld.svg]
 |-
 |}
 
@@ -38,17 +38,17 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielkarten_100px.png">
 {| class="wikitable"
 |-
-| [[Media:Spielkarten.pdf]] || [[Media:Spielkarten.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielkarten.pdf Spielkarten.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielkarten.svg Spielkarten.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Spielmarken ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielmarken.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png">
 {| class="wikitable"
 |-
-| [[Media: Spielmarken.pdf]] || [[Media: Spielmarken.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielmarken.pdf Spielmarken.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielmarken.svg Spielmarken.svg]
 |-
 |}
 
@@ -58,27 +58,27 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Ablaeufe.png">
 {| class="wikitable"
 |-
-| [[Media:Ablaeufe.pdf]] || [[Media: Ablaeufe.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Ablaeufe.pdf Ablaeufe.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Ablaeufe.svg Ablaeufe.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Spielfeld-Karten ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielfeldkarten.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeldkarten.png">
 {| class="wikitable"
 |-
-| [[Media: Spielfeldkarten.pdf]] || [[Media: Spielfeldkarten.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeldkarten.pdf Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeldkarten.svg Spielfeldkarten.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Zielkarten, Bereitschaftstachometer & Kreiselwürfel ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/tachometer.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Tachometer.png">
 {| class="wikitable"
 |-
-| [[Media: Zielkarten&Wuerfel.pdf]] || [[Media:Zielkarten&Wuerfel.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Zielkarten&Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Zielkarten&Wuerfel.svg Zielkarten&Wuerfel.svg]
 |-
 |}
 
@@ -86,20 +86,20 @@
 
 === Spielfeld-Figuren&Häuser ===
 Startplätze für Spielfiguren und Spielhütchen:<br>
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/figuren.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Figuren.png">
 {| class="wikitable"
 |-
-| [[Media: Figuren&Häuser.pdf]] || [[Media: Figuren&Häuser.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Figuren&Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Figuren&Haeuser.svg Figuren&Haeuser.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 === Körperkarte zur Lokalisierung von Gefühlen ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/körperkarte.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Koerperkarte.png">
 {| class="wikitable"
 |-
-| [[Media: Gefuehle_lokalisieren.pdf]] || [[Media: Gefuehle_lokalisiern.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
 |-
 |}
 
@@ -109,7 +109,12 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnisse.png">
 {| class="wikitable"
 |-
-| Grundwortschatz || [[Media:Bedürfnisse_Grundwortschatz_1.pdf]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.pdf]] || [[Media:Bedürfnisse_Grundwortschatz_1.svg]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.svg]]
+| Grundwortschatz || 
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_1.pdf Beduerfnisse_Grundwortschatz_1.pdf]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_2.pdf Beduerfnisse_Grundwortschatz_2.pdf] 
+|| 
+[https://github.com/stefaneidelloth/matameko/blob/master/svg/Beduerfnisse_Grundwortschatz_1.svg Beduerfnisse_Grundwortschatz_1.svg]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_2.svg Beduerfnisse_Grundwortschatz_2.svg]
 |-
 | Erweiterung 
 |}
@@ -121,7 +126,16 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
 {| class="wikitable"
 |-
-| Grundwortschatz || [[Media:Gefühle_erfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.pdf]] || [[Media:Gefühle_erfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.svg]]
+| Grundwortschatz || 
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_1.pdf Gefuehle_erfuellt_Grundwortschatz_1.pdf]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.pdf Gefuehle_erfuellt_Grundwortschatz_2.pdf] <br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_1.pdf Gefuehle_unerfuellt_Grundwortschatz_1.pdf]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.pdf Gefuehle_unerfuellt_Grundwortschatz_2.pdf] 
+|| 
+[https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_erfuellt_Grundwortschatz_1.svg Gefuehle_erfuellt_Grundwortschatz_1.svg]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.svg Gefuehle_erfuellt_Grundwortschatz_2.svg] <br>
+[https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_unerfuellt_Grundwortschatz_1.svg Gefuehle_unerfuellt_Grundwortschatz_1.svg]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.svg Gefuehle_unerfuellt_Grundwortschatz_2.svg]
 |-
 | Erweiterung
 |-
@@ -133,7 +147,11 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 === Diagnosekarten ===
 {| class="wikitable"
 |-
-| Grundwortschatz || [[Media:Diagnosen_Grundwortschatz_1.pdf]]<br>[[Media:Diagnosen_Grundwortschatz_2.pdf]] || [[Media:Diagnosen_Grundwortschatz_1.svg]]<br>[[Media:Diagnosen_Grundwortschatz_2.svg]]
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] 
+|| 
+[https://github.com/stefaneidelloth/matameko/blob/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg]
+ <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
 |-
 | Erweiterung
 |-
@@ -147,11 +165,11 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat_120px.png">
 {| class="wikitable"
 |-
-| [[Media:Wertequadrate_1.pdf]] || [[Media:Wertequadrate_1.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
 |-
-| [[Media:Wertequadrate_2.pdf]] || [[Media:Wertequadrate_2.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_2.pdf Wertequadrate_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_2.svg Wertequadrate_2.svg]
 |-
-| [[Media:Wertequadrate_3.pdf]] || [[Media:Wertequadrate_3.svg]]
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_3.pdf Wertequadrate_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_3.svg Wertequadrate_3.svg]
 |-
 |}
 
