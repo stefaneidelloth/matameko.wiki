@@ -296,22 +296,24 @@ Quelle: http://www.cnvc.org/en/what-nvc/nvc-sound-bytes/nvc-sound-bytes
 ## Grundwortschatz
 
 Manchmal fällt es mir schwer, passende Worte für meine Bedürfnisse und Gefühle zu finden.
-    Deshalb habe ich für die folgende Tabelle jeweils 32 Begriffe ausgewählt, um einen GFK-Grundwortschatz aufzubauen:
+Deshalb habe ich für die folgende Tabelle jeweils 32 Begriffe ausgewählt, um einen GFK-Grundwortschatz aufzubauen:
         Bedürfnisse
         Gefühle bei erfüllten Bedürfnissen
         Gefühle bei unerfüllten Bedürfnissen
-        Diagnosen, Interpretationen, Urteile
-    Die Begriffe können von der Tabelle kopiert oder auch bei der GFK-Spielesammlung als pdf-Dateien im Spielkarten-Format heruntergeladen werden.
-    Die Gefühle nach der obigen Weise einzuteilen, anstatt von "guten/schlechten" oder "richtigen/falschen" Gefühlen zu sprechen, spiegelt die Haltung der Gewaltfreien Kommunikation zum "Gefühls"-Begriff:
-        Die "schlechten" Gefühle sind dazu da, uns auf unsere unerfüllten Bedürfnisse hinzuweisen.
-        Wenn wir mit Hilfe der Gefühle zu den unerfüllten Bedürfnissen gelangen, können wir mit Kreativität Strategien entwickeln, um die Bedürfnisse zu erfüllen und unser Leben zu bereichern.
-        Daher betrachte ich die "schlechten" Gefühle als ebenso wertvoll wie die "guten" Gefühle.
-        Wenn wir unsere unerfüllten Bedürfnisse nicht wahrnehmen würden (wir z.B. kein Hungergefühl hätten), würden wir nicht überleben.
-        Die obige Gefühls-Einteilung erinnert an diese wertschätzende Haltung.
-    Die folgenden Tabellen können über das Menü "Datei => Exportieren als..." auf dem eigenen Computer gespeichert werden.
-    Drucken ist über das Menü "Datei => Drucken => Current Sheet" möglich.
-    Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
+       
+Die Begriffe können von der Tabelle kopiert oder auch bei der GFK-Spielesammlung als pdf-Dateien im Spielkarten-Format heruntergeladen werden.
 
+Die Gefühle nach der obigen Weise einzuteilen, anstatt von "guten/schlechten" oder "richtigen/falschen" Gefühlen zu sprechen, spiegelt die Haltung der Gewaltfreien Kommunikation zum "Gefühls"-Begriff:
+Die "schlechten" Gefühle sind dazu da, uns auf unsere unerfüllten Bedürfnisse hinzuweisen. Wenn wir mit Hilfe der Gefühle zu den unerfüllten Bedürfnissen gelangen, können wir mit Kreativität Strategien entwickeln, um die Bedürfnisse zu erfüllen und unser Leben zu bereichern. Daher betrachte ich die "schlechten" Gefühle als ebenso wertvoll wie die "guten" Gefühle.
+
+Wenn wir unsere unerfüllten Bedürfnisse nicht wahrnehmen würden (wir z.B. kein Hungergefühl hätten), würden wir nicht überleben. Die obige Gefühls-Einteilung erinnert an diese wertschätzende Haltung.
+    
+Die folgenden Tabellen können über das Menü "Datei => Exportieren als..." auf dem eigenen Computer gespeichert werden.
+Drucken ist über das Menü "Datei => Drucken => Current Sheet" möglich.
+
+Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
+
+<iframe width="600" height="400" style="border:1px solid #ccc" frameborder="0" scrolling="no" src="https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7&mode=embed"> </iframe>
 
 [[Inhaltsverzeichnis|GFK]]
 
