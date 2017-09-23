@@ -225,7 +225,7 @@ http://www.youtube.com/results?search_type=search_playlists&search_query=gfk+nvc
 
 * Die folgende Datei ist eine Aufzeichnung einer Radiosendung mit Marshall Rosenberg:
     02/2005: (30.8Mb) [peace_talks_rosenberg75.mp3](http://www.goodradioshows.org/ramFiles/Podcast/PeaceTalksRosenberg75.mp3) (Englisch)
-    Quelle: [[1]](http://www.goodradioshows.org/peaceTalksL36.html)
+    Quelle: http://www.goodradioshows.org/peaceTalksL36.html
 
 * Hier ist eine Radiosendung vom SWR2:
     05/2009 (11.4Mb)  [Bitte hilf mir endlich](http://mp3-download.swr.de/swr2/leben/2009/05-20/swr2leben20090520_versteckte_aggression.6444m.mp3) (Deutsch, Aus der Reihe [Kommunikation](http://www.swr.de/swr2/programm/sendungen/leben/-/id=660174/nid=660174/did=4672394/ku18ro) von Kati Engelmann)
