@@ -293,6 +293,7 @@ Quelle: http://www.cnvc.org/en/what-nvc/nvc-sound-bytes/nvc-sound-bytes
 [[Inhaltsverzeichnis|GFK]]
 
 # GFK-Wortschatz
+
 ## Grundwortschatz
 
 Manchmal fällt es mir schwer, passende Worte für meine Bedürfnisse und Gefühle zu finden.
@@ -308,12 +309,12 @@ Die "schlechten" Gefühle sind dazu da, uns auf unsere unerfüllten Bedürfnisse
 
 Wenn wir unsere unerfüllten Bedürfnisse nicht wahrnehmen würden (wir z.B. kein Hungergefühl hätten), würden wir nicht überleben. Die obige Gefühls-Einteilung erinnert an diese wertschätzende Haltung.
     
-Die folgenden Tabellen können über das Menü "Datei => Exportieren als..." auf dem eigenen Computer gespeichert werden.
+Die folgenden verlinkten Tabellen können über das Menü "Datei => Exportieren als..." auf dem eigenen Computer gespeichert werden.
 Drucken ist über das Menü "Datei => Drucken => Current Sheet" möglich.
 
 Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
-<iframe width="600" height="400" style="border:1px solid #ccc" frameborder="0" scrolling="no" src="https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7&mode=embed"> </iframe>
+https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
 
 [[Inhaltsverzeichnis|GFK]]
 
