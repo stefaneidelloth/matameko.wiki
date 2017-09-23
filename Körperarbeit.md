@@ -1,5 +1,5 @@
 Hallo und herzlich Willkommen auf der Seite zur Körperarbeit von [http://www.matameko.de www.matameko.de].
-[[Image: Beruehrungskuenste.png|rechts]]
+<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beruehrungskuenste.png">
 * Hier gibt es kostenlose Informationen und Lernmaterialien zur Körperarbeit, zu Berührungs- und Bewegungskünsten.
 * Ich möchte hier Informationen, die ich bei Seminaren und in der Literatur sammle, filtern und strukturieren.
 * Dabei interessieren mich folgende Fragen:
