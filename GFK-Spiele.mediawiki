@@ -29,7 +29,7 @@ Dr. Marshall B. Rosenberg
 === Bedürfnisse raten === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]] 
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]] 
 |-
 | Anleitung || [[Image:Bedürfnisse.PNG|306px]]
 * Jeder Spieler zieht verdeckt eine Bedürfniskarte (oder auch mehrere, von denen dann eine Lieblingskarte gewählt wird).
