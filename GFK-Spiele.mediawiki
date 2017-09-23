@@ -1,4 +1,4 @@
-[[Image: matameko.png|250px|right]]
+[[https://github.com/stefaneidelloth/matameko/blob/master/images/Matameko.png?raw=true|250px|right]]
 
 [[Image:Spielfeld-gesamt.png|250px|right]]
 
