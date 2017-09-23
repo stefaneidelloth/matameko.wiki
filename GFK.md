@@ -133,6 +133,7 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 <br>
 
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
+<img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/GFK-Maennchen.png">
 
 [[Inhaltsverzeichnis|GFK]]
 
