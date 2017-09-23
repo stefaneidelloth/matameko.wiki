@@ -73,7 +73,7 @@ Es gibt natürlich auch viele **Texte**. Hier kannst du das erste Kapitel des Bu
 
 Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de. Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: [[Übersicht|http://books.google.com/books?hl=de&q=nonviolent+communication&btnG=Nach+B%C3%BCchern+suchen]]
 
-Hier gibt es ein englisches Manual zu einem GFK-Workshop: [pdf-Manual](http://web.me.com/ikelasater/Resources/Mediation_PDF_Documents_files/Participant%20manual%20RF%2013%20Oct%2009-1.pdf) (12 MB, von www.wordsthatwork.us)
+Hier gibt es ein englische Manuals zu GFK-Workshops: [pdf-Manual](http://wordsthatwork.us/site/resources/articles/) (12 MB, von www.wordsthatwork.us)
 
 Ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de.
 
