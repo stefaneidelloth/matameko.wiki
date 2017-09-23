@@ -1,10 +1,10 @@
 * Die folgenden Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
 * Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
 * Gib bei Verwendung der Materialien oder Anleitungen bitte [http://www.matameko.de www.matameko.de] als Quelle an. 
-* Sehr schöne Ergebnisse lassen sich durch Ausdruck auf etwas dickeres Papier (z.B. 160 g/m^2; Karton ist für viele Drucker zu dick) und Lamination erreichen.
+* Sehr schöne Ergebnisse lassen sich durch Ausdruck auf etwas dickeres Papier (z. B. 160 g/m^2) und Lamination erreichen.
 * Die laminierten Blätter können anschließend zerschnitten werden, so dass sehr haltbare Spielkarten entstehen. 
 * Die Lamination ist natürlich kein "muss", sondern nur ein Tipp für jene, die so ein Gerät zur Verfügung haben.
-* Die Bedürfnis- und Gefühlskarten zur leichteren Unterscheidung z.B. auf farbiges Tonpapier drucken.
+* Die Bedürfnis- und Gefühlskarten zur leichteren Unterscheidung z. B. auf farbiges Tonpapier drucken.
 * Für die Kreiselwürfel einen kurzen Bleistift durch die Mitte stecken. Alternativ die Kompassnadel mit einer Reißzwecke und einigen Lagen Pappe anheften (Das Würfelprinzip ist dann wie beim "Flaschendrehen").
 * Für die pyramidenförmigen Spielhütchen ist nach dem Ausmalen und Ausschneiden noch etwas Falt- und Klebearbeit nötig.
 * Wer schon passende Spielfiguren hat, kann diese natürlich auch verwenden (Figuren von Mensch ärgere dich nicht, Geburtstagskerzen-Halter, Kieselsteinchen, ...).
@@ -13,7 +13,7 @@
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 {| class="wikitable"
 |-
-| [Symbol-Karten_1.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf) || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf|Symbol-Karten_1.pdf] || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
 |-
 | [Symbol-Karten_2.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf) || [Media:Symbol-Karten_2.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg)
 |-
