@@ -316,34 +316,42 @@ Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen ei
 
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
 
+| Tables        | Are           | Cool  |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 
 |	         |wenn Bedürfnisse erfüllt |	wenn Bedürfnisse nicht |
-|Bedürfnisse     |werden bin ich	   |erfüllt werden bin ich     |
-|Bewegung	 |angeregt	               |angespannt|
-|emotionale  Sicherheit	|aufgedreht	   |ausgelaugt|
-|Empathie	 |ausgeruht	|besorgt|
-|Feiern	     |begeistert|einsam|
-|Freiheit	 |bewegt	|enttäuscht|
-|Geborgenheit|dankbar|frustriert|
-|Gesundheit	 |entschlossen|gelangweilt|
-|Kreativität |entspannt|gestresst|
-|Liebe	     |entzückt|hungrig|
-|Nähe	     |erfreut|irritiert|
-|Rücksichtnahme|erleichtert|kalt|
-|Ruhe	     |erregt|müde|
-|Schönheit   |erstaunt|nervös|
-|Sinn	     |fasziniert|traurig|
-|Spiel	     |fit|ungeduldig|
-|Toleranz    |froh|unsicher|
-|Trauer	     |gemütlich|peinlich berührt|
-|Unterstützung|gerührt|sauer|
-|Verbindung	 |neugierig|träge|
-|Verständnis |ruhig|unentschlossen|
-|Vertrauen	 |satt|unzufrieden|
-|Wärme	     |stolz|verärgert|
-|Wertschätzung|wohl|verwirrt|
-|Zuneigung	 |zufrieden|wütend|
-|zur Bereicherung des Lebens beitragen|	zuversichtlich|	zurückhaltend|
+| ------------- |:-------------:| -------------:|
+| Bedürfnisse     |werden bin ich	   |erfüllt werden bin ich     |
+| Bewegung	 |angeregt	               |angespannt|
+| emotionale  Sicherheit	|aufgedreht	   |ausgelaugt|
+| Empathie	 |ausgeruht	|besorgt|
+| Feiern	     |begeistert|einsam|
+| Freiheit	 |bewegt	|enttäuscht|
+| Geborgenheit|dankbar|frustriert|
+| Gesundheit	 |entschlossen|gelangweilt|
+| Kreativität |entspannt|gestresst|
+| Liebe	     |entzückt|hungrig|
+| Nähe	     |erfreut|irritiert|
+| Rücksichtnahme|erleichtert|kalt|
+| Ruhe	     |erregt|müde|
+| Schönheit   |erstaunt|nervös|
+| Sinn	     |fasziniert|traurig|
+| Spiel	     |fit|ungeduldig|
+| Toleranz    |froh|unsicher|
+| Trauer	     |gemütlich|peinlich berührt|
+| Unterstützung|gerührt|sauer|
+| Verbindung	 |neugierig|träge|
+| Verständnis |ruhig|unentschlossen|
+| Vertrauen	 |satt|unzufrieden|
+| Wärme	     |stolz|verärgert|
+| Wertschätzung|wohl|verwirrt|
+| Zuneigung	 |zufrieden|wütend|
+| zur Bereicherung des Lebens beitragen|	zuversichtlich|	zurückhaltend|
 
 [[Inhaltsverzeichnis|GFK]]
 
