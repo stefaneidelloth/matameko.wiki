@@ -173,7 +173,7 @@ Ich schreie dich an, weil du das einfach verdient hast!
 # Wunschkarte
 
 Diese Wunschkarte hilft zwischen gewaltfreien Bitten und Forderungen zu unterscheiden:
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/wunschkarte.png"><br>
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wunschkarte.png"><br>
 Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
 
 [[Inhaltsverzeichnis|GFK]]
@@ -184,13 +184,13 @@ Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
 Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen schon viele Materialien, wie z.B. Gefühls- und Bedürfniskarten frei zum Download zur Verfügung.
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/matameko.png"><br>    
 
-* Kommerzielle Spiele zur GFK gibt es z.B. hier:
-** [The Non-Fault-Zone](http://www.thenofaultzone.com)
-** [GROK](http://www.groktheworld.com/)
-** [NVC Dance Floors](http://nvcdancefloors.com)
-** [Kartenset](http://www.erfuellende-kommunikation.de/index.php?option=com_content&view=article&id=49&Itemid=60)
-** [Spiele von Klaus Karstädt](http://www.k-training.de/index.php?navi_main=Spiele)
-** [www.mut-fabrik.de](http://www.mut-fabrik.de/shop/GFK-Materialien)
+* Kommerzielle Spiele zur GFK gibt es z.B. hier:<br>
+** [The Non-Fault-Zone](http://www.thenofaultzone.com)<br>
+** [GROK](http://www.groktheworld.com/)<br>
+** [NVC Dance Floors](http://nvcdancefloors.com)<br>
+** [Kartenset](http://www.erfuellende-kommunikation.de/index.php?option=com_content&view=article&id=49&Itemid=60)<br>
+** [Spiele von Klaus Karstädt](http://www.k-training.de/index.php?navi_main=Spiele)<br>
+** [www.mut-fabrik.de](http://www.mut-fabrik.de/shop/GFK-Materialien)<br>
 
 [[Inhaltsverzeichnis|GFK]]
 
