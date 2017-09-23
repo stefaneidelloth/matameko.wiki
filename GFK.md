@@ -316,6 +316,12 @@ Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen ei
 
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 [[Inhaltsverzeichnis|GFK]]
 
 ## Satzbausteine
