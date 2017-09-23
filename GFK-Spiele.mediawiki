@@ -636,7 +636,7 @@ Matameko-Zusatzregeln
 ** Nach Bedürfniskarte Gefühls-Karte ausspielen
 ** Wege wie bei einem Flussdiagramm oder ein Labyrinth
 * Modularer Aufbau des Spiels; Spiel beliebig erweiterbar
-** Spielfeld wird aus Spielfeldkarten oder Symbolkarten (siehe [[GFK-Spiel#Materialien|Materialien]]) aufgebaut
+** Spielfeld wird aus Spielfeldkarten oder Symbolkarten (siehe [[GFK-Materialien|Materialien]]) aufgebaut
 ** Entweder statisches Spielfeld oder dynamisches Spielfeld; beim dynamischen Spielfeld werden die Spielfeldkarten während des Spiels verschoben (z.B. eine ganze Reihe nach links)
 ** Spiele mit einzelnen Materialien (z.B. nur Bedürfniskarten) und Spiele bei denen mehrere Arten von Materialien kombiniert werden (z.B. "GFK-Brettspiel")
 * Mögliche Materialien/Herstellungsverfahren (Einfache Realisierung/Herstellung ist wichtig)
