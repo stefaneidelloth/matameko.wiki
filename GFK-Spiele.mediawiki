@@ -31,7 +31,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]] 
 |-
-| Anleitung || [[Image:Bedürfnisse.PNG|306px]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnisse.png">
 * Jeder Spieler zieht verdeckt eine Bedürfniskarte (oder auch mehrere, von denen dann eine Lieblingskarte gewählt wird).
 * Dann wird von einer Situation erzählt, in der das gezogene Bedürfnis erfüllt oder nicht erfüllt wird (dabei wird der Begriff auf der Karte nicht genannt).
 * Die Mitspieler versuchen das Bedürfniswort oder ein Bedürfnis mit gleicher Bedeutung zu erraten. 
@@ -178,7 +178,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Gefhlskarten|Gefühlskarten]]
 |-
-| Anleitung || [[Image:Gefuehle.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
 * (Siehe auch Anleitung [[GFK-Spiele#Bedürfnisse raten|Bedürfnisse raten]])
 * Jede(r) SpielerIn zieht verdeckt eine Gefühlskarte.
 * Der Spieler selbst darf den Text der Karte nicht sehen, hält die Karte aber so, dass alle anderen ihn sehen können.
@@ -234,7 +234,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
-| Anleitung || [[Image:uebersetzen.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Uebersetzen.png">
 * Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
 * Vom Stapel der Diagnosekarten wird eine Karte gezogen und auf den Tisch gelegt.
 * Die Gruppe überlegt gemeinsam, welche Gefühle zur Diagnose/Interpretation/Werturteil passen könnten und alle in Frage kommenden Gefühlskarten werden zur Diagnosekarte mit auf den Tisch gelegt.
@@ -251,7 +251,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Symbolkarten|Symbolkarten]]
 |-
-| Anleitung || [[Image:Vorwurfslotto.PNG]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.png">
 * Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
 * Die Diagnosekarten werden in die Mitte der Gruppe gelegt. (Alternativ kann die Gruppe selbst Karten erstellen, auf denen sich Vorwürfe befinden.)
 * Die Vorwurfsfee zieht eine Diagnosekarte.
@@ -276,7 +276,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
-| Anleitung || [[Image:Vier_Schritte_gehen.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 * Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
 * Jeder Mitspieler darf mit der Unterstützung der Gruppe die [[GFK#VierSchritte|vier Schritte]] der GFK durchlaufen um eine gewünschte Situation durchzuspielen.
 * Die Spielfigur startet auf der Beobachtungs-Karte.
@@ -291,7 +291,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
-| Anleitung || [[Image:Dankbarkeit.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Dankbarkeit.png">
 * Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
 * Die Spielfigur startet auf der Beobachtungs-Karte: Was ist konkret geschehen, das mein Leben bereichert hat?
 * Als nächstes wandert die Spielfigur auf die Gefühlskarte: Wie fühle ich mich jetzt, in dem Moment in dem ich die Dankbarkeit ausdrücke?
@@ -306,7 +306,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
-| Anleitung || [[Image: nichts_falsches_tun.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 * Mit der Spielfigur auf der Beobachtungskarte wird beschrieben um welche Handlung es geht.
 * Die Spielfigur rückt weiter und stellt dem inneren Entscheider Fragen: "Liebe(r) innere(r) EntscheiderIn, wolltest du mit dieser Handlung mein Bedürfnis nach .... erfüllen?"
 * Nachdem das Bedürfnis des Entscheiders geklärt ist geht die Figur weiter und fragt die innere ErzieherIn: "Liebe(r) innere(r) ErzieherIn, wurde durch die gewählte Strategie dein Bedürfnis nach .... nicht erfüllt?.
@@ -444,7 +444,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Spiele#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
 |-
-| Anleitung || [[Image: Wertequadrat.png]]
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
 * Es wird eine Bedürfniskarte gezogen oder jemand schlägt ein Bedürfnis/einen Wert vor.
 * Das Bedürfnis/der Wert dient als Ausgangspunkt für die Erstellung eines [http://www.schulz-von-thun.de/mod-wertquad.html Werte- und Entwicklungsquadrates].
 * Ein Wert kann nur dann zu seiner konstruktiven Wirkung gelangen, wenn er in Balance zu einem positivem Geschwisterwert steht (Helwig und Schulz von Thun).
@@ -489,7 +489,7 @@ Dr. Marshall B. Rosenberg
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Matameko-Basic=== 
-[[Image:Spielfeld-gesamt.png]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Spiele#Spielfeld|Spielfeld]], [[GFK-Spiele#Spielkarten|Spielkarten]], [[GFK-Spiele#Spielmarken|Spielmarken]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfiguren]], [[GFK-Spiele#Zielkarten, Bereitschaftstachometer & Kreiselwürfel|Würfel]]
@@ -553,18 +553,18 @@ Dr. Marshall B. Rosenberg
 * Das Einsetzen einer Spielkarte kostet normalerweise einen Aktionspunkt (Ausnahmen siehe unten).
 * Die Karten können wie folgt eingesetzt werden:
 |-
-| [[Image: insel.png]] || '''Insel''' <br> Die Karte bleibt aufgedeckt auf dem Spielfeld liegen. Diese Karte verbraucht einen Aktionspunkt für das Aufdecken aber keinen Aktionspunkt für das automatische sofortige Einsetzen/Ablegen.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Insel.png"> || '''Insel''' <br> Die Karte bleibt aufgedeckt auf dem Spielfeld liegen. Diese Karte verbraucht einen Aktionspunkt für das Aufdecken aber keinen Aktionspunkt für das automatische sofortige Einsetzen/Ablegen.
 |-
-| [[Image: plus.png]]  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/plus.png">  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
 Der Einsatz dieser Karte kostet selbst keinen Aktionspunkt. Der Spieler kann z.B. eine Figur unter Einsatz dieser Karte und zweier Aktionspunkte dreimal bewegen.
 |-
-| [[Image: Verschieben.png]] || '''Verschieben von Spielkarten'''  <br> Eine Reihe Spielkarten (ohne Unterbrechung nebeneinander liegend) wird auf dem Spielfeld um ein Feld horizontal oder vertikal verschoben. Das ist nur möglich, wenn in Verschiebungsrichtung vorher ein Feld frei ist. Die Karten können nicht aus dem 8x8 Spielfeldmuster hinaus geschoben werden. Spielmarken und Spielfiguren auf Spielkarten werden mit verschoben.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Verschieben.png"> || '''Verschieben von Spielkarten'''  <br> Eine Reihe Spielkarten (ohne Unterbrechung nebeneinander liegend) wird auf dem Spielfeld um ein Feld horizontal oder vertikal verschoben. Das ist nur möglich, wenn in Verschiebungsrichtung vorher ein Feld frei ist. Die Karten können nicht aus dem 8x8 Spielfeldmuster hinaus geschoben werden. Spielmarken und Spielfiguren auf Spielkarten werden mit verschoben.
 |-
-| [[Image: move.png]]  || '''Verschieben von Spielmarken'''  <br> Drei Spielmarken (die kleinsten Karten) können um jeweils ein Feld verschoben werden. Es ist auch möglich eine Marke mehrmals zu verschieben. 
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/move.png">  || '''Verschieben von Spielmarken'''  <br> Drei Spielmarken (die kleinsten Karten) können um jeweils ein Feld verschoben werden. Es ist auch möglich eine Marke mehrmals zu verschieben. 
 |-
-| [[Image: loeschen.png]] || '''Entfernen einer Spielkarte'''  <br> Eine Spielkarte, die nicht durch Spielfiguren oder Spielmarken belegt ist, wird aus dem Spiel entfernt.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/loeschen.png"> || '''Entfernen einer Spielkarte'''  <br> Eine Spielkarte, die nicht durch Spielfiguren oder Spielmarken belegt ist, wird aus dem Spiel entfernt.
 |-
-| Sonstige Spielkarten <br>[[Image: beobachtung.png]]<br>[[Image: strategie.png]]<br>[[Image: gefuehl.png]]<br>[[Image: aktion.png]]<br>[[Image: beduerfnis.png]]<br>[[Image: entscheidung.png]]<br>[[Image: bitte.png]]|| '''Spielmarken verteilen''' 
+| Sonstige Spielkarten <br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/beobachtung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/strategie.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/gefuehl.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/aktion.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/beduerfnis.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/entscheidung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/bitte.png">|| '''Spielmarken verteilen''' 
 * Die anderen Spielkarten werden nicht unterschieden (um diese Basisversion des Spiels einfach zu gestalten). 
 * Beim Einsatz jeder dieser Spielmarken werden je eine grüne und eine lila Spielmarke auf dem Spielfeld verteilt. 
 * Die grüne Marke wird auf einer Spielkarte abgelegt. 
@@ -606,32 +606,32 @@ Matameko-Zusatzregeln
 * Wer schon passende Spielfiguren hat, kann diese natürlich auch verwenden (Figuren von Mensch ärgere dich nicht, Geburtstagskerzen-Halter, Kieselsteinchen, ...).
 
 === Symbolkarten ===
-[[Image:Vier_Schritte_gehen.png]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 {| class="wikitable"
 |-
-| [[Media:Symbol-Karten_1.pdf]] || [[Media:Symbol-Karten_1.svg]]
+| [Symbol-Karten_1.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf) || [Media:Symbol-Karten_1.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg)
 |-
-| [[Media:Symbol-Karten_2.pdf]] || [[Media:Symbol-Karten_2.svg]]
+| [Symbol-Karten_2.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf) || [Media:Symbol-Karten_2.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg)
 |-
-| [[Media:Symbol-Karten_3.pdf]] || [[Media:Symbol-Karten_3.svg]]
+| [Symbol-Karten_3.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_3.pdf) || [Media:Symbol-Karten_3.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_3.svg)
 |-
-| [[Media:Symbol-Karten_4.pdf]] || [[Media:Symbol-Karten_4.svg]]
+| [Symbol-Karten_4.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf) || [Media:Symbol-Karten_4.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg)
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Spielfeld ===
-[[Image:Spielfeld-gesamt.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
 {| class="wikitable"
 |-
-| [[Media:Spielfeld.pdf]] || [[Media: Spielfeld.svg]]
+| [Spielfeld.pdf](https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeld.pdf) || [Spielfeld.svg](https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeld.svg)
 |-
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Spielkarten ===
-[[Image: spielkarten.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielkarten.png">
 {| class="wikitable"
 |-
 | [[Media:Spielkarten.pdf]] || [[Media:Spielkarten.svg]]
@@ -641,7 +641,7 @@ Matameko-Zusatzregeln
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Spielmarken ===
-[[Image: spielmarken.png|150px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielmarken.png">
 {| class="wikitable"
 |-
 | [[Media: Spielmarken.pdf]] || [[Media: Spielmarken.svg]]
@@ -651,7 +651,7 @@ Matameko-Zusatzregeln
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Abläufe ===
-[[Image: abläufe.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Ablaeufe.png">
 {| class="wikitable"
 |-
 | [[Media:Ablaeufe.pdf]] || [[Media: Ablaeufe.svg]]
@@ -661,7 +661,7 @@ Matameko-Zusatzregeln
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Spielfeld-Karten ===
-[[Image: spielfeldkarten.png]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielfeldkarten.png">
 {| class="wikitable"
 |-
 | [[Media: Spielfeldkarten.pdf]] || [[Media: Spielfeldkarten.svg]]
@@ -671,7 +671,7 @@ Matameko-Zusatzregeln
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Zielkarten, Bereitschaftstachometer & Kreiselwürfel ===
-[[Image: tachometer.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/tachometer.png">
 {| class="wikitable"
 |-
 | [[Media: Zielkarten&Wuerfel.pdf]] || [[Media:Zielkarten&Wuerfel.svg]]
@@ -682,7 +682,7 @@ Matameko-Zusatzregeln
 
 === Spielfeld-Figuren&Häuser ===
 Startplätze für Spielfiguren und Spielhütchen:<br>
-[[Image: figuren.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/figuren.png">
 {| class="wikitable"
 |-
 | [[Media: Figuren&Häuser.pdf]] || [[Media: Figuren&Häuser.svg]]
@@ -692,7 +692,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Körperkarte zur Lokalisierung von Gefühlen ===
-[[Image: körperkarte.png|150px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/körperkarte.png">
 {| class="wikitable"
 |-
 | [[Media: Gefuehle_lokalisieren.pdf]] || [[Media: Gefuehle_lokalisiern.svg]]
@@ -702,7 +702,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Bedürfniskarten ===
-[[Image:Bedürfnisse.PNG|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnisse.png">
 {| class="wikitable"
 |-
 | Grundwortschatz || [[Media:Bedürfnisse_Grundwortschatz_1.pdf]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.pdf]] || [[Media:Bedürfnisse_Grundwortschatz_1.svg]] <br> [[Media:Bedürfnisse_Grundwortschatz_2.svg]]
@@ -714,7 +714,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Gefühlskarten ===
-[[Image:Gefuehle.png|200px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
 {| class="wikitable"
 |-
 | Grundwortschatz || [[Media:Gefühle_erfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.pdf]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.pdf]] || [[Media:Gefühle_erfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_erfüllt_Grundwortschatz_2.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_1.svg]]<br>[[Media:Gefühle_unerfüllt_Grundwortschatz_2.svg]]
@@ -740,7 +740,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 === Werte-/Entwicklungs-Quadrate ===
 (Nach Schulz von Thun, "Miteinander reden:2")<br>
-[[Image: Wertquadrat.png|150px]]
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
 {| class="wikitable"
 |-
 | [[Media:Wertequadrate_1.pdf]] || [[Media:Wertequadrate_1.svg]]
