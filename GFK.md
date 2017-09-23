@@ -27,30 +27,26 @@
 # Einleitung und Quellenübersicht
 ## Einleitung
 
-* Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de.
-* Auf dieser Seite gibt es kostenlose Informationen und Materialien zur **Gewaltfreien Kommunikantion** (GFK) nach **Marshall Rosenberg**.
-* Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Militär schon über gewaltfreie Kommunikation erzählen?** Als mir dann klar wurde, dass "Marshall" kein militärischer Titel, sondern ein jüdischer Vorname ist, habe ich mich verurteilt: **Poah, den hab ich gleich in eine Schublade gesteckt. Das ist aber nicht nett von mir!**
-* Diese Gedanken sind anschauliche Beispiele für gewalthaltige Kommunikation. :)
-* Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte lieber sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen. Die meisten Menschen haben ja auch eine Idee davon, was "Gewalthaltige Kommunikation" sein könnte.
+Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de. Hier gibt es kostenlose Informationen und Materialien zur **Gewaltfreien Kommunikantion** (GFK) nach **Marshall Rosenberg**.
+
+Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Militär schon über gewaltfreie Kommunikation erzählen?** Als mir dann klar wurde, dass "Marshall" kein militärischer Titel, sondern ein jüdischer Vorname ist, habe ich mich verurteilt: **Poah, den hab ich gleich in eine Schublade gesteckt. Das ist aber böse von mir!** Diese Gedanken sind anschauliche Beispiele für Verurteilungen und damit gewalthaltige Kommunikation. :) Die Frage wie ich solche Denkmuster auflösen kann beschäftigt mich noch heute. 
+
+Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt selbst, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich allerdings als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen da sie eine Idee davon haben, was das Gegenteil, also "Gewalthaltige Kommunikation" sein könnte.
     
 ![Less arguments thanks to NVC](http://anvc.svenhartenstein.de/cartoons/anvc_less-arguments-thanks-to-nvc_de.png)<br>
 Bildquelle: http://anvc.svenhartenstein.de
 
-* Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen:
-* Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
-* Die Gewaltfreie Kommunikation zeigt uns Wege auf, wie wir sehr genießen können, wenn es Menschen gut geht.
-* Sie zeigt uns, wie wir willentlich zum Wohlbefinden beitragen können.
-* Wie viel **Wertschätzung und Empathie** es in meinem Alltag gibt, ist mit meiner **Sprache** verknüpft.
-* Eine Grundannahme des Modells der Gewaltfreien Kommunikation ist es, dass alle Menschen die gleichen **Bedürfnisse** haben. Die gemeinsamen Bedürfnisse bilden die Basis unserer Verständigung.
-* Die zweite Grundannahme besteht darin, dass diese Bedürfnisse nicht in Konflikt zueinander stehen.
-* Die unterschiedlichen Wege oder **Strategien**, mit denen wir versuchen unsere Bedürfnisse zu erfüllen, können allerdings zu Konflikten führen.
-* Wenn wir es schaffen, uns auf der Ebene unserer Bedürfnisse zu verbinden (anstatt auf der Strategie-Ebene), wird uns die Erfüllung unserer Bedürfnisse leichter fallen.
+Meiner Meinung nach wurden viele Menschen so erzogen/durch ihre Erfahrungen geprägt (durch Gesellschaft, Medien, Familie usw.), dass sie Gewalt genießen könnnen. Wenn z.B. der Superheld in einem Film den Bösewicht fertig macht, hat mir das früher gefallen, weil es einer Form von Gerechtigkeit zu entsprechen schien.
 
-* Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe **Wolfssprache** und **Giraffensprache**. Die Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann.
-* In Rollenspielen werden oft entsprechende Handpuppen eingesetzt, um die Kommunikationsunterschiede zu verdeutlichen.
-* Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [DVDs](http://www.amazon.de/Marshall-Rosenberg-Einf%C3%BChrung-Gewaltfreie-Kommunikation/dp/B000NG74IM/ref=sr_1_1?ie=UTF8&qid=1343390614&sr=8-1)  zur Einführung in die GFK.)
-* Mir ist wichtig zu sagen, dass ein Wolf kein "schlechtes Tier" ist, wie es manchmal in Märchen dargestellt wird.
-* Und es gibt auch unter den Menschen keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
+Die Gewaltfreie Kommunikation zeigt uns dagegen Wege auf, wie wir einfühlsam mit uns selbst und anderen Menschen umgehen können. Empathisch zu sein ist nicht das gleich wie Mitleid zu empfinden. Die GFK zeigt uns, wie wir willentlich zum Wohlbefinden beitragen können.
+
+Wie viel **Wertschätzung und Empathie** es in meinem Alltag gibt, ist mit meiner **Sprache** verknüpft. Eine Grundannahme des Modells der Gewaltfreien Kommunikation ist es, dass alle Menschen die gleichen **Bedürfnisse** haben. Diese gemeinsamen Bedürfnisse bilden die Basis unserer Verständigung. Die zweite Grundannahme besteht darin, dass diese Bedürfnisse nicht in Konflikt zueinander stehen.
+
+Die unterschiedlichen Wege oder **Strategien**, mit denen wir versuchen unsere Bedürfnisse zu erfüllen, können allerdings zu Konflikten führen. Wenn wir es schaffen, uns auf der Ebene unserer Bedürfnisse zu verbinden (anstatt auf der Strategie-Ebene), wird uns die Erfüllung unserer Bedürfnisse leichter fallen.
+
+Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe **Wolfssprache** und *Giraffensprache**. Diese Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann und in Rollenspielen werden oft entsprechende Handpuppen eingesetzt. Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [DVDs](http://www.amazon.de/Marshall-Rosenberg-Einf%C3%BChrung-Gewaltfreie-Kommunikation/dp/B000NG74IM/ref=sr_1_1?ie=UTF8&qid=1343390614&sr=8-1)  zur Einführung in die GFK.) Die Begriffe **Wolfssprache** und *Giraffensprache** wollen nicht aussagen, dass der Wolf ein "schlechtes Tier" (wie manchmal in Märchen dargestellt) und die Giraffe ein "gutes Tier" ist. Solche Bilder sind allerdings tief in unserer Kultur verwurzelt (gut/böse, Himmel/Hölle, Cowboy mit dem weißen Hut/Cowboy mit dem schwarzen Hut, Superheld/Bösewicht).
+
+Unter den Menschen gibt es auch keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
 ** "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
 ** "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
 ** "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
@@ -59,20 +55,26 @@ Bildquelle: http://anvc.svenhartenstein.de
 
 # Audios, Videos und Texte
 
-* Als **Einstieg in die GFK** kannst du z. B. diese kostenlosen Audio-Dateien anhören, vielleicht bei einem Spaziergang oder auf dem Weg zur Arbeit:
-** [peace_talks_rosenberg75](http://www.goodradioshows.org/ramFiles/Podcast/PeaceTalksRosenberg75.mp3) (Englisch, Radiosendung mit Marshall Rosenberg)
-** [Bitte hilf mir endlich](http://mp3-download.swr.de/swr2/leben/2009/05-20/swr2leben20090520_versteckte_aggression.6444m.mp3) (Deutsch, Radiosendung von Kati Engelmann aus der Reihe Kommunikation , SWR2 Leben)
-** [GFK - Vortrag - Teil 1](http://www.k-training.de/flash/GFK_Vortrag_Teil_1.mp3), [GFK - Vortrag - Teil 2](http://www.k-training.de/flash/GFK_Vortrag_Teil_2.mp3) (Deutsch, Vortrag von Klaus Karstädt und Friederike Kahlau, www.k-training.de)
-* Auf [YouTube](http://www.youtube.com/results?search_query=gewaltfreie+kommunikation&search_type=&aq=f) gibt es viele **Videos**, auch welche mit Marshall Rosenberg.
-* Eine kleine **Video-Sammlung** kannst du direkt [[weiter unten|GFK#videos]] auf matameko anschauen
-* Hier gibt es noch eine GFK-Video-Seite: http://gfkvideos.blogspot.com
-* Es gibt natürlich auch viele **Texte**. Hier kannst du das erste Kapitel des Buchs "Gewaltfreie Kommunikation" lesen (auf Englisch,"Nonviolent Communication: A Language of Compassion"): http://www.cnvc.org/node/393
-* Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de
-* Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: [[Übersicht|http://books.google.com/books?hl=de&q=nonviolent+communication&btnG=Nach+B%C3%BCchern+suchen]]
-* Hier gibt es ein englisches Manual zu einem GFK-Workshop: [pdf-Manual](http://web.me.com/ikelasater/Resources/Mediation_PDF_Documents_files/Participant%20manual%20RF%2013%20Oct%2009-1.pdf) (12 MB, von www.wordsthatwork.us)
-* Hier ist ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de
-* Einen wöchentlichen **Newsletter** mit GFK-Tipps gibt es hier: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
-* Hier kann man gewaltfreie **eCards** verschicken und Bedürfnisse und Gefühle raten: www.gewaltfreierleben.de
+Als **Einstieg in die GFK** kannst du z. B. diese kostenlosen Audio-Dateien anhören, vielleicht bei einem Spaziergang oder auf dem Weg zur Arbeit:
+* [peace_talks_rosenberg75](http://www.goodradioshows.org/ramFiles/Podcast/PeaceTalksRosenberg75.mp3) (Englisch, Radiosendung mit Marshall Rosenberg)
+* [Bitte hilf mir endlich](http://mp3-download.swr.de/swr2/leben/2009/05-20/swr2leben20090520_versteckte_aggression.6444m.mp3) (Deutsch, Radiosendung von Kati Engelmann aus der Reihe Kommunikation , SWR2 Leben)
+* [GFK - Vortrag - Teil 1](http://www.k-training.de/flash/GFK_Vortrag_Teil_1.mp3), [GFK - Vortrag - Teil 2](http://www.k-training.de/flash/GFK_Vortrag_Teil_2.mp3) (Deutsch, Vortrag von Klaus Karstädt und Friederike Kahlau, www.k-training.de)
+
+Auf [YouTube](http://www.youtube.com/results?search_query=gewaltfreie+kommunikation&search_type=&aq=f) gibt es viele **Videos**, auch welche mit Marshall Rosenberg.
+
+Eine kleine **Video-Sammlung** kannst du direkt [[weiter unten|GFK#videos]] auf matameko anschauen und hier gibt es noch eine GFK-Video-Seite: http://gfkvideos.blogspot.com.
+
+Es gibt natürlich auch viele **Texte**. Hier kannst du das erste Kapitel des Buchs "Gewaltfreie Kommunikation" lesen (auf Englisch,"Nonviolent Communication: A Language of Compassion"): http://www.cnvc.org/node/393
+
+Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de. Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: [[Übersicht|http://books.google.com/books?hl=de&q=nonviolent+communication&btnG=Nach+B%C3%BCchern+suchen]]
+
+Hier gibt es ein englisches Manual zu einem GFK-Workshop: [pdf-Manual](http://web.me.com/ikelasater/Resources/Mediation_PDF_Documents_files/Participant%20manual%20RF%2013%20Oct%2009-1.pdf) (12 MB, von www.wordsthatwork.us)
+
+Ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de.
+
+Einen wöchentlichen **Newsletter** mit GFK-Tipps kannst du hier abbonieren: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
+
+Gewaltfreie **eCards** verschicken und Bedürfnisse und Gefühle raten kannst du hier: www.gewaltfreierleben.de
 
 [[Inhaltsverzeichnis|GFK]]
 
@@ -111,28 +113,25 @@ Am Ende dieser Einleitung der wahrscheinlich wichtigste Hinweis zur GFK: Der Zwe
 
 # Zwei Teile und vier Schritte
 
-* Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge der GFK anzuwenden und trotzdem Gewalt auszuüben.
-    Entscheidend ist, was in uns lebendig ist, während wir kommunizieren und nicht die Mechanik dessen was wir sagen.
-    Um die GFK zu üben, kann es hilfreich sein, an die sogenannten zwei Teile und die vier Schritte der GFK zu denken:
-        Zwei Teile der GFK:
-            Ehrlich ausdrücken, was in mir lebendig ist.
-            Empathisch zuhören, was im Gegenüber lebendig ist.
-        Vier Schritte der GFK:
-            Beobachtung
-            Gefühl
-            Bedürfnis
-            Bitte
-    Folgenden Satz kannst du als die "Grammatik" der GFK verstehen:
-    Wenn ich (1) beobachte fühle ich mich (2), weil ich (3) brauche. Würdest du bitte (4) ?
-    Weiter unten findest du Wortschatz-Listen und Satzbausteine um diese "GFK-Formel" mit Inhalt zu füllen und der jeweiligen Praxis-Situation anzupassen.
-    Die "GFK-Formel" ist kein Allheilmittel. Sie ist als Einladung, Vorschlag, ditaktisches Hilfsmittel gedacht.
-    Entscheidend ist wie gesagt nicht die Mechanik der Worte, sondern die Haltung die damit transportiert wird.
+Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge der GFK anzuwenden und trotzdem Gewalt auszuüben. Entscheidend ist, was in uns lebendig ist, während wir kommunizieren und nicht die Mechanik dessen was wir sagen. Um die GFK zu üben, kann es hilfreich sein, an die sogenannten **zwei Teile** und die **vier Schritte** der GFK zu denken:
 
-    400px 
+**Zwei Teile der GFK:**
+* Ehrlich ausdrücken, was in mir lebendig ist.
+* Empathisch zuhören, was im Gegenüber lebendig ist.
 
-400px
+**Vier Schritte der GFK:**
+* Beobachtung
+* Gefühl
+* Bedürfnis
+* Bitte
+
+Folgenden Satz kannst du als die **Grammatik der GFK** verstehen:
+**Wenn ich (1) beobachte fühle ich mich (2), weil ich (3) brauche. Würdest du bitte (4) ?**
+
+Weiter unten findest du Wortschatz-Listen und Satzbausteine um diese "GFK-Formel" mit Inhalt zu füllen und der jeweiligen Praxis-Situation anzupassen. Die "Grammatik der GFK" ist kein Allheilmittel. Sie ist als Einladung, Vorschlag, ditaktisches Hilfsmittel gedacht. Entscheidend ist wie gesagt nicht die Mechanik der Worte, sondern die Haltung die damit transportiert wird.
+
+
 Bildquelle: http://anvc.svenhartenstein.de
-
 
 [[Inhaltsverzeichnis|GFK]]
 
@@ -162,7 +161,9 @@ Wunschkarte
 Diese Wunschkarte hilft zwischen gewaltfreien Bitten und Forderungen zu unterscheiden:
 File:Wunschkarte.png
 Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
-Inhaltsverzeichnis
+
+[[Inhaltsverzeichnis|GFK]]
+
 Vierdimensionale Botschaften
 
     Bei der GFK haben wir die oben beschriebenen vier Möglichkeiten, unsere Wolfs- oder Giraffenohren einzusetzen.
@@ -178,7 +179,7 @@ Bildquelle: Friedmann Schulz von Thun, http://www.schulz-von-thun.de/mod-komquad
 
     Und hier ist eine Vorlesung von Friedmann Schulz von Thun an der Uni Hamburg: Abschiedsvorlesung
 
-[[Inhaltsverzeichnis|GFK]]
+
 
 # GFK-Spiele
 
