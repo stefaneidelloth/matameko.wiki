@@ -29,7 +29,7 @@ Dr. Marshall B. Rosenberg
 === Bedürfnisse raten === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]] 
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]] 
 |-
 | Anleitung || [[Image:Bedürfnisse.PNG|306px]]
 * Jeder Spieler zieht verdeckt eine Bedürfniskarte (oder auch mehrere, von denen dann eine Lieblingskarte gewählt wird).
@@ -51,7 +51,7 @@ Dr. Marshall B. Rosenberg
 === Tag der Bedürfnisse === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Bedürfniskarten werden unter den Mitspielern aufgeteilt.
@@ -69,7 +69,7 @@ Dr. Marshall B. Rosenberg
 ===Bedürfniskartenempathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Spielanleitung für dieses Spiel stammt von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de hier] (Ein etwas gekürzter Beitrag von Kathleen Macferran)
@@ -103,7 +103,7 @@ Dr. Marshall B. Rosenberg
 === Schaumbad === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis in dem er gerne baden möchte.
@@ -119,7 +119,7 @@ Dr. Marshall B. Rosenberg
 ===Strategiebörse=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis das er gerne erfüllen möchte.
@@ -134,7 +134,7 @@ Dr. Marshall B. Rosenberg
 ===Bedürfnis-Charts=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler überlegt sich eine Strategie/Handlung, z.B. jeden Tag zur Arbeit zu gehen.
@@ -148,7 +148,7 @@ Dr. Marshall B. Rosenberg
 ===Das Ja im Nein=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Gruppe überlegt sich eine Bitte an eine Einzelperson.
@@ -162,7 +162,7 @@ Dr. Marshall B. Rosenberg
 === Künstliche Intelligenz === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]]
 |-
 | Anleitung || 
 * In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
@@ -176,10 +176,10 @@ Dr. Marshall B. Rosenberg
 ===Gefühle raten=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]]
+| Materialien || [[GFK-Spiele#Gefühlskarten|Gefühlskarten]]
 |-
 | Anleitung || [[Image:Gefuehle.png]]
-* (Siehe auch Anleitung [[GFK-Spielesammlung#Bedürfnisse raten|Bedürfnisse raten]])
+* (Siehe auch Anleitung [[GFK-Spiele#Bedürfnisse raten|Bedürfnisse raten]])
 * Jede(r) SpielerIn zieht verdeckt eine Gefühlskarte.
 * Der Spieler selbst darf den Text der Karte nicht sehen, hält die Karte aber so, dass alle anderen ihn sehen können.
 * Dann werden von der Person, die die Karte trägt (und die den Begriff nicht weiß), Fragen an die Mitspieler gestellt.
@@ -192,7 +192,7 @@ Dr. Marshall B. Rosenberg
 ===Domino=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
@@ -232,7 +232,7 @@ Dr. Marshall B. Rosenberg
 ===Diagnosen übersetzen=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Diagnosekarten|Diagnosekarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || [[Image:uebersetzen.png]]
 * Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
@@ -249,7 +249,7 @@ Dr. Marshall B. Rosenberg
 ===Vorwurfslotto=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Diagnosekarten|Diagnosekarten]], [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]]
+| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Symbolkarten|Symbolkarten]]
 |-
 | Anleitung || [[Image:Vorwurfslotto.PNG]]
 * Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
@@ -274,7 +274,7 @@ Dr. Marshall B. Rosenberg
 ===Vier Schritte gehen=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || [[Image:Vier_Schritte_gehen.png]]
 * Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
@@ -289,7 +289,7 @@ Dr. Marshall B. Rosenberg
 ===Dankbarkeit ausdrücken=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || [[Image:Dankbarkeit.png]]
 * Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
@@ -304,7 +304,7 @@ Dr. Marshall B. Rosenberg
 ===Nie etwas falsch machen=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Symbolkarten|Symbolkarten]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[GFK-Spiele#Symbolkarten|Symbolkarten]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || [[Image: nichts_falsches_tun.png]]
 * Mit der Spielfigur auf der Beobachtungskarte wird beschrieben um welche Handlung es geht.
@@ -322,7 +322,7 @@ Dr. Marshall B. Rosenberg
 ===Schuldspiel=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
@@ -337,7 +337,7 @@ Dr. Marshall B. Rosenberg
 ===Ärgerspiel=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
@@ -353,7 +353,7 @@ Dr. Marshall B. Rosenberg
 ===Pempathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Liste mit "Pempathie-Möglichkeiten"
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Liste mit "Pempathie-Möglichkeiten"
 |-
 | Anleitung || 
 * In diesem Rollenspiel erzählt ein Mitspieler von einer Situation (fiktiv oder real), in der ein Bedürfnis nicht erfüllt wurde.
@@ -383,7 +383,7 @@ Dr. Marshall B. Rosenberg
 ===Fahrradfahrer-Empathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Schreibzeug
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Schreibzeug
 |-
 | Anleitung || 
 * Hier geht es wieder um ein Rollenspiel.
@@ -405,7 +405,7 @@ Dr. Marshall B. Rosenberg
 ===Filmbesprechung=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
 |-
 | Anleitung || 
 * Die Gruppe schaut zusammen einen Film / Filmausschnitt oder jemand liest eine Geschichte vor.
@@ -422,7 +422,7 @@ Dr. Marshall B. Rosenberg
 ===Geschenke als Verpackung=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spielesammlung#Gefühlskarten|Gefühlskarten]], symbolischer Gegenstand
+| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], symbolischer Gegenstand
 |-
 | Anleitung || 
 * Dieses Spiel ist dazu gedacht die Freude am Schenken zu feiern.
@@ -442,7 +442,7 @@ Dr. Marshall B. Rosenberg
 ===Wertequadrate=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
+| Materialien || [[GFK-Spiele#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
 |-
 | Anleitung || [[Image: Wertequadrat.png]]
 * Es wird eine Bedürfniskarte gezogen oder jemand schlägt ein Bedürfnis/einen Wert vor.
@@ -452,7 +452,7 @@ Dr. Marshall B. Rosenberg
 * Zu einem Wert kann es mehrere Geschwisterwerte geben. Der Wert ist dann in mehrere Wertequadrate eingebunden.
 * Manchmal haben wir eine gewisse Vorstellung von einem Wert, aber das passende Wort fällt uns nicht ein.
 * Bei diesem Spiel dürft ihr eurer Kreativität freien Lauf lassen und eigene Wortneuschöpfungen kreieren oder auch Umschreibungen für Werte formulieren, für die es vielleicht noch gar keine passenden Einzelwörter gibt.
-* Ein Wertequadrat stellt Beziehungen zwischen vier Begriffen dar. (Einige Beispiele gibt es hier: [[GFK-Spielesammlung#Wertequadratekarten|Werte-/Entwicklungs-Quadrate]]).
+* Ein Wertequadrat stellt Beziehungen zwischen vier Begriffen dar. (Einige Beispiele gibt es hier: [[GFK-Spiele#Wertequadratekarten|Werte-/Entwicklungs-Quadrate]]).
 * Die obere horizontale Verbindung zwischen den beiden Werten stellt ein positives Spannungs - oder Ergänzungsverhältnis dar.
 * Die untere horizontale Beziehung stellt eine Überkompensation dar, die auftreten kann wenn man einem der "Unwerte" entfliehen möchte.
 * Die vertikalen Beziehungen stehen von oben nach unten für entwertende Übertreibungen.
@@ -492,7 +492,7 @@ Dr. Marshall B. Rosenberg
 [[Image:Spielfeld-gesamt.png]]
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spielesammlung#Spielfeld|Spielfeld]], [[GFK-Spielesammlung#Spielkarten|Spielkarten]], [[GFK-Spielesammlung#Spielmarken|Spielmarken]], [[GFK-Spielesammlung#Spielfeld-Figuren&Häuser|Spielfiguren]], [[GFK-Spielesammlung#Zielkarten, Bereitschaftstachometer & Kreiselwürfel|Würfel]]
+| Materialien || [[GFK-Spiele#Spielfeld|Spielfeld]], [[GFK-Spiele#Spielkarten|Spielkarten]], [[GFK-Spiele#Spielmarken|Spielmarken]], [[GFK-Spiele#Spielfeld-Figuren&Häuser|Spielfiguren]], [[GFK-Spiele#Zielkarten, Bereitschaftstachometer & Kreiselwürfel|Würfel]]
 |-
 | Einleitung || 
 * Dies ist als ein Brett- und Kartenspiel gedacht, das die Grundbegriffe der GFK einführt. 
@@ -815,7 +815,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 * Die Prinzipien der GFK im Spiel abbilden
 ** Symbolkarten für alle wichtigen GFK-Begriffe/Prozesse
 ** Die vier Schritte als ein sich wiederholender Baustein fürs Spielfeld
-[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+[[GFK-Spiele|Inhaltsverzeichnis]]
 
 == Notizen ==
 ----
