@@ -11,9 +11,8 @@ Hallo und herzlich Willkommen auf der Seite zur Körperarbeit von [http://www.ma
 ** Welche Aspekte dieser Methoden möchte ich für meine Körperarbeit übernehmen (z.B. da sie meinen Bedarf nach Verständnis und Wirksamkeit erfüllen) und welche Aspekte möchte ich lieber nicht übernehmen?
 * Du kannst mir gerne deine Meinungen dazu schreiben und von deinen eigenen Erfahrungen berichten!
 
-Ich wünsche dir viel Spaß bei deeiner nächsten Session, unabhängig davon<br>ob es Massage, Shiatsu, Reiki, Yoga, Spiraldynamik, ect. ist und<br>unabhänig davon ob du gibst oder bekommst!
+Ich wünsche dir viel Spaß bei deiner nächsten Session, unabhängig davon<br>ob es Massage, Shiatsu, Reiki, Yoga, Spiraldynamik, Watsu, Wata, ect. ist und<br>unabhänig davon ob du gibst oder bekommst!
 
-Stefan
 
 * [[Shiatsu]]
 * [[ADEMA]]
