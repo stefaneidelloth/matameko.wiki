@@ -51,7 +51,7 @@ Dr. Marshall B. Rosenberg
 === Tag der Bedürfnisse === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Bedürfniskarten werden unter den Mitspielern aufgeteilt.
@@ -69,7 +69,7 @@ Dr. Marshall B. Rosenberg
 ===Bedürfniskartenempathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Spielanleitung für dieses Spiel stammt von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de hier] (Ein etwas gekürzter Beitrag von Kathleen Macferran)
@@ -103,7 +103,7 @@ Dr. Marshall B. Rosenberg
 === Schaumbad === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis in dem er gerne baden möchte.
@@ -119,7 +119,7 @@ Dr. Marshall B. Rosenberg
 ===Strategiebörse=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis das er gerne erfüllen möchte.
@@ -134,7 +134,7 @@ Dr. Marshall B. Rosenberg
 ===Bedürfnis-Charts=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler überlegt sich eine Strategie/Handlung, z.B. jeden Tag zur Arbeit zu gehen.
@@ -148,7 +148,7 @@ Dr. Marshall B. Rosenberg
 ===Das Ja im Nein=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Gruppe überlegt sich eine Bitte an eine Einzelperson.
@@ -162,7 +162,7 @@ Dr. Marshall B. Rosenberg
 === Künstliche Intelligenz === 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]]
 |-
 | Anleitung || 
 * In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
@@ -176,7 +176,7 @@ Dr. Marshall B. Rosenberg
 ===Gefühle raten=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Gefühlskarten|Gefühlskarten]]
+| Materialien || [[GFK-Spiele#Gefhlskarten|Gefühlskarten]]
 |-
 | Anleitung || [[Image:Gefuehle.png]]
 * (Siehe auch Anleitung [[GFK-Spiele#Bedürfnisse raten|Bedürfnisse raten]])
@@ -192,7 +192,7 @@ Dr. Marshall B. Rosenberg
 ===Domino=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
@@ -232,7 +232,7 @@ Dr. Marshall B. Rosenberg
 ===Diagnosen übersetzen=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Diagnosekarten|Diagnosekarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || [[Image:uebersetzen.png]]
 * Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
@@ -322,7 +322,7 @@ Dr. Marshall B. Rosenberg
 ===Schuldspiel=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
@@ -337,7 +337,7 @@ Dr. Marshall B. Rosenberg
 ===Ärgerspiel=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]]
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]]
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
@@ -353,7 +353,7 @@ Dr. Marshall B. Rosenberg
 ===Pempathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Liste mit "Pempathie-Möglichkeiten"
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], Liste mit "Pempathie-Möglichkeiten"
 |-
 | Anleitung || 
 * In diesem Rollenspiel erzählt ein Mitspieler von einer Situation (fiktiv oder real), in der ein Bedürfnis nicht erfüllt wurde.
@@ -383,7 +383,7 @@ Dr. Marshall B. Rosenberg
 ===Fahrradfahrer-Empathie=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Schreibzeug
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], Schreibzeug
 |-
 | Anleitung || 
 * Hier geht es wieder um ein Rollenspiel.
@@ -405,7 +405,7 @@ Dr. Marshall B. Rosenberg
 ===Filmbesprechung=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
 |-
 | Anleitung || 
 * Die Gruppe schaut zusammen einen Film / Filmausschnitt oder jemand liest eine Geschichte vor.
@@ -422,7 +422,7 @@ Dr. Marshall B. Rosenberg
 ===Geschenke als Verpackung=== 
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Spiele#Bedürfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefühlskarten|Gefühlskarten]], symbolischer Gegenstand
+| Materialien || [[GFK-Spiele#Bedrfniskarten|Bedürfniskarten]], [[GFK-Spiele#Gefhlskarten|Gefühlskarten]], symbolischer Gegenstand
 |-
 | Anleitung || 
 * Dieses Spiel ist dazu gedacht die Freude am Schenken zu feiern.
