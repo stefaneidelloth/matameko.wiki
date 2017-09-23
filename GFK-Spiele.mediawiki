@@ -21,7 +21,7 @@ Dr. Marshall B. Rosenberg
 * Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Materialien|Materialien]].
 * Es gibt viele Anleitungen für einfache Spiele. 
 * Du kannst die [[GFK-Materialien#symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen.
-* Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#Nie etwas falsch machen|Nie etwas falsch machen]].
+* Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#nie-etwas-falsch-machen|Nie etwas falsch machen]].
 * Deine Ideen für weitere [[GFK-Materialien#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie an [mailto:info@matameko.de info@matameko.de] schicken.<br>
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
@@ -251,7 +251,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Symbolkarten|Symbolkarten]]
 |-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.png">
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.PNG">
 * Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
 * Die Diagnosekarten werden in die Mitte der Gruppe gelegt. (Alternativ kann die Gruppe selbst Karten erstellen, auf denen sich Vorwürfe befinden.)
 * Die Vorwurfsfee zieht eine Diagnosekarte.
@@ -344,8 +344,10 @@ Dr. Marshall B. Rosenberg
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
 * Das Spiel ist ähnlich wie das Schuldspiel, nur diesmal geht das "Sollte" eher nach außen als nach innen.
 * Ein/e Spieler/in denkt an eine Situation, in welcher er/sie ärgerlich war.
-* Die Spielerin sagt:" Wenn ich verärgert bin, denke ich mir: "Du solltest/solltest nicht ...!!", z.B. "Du solltest mich nicht anschreien", "Du solltest einen anderen Mitspieler wählen", ...
-* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Bist du ärgerlich (oder anderes Gefühl) weil du ... brauchst, willst, schätzt? und legen die entsprechende Karte vor dem Spieler ab.
+
+* Die Spielerin sagt: "Wenn ich verärgert bin, denke ich mir: 'Du solltest/solltest nicht ...!!'", z. B. "Du solltest mich nicht anschreien", "Du solltest einen anderen Mitspieler wählen", ...
+
+* Die Bedürfniskarten werden unter den Spielern ausgeteilt und sie vermuten der Reihe nach: "Bist du ärgerlich (oder anderes Gefühl) weil du ... brauchst, willst, schätzt? und legen die entsprechende Karte vor der Spielerin ab.
 * Danach sagt die Person, welche Bedürfnisse für ihn/sie am besten auf die Situation zutreffen.
 |}
 
@@ -557,16 +559,16 @@ Dr. Marshall B. Rosenberg
 |-
 | <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Insel.png"> || '''Insel''' <br> Die Karte bleibt aufgedeckt auf dem Spielfeld liegen. Diese Karte verbraucht einen Aktionspunkt für das Aufdecken aber keinen Aktionspunkt für das automatische sofortige Einsetzen/Ablegen.
 |-
-| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/plus.png">  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Pplus.png">  || '''Zusätzlicher Aktionspunkt''' <br> Der Spieler erhält einen zusätzlichen Aktionspunkt.
 Der Einsatz dieser Karte kostet selbst keinen Aktionspunkt. Der Spieler kann z.B. eine Figur unter Einsatz dieser Karte und zweier Aktionspunkte dreimal bewegen.
 |-
 | <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Verschieben.png"> || '''Verschieben von Spielkarten'''  <br> Eine Reihe Spielkarten (ohne Unterbrechung nebeneinander liegend) wird auf dem Spielfeld um ein Feld horizontal oder vertikal verschoben. Das ist nur möglich, wenn in Verschiebungsrichtung vorher ein Feld frei ist. Die Karten können nicht aus dem 8x8 Spielfeldmuster hinaus geschoben werden. Spielmarken und Spielfiguren auf Spielkarten werden mit verschoben.
 |-
-| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/move.png">  || '''Verschieben von Spielmarken'''  <br> Drei Spielmarken (die kleinsten Karten) können um jeweils ein Feld verschoben werden. Es ist auch möglich eine Marke mehrmals zu verschieben. 
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Move.png">  || '''Verschieben von Spielmarken'''  <br> Drei Spielmarken (die kleinsten Karten) können um jeweils ein Feld verschoben werden. Es ist auch möglich eine Marke mehrmals zu verschieben. 
 |-
-| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/loeschen.png"> || '''Entfernen einer Spielkarte'''  <br> Eine Spielkarte, die nicht durch Spielfiguren oder Spielmarken belegt ist, wird aus dem Spiel entfernt.
+| <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Loeschen.png"> || '''Entfernen einer Spielkarte'''  <br> Eine Spielkarte, die nicht durch Spielfiguren oder Spielmarken belegt ist, wird aus dem Spiel entfernt.
 |-
-| Sonstige Spielkarten <br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/beobachtung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/strategie.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/gefuehl.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/aktion.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/beduerfnis.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/entscheidung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/bitte.png">|| '''Spielmarken verteilen''' 
+| Sonstige Spielkarten <br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beobachtung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Strategie.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehl.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Aktion.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnis.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Entscheidung.png"><br><img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Bitte.png">|| '''Spielmarken verteilen''' 
 * Die anderen Spielkarten werden nicht unterschieden (um diese Basisversion des Spiels einfach zu gestalten). 
 * Beim Einsatz jeder dieser Spielmarken werden je eine grüne und eine lila Spielmarke auf dem Spielfeld verteilt. 
 * Die grüne Marke wird auf einer Spielkarte abgelegt. 
