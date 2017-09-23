@@ -631,7 +631,7 @@ Matameko-Zusatzregeln
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Spielkarten ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/spielkarten.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielkarten_100px.png">
 {| class="wikitable"
 |-
 | [[Media:Spielkarten.pdf]] || [[Media:Spielkarten.svg]]
@@ -740,7 +740,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 === Werte-/Entwicklungs-Quadrate ===
 (Nach Schulz von Thun, "Miteinander reden:2")<br>
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat_120px.png">
 {| class="wikitable"
 |-
 | [[Media:Wertequadrate_1.pdf]] || [[Media:Wertequadrate_1.svg]]
