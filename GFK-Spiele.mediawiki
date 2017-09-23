@@ -310,13 +310,13 @@ Dr. Marshall B. Rosenberg
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 
 * Mit der Spielfigur auf der Beobachtungskarte wird beschrieben um welche Handlung es geht.
-* Die Spielfigur rückt weiter und stellt dem inneren Entscheider Fragen: "Liebe(r) innere(r) EntscheiderIn, wolltest du mit dieser Handlung mein Bedürfnis nach .... erfüllen?"
+* Die Spielfigur rückt weiter und stellt dem inneren Entscheider Fragen: 'Liebe(r) innere(r) EntscheiderIn, wolltest du mit dieser Handlung mein Bedürfnis nach .... erfüllen?'
 
-* Nachdem das Bedürfnis des Entscheiders geklärt ist geht die Figur weiter und fragt die innere ErzieherIn: "Liebe(r) innere(r) ErzieherIn, wurde durch die gewählte Strategie dein Bedürfnis nach .... nicht erfüllt?.
+* Nachdem das Bedürfnis des Entscheiders geklärt ist geht die Figur weiter und fragt die innere ErzieherIn: 'Liebe(r) innere(r) ErzieherIn, wurde durch die gewählte Strategie dein Bedürfnis nach .... nicht erfüllt?'.
 
-* Kommen wir mit den Bedürfnissen der EntscheiderIn und der ErzieherIn nicht in Kontakt, neigen wir zu verurteilenden Gedanken, Schuld, Scham, Depression, Ärger: "Ich bin egoistisch", "Ich bin eine schlechte Mutter", ...
+* Kommen wir mit den Bedürfnissen der EntscheiderIn und der ErzieherIn nicht in Kontakt, neigen wir zu verurteilenden Gedanken, Schuld, Scham, Depression, Ärger: 'Ich bin egoistisch', 'Ich bin eine schlechte Mutter', ...
 
-* Dann verlässt die Spielfigur kurz die Hauptstraße und parkt für die Zeit die es braucht z.B. auf der Wolfsohrenkarte. (Das Spielfeld kann bei Bedarf natürlich auch noch mit zusätzlichen Karten erweitert werden.) Wenn das Urteil ect. gehört wurde, führt der Weg der Spielfigur zurück zur entsprechenden Bedürfniskarte.
+* Dann verlässt die Spielfigur kurz die Hauptstraße und parkt für die Zeit die es braucht z. B. auf der Wolfsohrenkarte. (Das Spielfeld kann bei Bedarf natürlich auch noch mit zusätzlichen Karten erweitert werden.) Wenn das Urteil ect. gehört wurde, führt der Weg der Spielfigur zurück zur entsprechenden Bedürfniskarte.
 
 * Wenn beide Bedürfnisse klar sind, ergeben sich daraus Strategien zur gleichzeitigen Erfüllung beider Bedürfnisse.
 
