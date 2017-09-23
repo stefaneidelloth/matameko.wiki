@@ -133,10 +133,10 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
 
-<br>
-<br>
+[[Inhaltsverzeichnis|GFK]]
 
-**Grammatik der GFK:**<br>
+# Grammatik der GFK
+
 Folgenden Satz kannst du als die "Grammatik der GFK" verstehen:<br>
 **Wenn ich (1) beobachte fühle ich mich (2), weil ich (3) brauche. Würdest du bitte (4) ?**
 
@@ -167,44 +167,30 @@ Ich schreie dich an, weil du das einfach verdient hast!
 3. Die dritte Möglichkeit ist dich zu fragen, wie du reagierst, was für ein Gefühl du hast und welches Bedürfnis in dir nicht erfüllt ist, wenn jemand das sagt. Das klingt dann vielleicht so: "Oh Mann, ich bin echt etwas ängstlich und erschrocken, wenn ich das höre. Ich brauch Sicherheit und Respekt für meine Grenzen. Außerdem möcht ich gern sagen, dass ich niemandem weh tun wollte, bin also erschrocken darüber, dass jemand so wütend auf mich reagiert." Du schaust, was wirklich in dir vorgeht, was du fühlst und brauchst. Und du übernimmst Verantwortung für deine Gefühle, indem du klar machst, dass deine Bedürfnisse die Wurzel der Gefühle sind, nicht der Satz des anderen. Dass das so ist, ergibt sich aus diesen vier Reaktionsmöglichkeiten, die wir immer haben.
 
 4. Die vierte Möglichkeit eröffnet sich am ehesten, wenn du ganz in Harmonie mit dir bist und sehr gut weißt, wie du deine Grenzen wahren kannst. Denn dann bist du bereit, zu verstehen, welche Gefühle und Bedürfnisse derjenige mit diesem Satz vielleicht ausdrücken wollte. "Ich schreie dich an, weil du das einfach verdient hast." Kannst du dich an eine Situation erinnern, in der du das schon mal jemandem sagen wolltest? Weißt du noch, was du da gefühlt hast? So ganz ohne Vorgeschichte ist es nicht leicht zu raten, aber vielleicht steckt so etwas dahinter: "Ich hab gerade eine Menge Schmerz in mir und ich weiß gar nicht, wie ich dir das sagen kann! Ich bin sooo sauer! Ich brauch Respekt verdammt!" Wir alle kennen die Erfahrung, dass wir Wertschätzung wollen. Es bedeutet nicht, dass du dafür verantwortlich bist, dass der Sprecher sie bekommt. Er sagt einfach nur, was er ehrlich braucht. Es könnte auch sein, dass er Einfühlung möchte für Schmerz, den etwas ausgelöst hat, was du oder jemand anderes gemacht hat. Dann möchte er einfach, dass verstanden wird, was in ihm vorgeht, ohne Urteil und ohne Analyse.
-Inhaltsverzeichnis
-Wunschkarte
+
+[[Inhaltsverzeichnis|GFK]]
+
+# Wunschkarte
 
 Diese Wunschkarte hilft zwischen gewaltfreien Bitten und Forderungen zu unterscheiden:
-File:Wunschkarte.png
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/wunschkarte.png"><br>
 Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
 
 [[Inhaltsverzeichnis|GFK]]
 
-Vierdimensionale Botschaften
-
-    Bei der GFK haben wir die oben beschriebenen vier Möglichkeiten, unsere Wolfs- oder Giraffenohren einzusetzen.
-    Nach Friedmann Schulz von Thun gibt es noch eine andere Ohrentheorie. Je nachdem auf welchen Aspekt wir unsere Aufmerksamkeit beim Zuhören richten, können wir folgendes hören:
-        eine Sachinformation
-        eine Selbstkundgabe
-        einen Beziehungshinweis
-        einen Appell
-    Eine Beschreibung dieser vier Aspekte gibt es hier: http://www.schulz-von-thun.de/mod-komquad.html
-
-index.php?rex_img_type=bild_gross_textbereich&rex_img_file=bild3.jpg
-Bildquelle: Friedmann Schulz von Thun, http://www.schulz-von-thun.de/mod-komquad.html
-
-    Und hier ist eine Vorlesung von Friedmann Schulz von Thun an der Uni Hamburg: Abschiedsvorlesung
-
-
-
 # GFK-Spiele
 
-    Kostenlose GFK-Spielesammlung
-    Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen schon viele Materialien, wie z.B. Gefühls- und Bedürfniskarten frei zum Download zur Verfügung.
-    200px
-    Kommerzielle Spiele zur GFK gibt es z.B. hier:
-        The Non-Fault-Zone
-        GROK
-        NVC Dance Floors
-        Kartenset
-        Spiele von Klaus Karstädt
-        www.mut-fabrik.de
+* [[Kostenlose GFK-Spielesammlung|GFK-Spiele]]
+Hier auf matameko wird eine OpenSource-GFK-Spielesammlung entwickelt. Es stehen schon viele Materialien, wie z.B. Gefühls- und Bedürfniskarten frei zum Download zur Verfügung.
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/matameko.png"><br>    
+
+* Kommerzielle Spiele zur GFK gibt es z.B. hier:
+** [The Non-Fault-Zone](http://www.thenofaultzone.com)
+** [GROK](http://www.groktheworld.com/)
+** [NVC Dance Floors](http://nvcdancefloors.com)
+** [Kartenset](http://www.erfuellende-kommunikation.de/index.php?option=com_content&view=article&id=49&Itemid=60)
+** [Spiele von Klaus Karstädt](http://www.k-training.de/index.php?navi_main=Spiele)
+** [www.mut-fabrik.de](http://www.mut-fabrik.de/shop/GFK-Materialien)
 
 [[Inhaltsverzeichnis|GFK]]
 
