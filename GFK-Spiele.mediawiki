@@ -24,7 +24,7 @@ Dr. Marshall B. Rosenberg
 * Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#Nie etwas falsch machen|Nie etwas falsch machen]].
 * Deine Ideen für weitere [[GFK-Spiele#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie an [mailto:info@matameko.de info@matameko.de] schicken.<br>
 
-[[GFK-Spiele#toc|Inhaltsverzeichnis]]
+[[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Bedürfnisse raten === 
 {| class="wikitable"
@@ -45,7 +45,8 @@ Dr. Marshall B. Rosenberg
 * Es gilt wieder herauszufinden welcher Begriff auf der eigenen Karte steht. Anstatt Fragen zu beantworten erzählen alle anderen Mitspieler von Situationen um das Bedürfnis zu beschreiben.
 * Das Bedürfnis kann anstatt mit Worten auch gemalt oder als Schauspiel dargestellt werden. 
 |}
-[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
 
 === Tag der Bedürfnisse === 
 {| class="wikitable"
@@ -62,7 +63,8 @@ Dr. Marshall B. Rosenberg
 | Varianten ||
 * Jeder Mitspieler zieht mehrere Karten und lässt sich eine Kurzgeschichte oder einen Traumurlaub dazu einfallen. 
 |}
-[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Bedürfniskartenempathie=== 
 {| class="wikitable"
