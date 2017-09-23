@@ -75,11 +75,7 @@ Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junferman
 
 Hier gibt es ein englische Manuals zu GFK-Workshops: [pdf-Manual](http://wordsthatwork.us/site/resources/articles/) (12 MB, von www.wordsthatwork.us)
 
-Ein Traingsmanual für einen Trainig-of-Trainers-Kurs: www.ruthmischnick.de.
-
 Einen wöchentlichen **Newsletter** mit GFK-Tipps kannst du hier abbonieren: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
-
-Gewaltfreie **eCards** verschicken und Bedürfnisse und Gefühle raten kannst du hier: www.gewaltfreierleben.de
 
 [[Inhaltsverzeichnis|GFK]]
 
