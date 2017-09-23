@@ -1,4 +1,4 @@
-1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]] ![gfk.png](https://github.com/stefaneidelloth/matameko/blob/master/images/gfk.png?raw=true)
+1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]] ![gfk.png](https://github.com/stefaneidelloth/matameko/blob/master/images/gfk.png?raw=true)<br>
 &nbsp;&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
 &nbsp;&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
 &nbsp;&nbsp;1.3 [[Favoriten|GFK#favoriten]]<br>
