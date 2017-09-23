@@ -34,7 +34,7 @@ Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Mi
 
 <div align="right">
     <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Anvc_observing-without-evaluating_de.png" />
-    <span>Bildquelle: http://anvc.svenhartenstein.de</span>
+    <div>Bildquelle: http://anvc.svenhartenstein.de</div>
 </div>
 
 Der Begriff "Gewaltfreie Kommunikation" widerspricht eigentlich seinem Inhalt. Ich möchte sagen, was ich tun möchte, anstatt zu sagen, was ich nicht tun möchte. Marshall Rosenberg erklärt selbst, dass der Begriff "Gewaltfreie Kommunikation" als gleichbedeutend mit Einfühlsame, Empatische oder **Wertschätzende Kommunikation** zu betrachten sei. Der Titel **Gewaltfreie Kommunikation** seines ersten Buches hat sich allerdings als geläufigste Bezeichnung durchgesetzt. Mit diesem Titel können viele Menschen etwas anfangen da sie eine Idee davon haben, was das Gegenteil, also "Gewalthaltige Kommunikation" sein könnte.
