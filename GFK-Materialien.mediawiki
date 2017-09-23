@@ -144,19 +144,5 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
-=== Diagnosekarten ===
-{| class="wikitable"
-|-
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] 
-|| 
-[https://github.com/stefaneidelloth/matameko/blob/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
-|-
-| Erweiterung
-|-
-|}
-[[GFK#Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|Tabelle: Diagnosen]]<br>
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
