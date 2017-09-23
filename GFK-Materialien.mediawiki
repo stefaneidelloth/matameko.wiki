@@ -120,29 +120,7 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 |}
 [[GFK#Wortschatz für den Ausdruck von Bedürfnissen|Tabelle: Wortschatz Bedürfnisse]]<br>
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
-=== Gefühlskarten ===
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
-{| class="wikitable"
-|-
-| Grundwortschatz || 
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_1.pdf Gefuehle_erfuellt_Grundwortschatz_1.pdf]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.pdf Gefuehle_erfuellt_Grundwortschatz_2.pdf] <br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_1.pdf Gefuehle_unerfuellt_Grundwortschatz_1.pdf]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.pdf Gefuehle_unerfuellt_Grundwortschatz_2.pdf] 
-|| 
-[https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_erfuellt_Grundwortschatz_1.svg Gefuehle_erfuellt_Grundwortschatz_1.svg]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.svg Gefuehle_erfuellt_Grundwortschatz_2.svg] <br>
-[https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_unerfuellt_Grundwortschatz_1.svg Gefuehle_unerfuellt_Grundwortschatz_1.svg]
- <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.svg Gefuehle_unerfuellt_Grundwortschatz_2.svg]
-|-
-| Erweiterung
-|-
-|}
-[[GFK#Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|Tabellen: Wortschatz Gefühle]]<br>
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 
 
