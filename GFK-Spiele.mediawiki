@@ -18,12 +18,13 @@ Dr. Marshall B. Rosenberg
 
 == Spielanleitungen == 
 * Die folgenden Anleitungen funktionieren oft auch ohne extra Materialien. Die Materialien sind als Unterstützung für die Mitspieler gedacht.
-* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[Materialien|GFK-Spiele#materialien]].
+* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Spiele#Materialien|Materialien]].
 * Es gibt viele Anleitungen für einfache Spiele. 
-* Du kannst die [[Symbolkarten|GFK-Spiele#symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen
-** Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spielesammlung#Nie etwas falsch machen|Nie etwas falsch machen]].
-* Deine Ideen für weitere [[GFK-Spielesammlung#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie über "Bearbeiten" einfügen oder an [mailto:info@matameko.de info@matameko.de] schicken.<br><br>[[Image: spielfeld.PNG]]
-[[GFK-Spielesammlung#toc|Inhaltsverzeichnis]]
+* Du kannst die [[GFK-Spiele#symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen.
+* Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#Nie etwas falsch machen|Nie etwas falsch machen]].
+* Deine Ideen für weitere [[GFK-Spiele#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie an [mailto:info@matameko.de info@matameko.de] schicken.<br>
+
+[[GFK-Spiele#toc|Inhaltsverzeichnis]]
 
 === Bedürfnisse raten === 
 {| class="wikitable"
