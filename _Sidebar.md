@@ -6,7 +6,7 @@ Go to [[English Version|https://github.com/stefaneidelloth/matameko_en/wiki]]<br
 * [[GFK]]<br>
 * [[GFK-Spiele]]<br>
 * [[GFK-Materialien]]<br>
-* [[GFK-Rollenspiele|http://matameko.biz.ht/matameko.php]]<br>
+* [[GFK-Rollenspiele|http://www.matameko.biz.ht/matameko.php]]<br>
 
 [[Körperarbeit]]<br>
 * [[Shiatsu]]
