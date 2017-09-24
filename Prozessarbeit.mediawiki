@@ -1,12 +1,58 @@
-#ESPERE
+== Einleitung ==
+
+Durch Shiatsu, Watsu, Wata und anderen Varianten der [[Körperarbeit]] gelangen viele Menschen in einen intensiven **Kontakt zu sich selbst**. Meditative Zustände und die verstärkte Wahrnehmung des eigenen Körpers können innere **Prozesse auslösen**. Diese Seite ist solchen Prozessen gewidmet und möchte eine Art **Werkzeugkasten für inneren Wachstum** zur Verfügung stellen.
+
+Welche Modelle gibt es für unser Innenleben? Angenommen ich wäre eine Taschenuhr, wie würden dann die kleinen Zahnrädchen im Getriebe aussehen und wie greifen diese ineinander? Gibt es einen roten Faden um durch so einen Prozess zu gelangen? Muss ich davor Angst haben? Sollte ich mich wirklich darauf einlassen oder ein Thema lieber wieder gut getarnt unter dem Teppich verstecken und dort ruhen lassen? Was ist nötig um verzeihen zu können und innere Heilung 
+wirklich zu erleben? Wie beeinflussen solche inneren Prozesse die Kommunikation mit anderen Menschen?
+
+Die folgenden Modelle, Methoden, Bilder, Symbole, Assoziationen, Materialien, ... lassen sich nach unterschiedlichen Kategorien sortieren und ich bin mir noch nicht klar wie ich diese Seite genau aufbauen möchte. Es kann daher gut sein dass sich die Reihenfolge mit der Zeit noch ändern wird. Hier eine Liste mit einigen Merkmalen:
+
+* Praxisrelevanz: welche Modelle konnten bisher schon erfolgreich eingesetzt werden? 
+* Komplexität und Anzahl der nötigen Annahmen
+* Konsistenz/Widersprüchlichkeiten
+* Name des Erfinders/Autor
+* Übergeordnete Methode/Philosophie/Weltanschauung
+* Belegbarkeit/Stand der Wissenschaft
+* Alter/Historie
+* Ästhetik/Humor
+
+Ich erinnere mich leider nicht mehr bei allen Modellen woher ich sie kenne. Falls du Hinweise zu fehlenden Quellenangaben hast schreibe mir bitte eine eMail. Lass mich bitte auch wissen wenn du noch andere Modelle kennst die dir bei inneren Prozessen geholfen haben oder du sonst etwas zu dieser Seite beitragen möchtest: info@matamko.de
+
+Je größer und vielfältiger mein innerer Werkzeugkasten und meine Ausdrucksmöglichkeiten sind, desto weniger Angst brauche ich vor inneren Prozessen zu haben. In der Schule wurde mir leider nicht beigebracht wie ich mit inneren Prozessen umgehen kann und für mein **inneres Kind** ist am Anfang nicht klar auf welche **Überraschungsbonons** es sich da einlässt. Lauert da gar ein "riesiges Monster im Nebel?". Was ist wenn sich herausstellt dass ich durch und durch böse bin, sich ein unerwünschter dunkler Abgrund auftut oder ich mir eine psychische Krankheit eingefangen habe? 
+
+Solche Gedanken sind in unserer Kultur glaube ich nicht selten. Das ist vielleicht schon eine Erklärung dafür, wieso innere Prozesse oft eher mit großem Respekt und mulmigen Bauchgefühl begrüßt werden als mit einem wohlwollendem Lächeln.    
+
+== Der kleine Treteimer ==
+
+== Die weiße Landkarte ==
+
+
+== Vierdimensionale Botschaften ==
+
+    Bei der GFK haben wir die oben beschriebenen vier Möglichkeiten, unsere Wolfs- oder Giraffenohren einzusetzen.
+    Nach Friedmann Schulz von Thun gibt es noch eine andere Ohrentheorie. Je nachdem auf welchen Aspekt wir unsere Aufmerksamkeit beim Zuhören richten, können wir folgendes hören:
+        eine Sachinformation
+        eine Selbstkundgabe
+        einen Beziehungshinweis
+        einen Appell
+    Eine Beschreibung dieser vier Aspekte gibt es hier: http://www.schulz-von-thun.de/mod-komquad.html
+
+index.php?rex_img_type=bild_gross_textbereich&rex_img_file=bild3.jpg
+Bildquelle: Friedmann Schulz von Thun, http://www.schulz-von-thun.de/mod-komquad.html
+
+    Und hier ist eine Vorlesung von Friedmann Schulz von Thun an der Uni Hamburg: Abschiedsvorlesung
+
+
+== ESPERE ==
 
 Verwandt mit der Gewaltfreien Kommunikation ist die Methode ESPERE von Jacques Salomé, die auch als "Einfühlsame Kommunikation" bezeichnet wird.
     Die Methode ESPERE ist hauptsächlich in Ländern verbreitet, in denen Französisch gesprochen wird. Die deutschsprachigen ESPERE-Bücher haben meine Bedürfnisse nach Effizienz und Sinn leider nicht so gut erfüllen können wie die DVDs über GFK von Marshall Rosenberg. Wenn du dich für ESPERE interessierst, empfehle ich dir direkt mit dem Übungsbuch von Monika Wilke einzusteigen, da das Hauptwerk von Jacques Salomé meiner Meinung nach nicht sehr viel Konkretes über die Praxis der Methode aussagt (was nach dem Autor auch nicht die Absicht des Hauptwerks ist; es beschreibt eher die Entstehungsgeschichte).
 
 
 
-Inhaltsverzeichnis
-Methode ESPERE
+
+
+
 
     Der Begriff ESPERE (Ecologie Spécifique Pour une Ecologie Relationelle) stammt von Jacques Salomé und bedeutet übersetzt etwa Die besondere Energie für eine freundliche Beziehungsumwelt (Quelle: Übungsbuch Einfühlsame Kommunikation, Monika Wilke).
     Bei dieser Methode werden unter anderem die Kategorien "Emotion" und "Gefühl" unterschieden. In ESPERE sind "Gefühle" tief verankerte Empfindungen, die über einen längeren Zeitraum Teil einer Persönlichkeit darstellen. "Emotionen" sind bei ESPERE dagegen eher von kurzer Dauer und decken sich mit dem Gefühls-Begriff in der GFK.
@@ -37,9 +83,9 @@ File:Espere.png
 
     Wenn sich Eltern scheiden lassen und ihrem kleinen Kind die Situation erklären möchten, können sie z.B. zusammen mit den Kind ein Bild malen. Auf dem Bild gibt es Personen und Schale in verschiedenen Farben. So ist es möglich zwischen der Paarbeziehung und der Beziehung als Eltern zu unterscheiden. Es macht einen Unterschied einem Kind zu sagen: "Ich trenne mich von deinem Vater" oder: "Ich trenne mich von meinem Mann und ich werde als Mutter weiterhin für dich da sein". Im ersten Fall könnte das Kind denken, dass es die Ursache für die Scheidung sei, da sich die Mutter ja von seinem Vater trennt. (Die Sätze lassen sich natürlich auch aus der Sicht des Vaters formulieren.) Mit dem Bild kann dem Kind erklärt werden, dass durch die Scheidung die Paarbeziehung (z.B. blauer Schal) und nicht die Beziehung als Eltern (z.B. grüner Schal) zwischen Vater und Mutter beendet wird.
 
-Inhaltsverzeichnis 
 
-#Naikan
+
+== Naikan ==
 
     Eine Methode der Selbstreflexion ist Naikan. Sie kommt aus dem Japanischen und bedeutet „Innenschau“. Naikan wurde in den fünfziger Jahren vom Japaner Ishin Yoshimoto entwickelt und im japanischen Strafvollzug erprobt. Die Methode basiert auf drei Fragen in Bezug auf die Beziehung zu einer weiteren Person:
         Was hat diese Person für mich getan?
@@ -51,21 +97,10 @@ Inhaltsverzeichnis
         Was geschieht, wenn du diesen Gedanken glaubst?
         Wer wärst du ohne den Gedanken?
 
-#Miteinander Reden
+[[Inhaltsverzeichnis|Prozessarbeit]]
+
+== Miteinander Reden ==
 
     Ein Literatur-Klassiker zum Thema Kommunikation ist die Buchreihe Miteinander Reden von Friedmann Schulz von Thun. In der GFK gibt es das Modell der "Giraffenohren" und "Wolfsohren", die jeweils nach innen oder außen gerichtet sein können. Das Modell der vierdimensionalen Botschaften nach Friedmann Schulz von Thun kann uns auch dabei unterstützen, dem Gegenüber differenziert zuzuhören. Das Modell der Werte- und Entwicklungsquadrate kann z.B. bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweilen Werte beharren. Hier gibt es Kurzbeschreibungen aller Kommunikationsmodelle nach Friedmann Schulz von Thun: http://www.schulz-von-thun.de/mod.html
 
-Vierdimensionale Botschaften
 
-    Bei der GFK haben wir die oben beschriebenen vier Möglichkeiten, unsere Wolfs- oder Giraffenohren einzusetzen.
-    Nach Friedmann Schulz von Thun gibt es noch eine andere Ohrentheorie. Je nachdem auf welchen Aspekt wir unsere Aufmerksamkeit beim Zuhören richten, können wir folgendes hören:
-        eine Sachinformation
-        eine Selbstkundgabe
-        einen Beziehungshinweis
-        einen Appell
-    Eine Beschreibung dieser vier Aspekte gibt es hier: http://www.schulz-von-thun.de/mod-komquad.html
-
-index.php?rex_img_type=bild_gross_textbereich&rex_img_file=bild3.jpg
-Bildquelle: Friedmann Schulz von Thun, http://www.schulz-von-thun.de/mod-komquad.html
-
-    Und hier ist eine Vorlesung von Friedmann Schulz von Thun an der Uni Hamburg: Abschiedsvorlesung
