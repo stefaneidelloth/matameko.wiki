@@ -51,7 +51,7 @@ Sich auf einen inneren Prozess einzulassen ist manchmal so wie als frühzeitlich
 
 Daher zielen einige der hier zusammengefassten Methoden darauf ab, eine Art Landkarte zur Verfügung zu stellen. Es kann hilfreich sein, die "Position" an der man sich innerlich befindet mit einer äußeren Position zu verknüpfen, z. B. indem man eine Spielfigur auf einem passenden Spielfeld bewegt. Es ist auch möglich selbst die Position im Raum zu verändern während der innere Prozess durchlaufen wird: an dieser Stelle schaue ich mir meine Gedanken über eine Person an und an einer anderen Stelle erforsche ich wie sich das anfühlt. Der räumliche Abstand hilft die Gedanken von den Gefühlen zu unterscheiden. 
 
-So werden aus dem großen weißen Fleck auf der Landkarte vielleicht mehrere Regionen mit unterschiedlichen Farben, die gegeneinander gut unterscheidbar sind. "Ah, jetzt steh ich gerade wieder auf der roten Stelle...und jetzt mach ich einen bewussten Schritt nach links auf den grünen Bereich." 
+So werden aus dem großen weißen Fleck auf der Landkarte vielleicht mehrere Regionen mit unterschiedlichen Farben, die gegeneinander gut unterscheidbar sind. "Ah, jetzt steh ich gerade wieder auf der roten Stelle...und jetzt mach ich einen bewussten Schritt nach links auf den grünen Bereich."
 
 == Spuren im Schnee ==
 
@@ -67,7 +67,7 @@ Möglichkeiten gäbe. Der Schnee selbst gibt keine festen Wege vor.
 
 Dieses Modell assoziere ich mit der Art und Weise wie wir lernen, wie sich Landkarten im Gehirn bilden.
 Es ist auch ein Symbol dafür wie festgefahren wir manchmal in unseren Eigenheiten sind und wie viele
-Wahlmöglichkeiten uns gleichtzeitig offen stehen.   
+Wahlmöglichkeiten uns gleichtzeitig offen stehen.
 
 == Auslöser innerer Prozesse ==
 
@@ -91,9 +91,20 @@ Oft gibt es während eines Seminars Menschen zu denen man sich sofort hingezogen
 
 == Gefühle als Füllstandsanzeiger von Bedürfnissen ==
 
+Nach Marshall Rosenberg sind Gefühle eine Art Füllstandsanzeiger für unsere Bedürfnisse. Bei einem Auto zeigt
+die Füllstandsanzeige auf dem Amaturenbrett an wie viel Treibstoff im Tank ist. Wenn unser Bedarf nach Nahrung
+erfüllt ist haben wir ein Sättigungsgefühl und wenn es nicht erfüllt ist haben wir ein Hungergefühl. Wir können
+alle Gefühle und Bedürfnisse so betrachten: Es gibt Gefühle die auftreten wenn Bedürfnisse erfüllt werden und
+es gibt Gefühle die auftreten wenn Bedürfnisse nicht erfüllt werden. Über die Gefühle ist es möglich in Kontakt
+mit den Bedürfnissen zu kommen. 
+
+Siehe auch [[GFK#grundwortschatz|Grundwortschatz]], [[GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden|Diagnosen]], [[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
+
 == Auslöser vs. Ursache von Gefühlen ==
 
 == Gefühle wahrnehmen ==
+
+Siehe [[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
 
 == Der Beziehungsschal ==
 
