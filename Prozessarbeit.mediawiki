@@ -64,7 +64,7 @@ und hinterlassen Spuren im Schnee. Erst geschieht das recht zufällig. Später w
 welche schon etwas ausgetreten sind, bevorzugt verwendet. Nach und nach bilden sich deutliche Wege 
 und es kommt nur noch selten vor dass jemand von einem vorgegebenen Weg abweicht.  
 
-[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/SnowTraces.png]]
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/SnowTraces.png]]<br>
 Grundlagen für Bild:<br>
 https://openclipart.org/detail/224967/winter-landscape<br>
 https://openclipart.org/detail/84589/simple-shoe-prints<br>
