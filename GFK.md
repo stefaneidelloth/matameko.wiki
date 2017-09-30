@@ -20,11 +20,11 @@
 &nbsp;&nbsp;9.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
 &nbsp;&nbsp;9.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen]]<br>
 &nbsp;&nbsp;9.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.6 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
+&nbsp;&nbsp;9.7 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
+&nbsp;&nbsp;9.8 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
+&nbsp;&nbsp;9.9 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 10 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
-11 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
-12 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
-13 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
-14 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 
 # Einleitung und Quellenübersicht
 ## Einleitung
@@ -381,21 +381,6 @@ Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g579f644a776642b19f8008fc8
 
 [[Inhaltsverzeichnis|GFK]]
 
-## Gefühle wahrnehmen
-
-Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
-* Trauer im Hals (Kloß im Hals)
-* Wut im Hals (Kloß im Hals)
-* Wut im Nacken (Verspannung)
-* Angst in den Händen (Schwitzehände)
-* Angst im unteren Bauch (Kribbeln)
-* Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
-
-Wenn eine Person von ihren Gefühlen erzählt und Empathie erhält kann es sein, dass sich die Körperempfindung verändert. "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich aufgelöst."
-
-Um solche Prozesse darzustellen kann z. B. eine Körperkarte helfen auf der ein Spielstein bewegt wird. Wenn unklar ist welches Gefühl gerade vorliegt kann die Gefühlstabelle zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper "eine Resonanz zeigt".
-
-[[Inhaltsverzeichnis|GFK]]
 
 ## Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden
 
@@ -446,5 +431,23 @@ Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4gad69af8e192c42f197b5d3a90
 Hier sammle ich Sätze mit denen erfolgreich Empathie ausgedrückt wurde.
 
 Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g8fc554199a16468cb25d4e881cd09bcb
+
+[[Inhaltsverzeichnis|GFK]]
+
+## Gefühle wahrnehmen
+
+Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
+* Trauer im Hals (Kloß im Hals)
+* Wut im Hals (Kloß im Hals)
+* Wut im Nacken (Verspannung)
+* Angst in den Händen (Schwitzehände)
+* Angst im unteren Bauch (Kribbeln)
+* Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
+
+Wenn eine Person von ihren Gefühlen erzählt und Empathie erhält kann es sein, dass sich die **Körperempfindung verändert**. "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich aufgelöst."
+
+Um solche Prozesse darzustellen kann z. B. eine **Körperkarte** helfen auf der ein Spielstein bewegt wird. 
+
+Wenn unklar ist welches Gefühl gerade vorliegt kann die **Gefühlstabelle** zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper **eine Resonanz zeigt**.
 
 [[Inhaltsverzeichnis|GFK]]
