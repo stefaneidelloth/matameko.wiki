@@ -230,15 +230,28 @@ Die vier Schritte der Gewaltfreien Kommunikation nach Marshall Rosenberg können
 Siehe auch:
 * [[GFK#zwei-teile-und-vier-schritte|Zwei Teile und vier Schritte]] 
 * [[GFK#grammatik-der-gfk|Grammatik der GFK]]
-* [[GFK-Spiele#Vier_Schritte_gehen||Vier Schritte gehen]]
-* [[GFK-Spiele#Dankbarkeit_ausdrcken||Dankbarkeit ausdrücken]]
-* [[Prozessarbeit#Tanzparkett|Tanzparkett]]
+* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Vier_Schritte_gehen||Vier Schritte gehen]]
+* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Dankbarkeit_ausdrcken||Dankbarkeit ausdrücken]]
+* [[Prozessarbeit#tanzparkett|Tanzparkett]]
 
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/GFK-Maennchen.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Das Wertequadrat ==
+== Das Werte- und Entwicklungsquadrat ==
+
+Das Modell der Werte- und Entwicklungsquadrate nach Nicolai Hartmann und Friedemann Schulz von Thun kann bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweiligen Werte beharren.
+
+Ein Wert/Bedürfnis kann nur dann zu seiner konstruktiven Wirkung gelangen, wenn er in Balance zu einem positivem Geschwisterwert steht. Ohne diese Balance verkommt der Wert zu einer entwertenten Übertreibung.
+Zu einem Wert kann es mehrere Geschwisterwerte geben. Der Wert ist dann in mehrere Wertequadrate eingebunden.
+
+Siehe auch:
+
+* https://www.schulz-von-thun.de/die-modelle/das-werte-und-entwicklungsquadrat
+* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#wertequadrate|Spiel: Wertequadrate]] 
+* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Materialien#WerteEntwicklungsQuadrate|Materialien: Wertequadrate]]
+
+[[https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
