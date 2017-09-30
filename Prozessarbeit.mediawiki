@@ -148,7 +148,7 @@ Das Modell des Beziehungsschals stammt aus der Methode ESPERE von Jacques Salom�
 
 Die Beziehung wird als eigenständiges Element aufgefasst. In einem Bild kann sie durch einen Beziehungsschal symbolisiert werden, der zwei Menschen verbindet.
 
-<img src = "https://github.com/stefaneidelloth/matameko/blob/master/images/Espere.png">
+<img src = "https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Espere.png">
 
 Wenn ich von meiner Seite aus Beobachtungen mache, ist es wichtig die Beziehung, das Verhalten der anderen Person, den Beziehungsschal ... nicht mit der anderen Person selbst zu verwechseln. Über den Beziehungsschal werden Informationen übertragen und die Beziehungsqualität wird durch die ausgetauschten Botschaften beeinflusst. 
 
