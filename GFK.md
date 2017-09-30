@@ -318,8 +318,8 @@ Drucken ist über das Menü "File => Print" möglich.
 
 Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
-Tabelle als Online-Spreadsheet:
-https://docs.zoho.eu/sheet/published.do?rid=8hh4g582d30962e554168ac688b7db60cf6e7
+Tabelle als Online-Spreadsheet:<br>
+https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445f
 
 | Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich |wenn Bedürfnisse nicht erfüllt werden bin ich | 
 | ------------- |:-------------:|:-------------:|
