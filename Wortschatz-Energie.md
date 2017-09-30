@@ -18,5 +18,5 @@ Wenn ich das Wort "Energie" in der Körperarbeit einsetze, kann dies aus untersc
 
 Um mich für eine differenzierte Ausdrucksweise einzusetzen gibt es hier einen **Wortschatz zum Thema Energie in der Körperarbeit**:
 
-Online Spreadsheet:
+Online Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g9edd83e4cd6e4d0789d853a6932dd2e6
