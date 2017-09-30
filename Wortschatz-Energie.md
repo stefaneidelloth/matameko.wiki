@@ -13,6 +13,8 @@ Allgemeiner und abstrakter versteht man in der Physik unter "Enerige"
 jene Größe, die Aufgrund der zeitlichen Invarianz der Naturgesetze erhalten bleibt.
 </pre>
 
+Siehe auch https://de.wikipedia.org/wiki/Energie
+
 Im **Bereich der Körperarbeit** hat der Begriff "Energie" eine **Vielzahl unterschiedlicher Bedeutungen**. Ich habe den Eindruck dass er manchmal als **Jokerwort** eingesetzt wird... immer dann wenn gerade kein passenderer Begriff zur Verfügung steht. 
 
 Die Stärke eines **Energiekonzeptes** besteht meiner Meinung nach gerade darin, sehr unterschiedliche Systeme mit ähnlichen Gesetzmäßigkeiten zu beschreiben. Dazu ist es vielleicht manchmal nötig, die Definition des Energiebegriffes nicht all zu sehr einzuschränken.
