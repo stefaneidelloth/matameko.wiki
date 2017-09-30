@@ -3,7 +3,8 @@ Die vielfältigen Erlebnisse während der Körperarbeit in verständliche Worte 
 Eine naturwissenschaftliche Ausbildung hat meine Auffassung des Begriffes "Energie" geprägt. Den Begriff der Energie kann man in der Physik z. B. so nutzen: 
 
 ```xml
-Eine Tafel Schokolade (mit einem Gewicht von 100 g) liegt auf einem 1 m hohen Tisch. Diese Tafel Schokoloade besitzt im Bezug auf den Boden eine (Lage-)Energie von 1 Joule. 
+Eine Tafel Schokolade (mit einem Gewicht von 100 g) liegt auf einem 1 m hohen Tisch. 
+Diese Tafel Schokoloade besitzt im Bezug auf den Boden eine (Lage-)Energie von 1 Joule. 
 ```
 
 <pre>
