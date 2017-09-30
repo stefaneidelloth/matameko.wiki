@@ -1,6 +1,6 @@
-Die vielfältigen Erlebnisse während der Körperarbeit in verständliche Worte zu fassen, betrachte ich als eine Herausforderung. Der Prozess der Sprachfindung fasziniert mich, besonders wenn es um den Begriff der "Energie" geht, welcher in Seminaren zur Körperarbeit häufig genutzt wird.
+Die vielfältigen **Erlebnisse** während der Körperarbeit **in verständliche Worte zu fassen**, betrachte ich als eine Herausforderung. Der Prozess der Sprachfindung fasziniert mich, besonders wenn es um den **Begriff der Energie** geht, welcher in Seminaren zur Körperarbeit häufig genutzt wird.
 
-Eine naturwissenschaftliche Ausbildung hat meine Auffassung des Begriffes "Energie" geprägt. Den Begriff der Energie kann man in der Physik z. B. so nutzen: 
+Eine **naturwissenschaftliche Ausbildung** hat meine Auffassung des Begriffes "Energie" stark geprägt. Den Begriff der Energie kann man in der Physik z. B. so nutzen: 
 
 <pre>
 Eine Tafel Schokolade (mit einem Gewicht von 100 g) liegt 
@@ -13,13 +13,13 @@ Allgemeiner und abstrakter versteht man in der Physik unter "Enerige"
 jene Größe, die Aufgrund der zeitlichen Invarianz der Naturgesetze erhalten bleibt.
 </pre>
 
-Im Bereich der Körperarbeit hat der Begriff "Energie" eine Vielzahl unterschiedlicher Bedeutungen. Ich habe den Eindruck dass er manchmal als "Jokerwort" eingesetzt wird... immer dann wenn kein passenderer Begriff zur Verfügung steht. 
+Im **Bereich der Körperarbeit** hat der Begriff "Energie" eine **Vielzahl unterschiedlicher Bedeutungen**. Ich habe den Eindruck dass er manchmal als **Jokerwort** eingesetzt wird... immer dann wenn gerade kein passenderer Begriff zur Verfügung steht. 
 
-Die Stärke eines "Energiekonzeptes" besteht meiner Meinung nach gerade darin, sehr unterschiedliche Systeme mit ähnlichen Gesetzmäßigkeiten zu beschreiben. Dazu ist es manchmal nötig, die Definition des Energiebegriffes nicht all zu sehr einzuschränken.
+Die Stärke eines **Energiekonzeptes** besteht meiner Meinung nach gerade darin, sehr unterschiedliche Systeme mit ähnlichen Gesetzmäßigkeiten zu beschreiben. Dazu ist es vielleicht manchmal nötig, die Definition des Energiebegriffes nicht all zu sehr einzuschränken.
 
-Wenn ich das Wort "Energie" in der Körperarbeit einsetze, kann dies aus unterschiedlichen Bedürfnissen heraus geschehen. Wenn ich in einer bestimmten Situation mit meinen Bedürfnissen nach Spiritualität, Ästhetik und zwischenmenschlicher Verbindung in Kontakt bin, werde ich "Energie"  vermutlich mit einer anderen Bedeutung einsetzen, als wenn mir gerade die präzise Beschreibung von physiologischen Zusammenhängen unseres Körpers am Herzen liegt.
+Wenn ich das Wort "Energie" in der Körperarbeit nutze, kann dies aus **unterschiedlichen Bedürfnissen** heraus geschehen. Wenn ich in einer bestimmten Situation mit meinen Bedürfnissen nach **Spiritualität, Ästhetik und zwischenmenschlicher Verbindung** in Kontakt bin, werde ich "Energie"  vermutlich mit einer anderen Bedeutung einsetzen, als wenn mir gerade die präzise Beschreibung von **physiologischen Vorgängen im Körper** am Herzen liegt.
 
-Um mich für eine differenzierte Ausdrucksweise einzusetzen gibt es hier einen **Wortschatz zum Thema Energie in der Körperarbeit**:
+Um mich für eine **differenzierte Ausdrucksweise** einzusetzen biete ich hier einen **Wortschatz zum Thema Energie in der Körperarbeit** an:
 
 Online Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g9edd83e4cd6e4d0789d853a6932dd2e6
