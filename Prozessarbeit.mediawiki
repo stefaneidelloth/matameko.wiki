@@ -142,7 +142,7 @@ Siehe [[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
 
 Das Modell des Beziehungsschals stammt aus der Methode ESPERE von Jacques Salomé. Ein ESPERE-Beziehungssystem besteht aus drei Komponenten:
 
-* Es gibt z.B. mich selbst,
+* Es gibt z. B. mich selbst,
 * es gibt einen anderen Menschen und
 * es gibt die Beziehung zwischen uns.
 
