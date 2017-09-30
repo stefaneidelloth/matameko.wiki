@@ -437,7 +437,7 @@ Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4gb811bad6ad6149c08a09e2c48
 Hier entsteht ein Wörterbuch Wünsche-Bitten ...<br> 
 Die Übersetzungen sind als Anregung gedacht und natürlich nicht eindeutig.
 
-Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g11bb5e1bac824351953b2066d1243153
+Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4gad69af8e192c42f197b5d3a906161869
 
 [[Inhaltsverzeichnis|GFK]]
 
