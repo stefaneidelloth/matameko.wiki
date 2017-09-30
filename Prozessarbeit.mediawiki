@@ -259,7 +259,7 @@ Siehe auch:
 
 Beide Partner in einer Beziehung haben jeweils ein Bedürfnis nach Nähe und nach Distanz/Freiheit. Diese Bedürfnisse können allerdings unterschiedlich ausgeprägt sein. Friedemann Schulz von Thun beschreibt dazu in seinem Buch Miteinander Reden ein "Mechanisches Vorstellungsmodell von Anziehung und Abstoßung bei einem Nähepartner und einem Distanzpartner". 
 
-![Naehe-Distanz](https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Naehe-Distanz.png)
+[Naehe-Distanz](https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Naehe-Distanz.png){:height="36px" width="36px"}
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Naehe-Distanz.png]]<br>
 Quelle für Giraffen-Teilbilder:<br> 
 https://openclipart.org/detail/17831/cartoon-giraffe-front-back-and-side-views
