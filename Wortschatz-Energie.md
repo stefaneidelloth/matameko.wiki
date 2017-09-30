@@ -9,7 +9,8 @@ im Bezug auf den Boden eine (Lage-)Energie von 1 Joule.
 </pre>
 
 <pre>
-Allgemeiner und abstrakter versteht man in der Physik unter "Enerige" jene Größe, die Aufgrund der zeitlichen Invarianz der Naturgesetze erhalten bleibt.
+Allgemeiner und abstrakter versteht man in der Physik unter "Enerige" 
+jene Größe, die Aufgrund der zeitlichen Invarianz der Naturgesetze erhalten bleibt.
 </pre>
 
 Im Bereich der Körperarbeit hat der Begriff "Energie" eine Vielzahl unterschiedlicher Bedeutungen. Ich habe den Eindruck dass er manchmal als "Jokerwort" eingesetzt wird... immer dann wenn kein passenderer Begriff zur Verfügung steht. 
