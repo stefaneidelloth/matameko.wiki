@@ -302,6 +302,20 @@ Dr. Marshall B. Rosenberg
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+===Ärger/Scham Tanz===
+
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
+
+TODO
+
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
 ===Nie etwas falsch machen=== 
 {| class="wikitable"
 |-
