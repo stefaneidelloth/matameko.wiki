@@ -225,6 +225,8 @@ Diese Methode ist flexibel einsetzbar und kann auch als '''Unterstützung für i
 
 In der Gewaltfreien Kommunikation (GFK) gibt es das Modell der '''Giraffenohren''' und '''Wolfsohren''', die jeweils nach '''innen oder außen''' gerichtet sein können. Wenn uns eine Situation nicht gefällt haben wir nach Marshall Rosenberg '''vier Möglichkeiten''' damit umzugehen.
 
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Ohren.png]]
+
 * Sich selbst beschuldigen ('''Wolfsohren nach innen''')
 * Den anderen beschuldigen ('''Wolfsohren nach außen''')
 * Sich selbst Einfühlung geben ('''Giraffenohren nach innen''')
