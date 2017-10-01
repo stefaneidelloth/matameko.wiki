@@ -341,6 +341,20 @@ TODO
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+===Glaubenssätze Tanz===
+
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
+
+TODO
+
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
 ===Schuldspiel=== 
 {| class="wikitable"
 |-
