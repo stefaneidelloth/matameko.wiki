@@ -315,7 +315,24 @@ Der Bedarf nach Nähe und Distanz eines Menschen verändert sich machmal, sowohl
 
 == Das Tanzparkett ==
 
-http://nvcdancefloors.com/info/all/gfk-tanzparkett-intro.pdf
+Bei Seminaren zur Gewaltfreien Kommunikation nach Marshall Rosenberg werden öfters beschriftete oder farbige ''Papierbögen auf den Boden gelegt''' um die [[Prozessarbeit#vier_schritte|Vier Schritte]] zu üben. 
+
+Ich kann mich z. B. auf die Beobachtungskarte stellen und meine Beobachtung formulieren. Dann gehe ich einen Schritt weiter auf die Gefühlskarte und sage wie ich mich fühle. Wenn ich dabei merke, dass ich doch noch etwas zur Beobachtung sagen möchte, gehe ich wieder einen Schritt zurück usw. 
+
+Die räumliche Trennung der Bereiche hilft dabei den inneren Prozess zu visualisieren und klar zu strukturieren. 
+
+Die vier Schritte können genutzt werden um 
+* Jemanden anderen zuzuhören (etwa "Du hast gesagt 1 Bist du 2 weil du 3 brauchst und möchtest 4?")
+* Mir selbst zuzuhören (etwa "Es ist 1 geschehen. Bin ich 2 weil ich 3 brauche? Bin ich bereit 4?")
+* Mich selbst auszudrücken (etwa "Ich habe 1 gesehen. Ich fühle mich jetzt 2 weil ich 3 brauche. Wärst du bereit 4.?)
+
+Um ein Rollenspiel zwischen zwei Personen abzubilden können gar 6 x 4 Schritte, also insgesamt 24 Karten auf den Boden gelegt werden. Marshall Rosenberg bezeichnete die Unterhaltung zwischen zwei Menschen manchmal als '''Giraffentanz''' und die Papierkarten auf dem Boden kann man in dem Kontext auch als eine Tanzanleitung verstehen. 
+
+Bridget Belgrave and Gina Lawrie haben diese Methode '''Tanzparkett''' getauft und jahrelang verfeinert. Mittlerweile gibt es eine Ganze Reihe an Tänzen zu unterschiedlichen Themen und das Tanzparkett ist in vielen Sprachen erhältich:<br>  
+
+http://nvcdancefloors.com<br>  
+
+Hier ist eine Liste von Tänzen die auf ihrer Internetseite aufgeführt wird:
 
 * Innen-Außen-Tänze
 ** 13-Schritte
@@ -330,13 +347,28 @@ http://nvcdancefloors.com/info/all/gfk-tanzparkett-intro.pdf
 ** Ja/Nein Tanz
 ** Den Schmerz unerfüllter Bedürfnisse in die Schönheit der Bedürfnisse umwandeln
 
+Je nachdem worum es geht lässt sich auch eine ganz individuelle Landkarte auf den Boden legen. Es können quasi alle der hier vorgestellten Modelle einbezogen werden und der Kreativität sind keine Grenzen gesetzt. Wenn diese Konzepte noch neu sind ist es allerdings vielleicht einfacher sich auf die bewährten Tänze zu verlassen und einen Tanzkurs in Form eines GFK-Seminars zu besuchen. Durch das Coaching einer erfahrenen GFK-Trainering ist dann sichergestellt dass der Tanz nicht in einer Sackgasse ended. 
+
+Wenn nicht so viel Platz zur Verfügung steht kann auch ein Spielfeld auf einem Tisch erstellt werden. Für diesen Zweck stelle ich die kostenlosen [[GFK-Materialien#symbolkarten|GFK-Symbolkarten]] zur Verfügung die quasi alle Aspekte der Gewaltfreien Kommunikation abdecken. Zusätzlich zu den vier Schritten gibt es Karten zum [[Prozessarbeit#inneres-team|inneren Team]] usw.  
+
+So bald ein Tanz verinnerlicht wurde braucht es das Spielfeld vielleicht nicht mehr und ein innerer Prozess kann dann in der Vorstellung getanzt werden. 
+
+Die Tänze welche auf http://nvcdancefloors.com zur Verfügung stehen kenne ich selbst noch nicht alle. Ich werde hier einige Varianten erklären die ich bereits bei Seminaren getanzt habe. Den Tanz zu Glaubenssätzen durfte ich bei
+[[http://www.lebendigekommunikation.de|Georgis Heintz]] kennenlernen und der ist beim kommerziellen Tanzparkett glaube ich nicht enthalten. 
+
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
 === Ärger/Scham-Tanz ===
 
-[[Prozessarbeit|Inhaltsverzeichnis]]  
+Siehe [[GFK-Spiele#rgerScham_Tanz|Spiel: Ärger/Scham-Tanz]]
+
+=== Erzieher/Entscheider-Tanz === 
+
+Siehe [[GFK-Spiele#Nie_etwas_falsch_machen|Spiel: Nie etwas falsch machen]]
 
 === Glaubenssätze-Tanz ===
+
+Siehe [[GFK-Spiele#Glaubensstze_Tanz|Spiel: Glaubenssätze-Tanz]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
