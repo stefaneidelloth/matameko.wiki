@@ -288,22 +288,10 @@ Dr. Marshall B. Rosenberg
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Sich selbst Einfühlung geben=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || 
-* Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
-* Es braucht etwas Vertrauen um die Wolfsshow zu teilen und dieses Spiel lässt sich bei Bedarf auch gut alleine spielen.   
-* Wolfsshow: Alle Gedanken, Diagnosen, Urteile, "was gerade kommt" aufschreiben (bzw. in der Gruppe teilen). Es ist erlaubt zu "übertrieben" und Mimik und Gestik einzusetzen: "Die Wolfsshow genießen!".
-* Gefühle aufschreiben, das stärkste (die zwei stärksten) unterstreichen.
-* Bedürfnisse herausfinden, 1-2 unterstreichen.
-* Bitte
-* Eventuell von vorne anfangen, wenn am Ende noch Urteile usw. auftauchen oder sich im Körper noch keine Entspannung zeigt.
-|}
+
+Siehe [[Prozessarbeit#Sich_selbst_Einfhlung_geben|Sich selbst Einfühlung geben]]
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
-
 
 ===Dankbarkeit ausdrücken=== 
 {| class="wikitable"
@@ -324,54 +312,18 @@ Dr. Marshall B. Rosenberg
 
 ===Ärger/Scham Tanz===
 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
-
-TODO
-
-|}
-
+Siehe [[Prozessarbeit#|Ärger/Scham Tanz]] 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Nie etwas falsch machen=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
 
-* Mit der Spielfigur auf der Beobachtungskarte wird beschrieben um welche Handlung es geht.
-* Die Spielfigur rückt weiter und stellt dem inneren Entscheider Fragen: 'Liebe(r) innere(r) EntscheiderIn, wolltest du mit dieser Handlung mein Bedürfnis nach .... erfüllen?'
-
-* Nachdem das Bedürfnis des Entscheiders geklärt ist geht die Figur weiter und fragt die innere ErzieherIn: 'Liebe(r) innere(r) ErzieherIn, wurde durch die gewählte Strategie dein Bedürfnis nach .... nicht erfüllt?'.
-
-* Kommen wir mit den Bedürfnissen der EntscheiderIn und der ErzieherIn nicht in Kontakt, neigen wir zu verurteilenden Gedanken, Schuld, Scham, Depression, Ärger: 'Ich bin egoistisch', 'Ich bin eine schlechte Mutter', ...
-
-* Dann verlässt die Spielfigur kurz die Hauptstraße und parkt für die Zeit die es braucht z. B. auf der Wolfsohrenkarte. (Das Spielfeld kann bei Bedarf natürlich auch noch mit zusätzlichen Karten erweitert werden.) Wenn das Urteil ect. gehört wurde, führt der Weg der Spielfigur zurück zur entsprechenden Bedürfniskarte.
-
-* Wenn beide Bedürfnisse klar sind, ergeben sich daraus Strategien zur gleichzeitigen Erfüllung beider Bedürfnisse.
-
-* Die Mitspieler können bei der Suche nach den Bedürfnissen und bei der Strategieentwicklung unterstützen.
-
-* Bei Bedarf kann der Spieler danach noch sich oder einer anderen Person eine Bitte stellen.
-|}
+Siehe [[Prozessarbeit#Nie_etwas_falsch_machen|Spiel: Nie etwas falsch machen]] 
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Glaubenssätze Tanz===
 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
-
-TODO
-
-|}
+Siehe [[Prozessarbeit#Glaubensstze_Tanz|Spiel: Glaubenssätze-Tanz]]
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
