@@ -383,6 +383,8 @@ So bald ein Tanz verinnerlicht wurde braucht es das Spielfeld vielleicht nicht m
 
 Die Tänze welche auf http://nvcdancefloors.com zur Verfügung stehen kenne ich selbst noch nicht alle. Ich werde hier nur einige Varianten erklären, die ich bereits selbst bei GFK-Seminaren getanzt habe. Den Tanz zu Glaubenssätzen durfte ich bei [http://www.lebendigekommunikation.de Georgis Heintz] kennenlernen und der ist bei http://nvcdancefloors.com glaube ich nicht enthalten. 
 
+Das Tanzparkett wird genutz um Prozesse einer Person oder die Interaktion zwischen zwei Personen zu begleiten. Um Beziehungssystem aus mehreren Personen anzuschauen könnte auch ein [[https://de.wikipedia.org/wiki/Systembrett|Systembrett]] oder die [[https://de.wikipedia.org/wiki/Familienaufstellung|Familienaufstellung]] nützlich sein. 
+
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
 === Vier Schritte gehen ===
@@ -394,6 +396,8 @@ Siehe [[GFK-Spiele#vier_schritte_gehen|Spiel: Vier Schritte gehen]]
 Siehe [[GFK-Spiele#Dankbarkeit_ausdrcken|Spiel: Dankbarkeit ausdrücken]]
 
 === Sich selbst Einfühlung geben === 
+
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Selbsteinfuehlung.png]]
 
 * Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
 * Es braucht etwas Vertrauen um die Wolfsshow zu teilen und dieses Spiel lässt sich bei Bedarf auch gut alleine spielen.   
@@ -407,6 +411,7 @@ Siehe [[GFK-Spiele#Dankbarkeit_ausdrcken|Spiel: Dankbarkeit ausdrücken]]
 
 ===Ärger/Scham Tanz===
 
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/AergerUndScham.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
@@ -431,7 +436,41 @@ Siehe [[GFK-Spiele#Dankbarkeit_ausdrcken|Spiel: Dankbarkeit ausdrücken]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
+== Rollenspiele ==
+
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_A.png]]<br>
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_B.png]]
+
 ===Glaubenssätze Tanz===
+
+Ein '''Glaubenssatz''' ist für eine Person die ihn hat '''eine Überzeugung die Realität ist'''. Er beeinflusst die Person oft unbewusst und wird kaum hinterfragt. Nach dem Modell der [[Prozessarbeit#spuren_im_schnee|Spuren im Schnee]] ist ein Glaubenssatz sozusagen eine '''Autobahn im Gehirn'''. 
+
+Ein Glaubenssatz dient dazu ein '''wichtiges Bedürfnis zu erfüllen'''. Leider bleiben dabei manchmal '''andere Bedürfnisse auf der Strecke'''. Glaubenssätze '''entstehen oft in der Kindheit''' und während ein Glaubenssatze ensteht sind sehr wahrscheinlich '''nicht alle wichtigen Bedürfnisse bewusst'''. Wir möchten aber möglichst alle Bedürfnisse erfüllen und haben ein '''Recht darauf genährt zu werden'''. Bei diesem Tanz geht es meistens darum ein '''entweder/oder''' in ein '''sowohl als auch''' zu transformieren.
+
+Mein Glaubenssatz ist '''ein Satz den ich selbst gemacht habe'''. Ich kann ihn auch selbst verändern. '''Der Kopf alleine schaft das allerdings nicht'''. Georgis Heintz, bei der ich diesen Tanz kennenlernen durfte, war damals kein Fan von '''[[https://de.wikipedia.org/wiki/Affirmation|Affirmationen]]/Gegen-Glaubenssätzen'''. Ich bin auch der Meinung dass dieser Tanz wirkungsvoller ist als direkt zu versuchen das Gegenteil vom bisherigen Glaubenssatz zu verinnerlichen. Vielleicht lässt sich beides kombinieren. Eine Affirmation die per Autogenem Training nach einem erfolgreich absolvierten Tanz verinnerlicht wird könnte als Gedächtnisstütze nützlich sein. 
+
+Der schwierigste Teil ist vermutlich den Glaubenssatz herauszufinden. Hier sind zwei mögliche Wege:
+* Was sind Träume die ich noch nie erfüllt habe? Welche Gedanken kommen dazu hoch? => Glaubenssatz
+* Unangenehme Situationen die sich wiederholen. Situation => Bewertung => Glaubenssatz
+
+Den Glaubenssatz möglichst mit "Ich  bin..." oder "Ich bin nicht..." formulieren. Einige Beispiele für Glaubenssätze:      
+
+* Ich bin es nicht wert.
+* In mir steckt etwas Böses.
+* Ich bin nicht liebenswert.
+* Ich schaffe Leid.
+* Ich darf nicht da sein. 
+* Ich bin nicht gut genug.
+* Ich bin verkehrt. 
+* Ich bin hilflos.
+* Ich schaffe nichts.
+* Ich bin nicht gut genug.
+* Ich bin schuld. 
+
+Zusätzlich zum Glaubenssatz gibt es meistens einen '''Neben-Glaubenssatz'''. Der Neben-Glaubenssatz soll eigentlich gegen den Haupt-Glaubenssatz wirken. Er unterstützt ihn aber indirekt und die beiden Glaubenssätze bilden dann einen Teufelskreis der schwierig zu durchdringen ist. Der Haupt-Glaubenssatz drückt aus was ich bin und der Neben-Glaubenssatz drückt aus was ich soll: "Das eine bin ich und deshalb muss ich." Den Neben-Glaubenssatz möglichst mit "Ich muss..." oder "Ich sollte..." formulieren. 
+
+Beispiel: Ich bin wertlos. => Ich muss ständig arbeiten, etwas sinnvolles tun.  
+
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
