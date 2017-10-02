@@ -319,24 +319,25 @@ Der Bedarf nach Nähe und Distanz eines Menschen verändert sich machmal, sowohl
 
 == Das Tanzparkett ==
 
-Bei Seminaren zur Gewaltfreien Kommunikation nach Marshall Rosenberg werden öfters große Papierkarten auf den Boden gelegt um die [[Prozessarbeit#vier_schritte|Vier Schritte]] zu üben. 
-
-Ich kann mich z. B. neben die Beobachtungskarte stellen und meine Beobachtung formulieren. Dann gehe ich einen Schritt weiter zur Gefühlskarte und sage wie ich mich fühle. Wenn ich dabei merke, dass ich doch noch etwas zur Beobachtung sagen möchte, gehe ich wieder einen Schritt zurück usw. 
-
-Die räumliche Trennung der Karten hilft dabei den inneren Prozess extern zu visualisieren und klar zu strukturieren. 
-
-Die vier Schritte können genutzt werden um 
-* Jemanden anderen zuzuhören (etwa "Du hast gesagt 1 Bist du 2 weil du 3 brauchst und möchtest 4?")
-* Mir selbst zuzuhören (etwa "Es ist 1 geschehen. Bin ich 2 weil ich 3 brauche? Bin ich bereit 4?")
-* Mich selbst auszudrücken (etwa "Ich habe 1 gesehen. Ich fühle mich jetzt 2 weil ich 3 brauche. Wärst du bereit 4.?)
-
-Als erster Schritt ist oft nötig sich die "Wolfsshow" (Bewertungen, Diagnosen,...) anzuschauen. Eine Diagnosekarte plus 3x4 Schritte ergibt dann 13 Karten auf dem Boden. Um ein Rollenspiel zwischen zwei Personen abzubilden können gar 26 Karten auf den Boden gelegt werden. Marshall Rosenberg bezeichnete die Unterhaltung zwischen zwei Menschen manchmal als '''Giraffentanz''' und die Papierkarten auf dem Boden können als eine Tanzanleitung verstanden werden. Oft verläuft ein innerer Prozess nicht einmal gerade aus vom Anfang bis zum Ende sondern es ergeben sich Tanzfiguren die kreuz und quer oder in mehreren Iterationen verlaufen. Ich war schon mal bei der Bitte, bin dann aber wieder zurück zur Wolfsshow gesprungen und hab nochmal von vorne angefangen, da sich herausgestellt hat dass das eigentliche Thema ein anderes ist. :) Es ist also tatsächlich eher ein Tanz als ein Spaziergang von A nach B.  
+Bei Seminaren zur Gewaltfreien Kommunikation nach Marshall Rosenberg werden öfters große '''Papierkarten auf den Boden''' gelegt um die [[Prozessarbeit#vier_schritte|Vier Schritte]] zu üben. Dabei bewegt sich eine Person von Karte zu Karte und wird so durch einen inneren Prozess oder ein Rollenspiel geführt. 
 
 Bridget Belgrave and Gina Lawrie haben diese Methode '''Tanzparkett''' getauft und jahrelang verfeinert. Mittlerweile gibt es eine Ganze Reihe an Tänzen zu unterschiedlichen Themen, Anleitungs-DVDs und Übersetzungen des Tanzparketts in vielen Sprachen:<br>  
 
-http://nvcdancefloors.com<br>  
+http://nvcdancefloors.com<br> 
 
-Hier ist eine Liste von Tänzen die auf ihrer Internetseite aufgeführt wird:
+Ich kann mich z. B. neben die Beobachtungskarte '''stellen''' und meine Beobachtung formulieren. Dann '''gehe ich einen Schritt weiter''' zur Gefühlskarte und sage wie ich mich fühle. Wenn ich dabei merke, dass ich doch noch etwas zur Beobachtung sagen möchte, '''gehe ich wieder einen Schritt zurück''' usw. Die räumliche Trennung der Karten hilft dabei, den '''inneren Prozess extern zu visualisieren''' und klarer zu strukturieren. 
+
+Die vier Schritte können genutzt werden um 
+
+* Mich mit mir '''selbst zu verbinden''' ("Es ist 1 geschehen. Bin ich 2 weil ich 3 brauche? Bin ich bereit 4?")
+* Mich gegenüber jemand anderen auszudrücken ("Ich habe 1 gesehen. Ich fühle mich jetzt 2 weil ich 3 brauche. Wärst du bereit 4.?)
+* Jemand '''anderen zuzuhören''' ("Du hast gesagt 1 Bist du 2 weil du 3 brauchst und möchtest 4?")
+
+Als erster Schritt braucht es oft eine '''Wolfsshow''' (Bewertungen, Diagnosen,...,anschauen). Eine Wolfsshow-Karte plus 3x4 Schritte ergibt dann 13 Karten auf dem Boden. Um ein Rollenspiel zwischen zwei Personen abzubilden können gar 26 Karten auf den Boden gelegt werden. Marshall Rosenberg bezeichnete die Unterhaltung zwischen zwei Menschen manchmal als '''Giraffentanz''' und die Papierkarten auf dem Boden können tatsächlich als eine Tanzanleitung verstanden werden. 
+
+Oft verläuft ein innerer Prozess nicht einmal gerade aus vom Anfang bis zum Ende. Statt dessen ergeben sich '''Choreographien die kreuz und quer oder iterativ verlaufen'''. Ich war schon mal bei der Bitte, bin dann aber wieder zurück zur Wolfsshow gesprungen und habe nochmal von vorne angefangen, da sich herausgestellt hatte dass das eigentliche Thema ein anderes war. :) Es ist also tatsächlich eher ein Tanz als ein Spaziergang von A nach B.  
+
+Hier ist eine Liste von Tänzen die auf der Internetseite von Bridget Belgrave and Gina Lawrie aufgeführt wird:
 
 * Innen-Außen-Tänze
 ** 13-Schritte
@@ -351,9 +352,9 @@ Hier ist eine Liste von Tänzen die auf ihrer Internetseite aufgeführt wird:
 ** Ja/Nein Tanz
 ** Den Schmerz unerfüllter Bedürfnisse in die Schönheit der Bedürfnisse umwandeln
 
-Übersichtsvideo: https://www.youtube.com/watch?v=OxLjbeaQ-xM
+Übersichtsvideo dazu: https://www.youtube.com/watch?v=OxLjbeaQ-xM<br>
 
-Je nachdem worum es geht lässt sich auch eine '''ganz individuelle Landkarte''' auf den Boden legen. Es können quasi alle hier vorgestellten Modelle einbezogen werden und der Kreativität für neue Karten und Choreographien sind keine Grenzen gesetzt. 
+Je nachdem worum es geht lässt sich auch eine '''ganz individuelle Landkarte''' auf den Boden legen. Es können quasi alle hier vorgestellten Modelle einbezogen werden und der '''Kreativität für weitere Karten und neue Choreographien''' sind keine Grenzen gesetzt. 
 
 Um die '''Wolfsshow''' differenzierter anzuschauen können z. B. zur Unterstützung die Ohrenkarten ausgelegt werden:
 * Wolfwsohren nach außen
@@ -376,14 +377,13 @@ Um den vierten Schritt der '''Bitte''' differenzierter anzuschauen kann der Schr
 * Bitte um von hier aus konkret weiter zu kommen ("Ich bitte mich selbst mich noch heute zum Aufbaukurs anzumelden.")
 
 
-Wenn diese Konzepte noch neu sind ist es erst mal einfacher sich auf die bewährten Tänze zu verlassen und einen Tanzkurs in Form eines GFK-Seminars zu besuchen. Durch die Begleitung einer erfahrenen GFK-Trainerin ist dann sichergestellt dass man sich beim Tanz nicht auf die eigenen Füße tritt.  
+Wenn diese '''Konzepte noch neu sind''' ist es erst mal einfacher sich auf die bewährten Tänze zu verlassen und einen '''Tanzkurs in Form eines GFK-Seminars''' zu besuchen. Durch die Begleitung einer erfahrenen GFK-Trainerin ist dann sichergestellt dass man sich beim Tanzen nicht auf die eigenen Füße tritt.  
 
-Denn eigenen Körper von Karte zu Karte zu bewegen kann sehr wirkungsvoll sein. Wenn allerdings nicht so viel Platz zur Verfügung steht kann auch ein Spielfeld auf einen Tisch gelegt und mit einer Spielfigur getanzt werden. Für diesen Zweck stelle ich die kostenlosen [[GFK-Materialien#symbolkarten|GFK-Symbolkarten]] zur Verfügung, die viele Aspekte der Gewaltfreien Kommunikation abdecken. Zusätzlich zu den vier Schritten gibt es Karten zum [[Prozessarbeit#inneres-team|inneren Team]] usw.  
+Denn eigenen Körper von Karte zu Karte zu bewegen kann sehr wirkungsvoll sein. Wenn allerdings nicht so viel Platz zur Verfügung steht kann auch ein '''Spielfeld auf einen Tisch''' gelegt und mit einer Spielfigur getanzt werden. Für diesen Zweck stelle ich die kostenlosen [[GFK-Materialien#symbolkarten|GFK-Symbolkarten]] zur Verfügung, die versuchen alle Aspekte der Gewaltfreien Kommunikation abzudecken. Zusätzlich zu den vier Schritten gibt es Karten zum [[Prozessarbeit#inneres-team|inneren Team]] usw.  
 
-So bald ein Tanz verinnerlicht wurde braucht es das Spielfeld vielleicht nicht mehr und ein Prozess kann dann auch alleine in der Vorstellung getanzt werden. Es ist allerdings schön Prozesse '''in einer Seminargruppe''' zu teilen. So kann man von den Erfahrungen der anderen profitieren, neue Pfade erkunden und sich gegenseitig unterstützen. 
+So bald ein Tanz verinnerlicht wurde braucht es das Spielfeld vielleicht nicht mehr. Ein Prozess kann dann nur in der Vorstellung getanzt werden. Es ist allerdings schön Prozesse '''in einer Seminargruppe''' zu teilen. So kann man von den Erfahrungen der anderen profitieren, neue Pfade erkunden, sich gegenseitig unterstützen und miteinander Spaß am Tanzen haben. 
 
-Die Tänze welche auf http://nvcdancefloors.com zur Verfügung stehen kenne ich selbst noch nicht alle. Ich werde hier einige Varianten erklären die ich bereits bei GFK-Seminaren getanzt habe. Den Tanz zu Glaubenssätzen durfte ich bei
-[http://www.lebendigekommunikation.de Georgis Heintz] kennenlernen und der ist beim kommerziellen Tanzparkett glaube ich nicht enthalten. 
+Die Tänze welche auf http://nvcdancefloors.com zur Verfügung stehen kenne ich selbst noch nicht alle. Ich werde hier nur einige Varianten erklären die ich bereits bei GFK-Seminaren getanzt habe. Den Tanz zu Glaubenssätzen durfte ich bei [http://www.lebendigekommunikation.de Georgis Heintz] kennenlernen und der ist beim kommerziellen Tanzparkett glaube ich nicht enthalten. 
 
 === Vier Schritte gehen ===
 
