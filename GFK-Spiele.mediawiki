@@ -282,6 +282,24 @@ Dr. Marshall B. Rosenberg
 * Die Spielfigur startet auf der Beobachtungs-Karte.
 * Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
 * Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
+* Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, folgenden Wiki-Artikel zum [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Das_Tanzparkett|Tanzparkett]] und http://nvcdancefloors.com.
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Sich selbst Einfühlung geben=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Selbsteinfuehlung.png">
+* Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
+* Es braucht etwas Vertrauen um die Wolfsshow zu teilen und dieses Spiel lässt sich bei Bedarf auch gut alleine spielen.   
+* Wolfsshow: Alle Gedanken, Diagnosen, Urteile, "was gerade kommt" aufschreiben (bzw. in der Gruppe teilen). Es ist erlaubt zu "übertrieben" und Mimik und Gestik einzusetzen: "Die Wolfsshow genießen!".
+* Gefühle aufschreiben, das stärkste (die zwei stärksten) unterstreichen.
+* Bedürfnisse herausfinden, 1-2 unterstreichen.
+* Bitte
+* Eventuell von vorne anfangen, wenn am Ende noch Urteile usw. auftauchen oder sich im Körper noch keine Entspannung zeigt.
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
@@ -293,11 +311,13 @@ Dr. Marshall B. Rosenberg
 | Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Dankbarkeit.png">
+* Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Die Bitte ist nicht ubedingt nötig, kann bei Bedarf aber gerne hinzugefügt werden, etwa um eine Rückmeldung zu erhalten: "Wie fühlst du dich jetzt nachdem du das gehört hast?" 
 * Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
 * Die Spielfigur startet auf der Beobachtungs-Karte: Was ist konkret geschehen, das mein Leben bereichert hat?
 * Als nächstes wandert die Spielfigur auf die Gefühlskarte: Wie fühle ich mich jetzt, in dem Moment in dem ich die Dankbarkeit ausdrücke?
 * Auf der Bedürfniskarte drücke ich aus, welche meiner Bedürfnisse durch die beobachtete Handlung erfüllt wurden.
 * Durch diese Art uns auszudrücken bekommt unser Gegenüber die Gelegenheit unsere Dankbarkeit voll auszukosten.
+* Das Spiel kann auch alleine gespielt werden um die Dankbarkeit zu feiern. 
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
