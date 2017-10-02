@@ -436,7 +436,7 @@ Siehe [[GFK-Spiele#Dankbarkeit_ausdrcken|Spiel: Dankbarkeit ausdrücken]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
-== Rollenspiele ==
+=== Rollenspiele ===
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_A.png]]<br>
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_B.png]]
