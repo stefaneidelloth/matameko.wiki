@@ -292,7 +292,7 @@ Dr. Marshall B. Rosenberg
 |-
 | Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Selbsteinfuehlung.png">
+| Anleitung || 
 * Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
 * Es braucht etwas Vertrauen um die Wolfsshow zu teilen und dieses Spiel lässt sich bei Bedarf auch gut alleine spielen.   
 * Wolfsshow: Alle Gedanken, Diagnosen, Urteile, "was gerade kommt" aufschreiben (bzw. in der Gruppe teilen). Es ist erlaubt zu "übertrieben" und Mimik und Gestik einzusetzen: "Die Wolfsshow genießen!".
