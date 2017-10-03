@@ -518,7 +518,7 @@ Erst dort, wo ich mich eben '''traue, mich auch um die Erfüllung all dieser tol
 Hier ist noch ein alternatives Spielfeld, bei dem die Bedürfnisse etwas detaillierter dargestellt sind. Es kann für
 bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn, ErzieherIn, MediatorIn) übernehmen. 
 
-[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_B.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
