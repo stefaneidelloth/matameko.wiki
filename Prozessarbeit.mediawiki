@@ -359,15 +359,12 @@ Um die '''Wolfsshow''' differenzierter anzuschauen können z. B. zur Unterstütz
 * Wolfsohren nach innen
 
 Um '''mehrere Bedürfnisse''' eines inneren Teams oder zu einem Wertequadrat anzuschauen können mehrere Bedürfniskarten ausgelegt werden, z.B:
-
 * Bedürfnis des '''inneren Kindes''' <=> Bedürfnis des '''Erwachsenen'''
 * Bedürfnis des '''Bildungsministers''' <=> Bedürfnis des '''Handlungsministers''' 
-* '''Hauptbedürfnis''' <=> '''Geschwisterbedürfnis''' im [[Prozessarbeit#Das_Werte_und_Entwicklungsquadrat|Wertequadrat]]
-  
+* '''Hauptbedürfnis''' <=> '''Geschwisterbedürfnis''' im [[Prozessarbeit#Das_Werte_und_Entwicklungsquadrat|Wertequadrat]]<br>
 (Es ist allerdings sinnvoll sich auf max. zwei-drei Bedürfnisse pro Tanz einzuschränken. Sonst wird es zu unübersichtlich.)
 
-Um den vierten Schritt der '''Bitte''' differenzierter anzuschauen kann der Schritt in mehrere Karten aufgeteilt werden, etwa:
-
+Um die '''Bitte''' differenzierter anzuschauen kann sie in mehrere Karten aufgeteilt werden, etwa:
 * Handlungsbitte/'''Lösungsbitte''' ("Magst du mir jetzt sagen ob du bereit bist morgen den Müll raus zu tragen?") 
 * '''Verbindungsbitte'''/Beziehungsbitte ("Wie fühlst du dich gerade?")
 * '''Verständnisbitte''' ("Kannst du mir bitte erklären wie ein Kühlschrank funktioniert?")
@@ -376,8 +373,8 @@ Um den vierten Schritt der '''Bitte''' differenzierter anzuschauen kann der Schr
 * Bitte um von hier aus '''konkret weiter zu kommen''' ("Ich bitte mich selbst, mich noch heute zum GFK-Aufbaukurs anzumelden.")
 
 Wenn diese '''Konzepte noch neu sind''' ist es erst mal einfacher sich auf die bewährten Tänze zu verlassen und einen '''Tanzkurs in Form eines GFK-Seminars''' zu besuchen. Durch die Begleitung einer erfahrenen GFK-Trainerin ist dann sichergestellt dass man sich beim Tanzen nicht auf die eigenen Füße tritt.<br>
-
-Denn eigenen '''Körper von Karte zu Karte zu bewegen''' kann sehr wirkungsvoll sein. Wenn allerdings '''nicht so viel Platz''' zur Verfügung steht kann auch ein '''Spielfeld auf einen Tisch''' gelegt und mit einer Spielfigur getanzt werden. Für diesen Zweck gibt es hier die kostenlosen [[GFK-Materialien#symbolkarten|GFK-Symbolkarten]], die viele Aspekte der Gewaltfreien Kommunikation abdecken. Zusätzlich zu den vier Schritten gibt es Karten zum [[Prozessarbeit#inneres-team|inneren Team]] usw.  
+<br>
+Den eigenen '''Körper von Karte zu Karte zu bewegen''' kann sehr wirkungsvoll sein. Wenn allerdings '''nicht so viel Platz''' zur Verfügung steht kann auch ein '''Spielfeld auf einen Tisch''' gelegt und mit einer Spielfigur getanzt werden. Für diesen Zweck gibt es hier die kostenlosen [[GFK-Materialien#symbolkarten|GFK-Symbolkarten]], die viele Aspekte der Gewaltfreien Kommunikation abdecken. Zusätzlich zu den vier Schritten gibt es Karten zum [[Prozessarbeit#inneres-team|inneren Team]] usw.  
 
 So bald ein Tanz erst einmal verinnerlicht wurde braucht es das Spielfeld vielleicht nicht mehr. Ein Prozess kann dann '''allein in der Vorstellung getanzt''' werden. Es ist allerdings schön Prozesse '''in einer Übungsgruppe''' zu teilen. So kann man von den Erfahrungen der anderen profitieren, neue Pfade erkunden, sich gegenseitig unterstützen und miteinander Spaß am Tanzen haben. 
 
@@ -402,7 +399,8 @@ Siehe [[GFK-Spiele#Dankbarkeit_ausdrcken|Spiel: Dankbarkeit ausdrücken]]
 Dieser Tanz ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
 
 * Wolfsshow: Alle Gedanken, Diagnosen, Urteile, "was gerade kommt" aufschreiben (bzw. in der Gruppe teilen). Es ist erlaubt zu "übertrieben" und Mimik und Gestik einzusetzen: "Die Wolfsshow genießen!".
-* Gefühle aufschreiben, das stärkste (die zwei stärksten) unterstreichen.
+* Beobachtung: Versuchen die Situation bzw. einen Teil davon objektiv zu beschreiben. (Wenn das nicht geht darf der Schritt natürlich auch übersprungen oder verschoben werden. Der Kontakt zu sich selbst ist hier wichtiger als eine bestimmte Reihenfolge.) 
+* Gefühle und Körperempfindungen aufschreiben, das stärkste (die zwei stärksten) unterstreichen.
 * Bedürfnisse herausfinden, 1-2 unterstreichen.
 * Bitte. Dabei bewusst sein dass es mehrere Optionen gibt:
 ** Handlungsbitte/'''Lösungsbitte''' ("Magst du mir jetzt sagen ob du bereit bist morgen den Müll raus zu tragen?") 
@@ -418,6 +416,8 @@ Dieser Tanz ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritt
 ===Ärger/Scham Tanz===
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/AergerUndScham.png]]
+
+
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
@@ -457,7 +457,7 @@ Mein Glaubenssatz ist '''ein Satz den ich selbst gemacht habe'''. Ich kann ihn a
 
 Der schwierigste Teil dieser Prozessarbeit ist vermutlich den Glaubenssatz herauszufinden. Hier sind zwei mögliche Wege:
 * Was sind Träume die ich noch nie erfüllt habe? Welche Gedanken kommen dazu hoch? => Glaubenssatz
-* Unangenehme Situation die sich wiederholt. => Bewertung => Glaubenssatz
+* Unangenehme Situation die sich wiederholt. => Bewertung/Was wurde gesagt oder getan bevor du reagiert hast? => Glaubenssatz
 
 Formuliere den Glaubenssatz möglichst mit "Ich  bin..." oder "Ich bin nicht...". Einige Beispiele für unangenehme Glaubenssätze:      
 
@@ -475,6 +475,15 @@ Formuliere den Glaubenssatz möglichst mit "Ich  bin..." oder "Ich bin nicht..."
 Zusätzlich zum Glaubenssatz gibt es meistens einen '''Neben-Glaubenssatz'''. Der Neben-Glaubenssatz soll eigentlich gegen den Haupt-Glaubenssatz wirken. Er unterstützt ihn aber indirekt. Die beiden Glaubenssätze bilden dann einen Teufelskreis der schwierig zu durchdringen ist. Der Haupt-Glaubenssatz drückt aus was ich bin und der Neben-Glaubenssatz drückt aus was ich soll: "Das eine bin ich und deshalb muss ich." Den Neben-Glaubenssatz möglichst mit "Ich muss..." oder "Ich sollte..." formulieren. 
 
 Beispiel: Ich bin wertlos. => Ich muss ständig arbeiten, etwas sinnvolles tun. 
+
+Der Ablauf wird durch folgendes Spielfeld dargestellt. Vielleicht mitschreiben wenn dieser Tanz alleine getanzt wird, um die Veränderung der Gefühle besser beobachten zu können.  Falls sich die Gefühle bei Schritt 7. im Vergleich zum Anfang nicht verändert haben wurde vielleicht der Haupt-Glaubenssatz noch nicht gefunden. 
+
+Der Schritt 5. löst vielleicht schmerzhafte Gefühle aus. Genug Zeit lassen bis Entspannung/Erleichterung spürbar ist. Bei diesem Tanz nicht "soooooolcheee" sonder "solche" Schritte machen. Manchmal sind die Gefühle nicht so intensiv wie erwartet: "Gefühllosigkeit ist auch ein Gefühl." 
+
+Nachdem 
+* dir bewusst ist dass dir der Glaubenssatz gedient hat und 
+* du bereit für neue Strategien bist um beide Bedürfnisse zu erfüllen
+darfst du dich vom Glaubenssatz verabschieden. 
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Glaubenssatz.png]] 
 
