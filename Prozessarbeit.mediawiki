@@ -493,7 +493,7 @@ Erst dort, wo ich mich eben '''traue, mich auch um die Erfüllung all dieser tol
 
 ===Nie etwas falsch machen=== 
 
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Nichts_falsches_tun.png">
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
 
 * Bei der Beobachtungskarte wird beschrieben um welches '''Ereignis''' es geht.
 
@@ -514,6 +514,11 @@ Erst dort, wo ich mich eben '''traue, mich auch um die Erfüllung all dieser tol
 * Die Tanzpartner in einer Gruppe können bei der Suche nach den Bedürfnissen und bei der Strategieentwicklung unterstützen.
 
 * Bei Bedarf kann der Tänzer danach noch sich selbst oder einer anderen Person eine Bitte stellen.
+
+Hier ist noch ein alternatives Spielfeld, bei dem die Bedürfnisse etwas detaillierter dargestellt sind. Es kann für
+bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn, ErzieherIn, MediatorIn) übernehmen. 
+
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
