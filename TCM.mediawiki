@@ -6,9 +6,9 @@
 
 {| class="wikitable"
 |-
-| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Meridiankarten&Merkhilfen.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Meridiankarten.svg]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Merkhilfen.svg]]
+| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Meridiankarten&Merkhilfen.pdf|Meridiankarten&Merkhilfen.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Meridiankarten.svg|Meridiankarten.svg]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Merkhilfen.svg|Merkhilfen.svg]]
 |-
-| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Mu&Shu-Punkte.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Mu&Shu-Punkte.svg]]
+| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Mu&Shu-Punkte.pdf|Mu&Shu-Punkte.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Mu&Shu-Punkte.svg|Mu&Shu-Punkte.svg]]
 |-
 |}
 
