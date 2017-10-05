@@ -699,7 +699,10 @@ Das innere Team ist ein Modell von Friedemann Schulz von Thun. Er hat es 1998 in
 
 Die Pluralität des menschlichen Innenlebens wird mit der Metapher eines Teams und seines Leiters dargestellt. Das soll die Selbstklärung in zwiespältigen Situationen unterstützen und damit die Voraussetzung für eine klare und authentische Kommunikation nach außen bieten. 
 
-Ich verwende "innteres Team" hier auch als Überbegriff für eine Vielzahl an Modellen die (mehrere) "Persönlichkeitsinstanzen" nutzen um unser Innenleben zu erklären. 
+Die Idee der inneren Pluralität is natürlich schon viel älter. Schulz von Thun zitiert z. B. [https://de.wikipedia.org/wiki/Plutarch Plutarch], einen griechischen Schriftsteller:
+http://www.inneres-team.de/wp-content/uploads/2013/11/PlutarchZitat.jpg
+
+Ich verwende "inneres Team" hier als Überschrift für eine Vielzahl an Modellen die mehrere Persönlichkeits-Instanzen/Anteile nutzen um unser Innenleben zu erklären. 
 
 Siehe auch:
 
@@ -707,25 +710,6 @@ Siehe auch:
 * https://www.schulz-von-thun.de/die-modelle/das-innere-team
 * https://de.wikipedia.org/wiki/Inneres_Team
 
-=== Hilfs-Ich ===
-
-https://de.wikipedia.org/wiki/Hilfs-Ich 
-
-=== Ego State Therapie ===
-
-https://de.wikipedia.org/wiki/Ego-State-Therapie
-
-=== Ich-Zustände nach Eric Berne ===
-
-https://de.wikipedia.org/wiki/Eric_Berne#Entdeckung_der_Ich-Zust.C3.A4nde
-
-=== Autokommunikation ===
-
-https://de.wikipedia.org/wiki/Autokommunikation
-
-=== Voice Dialog ===
-
-https://de.wikipedia.org/wiki/Stimmendialog
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
@@ -749,7 +733,6 @@ Der Schutz des eigenen Selbstwertes schreit oft schon einmal vorbeugend sehr lau
 
 Siehe auch [[Prozessarbeit#%C3%84rgerscham-tanz|Ärger/Scham Tanz]]
 
-
 === Inneres Kind vs. innere ErwachseneR ===
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
@@ -758,7 +741,27 @@ Siehe auch [[Prozessarbeit#%C3%84rgerscham-tanz|Ärger/Scham Tanz]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Freud ==
+=== Hilfs-Ich ===
+
+https://de.wikipedia.org/wiki/Hilfs-Ich 
+
+=== Ego State Therapie ===
+
+https://de.wikipedia.org/wiki/Ego-State-Therapie
+
+=== Ich-Zustände nach Eric Berne ===
+
+https://de.wikipedia.org/wiki/Eric_Berne#Entdeckung_der_Ich-Zust.C3.A4nde
+
+=== Autokommunikation ===
+
+https://de.wikipedia.org/wiki/Autokommunikation
+
+=== Voice Dialog ===
+
+https://de.wikipedia.org/wiki/Stimmendialog
+
+== Sigmund Freud ==
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
