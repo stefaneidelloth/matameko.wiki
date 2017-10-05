@@ -2,13 +2,13 @@
 * Die *.pdf Datei z.B. zweiseitig auf etwas dickeres Papier drucken.
 * Die *.svg Dateien wurden mit [http://www.inkscape.org Inkscape] erstellt und können den eigenen Bedürfnissen angepasst werden.
 
-[[Image: Meridiankarten.png]] [[Image: Merkhilfe.png]]
+[[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Meridiankarten.png]] [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Merkhilfe.png]]
 
 {| class="wikitable"
 |-
-| [[Media: Meridiankarten&Merkhilfen.pdf]] || [[Media: Meridiankarten.svg]] || [[Media: Merkhilfen.svg]]
+| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Meridiankarten&Merkhilfen.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Meridiankarten.svg]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Merkhilfen.svg]]
 |-
-| [[Media: Mu&Shu-Punkte.pdf]] || [[Media: Mu&Shu-Punkte.svg]]
+| [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/pdf/Mu&Shu-Punkte.pdf]] || [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/svg/Mu&Shu-Punkte.svg]]
 |-
 |}
 
