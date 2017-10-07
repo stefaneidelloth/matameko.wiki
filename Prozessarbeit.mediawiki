@@ -847,12 +847,14 @@ Quellen:
 
 === Marshall Rosenberg / Gewaltfreie Kommunikation ===
 
-Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst und verbreitete seine Methode der "Gewaltfreien Kommunikation". Er selbst sagt, dass sein Konzept nichts Neues beinhalte, "Alles, was in die GFK integriert wurde, ist schon seit Jahrhunderten bekannt. Es geht also darum, uns an etwas zu erinnern, das wir bereits kennen".
+Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst. Ein Hinweis durch Michael Hakeem an der Universität Wisconsin–Madison, dass Psychologie und Psychatrie gefährlich seien weil in diesen Bereichen Wissenschaft und Werturteile vermischt würden, scheint ihn auch geprägt zu haben.
+  
+Rosenberg sagt selbst über sein Konzept der '''Gewaltfreien Kommunikation''' dass sie nichts Neues beinhalte, "Alles, was in die GFK integriert wurde, ist schon seit Jahrhunderten bekannt. Es geht also darum, uns an etwas zu erinnern, das wir bereits kennen".
 
 Siehe auch:
 
 * [[GFK]]
-* https://de.wikipedia.org/wiki/Marshall_B._Rosenberg 
+* https://en.wikipedia.org/wiki/Marshall_Rosenberg
 * https://www.cnvc.org/
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
@@ -926,6 +928,8 @@ Siehe auch:
 * Leitfaden zum Begleiten: http://thework.com/sites/thework/deutsch/downloads/LeitfadenZumBegleiten.pdf
 * Arbeitsblatt: http://thework.com/sites/thework/deutsch/downloads/Arbeitsblatt_UntersucheEineUberzeugung.pdf
 * Auszug aus Buch: http://thework.com/sites/thework/downloads/little_book/German_LB.pdf
+
+[[Prozessarbeit|Inhaltsverzeichnis]] 
 
 === Ishin Yoshimoto / Naikan ===
 
