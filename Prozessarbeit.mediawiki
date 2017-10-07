@@ -810,7 +810,7 @@ Siehe [[Prozessarbeit#Sigmund_Freud__Strukturmodell_der_Psyche| Sigmund Freud]]
 
 Der Folgende Teil gibt eine Übersicht zu Persönlichkeiten die ich interessant finde und ist als Anregung für weitere Recherchen zum Theme Prozessarbeit gedacht.  
 
-== Byron Katie / The Work ==
+=== Byron Katie / The Work ===
 
 The Work von Byron Katie beschäftig sich mit folgenden Fragen in Bezug auf eiger Glaubenssätze und Gedanken:
 
@@ -826,7 +826,7 @@ Siehe auch:
 * Arbeitsblatt: http://thework.com/sites/thework/deutsch/downloads/Arbeitsblatt_UntersucheEineUberzeugung.pdf
 * Auszug aus Buch: http://thework.com/sites/thework/downloads/little_book/German_LB.pdf
 
-== Sigmund Freud / Strukturmodell der Psyche ==
+=== Sigmund Freud / Strukturmodell der Psyche ===
 
 Die Modelle von [https://de.wikipedia.org/wiki/Sigmund_Freud Sigmund Freud] sind meiner Meinung nach mit Vorsicht zu genießen, so ist z. B. seine Prägung des Begriffes [https://de.wikipedia.org/wiki/Penisneid Penisneid] umstrittten (was vielleicht teilweise auf die Zeit zurückzuführen ist).
 
@@ -844,7 +844,7 @@ Erik H. Erikson entwickelte das Modell der Entwicklungsphasen weiter, siehe: [ht
 
 [[Prozessarbeit|Inhaltsverzeichnis]]
 
-== Carl Rogers ==
+=== Carl Rogers / Gesprächstherapie ===
 
 Carl Rogers hat die '''Klientenzentrierten Gesprächstherapie''' entwickelt und die '''Humanistische Psychologie''' geprägt.
 
@@ -860,9 +860,9 @@ Quellen:
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Marshall Rosenberg /Gewaltfreie Kommunikation ==
+=== Marshall Rosenberg /Gewaltfreie Kommunikation ===
 
-Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst und verbreitete die Methode der "Gewaltfreien Kommunikation". Er selbst sagte, dass sein Konzept nichts Neues beinhalte, "Alles, was in die GFK integriert wurde, ist schon seit Jahrhunderten bekannt. Es geht also darum, uns an etwas zu erinnern, das wir bereits kennen".
+Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst und verbreitete seine Methode der "Gewaltfreien Kommunikation". Er selbst sagt, dass sein Konzept nichts Neues beinhalte, "Alles, was in die GFK integriert wurde, ist schon seit Jahrhunderten bekannt. Es geht also darum, uns an etwas zu erinnern, das wir bereits kennen".
 
 Siehe auch:
 
@@ -872,7 +872,7 @@ Siehe auch:
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Jacques Salomé / ESPERE ==
+=== Jacques Salomé / ESPERE ===
 
 Verwandt mit der Gewaltfreien Kommunikation ist die Methode ESPERE von Jacques Salomé, die auch als "Einfühlsame Kommunikation" bezeichnet wird.
 
@@ -890,7 +890,7 @@ Jacques Salomé empfielt u.a. für eine klarere Kommunikation externe Visualisie
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Friedemann Schulz von Thun / Miteinander reden ==
+=== Friedemann Schulz von Thun / Miteinander reden ===
 
 Ein Literatur-Klassiker zum Thema Kommunikation ist die Buchreihe '''Miteinander Reden''' von Friedmann Schulz von Thun. In der GFK gibt es das Modell der "Giraffenohren" und "Wolfsohren", die jeweils nach innen oder außen gerichtet sein können. Das Modell der vierdimensionalen Botschaften nach Friedmann Schulz von Thun kann uns auch dabei unterstützen, dem Gegenüber differenziert zuzuhören. Das Modell der Werte- und Entwicklungsquadrate kann z.B. bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweilen Werte beharren. 
 
@@ -901,7 +901,43 @@ Siehe auch:
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Ishin Yoshimoto / Naikan ==
+=== Naomi Aldort / Von der Erziehung zur Einfühlung ===
+
+"Von der Erziehung zur Einfühlung" ist ein sehr schönes Buch von Naomi Aldort, nicht nur für Eltern sondern auch für Menschen die sich mit ihrem inneren Kind befassen möchten. 
+
+"Zwar sind wir es leid, ständig zu schimpfen, Konsequenzen anzudrohen oder sonstwie Druck auszuüben, doch alle Welt scheint davon überzeugt zu sein, dass es eben leider nicht anders geht. Naomi Aldort zeigt uns, wie wir den alltäglichen Erziehungskampf beenden, die Waffen niederlegen und dennoch dafür sorgen können, dass unsere Kinder gedeihen."
+
+Sieh auch:
+
+* http://www.bookbutler.de/compare?isbn=9783936855647
+* https://www.youtube.com/watch?v=54u9rXa3D1A 
+
+[[Prozessarbeit|Inhaltsverzeichnis]] 
+
+=== Naomi Feil / Validation === 
+
+Naomi Feil hat die Methode '''Validation''' für den Umgang mit dementen oder verwirrten, alten Menschen entwickelt. Die Validation bietet den Betroffenen eine bessere Lebensqualität und erleichtert den Pflegenden ihre Aufgabe.
+
+Siehe auch:
+
+* https://www.youtube.com/watch?v=ESqfW_kyZq8
+* https://vfvalidation.org
+
+[[Prozessarbeit|Inhaltsverzeichnis]] 
+
+=== Luc Nicon / TIPI ===
+
+Luc Nicon entwickelte in Frankreich eine „Technik zur Identifizierung unbewusster Ängste auf Körperebene“, kurz „Tipi“ genannt. 
+
+Siehe auch:
+
+* "Befreit von alten Mustern. Tipi - eine Körperreise zum Ursprung unserer Emotionen und Ängste": http://www.bookbutler.com/compare?isbn=9783873877764 
+
+* Interview mit Luc Nicon: https://www.youtube.com/watch?v=jg6ZeAMOJ6Q
+
+[[Prozessarbeit|Inhaltsverzeichnis]] 
+
+=== Ishin Yoshimoto / Naikan ===
 
 Eine Methode der Selbstreflexion ist Naikan. Sie kommt aus dem Japanischen und bedeutet „Innenschau“. Naikan wurde in den fünfziger Jahren vom Japaner Ishin Yoshimoto entwickelt und im japanischen Strafvollzug verwendet. Die Methode basiert auf drei Fragen in Bezug auf die Beziehung zu einer weiteren Person:
 
@@ -915,51 +951,11 @@ https://de.wikipedia.org/wiki/Naikan
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-== Keizo Hashimoto / SOTAI ==
+=== Keizo Hashimoto / SOTAI ===
 
 Siehe https://en.wikipedia.org/wiki/Sotai
 
-[[Prozessarbeit|Inhaltsverzeichnis]]  
-
-== Luc Nicon / TIPI ==
-
-Luc Nicon entwickelte in Frankreich eine „Technik zur Identifizierung unbewusster Ängste auf Körperebene“, kurz „Tipi“ genannt. 
-
-Siehe auch:
-
-* "Befreit von alten Mustern. Tipi - eine Körperreise zum Ursprung unserer Emotionen und Ängste": http://www.bookbutler.com/compare?isbn=9783873877764 
-
-* Interview mit Luc Nicon: https://www.youtube.com/watch?v=jg6ZeAMOJ6Q
-
 [[Prozessarbeit|Inhaltsverzeichnis]] 
-
-== Naomi Feil / Validation == 
-
-Naomi Feil hat die Methode '''Validation''' für den Umgang mit dementen oder verwirrten, alten Menschen entwickelt. Die Validation bietet den Betroffenen eine bessere Lebensqualität und erleichtert den Pflegenden ihre Aufgabe.
-
-Siehe auch:
-
-* https://www.youtube.com/watch?v=ESqfW_kyZq8
-* https://vfvalidation.org
-
-[[Prozessarbeit|Inhaltsverzeichnis]] 
-
-== Naomi Aldort / Von der Erziehung zur Einfühlung == 
-
-"Von der Erziehung zur Einfühlung" ist ein sehr schönes Buch von Naomi Aldort, nicht nur für Eltern sondern auch für Menschen die sich mit ihrem inneren Kind befassen möchten. 
-
-"Zwar sind wir es leid, ständig zu schimpfen, Konsequenzen anzudrohen oder sonstwie Druck auszuüben, doch alle Welt scheint davon überzeugt zu sein, dass es eben leider nicht anders geht. Naomi Aldort zeigt uns, wie wir den alltäglichen Erziehungskampf beenden, die Waffen niederlegen und dennoch dafür sorgen können, dass unsere Kinder gedeihen."
-
-Sieh auch:
-
-* http://www.bookbutler.de/compare?isbn=9783936855647
-* https://www.youtube.com/watch?v=54u9rXa3D1A 
-
-[[Prozessarbeit|Inhaltsverzeichnis]] 
-
- 
-
-
 
 == Notizbereich/weitere Gedanken ==
 
