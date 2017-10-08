@@ -444,10 +444,10 @@ Ein Gefühl ist etwas dass sich meistens "körperlich wahrnehmen" lässt. Welche
 * Angst im unteren Bauch (Kribbeln)
 * Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
 
-Wenn eine Person Empathie für ihre Gefühle erhält kann es sein, dass sich die **Körperempfindung verändert**: "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich in Trauer umgewandelt."
+Wenn eine Person Empathie für ihre Gefühle erhält, verändert sich oft die **Körperempfindung**: "Der Ärger ist von hier nach da gewandert. Und jetzt hat sich die Anspannung in Trauer umgewandelt."
 
-Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielstein auf einer [[Körperkarte|GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen]] zu bewegen. 
+Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielstein auf einer [[Körperkarte|GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen]] zu bewegen oder in der Vorstellung den eigenen Körper zu "scannen" (Spür ich etwas in den Händen? Spür ich etwas in den Armen? usw.).
 
-Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachspüren, wann der eigene **Körper eine Resonanz zeigt**.
+Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachgespürt, wann der eigene **Körper eine Resonanz zeigt**.
 
 [[Inhaltsverzeichnis|GFK]]
