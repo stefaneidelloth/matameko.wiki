@@ -436,18 +436,18 @@ Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g8fc554199a16468cb25d4e881
 
 ## Gefühle wahrnehmen
 
-Unter einem Gefühl verstehe ich etwas, das ich "körperlich wahrnehmen" kann. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
-* Trauer im Hals (Kloß im Hals)
+Ein Gefühl ist etwas dass sich meistens "körperlich wahrnehmen" lässt. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Hier einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
+* Trauer im Rücken oder/und Herzen
 * Wut im Hals (Kloß im Hals)
 * Wut im Nacken (Verspannung)
 * Angst in den Händen (Schwitzehände)
 * Angst im unteren Bauch (Kribbeln)
 * Angst im oberen Bauch (Muskulatur unter Brustbein zieht sich zusammen)
 
-Wenn eine Person von ihren Gefühlen erzählt und Empathie erhält kann es sein, dass sich die **Körperempfindung verändert**. "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich aufgelöst."
+Wenn eine Person Empathie für ihre Gefühle erhält kann es sein, dass sich die **Körperempfindung verändert**: "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich in Trauer umgewandelt."
 
-Um solche Prozesse darzustellen kann z. B. eine **Körperkarte** helfen auf der ein Spielstein bewegt wird. 
+Um solche Prozesse auszudrücken/darzustellen kann z. B. eine [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen|Körperkarte]] helfen auf der ein Spielstein bewegt wird. 
 
-Wenn unklar ist welches Gefühl gerade vorliegt kann die **Gefühlstabelle** zur Hilfe genommen werden: die Wörter nach und nach durchlesen und nachspüren, wann der Körper **eine Resonanz zeigt**.
+Zur **Identifikation von Gefühlen** kann eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachspüren, wann der **Körper eine Resonanz zeigt**.
 
 [[Inhaltsverzeichnis|GFK]]
