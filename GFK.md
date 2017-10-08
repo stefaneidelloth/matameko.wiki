@@ -446,7 +446,7 @@ Ein Gefühl ist etwas dass sich meistens "körperlich wahrnehmen" lässt. Welche
 
 Wenn eine Person Empathie für ihre Gefühle erhält kann es sein, dass sich die **Körperempfindung verändert**: "Der Ärger ist von hier nach da gewandert. Und jetzt hat er sich in Trauer umgewandelt."
 
-Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielstein auf einer [[GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen|Körperkarte]] zu bewegen. 
+Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielstein auf einer [[Körperkarte|GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen]] zu bewegen. 
 
 Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachspüren, wann der eigene **Körper eine Resonanz zeigt**.
 
