@@ -447,39 +447,7 @@ Siehe auch:
 
 == Sieben Segmente ==
 
-Siehe 
-
-Bei der Vegeto-Therapie nach [https://de.wikipedia.org/wiki/Wilhelm_Reich Wilhelm Reich] spielen der Atem und die Segmentarbeit eine wichtige Rolle. Reich unterteilt die Muskelpanzerung funktionell in sieben Segmente:
-
-* Augen (Lebensangst, Scheu gesehen zu werden)
-* Mund (frühkindliche Erfahrungen mit Saugen, Beißen, Erbrechen, Ausdruck von Aggression)
-* Hals (Kommunikation, Anforderung die eigene Wahrheit zum Ausdruck zu bringen)
-* Brustkorb (Mangel an oder Angst vor Liebe und Zuneigung, Angst verlassen zu werden
-* Zwerchfell
-* Bauch 
-* Becken (Angst und Verwirrung in Bezug auf sexuelle Gefühle, Geerdet sein, In-der-Welt-Stehen)
-
-
-Diese Einteilung ist nicht strukturell zu verstehen, sondern wurde nach den Gründen der Verspannung und ihrer Auswirkungen in diesen Bereichen vorgenommen. Die Verkrampfung der Muskulatur sei körperliche Folge des Verdrängungsprozesses sowie die Grundlage seiner Aufrechterhaltung. Reich betont, dass nie einzelne Muskeln, sondern immer Muskelgruppen, die einer bestimmten Funktionseinheit angehören, in Spannung geraten und die Struktur des Muskelpanzers und den Körperausdruck bestimmen.
-
-Diese Annahmen waren ein Bruch mit dem klassischen, auf sprachliche Kommunikation beschränkten psychoanalytischen Behandlungsverfahren und führten zur Ausbildung körpertherapeutischer Methoden.
-
-Bei einer Vegeto-Sitzung, die meist im Liegen stattfindet, erfolgt zunächst eine Energieaufladung durch intensives Atmen, manuellen Druck oder Bewegung. Danach folgt eine Phase der Entladung, in der Gefühle ausgedrückt werden. Dann kommt eine Phase der Regeneration und zum Schluß die Integrationsphase.
-
-Die Arbeiten Reichs polarisierten sehr stark. Die frühen Beiträge im Rahmen der Psychoanalyse fanden breite Zustimmung, doch schon sein Postulat der orgastischen Potenz als Therapieziel traf auf Skepsis und, insbesondere bei Freud, auf Ablehnung. Die Fortentwicklung der Charakteranalyse zur Vegetotherapie, also die Begründung der Körperpsychotherapie, wurde von der Mehrheit seiner psychotherapeutischen Kollegen als Irrweg betrachtet.
-
-Albert Einstein, der 1941 privat Reichs Messungen an einem Orgonakkumulator überprüfte, konnte Reichs Postulat einer noch unerforschten Energieart nicht bestätigen. Er gab Reich eine konventionelle Interpretation der beobachteten Phänomene und schrieb ihm: „Ich hoffe, dass dies Ihre Skepsis entwickeln wird, dass Sie sich nicht durch eine an sich verständliche Illusion trügen lassen.“
-
-
-
-Siehe auch:
-
-* https://de.wikipedia.org/wiki/Orgon#Vegetotherapie
-* Kapitel "Segmentarbeit" im Buch [http://www.bookbutler.com/compare?isbn=9783591084048 WasserTanzen] von Aman Schröter und Arjana C. Brunschwiler
-* https://www.youtube.com/watch?v=4du3_mAHTWY
-
-
-
+Siehe [[Prozessarbeit#Wilhelm_Reich__VegoTherapie|Wilhelm Reich / Vego-Therapie]]
 
 == Das Tanzparkett ==
 
@@ -740,15 +708,9 @@ Nachdem
 * du bereit für neue Strategien bist um beide Bedürfnisse zu erfüllen
 darfst du dich vom Glaubenssatz freundlich verabschieden.<br> 
 
-Eine interessante Alternative zu diesem Tanz ist noch [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Byron_Katie__The_Work|The Work nach Byron Katie]]. 
-
- 
+Eine interessante Ergänzung zu diesem Tanz ist [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Byron_Katie__The_Work|The Work nach Byron Katie]]. 
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
-
-
- 
-
 
 == Das innere Team ==
 
@@ -869,45 +831,49 @@ Erik H. Erikson entwickelte das Modell der Entwicklungsphasen weiter, siehe: [ht
 
 [[Prozessarbeit|Inhaltsverzeichnis]]
 
-== Wilhelm Reich / Vego-Therapie ==
+=== Wilhelm Reich / Vego-Therapie ===
 
-Bei der Vegeto-Therapie nach [https://de.wikipedia.org/wiki/Wilhelm_Reich Wilhelm Reich] spielen der Atem und die Segmentarbeit eine wichtige Rolle. Reich unterteilt die "Muskelpanzerung" funktionell in sieben Segmente:
+Bei der Vegeto-Therapie nach [https://de.wikipedia.org/wiki/Wilhelm_Reich Wilhelm Reich] spielen der Atem und die '''Segmentarbeit''' eine zentrale Rolle. Reich unterteilt die '''Muskelpanzerung''' funktionell in sieben Segmente:
 
-* Augen
-* Mund
-* Hals
-* Brustkorb
-* Zwerchfell
-* Bauch 
-* Becken
+* Augen (z. B. Lebens-Freude/-Angst, Scheu gesehen zu werden)
+* Mund (z. B. frühkindliche Erfahrungen mit Saugen, Beißen, Erbrechen)
+* Hals (z. B. Kommunikation, die eigene Wahrheit zum Ausdruck bringen)
+* Brustkorb (z. B. Mangel an- oder Angst vor Liebe und Zuneigung, Sorge verlassen zu werden)
+* Zwerchfell (z.B. )
+* Bauch (z. B. )
+* Becken (z. B. Geerdet sein, In-der-Welt-Stehen, Angst und Verwirrung in Bezug auf sexuelle Gefühle)
 
-Diese Einteilung ist nicht strukturell zu verstehen, sondern wurde nach den Gründen der Verspannung und ihrer Auswirkungen in diesen Bereichen vorgenommen. Die Verkrampfung der Muskulatur sei körperliche Folge des Verdrängungsprozesses sowie die Grundlage seiner Aufrechterhaltung. Reich betont, dass nie einzelne Muskeln, sondern immer Muskelgruppen, die einer bestimmten Funktionseinheit angehören, in Spannung geraten und die Struktur des Muskelpanzers und den Körperausdruck bestimmen.
+Diese Einteilung ist nicht strukturell zu verstehen, sondern wurde '''nach den Gründen der Verspannung und ihrer Auswirkungen''' in diesen Bereichen vorgenommen. '''Die Verkrampfung der Muskulatur sei körperliche Folge des Verdrängungsprozesses sowie die Grundlage seiner Aufrechterhaltung'''. Reich betont, dass nie einzelne Muskeln, sondern immer '''Muskelgruppen''', die einer bestimmten Funktionseinheit angehören, in Spannung geraten und die Struktur des Muskelpanzers und den Körperausdruck bestimmen.
 
 Diese Annahmen waren ein Bruch mit dem klassischen, auf sprachliche Kommunikation beschränkten psychoanalytischen Behandlungsverfahren und führten zur Ausbildung körpertherapeutischer Methoden.
 
-Bei einer Vegeto-Sitzung, die meist im Liegen stattfindet, erfolgt zunächst eine Energieaufladung durch intensives Atmen, manuellen Druck oder Bewegung. Danach folgt eine Phase der Entladung, in der Gefühle ausgedrückt werden. Dann kommt eine Phase der Regeneration und zum Schluß die Integrationsphase.
+Eine Vegeto-Sitzung, die meist im Liegen stattfindet, besteht aus vier Phasen: 
+* eine '''Energieaufladung''' durch intensives Atmen, manuellen Druck oder Bewegung
+* eine Phase der '''Entladung''', in der Gefühle ausgedrückt werden
+* die '''Regenerationsphase''' und zum Schluß 
+* die '''Integrationsphase'''.
 
-Die Arbeiten Reichs polarisierten sehr stark. Die frühen Beiträge im Rahmen der Psychoanalyse fanden breite Zustimmung, doch schon sein Postulat der orgastischen Potenz als Therapieziel traf auf Skepsis und, insbesondere bei Freud, auf Ablehnung. Die Fortentwicklung der Charakteranalyse zur Vegetotherapie, also die Begründung der Körperpsychotherapie, wurde von der Mehrheit seiner psychotherapeutischen Kollegen als Irrweg betrachtet.
+Die '''Arbeiten Reichs polarisierten sehr stark'''. Die frühen Beiträge im Rahmen der Psychoanalyse fanden noch breite Zustimmung. Sein Postulat der orgastischen Potenz als Therapieziel traf schon auf Skepsis und, insbesondere bei Freud, auf Ablehnung. Die Fortentwicklung der Charakteranalyse zur Vegetotherapie, also die Begründung der Körperpsychotherapie, wurde von der Mehrheit seiner psychotherapeutischen Kollegen als Irrweg betrachtet.
 
-Albert Einstein, der 1941 privat Reichs Messungen an einem Orgonakkumulator überprüfte, konnte Reichs Postulat einer noch unerforschten Energieart nicht bestätigen. Er gab Reich eine konventionelle Interpretation der beobachteten Phänomene und schrieb ihm: „Ich hoffe, dass dies Ihre Skepsis entwickeln wird, dass Sie sich nicht durch eine an sich verständliche Illusion trügen lassen.“
+Albert Einstein, der 1941 privat Reichs Messungen an einem Orgonakkumulator überprüfte, konnte Reichs Postulat einer noch unerforschten Energieart nicht bestätigen. Er gab Reich eine konventionelle Interpretation der beobachteten Phänomene und schrieb ihm: "Ich hoffe, dass dies Ihre Skepsis entwickeln wird, dass Sie sich nicht durch eine an sich verständliche Illusion trügen lassen."
 
-Hörer Alexander Lowen wurde mit einer Abwandlung der Reichschen Therapie, genannt [https://de.wikipedia.org/wiki/Bioenergetische_Analyse Bioenergetische Analyse] zu einem bekannten Körperpsychotherapeuten. Lowen begann in den 1950er Jahren mit seinen Patienten im Stehen körperlich zu arbeiten. Das hatte es bis dahin im psychotherapeutischen Kontext noch nicht gegeben.
+Alexander Lowen wurde mit einer Abwandlung der Reichschen Therapie, genannt [https://de.wikipedia.org/wiki/Bioenergetische_Analyse Bioenergetische Analyse] zu einem bekannten Körperpsychotherapeuten. Lowen begann in den 1950er Jahren mit seinen Patienten im Stehen körperlich zu arbeiten. Das hatte es bis dahin im psychotherapeutischen Kontext noch nicht gegeben.
 
 Siehe auch:
 
 * https://de.wikipedia.org/wiki/Orgon#Vegetotherapie
-* Kapitel "Segmentarbeit" im Buch [http://www.bookbutler.com/compare?isbn=9783591084048 WasserTanzen] von Aman Schröter und Arjana C. Brunschwiler
-
+* Kapitel "Segmentarbeit" im Buch [http://www.bookbutler.com/compare?isbn=9783591084048 WasserTanzen] von Arjana C. Brunschwiler und Aman Schröter
 
 === Carl Rogers / Gesprächstherapie ===
 
-Carl Rogers hat die '''Klientenzentrierten Gesprächstherapie''' entwickelt und die '''Humanistische Psychologie''' geprägt.
+Carl Rogers hat die '''Klientenzentrierten Gesprächstherapie''' entwickelt und die '''Humanistische Psychologie''' stark geprägt.
 
-Rogers betont weniger die Interaktion der Instanzen nach Freud (Ich, Über-Ich und Es) und mehr die Entwicklung des Selbstkonzeptes und dessen Einfluss auf die Erfahrung. Er geht davon aus dass Menschen ein Potential zur eigenen Entwicklung innehaben und '''relativiert die triebtheoretischen Annahmen Freuds'''. 
+Rogers betont weniger die Interaktion der Instanzen nach Freud (Ich, Über-Ich und Es) und mehr die Entwicklung des Selbstkonzeptes und dessen Einfluss auf die Erfahrung. Er geht davon aus dass Menschen ein '''Potential zur eigenen Entwicklung''' innehaben und '''relativiert die triebtheoretischen Annahmen Freuds'''. 
 
-Rogers Grundannahmen werden durch später entwickelte psychologische Theorien gestützt und ergänzt, z.B. durch die [https://de.wikipedia.org/wiki/Bindungstheorie Bindungstheorie].
+Rogers Grundannahmen werden durch später entwickelte psychologische Theorien gestützt und ergänzt, z.B. durch die [https://de.wikipedia.org/wiki/Bindungstheorie Bindungstheorie] nach John Bowlby, James Robertson und Mary Ainsworth.
+(Das [https://de.wikipedia.org/wiki/Bonding_(Psychotherapie) Bonding] ist nochmal etwas anderes.)
 
-Die von Rogers entwickelte These, dass der Erfolg einer Psychotherapie im Wesentlichen von einer bestimmten Qualität der therapeutischen Beziehung abhängt, gilt inzwischen als allgemein anerkannte Lehrmeinung.
+Die von Rogers entwickelte These, dass der Erfolg einer Psychotherapie im Wesentlichen von einer bestimmten '''Qualität der therapeutischen Beziehung''' abhängt, gilt inzwischen als allgemein anerkannte Lehrmeinung.
 
 Quellen:
 * https://de.wikipedia.org/wiki/Carl_Rogers
@@ -915,11 +881,9 @@ Quellen:
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
 
-
-
 === Marshall Rosenberg / Gewaltfreie Kommunikation ===
 
-Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst. Ein Hinweis durch Michael Hakeem an der Universität Wisconsin–Madison, dass Psychologie und Psychatrie gefährlich seien weil in diesen Bereichen Wissenschaft und Werturteile vermischt würden, scheint ihn auch geprägt zu haben.
+Marshall Rosenberg wurde stark durch Carl Rogers beeinflusst. Ein Hinweis durch Michael Hakeem an der Universität Wisconsin–Madison, dass Psychologie und Psychatrie gefährlich seien weil in diesen Bereichen Wissenschaft und Werturteile vermischt würden, schien ihn auch stark geprägt zu haben.
   
 Rosenberg sagt selbst über sein Konzept der '''Gewaltfreien Kommunikation''' dass sie nichts Neues beinhalte, "Alles, was in die GFK integriert wurde, ist schon seit Jahrhunderten bekannt. Es geht also darum, uns an etwas zu erinnern, das wir bereits kennen".
 
@@ -933,7 +897,9 @@ Siehe auch:
 
 === Friedemann Schulz von Thun / Miteinander reden ===
 
-Ein Literatur-Klassiker zum Thema Kommunikation ist die Buchreihe '''Miteinander Reden''' von Friedmann Schulz von Thun. In der GFK gibt es das Modell der "Giraffenohren" und "Wolfsohren", die jeweils nach innen oder außen gerichtet sein können. Das Modell der vierdimensionalen Botschaften nach Friedmann Schulz von Thun kann uns auch dabei unterstützen, dem Gegenüber differenziert zuzuhören. Das Modell der Werte- und Entwicklungsquadrate kann z.B. bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweilen Werte beharren. 
+Ein Literatur-Klassiker zum Thema Kommunikation ist die Buchreihe '''Miteinander Reden''' von Friedmann Schulz von Thun. In der GFK gibt es das Modell der "Giraffenohren" und "Wolfsohren", die jeweils nach innen oder außen gerichtet sein können. Das Modell der '''vierdimensionalen Botschaften''' nach Friedmann Schulz von Thun kann uns auch dabei unterstützen, dem Gegenüber differenziert zuzuhören. Sein Modell der Werte- und Entwicklungsquadrate kann bei Konfliktsituationen als Visualisierung dienen, wenn zwei Konfliktpartner auf ihre jeweilen Werte beharren.
+
+Persönlich finde ich die Sprache welche von Schulz von Thun verwendet wird manchmal etwas gewöhnungsbedürftig. Es entstehen Teufelskreise, es wird gezankt, mit Schnäbeln gesprochen und ein Appell ausgedrückt, der zerstrittenen Haufen muss bewältigt werden, da hat der liebe Gott bei der Konstruktion des Menschen..., usw.  
 
 Siehe auch:
 
@@ -1034,7 +1000,6 @@ Siehe auch:
 * Interview mit Luc Nicon: https://www.youtube.com/watch?v=jg6ZeAMOJ6Q
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
-
 
 
 == Notizbereich/weitere Gedanken ==
