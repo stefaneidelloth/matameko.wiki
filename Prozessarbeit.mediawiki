@@ -452,7 +452,7 @@ Siehe [[Prozessarbeit#Wilhelm_Reich__VegoTherapie|Wilhelm Reich / Vego-Therapie]
 == Entwicklungsphasen ==
 
 Es gibt diverse Modelle für Entwicklungs-Phasen die ein Mensch während seines inneren Wachstums durchläuft.
-Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Ebenen/Weltsichten. Ein Beispiel nach Graves:
+Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Ebenen/Weltsichten. Ein (vereinfachtes) Beispiel nach Graves:
 
 * Magisch: In der frühen Kindheit wird noch kaum zwischen dem Ich und der Außenwelt unterschieden
 * Egozentrisch: Bildung eines Ich-Bewusstseins
