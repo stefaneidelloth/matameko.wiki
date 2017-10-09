@@ -449,6 +449,28 @@ Siehe auch:
 
 Siehe [[Prozessarbeit#Wilhelm_Reich__VegoTherapie|Wilhelm Reich / Vego-Therapie]]
 
+===  Entwicklungsphasen ===
+
+Es gibt diverse Modelle für Entwicklungs-Phasen die ein Mensch während seines inneren Wachstums durchläuft.
+Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Ebenen/Weltanschauungen. Ein Beispiel nach Graves:
+
+* Magisch: In der frühen Kindheit wird noch kaum zwischen dem Ich und der Außenwelt unterschieden
+* Egozentrisch: Bildung eines Ich-Bewusstseins
+* Konformistisch: Anpassung an die Spielregeln und das Wertesystem der Bezugsgruppe, z. B. Famile, Kindergarten
+* Rational: Rationales Verständis der Umgebung, analytisches Denken
+* Pluralistisch: Anerkennung unterschiedlicher Wertesysteme, Toleranz, Menschenrechtsbewegung, Nachhaltigkeit
+* Integral: Die bisherigen Ebenen "lösen sich gegeneinander ab und mögen sich nicht besonders". Hier ergänzen sie sich schließlich.  
+
+Siehe auch:
+* https://www.youtube.com/watch?v=V8_quqBPZXo
+* https://de.wikipedia.org/wiki/Clare_W._Graves
+* https://de.wikipedia.org/wiki/Stufenmodell_der_psychosozialen_Entwicklung
+* https://de.wikipedia.org/wiki/Maslowsche_Bed%C3%BCrfnishierarchie
+* https://de.wikipedia.org/wiki/Ich-Entwicklung
+* https://de.wikipedia.org/wiki/Pers%C3%B6nlichkeit#Entwicklung_der_Pers.C3.B6nlichkeit
+* https://de.wikipedia.org/wiki/Spiral_Dynamics
+
+
 == Das Tanzparkett ==
 
 Bei Seminaren zur Gewaltfreien Kommunikation nach Marshall Rosenberg werden öfters große '''Papierkarten auf den Boden''' gelegt um die [[Prozessarbeit#vier_schritte|Vier Schritte]] zu üben. Dabei bewegt sich eine Person von Karte zu Karte und wird so durch einen inneren Prozess oder ein Rollenspiel geführt. 
@@ -951,6 +973,10 @@ Jacques Salomé empfielt u.a. für eine klarere Kommunikation externe Visualisie
 * http://www.institut-espere.com/the-espere-method.html
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
+
+
+
+
 
 
 === Naomi Aldort / Von der Erziehung zur Einfühlung ===
