@@ -449,10 +449,10 @@ Siehe auch:
 
 Siehe [[Prozessarbeit#Wilhelm_Reich__VegoTherapie|Wilhelm Reich / Vego-Therapie]]
 
-== Sechs Entwicklungsphasen und drei Entwicklungsrichtungen ==
+== Entwicklungsphasen und Entwicklungsrichtungen ==
 
 Es gibt diverse Modelle für Entwicklungs-Phasen die ein Mensch während seines inneren Wachstums durchläuft.
-Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Ebenen/Weltsichten. Ein (vereinfachtes) Beispiel nach Graves:
+Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Ebenen/Weltsichten. Ein (vereinfachtes) Stufenmodell nach Graves:
 
 * Magisch: In der frühen Kindheit wird noch kaum zwischen dem Ich und der Außenwelt unterschieden
 * Egozentrisch: Bildung eines Ich-Bewusstseins
@@ -461,14 +461,14 @@ Die Modelle unterscheiden sich in der Anzahl und der Bezeichnung der Phasen/Eben
 * Pluralistisch: Anerkennung unterschiedlicher Wertesysteme, Toleranz, Menschenrechtsbewegung, Nachhaltigkeit
 * Integral: Die bisherigen Ebenen "lösen sich gegeneinander ab und mögen sich nicht besonders". Hier ergänzen sie sich schließlich.  
 
-Nach Markus Fischer lässt sich z. B. das Konzept der GFK nicht einer bestimmten Phase zuordnen. Es sei vielmehr so, dass die GFK diese Phasen beim inneren Wachstum selbst durchläuft bzw. in den den unterschiedlichen Phasen unterschiedlich interpretiert wird. 
+Nach Markus Fischer lässt sich z. B. das Konzept der GFK nicht einer bestimmten Phase zuordnen. Es sei vielmehr so, dass die GFK diese Phasen beim inneren Wachstum selbst durchläuft bzw. in den unterschiedlichen Phasen unterschiedlich interpretiert wird. 
 
-Es gibt drei unterschiedliche Möglichkeiten für Entwicklungen:
-* Transformation - Bewusstheit fördern
-* Translation - Wissen aneignen
-* Regression - Unbewusstheit wächst
+Betrachtet man so ein Modell mit mehreren Ebenen, ergeben sich drei Möglichkeiten für innere Entwicklung:
+* Transformation - Bewusstheit fördern - in Richtung einer "höheren" Ebene
+* Translation - Wissen aneignen - innerhalb einer Ebene
+* Regression - Unbewusstheit wächst - in Richtung einer "niedrigeren" Ebene, z. B. in Stress, Krankheit, Alter
 
-Die meiste Entwicklung findet vermutlich per Translation statt. Man kann sich z. B. während eines Studiums in der rationalen Phase weiterentwickeln und dabei Unmengen an Wissen aneignen... ein genialer Wissenschaftler werden und gleichzeitig Rassist sein. 
+Die meiste Entwicklung findet vermutlich per Translation statt. Man kann sich z. B. während eines Studiums in der rationalen Phase weiterentwickeln, dabei Unmengen an Wissen aneignen... ein genialer Wissenschaftler werden ... und leider gleichzeitig eine rassistische Weltanschaung haben/beibehalten. 
 
 Jede Phase hat Licht- und Schattenseiten. Nach Graves ist die pluralistische Phase die gefährlichste. Was Pluralismus eher abwertet und nicht mag:
 
@@ -479,6 +479,8 @@ Jede Phase hat Licht- und Schattenseiten. Nach Graves ist die pluralistische Pha
 * Disharmonie
 * Rationalität/Klarheit
 
+Die Schattenseite der integralen Ebene könnte eine "spirituelle Arroganz" sein.
+ 
 Siehe auch:
 * https://www.youtube.com/watch?v=V8_quqBPZXo
 * https://de.wikipedia.org/wiki/Clare_W._Graves
