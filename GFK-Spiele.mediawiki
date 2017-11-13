@@ -1,26 +1,4 @@
-== Einleitung == 
-* Diese Seite dient als Entwicklungsplattform für eine Open-Source-GFK-Spielesammlung. 
-* Alle Materialien und Anleitungen stehen kostenlos zur Verfügung und können den eigenen Bedürfnissen angepasst werden. 
-* Bitte gib bei Verwendung der Anleitungen oder Materialien [http://www.matameko.de www.matameko.de] als Quelle an.
-* Die Basisidee dieser Seite ist es, einen "Baukasten" an Spielmaterialien für die GFK anzubieten.<br>Daraus lassen sich dann mit Kreativität beliebig viele Spiele entwickeln.
-<br>
-Viel Spaß beim Basteln und Spielen!
-<br>
-<br>
-
-----
-"Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'. Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen, wenn er die Wahl hat."
-
-Dr. Marshall B. Rosenberg
-----
-
-== Spielanleitungen == 
-* Die folgenden Anleitungen funktionieren oft auch ohne extra Materialien. Die Materialien sind als Unterstützung für die Mitspieler gedacht.
-* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Materialien|Materialien]].
-* Es gibt viele Anleitungen für einfache Spiele. 
-* Du kannst die [[GFK-Materialien#symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen.
-* Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#nie-etwas-falsch-machen|Nie etwas falsch machen]].
-* Deine Ideen für weitere [[GFK-Materialien#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie an [mailto:info@matameko.de info@matameko.de] schicken.<br>
+== Anleitungen == 
 
 [[Erfahrungsaustausch]]
 
@@ -83,6 +61,30 @@ Dr. Marshall B. Rosenberg
 [[Wertegruppen]]
 
 [[Geh nicht kaputt]]
+
+* Alle Bastelvorlagen, Bedürfniskarten ect. findest du unter [[GFK-Materialien|Materialien]].
+* Viele der Anleitungen funktionieren ohne Materialien. 
+* Du kannst die [[GFK-Materialien#symbolkarten|Symbolkarten]] als kleines [http://nvcdancefloors.com GFK-Tanzparkett] auf einen Tisch legen und mit einer Spielfigur oder Finger begehen.
+* Ein Beispiel für ein Symbolkarten-Spielfeld findest du z.B. unter [[GFK-Spiele#nie-etwas-falsch-machen|Nie etwas falsch machen]].
+* Deine Ideen für weitere [[GFK-Materialien#Symbolkarten|Spielfelder]] und Anleitungen sind herzlich willkommen! Du kannst sie an [mailto:info@matameko.de info@matameko.de] schicken.<br>
+
+== Vision == 
+
+* Diese Seite dient als Entwicklungsplattform für eine Open-Source-GFK-Spielesammlung. 
+* Alle Materialien und Anleitungen stehen kostenlos zur Verfügung und können den eigenen Bedürfnissen angepasst werden. 
+* Bitte gib bei Verwendung der Anleitungen oder Materialien [http://www.matameko.de www.matameko.de] als Quelle an.
+* Die Basisidee dieser Seite ist es, einen "Baukasten" an Spielmaterialien für die GFK anzubieten.<br>Daraus lassen sich dann mit Kreativität beliebig viele Spiele entwickeln.
+<br>
+Viel Spaß beim Basteln und Spielen!
+<br>
+<br>
+
+----
+"Das Spiel, das mir am meisten Spaß bringt, heißt 'Das Leben wunderbar machen'. Die meisten Leute spielen 'Wer hat Recht' und sie wissen nicht, dass es auch ein anderes Spiel gibt. 'Das Leben wunderbar machen' können wir auch mit Leuten spielen, die 'Wer hat Recht' gewöhnt sind - niemand wird das weiter spielen wollen, wenn er die Wahl hat."
+
+Dr. Marshall B. Rosenberg
+----
+
 
 ==GFK-Brettspiel==
 
