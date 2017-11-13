@@ -84,12 +84,10 @@ Dr. Marshall B. Rosenberg
 
 [[Geh nicht kaputt]]
 
+==GFK-Brettspiel==
 
-
-
-
-
-===Matameko-Basic=== 
+Hier gibt es einen ersten Entwurf für ein GFk-Brettspiel. Es ist noch nicht ausgereift aber vielleicht kann es ja als Anregung für deine eigenen Entwicklungen dienen. Ich freu mich wenn du deine Ideen dazu teilen magst. 
+ 
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
 {| class="wikitable"
 |-
