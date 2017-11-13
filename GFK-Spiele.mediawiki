@@ -51,78 +51,30 @@ Dr. Marshall B. Rosenberg
 
 [[Diagnosen übersetzen]]
 
+[[Vorwurfslotto]]
+
+[[Vier Schritte gehen]]
+
+[[Sich selbst Einfühlung geben]]
+
+[[]]
+
+[[]]
+
 [[]]
 
 [[]]
 
 [[]]
 
+[[]]
+
+[[]]
 
 
 
-===Vorwurfslotto=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Symbolkarten|Symbolkarten]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.PNG">
-* Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
-* Die Diagnosekarten werden in die Mitte der Gruppe gelegt. (Alternativ kann die Gruppe selbst Karten erstellen, auf denen sich Vorwürfe befinden.)
-* Die Vorwurfsfee zieht eine Diagnosekarte.
-* Anhand der Diagnosekarte denkt sich die Fee einen Vorwurf und eine dazu passende Situation aus.
-* Die Fee schildert die Situation und spricht den Vorwurf aus.
-* Die vier Mitspieler mit den Ohren-Karten antworten nacheinander entsprechend ihrer Karte auf den Vorwurf.
-* Dann verteilt die Fee die fünf Symbolkarten an fünf neue Mitspieler aus der Gruppe. 
-|-
-| Variante ||
-* Es wird vorher eine Ohrenkarte festgelegt, die für die gesamte Gruppe gilt.
-* Die Gruppe hört der Vorwurfsfee z.B. empathisch zu: "Bist du ... weil du ... brauchst?".
-* Personen mit Vorschlägen melden sich per Handzeichen und die Vorwurfsfee sucht sich jemanden für die Antwort aus.
-* Auf die Antwort kann die Vorwurfsfee wiederum spontan reagieren.
-* Nachdem alle (ausgedachten) Gefühle und Bedürfnisse der Vorwurfsfee gehört wurden, kommt der nächste Mitspieler als Vorwurfsfee in die Mitte und zieht eine neue Karte.
-* Nachdem eine Ohrenart durchgespielt wurde, kann die Ohrenart für die Gruppe gewechselt werden.
-|}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
 
-===Vier Schritte gehen=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
-* Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
-* Jeder Mitspieler darf mit der Unterstützung der Gruppe die [[GFK#VierSchritte|vier Schritte]] der GFK durchlaufen um eine gewünschte Situation durchzuspielen.
-* Die Spielfigur startet auf der Beobachtungs-Karte.
-* Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
-* Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
-* Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, folgenden Wiki-Artikel zum [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Das_Tanzparkett|Tanzparkett]] und http://nvcdancefloors.com.
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Sich selbst Einfühlung geben=== 
-
-Siehe [[Prozessarbeit#Sich_selbst_Einfhlung_geben|Sich selbst Einfühlung geben]]
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Dankbarkeit ausdrücken=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Dankbarkeit.png">
-* Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Die Bitte ist nicht ubedingt nötig, kann bei Bedarf aber gerne hinzugefügt werden, etwa um eine Rückmeldung zu erhalten: "Wie fühlst du dich jetzt nachdem du das gehört hast?" 
-* Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
-* Die Spielfigur startet auf der Beobachtungs-Karte: Was ist konkret geschehen, das mein Leben bereichert hat?
-* Als nächstes wandert die Spielfigur auf die Gefühlskarte: Wie fühle ich mich jetzt, in dem Moment in dem ich die Dankbarkeit ausdrücke?
-* Auf der Bedürfniskarte drücke ich aus, welche meiner Bedürfnisse durch die beobachtete Handlung erfüllt wurden.
-* Durch diese Art uns auszudrücken bekommt unser Gegenüber die Gelegenheit unsere Dankbarkeit voll auszukosten.
-* Das Spiel kann auch alleine gespielt werden um die Dankbarkeit zu feiern. 
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Ärger/Scham Tanz===
 
