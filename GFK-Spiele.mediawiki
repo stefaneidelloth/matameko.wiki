@@ -33,22 +33,10 @@ Dr. Marshall B. Rosenberg
 
 [[Strategiebörse]]
 
+[[Wolfsbörse]]
 
 
 
-===Wolfsbörse=== 
-{| class="wikitable"
-|-
-| Materialien || Flipcharts/Schreibzeug
-|-
-| Anleitung || 
-* Jeder Mitspieler überlegt sich eine Situation und schreibt dazu die vier Schritte auf ein großes Blatt Papier/Flipchart. (Dieser Schritt ist auch in Kleingruppen möglich.). 
-* Die vier Schritte werden im Raum ausgestellt.
-* Die Mitspieler/Nachbargruppen spielen Wolf, überlegen sich eine Antwort auf die Bitte und notieren sie auf dem Blatt. 
-* Jeder sucht sich die schlimmste oder passentste Wolfsantwort aus, kreuzt sie an und wählt sich damit einen Partner für das nächste Spiel.
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Bedürfnis-Charts=== 
 {| class="wikitable"
