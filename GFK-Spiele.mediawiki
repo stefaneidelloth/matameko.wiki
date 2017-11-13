@@ -35,123 +35,28 @@ Dr. Marshall B. Rosenberg
 
 [[Wolfsbörse]]
 
+[[Bedürfnis-Charts]]
+
+[[Das Ja im Nein]]
+
+[[Künstliche Intelligenz]]
+
+[[Gefühle raten]]
+
+[[Domino]]
+
+[[Ping Pong]]
+
+[[Diagnosen übersetzen]]
+
+[[]]
+
+[[]]
+
+[[]]
 
 
 
-===Bedürfnis-Charts=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
-|-
-| Anleitung || 
-* Jeder Mitspieler überlegt sich eine Strategie/Handlung, z.B. jeden Tag zur Arbeit zu gehen.
-* Für die Strategie wird jeweils ein Poster mit Bedürfnissen erstellt, die durch die Strategie erfüllt werden.
-* Jeder Mitspieler darf fünf Wahlpunkte auf die Bedürfnisse verteilen.
-* Wie sehen die Bedürfnis-Charts aus, die sich daraus ergeben?
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Das Ja im Nein=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
-|-
-| Anleitung || 
-* Die Gruppe überlegt sich eine Bitte an eine Einzelperson.
-* Eine Mitspielerin hört sich die Bitte an und antwortet mit Nein.
-* Dazu überlegt sie sich ein Bedürfnis dass sie sich mit dem Nein erfüllen möchte. Dieses Bedürfnis verrät sie allerdings nicht.
-* Die Aufgabe der Gruppe ist es herauszufinden welches Bedürfnis gerade ein Ja erhalten hat.
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-=== Künstliche Intelligenz === 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
-|-
-| Anleitung || 
-* In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
-* Eine Gruppe dieser Robotor wird auf einen noch recht unbekannten Planeten geschickt um ihn auszukundschaften.
-* Die Roboter sind mit künstlicher Intelligenz ausgestattet und sollen möglichst selbstständig Informationen über den Planeten sammeln.
-* Welche Gefühle und Bedürfnisse würden wir im Betriebssystem der Roboter verankern um ihr nachhaltiges Überleben in der entfernten Galaxie zu sichern? 
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Gefühle raten=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
-* (Siehe auch Anleitung [[GFK-Materialien#Bedürfnisse raten|Bedürfnisse raten]])
-* Jede(r) SpielerIn zieht verdeckt eine Gefühlskarte.
-* Der Spieler selbst darf den Text der Karte nicht sehen, hält die Karte aber so, dass alle anderen ihn sehen können.
-* Dann werden von der Person, die die Karte trägt (und die den Begriff nicht weiß), Fragen an die Mitspieler gestellt.
-* Diese Fragen werden nur mit Ja oder Nein beantwortet.
-* Die Spielerin versucht das Gefühlswort oder ein passendes Synonym zu erraten. 
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Domino=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
-|-
-| Anleitung || 
-* Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
-* Eine Person stellt sich in den Kreis und sagt "Ich bin das Bedürfnis ..."
-* Zwei weitere Personen, denen eine Strategie einfällt um dieses Beürfnis zu erfüllen, stellen sich neben die erste Person und sagen "Ich bin die Strategie ..."
-* Die erste Person darf sich dann eine der beiden Strategien aussuchen.
-* Die ausgesuchte Person bleibt stehen, die anderen beiden setzen sich hin.
-* Dann stellen sich zwei neue "Bedürfnisse" neben die Strategie und die Strategie wählt aus, welches Bedürfnis sie erfüllen möchte.
-* Das geht so lange weiter wie die Gruppe möchte.
-* Durch dieses Spiel wird klar, dass eine Strategie mehrere Bedürfnisse erfüllen kann und dass es für ein Bedürfnis mehrere Strategien gibt.
-|-
-| Varianten ||
-* Ähnlich kann das Spiel auch mit Gefühlen und Bedürfnissen gespielt werden.
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Ping Pong=== 
-{| class="wikitable"
-|-
-| Materialien || keine
-|-
-| Anleitung || 
-* Gruppe in zwei Mannschaften aufteilen (kann auch zu zweit gespielt werden).
-* Die Teilgruppen sagen abwechselnd Eigenschaftswörter/Bewertungen, so dass sich eine Wortkette ergibt.
-* Dazu betrachtet eine Mannschaft die Welt durch eine "rosarote Brille" und die andere Mannschaft "setzt sich eine graue Brillen auf die Nase". Beide Parteien versuchen sich ähnliche Situationen/Menschen vorzustellen, aber aus gegensätzlicher Richtung zu betrachten.
-* Jeder Begriff wird nur einmal verwendet.
-* Es werden keine negierten Begriffe wie "unaufdringlich", "uninteressiert" eingesetzt.
-* Es geht nicht darum, das Gegenteil eines Begriffes zu finden (z.B. dumm - intellektuell) sondern einen Begriff, der das gleiche Verhalten anders bewertet (z.B. dumm - pragmatisch).
-* Beispiel für eine Ping Pong - Wortkette: überempfindlich - ''vorsichtig'' - ängstlich - ''achtsam'' - gaffend - ''interessiert'' - aufdringlich - ''kontaktfreudig'' - ...
-* Um "den Ball möglichst lange in der Luft zu halten" sollten die Mitspieler versuchen ab und zu das Themenfeld zu ändern.
-* Nach der Hälfte der Spielzeit werden die Rollen der Gruppen getauscht. 
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-===Diagnosen übersetzen=== 
-{| class="wikitable"
-|-
-| Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
-|-
-| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Uebersetzen.png">
-* Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
-* Vom Stapel der Diagnosekarten wird eine Karte gezogen und auf den Tisch gelegt.
-* Die Gruppe überlegt gemeinsam, welche Gefühle zur Diagnose/Interpretation/Werturteil passen könnten und alle in Frage kommenden Gefühlskarten werden zur Diagnosekarte mit auf den Tisch gelegt.
-* Jede(r) TeilnehmerIn kann sich bei Bedarf während dieser Übung ein individuelles "Vokabelheft" anlegen.
-* Die Gruppe einigt sich auf einige wenige (z.B. drei) Gefühle, die dann weiter in Bedürfnisse übersetzt werden: die entsprechenden Bedürfniskarten werden zur "Wortwolke" dazugelegt.
-* Nachdem eine Diagnose in Gefühle und Bedürfnisse übersetzt wurde, werden die Karten wieder aufgenommen und die Übersetzung startet mit einer neuen Diagnosekarte.
-* Tauchen bestimmte Gefühle/Bedürfnisse bei den Übersetzungen besonders häufig auf? Gibt es von Person zu Person unterschiedliche Übersetzungsvorschläge?
-|}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
 
 ===Vorwurfslotto=== 
 {| class="wikitable"
