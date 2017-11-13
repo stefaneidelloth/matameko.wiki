@@ -1,0 +1,17 @@
+=== Tag der Bedürfnisse === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+|-
+| Anleitung || 
+* Die Bedürfniskarten werden unter den Mitspielern aufgeteilt.
+* Ziel des Spieles ist es einen Tagesablauf zu beschreiben, an dem möglichst viele Bedürfnisse erfüllt werden.
+* Ein Spieler beginnt z.B. mit "Als ich heute morgen aufgestanden bin wurde mein Bedürfnis nach Bewegung erfüllt."
+* Die nächste Mitspielerin im Kreis wählt eine ihrer Karten und erzählt die Geschichte des Tagesablaufes weiter. Wenn ihr nichts einfällt kann die Gruppe ihr bei ihrer gewählten Karte helfen.
+* Wie viele Tage sind nötig, um alle Bedürfnisse zu erfüllen? 
+|-
+| Varianten ||
+* Jeder Mitspieler zieht mehrere Karten und lässt sich eine Kurzgeschichte oder einen Traumurlaub dazu einfallen. 
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
