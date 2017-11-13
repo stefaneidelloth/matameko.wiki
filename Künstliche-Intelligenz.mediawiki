@@ -1,0 +1,13 @@
+=== Künstliche Intelligenz === 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
+|-
+| Anleitung || 
+* In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
+* Eine Gruppe dieser Robotor wird auf einen noch recht unbekannten Planeten geschickt um ihn auszukundschaften.
+* Die Roboter sind mit künstlicher Intelligenz ausgestattet und sollen möglichst selbstständig Informationen über den Planeten sammeln.
+* Welche Gefühle und Bedürfnisse würden wir im Betriebssystem der Roboter verankern um ihr nachhaltiges Überleben in der entfernten Galaxie zu sichern? 
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
