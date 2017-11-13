@@ -1,0 +1,21 @@
+===Vier Schritte gehen=== 
+{| class="wikitable"
+|-
+| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+|-
+| Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
+* Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
+* Jeder Mitspieler darf mit der Unterstützung der Gruppe die [[GFK#VierSchritte|vier Schritte]] der GFK durchlaufen um eine gewünschte Situation durchzuspielen.
+* Die Spielfigur startet auf der Beobachtungs-Karte.
+* Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
+* Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
+* Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, folgenden Wiki-Artikel zum [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Das_Tanzparkett|Tanzparkett]] und http://nvcdancefloors.com.
+|}
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
+
+===Sich selbst Einfühlung geben=== 
+
+Siehe [[Prozessarbeit#Sich_selbst_Einfhlung_geben|Sich selbst Einfühlung geben]]
+
+[[GFK-Spiele|Inhaltsverzeichnis]]
