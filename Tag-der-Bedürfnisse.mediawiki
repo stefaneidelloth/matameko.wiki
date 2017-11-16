@@ -1,4 +1,3 @@
-=== Tag der Bedürfnisse === 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
