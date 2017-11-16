@@ -1,4 +1,3 @@
-===Diagnosen übersetzen=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
@@ -14,3 +13,5 @@
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
+
+[[Vorwurfslotto]]
