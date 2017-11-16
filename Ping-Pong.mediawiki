@@ -1,4 +1,3 @@
-===Ping Pong=== 
 {| class="wikitable"
 |-
 | Materialien || keine
@@ -16,4 +15,6 @@
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
+
+[[Diagnosen übersetzen]]
 
