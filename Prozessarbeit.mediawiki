@@ -679,6 +679,10 @@ Erst dort, wo ich mich eben '''traue, mich auch um die Erfüllung all dieser tol
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
 
+[[Prozessarbeit#Nie_etwas_falsch_machen|Nie etwas falsch machen]] 
+
+
+
 ===Nie etwas falsch machen=== 
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
@@ -709,6 +713,10 @@ bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn,
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_B.png]]
 
 [[Prozessarbeit|Inhaltsverzeichnis]] 
+
+[[Prozessarbeit#Glaubensstze_Tanz|Glaubenssätze-Tanz]]
+
+
 
 === Rollenspiele ===
 
@@ -767,6 +775,8 @@ darfst du dich vom Glaubenssatz freundlich verabschieden.<br>
 Eine interessante Ergänzung zu diesem Tanz ist [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Byron_Katie__The_Work|The Work nach Byron Katie]]. 
 
 [[Prozessarbeit|Inhaltsverzeichnis]]  
+
+[[Schuldspiel]]
 
 == Das innere Team ==
 
