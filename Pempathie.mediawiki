@@ -1,4 +1,3 @@
-===Pempathie=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], Liste mit 'Pempathie-Möglichkeiten'
@@ -36,3 +35,4 @@
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+[[Prozessarbeit#Das_Seminar|Das Seminar]]
