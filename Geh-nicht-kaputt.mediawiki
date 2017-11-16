@@ -1,4 +1,3 @@
-===Geh nicht kaputt===
 {| class="wikitable"
 |-
 | Materialien || Schreibzeug/Flipchart
