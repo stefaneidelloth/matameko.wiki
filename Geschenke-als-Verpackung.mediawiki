@@ -1,4 +1,3 @@
-===Geschenke als Verpackung=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], symbolischer Gegenstand
@@ -17,4 +16,8 @@
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
+
+[[Wertequadrate]]
+
+
 
