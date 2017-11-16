@@ -1,4 +1,3 @@
-===Vorwurfslotto=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Symbolkarten|Symbolkarten]]
@@ -23,3 +22,4 @@
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+[[Vier Schritte gehen]]
