@@ -1,4 +1,3 @@
-===Wolfsbörse=== 
 {| class="wikitable"
 |-
 | Materialien || Flipcharts/Schreibzeug
