@@ -1,4 +1,3 @@
-===Wertequadrate=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
@@ -24,3 +23,4 @@
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+[[Wertegruppen]]
