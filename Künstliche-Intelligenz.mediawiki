@@ -1,4 +1,3 @@
-=== Künstliche Intelligenz === 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
@@ -11,3 +10,6 @@
 |}
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
+
+[[Gefühle raten]]
+
