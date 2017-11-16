@@ -1,4 +1,3 @@
-===Wertegruppen=== 
 {| class="wikitable"
 |-
 | Materialien || Schreibzeug
@@ -29,3 +28,4 @@
 
 [[GFK-Spiele|Inhaltsverzeichnis]]
 
+[[Geh nicht kaputt]]
