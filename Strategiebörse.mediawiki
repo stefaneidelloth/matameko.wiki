@@ -1,4 +1,3 @@
-===Strategiebörse=== 
 {| class="wikitable"
 |-
 | Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
