@@ -19,46 +19,33 @@ Ich freu mich über Feedback zu dieser Seite an info@matameko.de
 
 == Modelle ==
 
-[[Der kleine Treteimer]]
+* [[Der kleine Treteimer]]
 
-[[Innere Landkarten]]
+* [[Innere Landkarten]]
 
-[[Spuren im Schnee]]
+* [[Spuren im Schnee]]
 
-[[Auslöser innerer Prozesse]]
+* [[Auslöser innerer Prozesse]]
 
-[[Gefühle als Füllstandsanzeiger von Bedürfnissen]]
+* [[Gefühle als Füllstandsanzeiger von Bedürfnissen]]
 
-[[Auslöser vs. Ursache von Gefühlen]]
+* [[Auslöser vs. Ursache von Gefühlen]]
 
-[[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
+* [[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
 
-[[Der Beziehungsschal]]
+* [[Der Beziehungsschal]]
 
-[[Salzstreuer & Pfefferstreuer]] 
+* [[Salzstreuer & Pfefferstreuer]] 
 
-[[Vier Möglichkeiten]]
+* [[Vier Möglichkeiten]]
 
-[[Vierdimensionale Botschaften]]
+* [[Vierdimensionale Botschaften]]
+
+* [[Vier Schritte]]
 
 
 
 
-
-== Vier Schritte == 
-
-Die '''vier Schritte der Gewaltfreien Kommunikation''' nach Marshall Rosenberg können während eines Prozesses als '''Bereiche einer inneren Landkarte''' oder '''roter Faden''' verstanden werden. Das Modell der vier Schritte ist vielfältig für Rollenspiele auf einem '''Spielfeld''' mit 1x, 2x oder 3x vier Schritten einsetzbar. Nachdem die vier Schritte verinnerlicht wurden können sie während eines inneren Prozesses '''im Geist durchlaufen''' werden und so eine '''Orientierung''' bieten. Manchmal können auch '''einzelne Schritte weggelassen''' oder zusätzliche Schritte wie die '''Wolfsshow''' hinzugefügt werden. Damit gehen die vier Schritte fließend ins [[Prozessarbeit#tanzparkett|Tanzparkett]] über.
-
-Siehe auch:
-* [[GFK#zwei-teile-und-vier-schritte|Zwei Teile und vier Schritte]] 
-* [[GFK#grammatik-der-gfk|Grammatik der GFK]]
-* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Vier_Schritte_gehen||Vier Schritte gehen]]
-* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Dankbarkeit_ausdrcken||Dankbarkeit ausdrücken]]
-* [[Prozessarbeit#tanzparkett|Tanzparkett]]
-
-[[https://github.com/stefaneidelloth/matameko/raw/master/images/GFK-Maennchen.png]]
-
-[[Prozessarbeit|Inhaltsverzeichnis]]  
 
 == Das Werte- und Entwicklungsquadrat ==
 
