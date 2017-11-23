@@ -15,9 +15,9 @@
 * Beispiel : "Ich schenke euch für heute Nachmittag diese Murmel. Dadurch kann ich mich daran erinnern, wie schön es war in meiner Kindheit mit den Nachbarn auf der Straße zu spielen."
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Wertequadrate]]
+----
+* [[GFK-Spiele]]
+* [[Wertequadrate]]
 
 
 
