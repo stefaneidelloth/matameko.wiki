@@ -9,4 +9,8 @@ Siehe auch:
 
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/GFK-Maennchen.png]]
 
-[[Prozessarbeit|Inhaltsverzeichnis]]  
+----
+> [[Prozessarbeit|Inhaltsverzeichnis]]  
+
+> [[Das Werte- und Entwicklungsquadrat]]
+
