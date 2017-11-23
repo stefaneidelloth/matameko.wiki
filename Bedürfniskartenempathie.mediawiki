@@ -29,6 +29,6 @@
 * Denkst du, dass du ein größeres Verständnis für den Sprecher/die Sprechein hattest, als er/sie die Bedürfnisse identifiziert hat als wie wenn du vorher nur auf die Geschichte gehört hättest? 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Schaumbad]]
+----
+* [[GFK-Spiele]]
+* [[Schaumbad]]
