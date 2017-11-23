@@ -3,6 +3,5 @@ Siehe
 https://en.wikipedia.org/wiki/Sotai
 
 ----
-> [[Prozessarbeit|Inhaltsverzeichnis]] 
-
-> [[Luc Nicon / TIPI]]
+* [[Prozessarbeit]]
+* [[Luc Nicon / TIPI]]
