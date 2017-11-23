@@ -11,6 +11,6 @@
 * Wie würde sich mein Leben verändern wenn dieses Bedürfnis dauerhaft erfüllt wäre? 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Strategiebörse]]
+----
+* [[GFK-Spiele]]
+* [[Strategiebörse]]
