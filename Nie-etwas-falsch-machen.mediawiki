@@ -26,8 +26,7 @@ bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn,
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_B.png]]
 
 ----
-> [[Prozessarbeit|Inhaltsverzeichnis]] 
+* [[Das Tanzparkett]]
+* [[GFK-Spiele]]
+* [[Rollenspiele]]
 
-> [[Das Tanzparkett]]
-
-> [[Glaubenssätze-Tanz]]
