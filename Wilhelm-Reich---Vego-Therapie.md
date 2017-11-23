@@ -30,3 +30,7 @@ Siehe auch:
 * Kapitel "Segmentarbeit" im Buch [http://www.bookbutler.com/compare?isbn=9783591084048 WasserTanzen] von Arjana C. Brunschwiler und Aman Schröter
 * http://energeticsinstitute.com.au/psychotherapy-counselling/characterology/reichs-segmental-armouring-theory/
 * http://www.lifechangehealthinstitute.ie/body-armoring/
+
+=> [[Prozessarbeit|Inhaltsverzeichnis]]
+=> [[Carl Rogers / Gesprächstherapie]]
+
