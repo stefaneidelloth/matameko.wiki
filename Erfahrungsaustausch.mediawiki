@@ -12,6 +12,6 @@ Die Teilnehmer können auch nach Alter, Körpergröße, Breitengrad (wer wohnt a
 |-
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Bedürfnisse raten]]
+----
+* [[GFK-Spiele]]
+* [[Bedürfnisse raten]]
