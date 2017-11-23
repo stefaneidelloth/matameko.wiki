@@ -9,6 +9,6 @@
 * Wie sehen die Bedürfnis-Charts aus, die sich daraus ergeben?
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Das Ja im Nein]]
+----
+* [[GFK-Spiele]]
+* [[Das Ja im Nein]]
