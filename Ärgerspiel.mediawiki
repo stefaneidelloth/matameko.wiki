@@ -13,6 +13,6 @@
 * Danach sagt die Person, welche Bedürfnisse für ihn/sie am besten auf die Situation zutreffen.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Pempathie]]
+----
+* [[GFK-Spiele]]
+* [[Pempathie]]
