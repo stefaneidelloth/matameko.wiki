@@ -10,8 +10,8 @@ Go to [[English Version|https://github.com/stefaneidelloth/matameko_en/wiki]]<br
  [[GFK-Rollenspiele|http://www.matameko.biz.ht/matameko.php]]<br>
 
 * [[Körperarbeit]]<br>
- [[Shiatsu]]
- [[ADEMA]]
- [[TCM]]
- [[Anatomie]]
- [[Wortschatz Energie]]
+ [[Shiatsu]]<br>
+ [[ADEMA]]<br>
+ [[TCM]]<br>
+ [[Anatomie]]<br>
+ [[Wortschatz Energie]]<br>
