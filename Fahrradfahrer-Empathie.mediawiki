@@ -17,6 +17,6 @@
 * Welche Situation gibt es noch, in denen so ein "Kopfkino" laufen könnte? 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Filmbesprechung]]
+----
+* [[GFK-Spiele]]
+* [[Filmbesprechung]]
