@@ -10,6 +10,6 @@
 * Bei regelmäßigen Treffen können die Strategieposter im Raum aufgehängt und immer weiter ergänzt werden.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Wolfsbörse]]
+----
+* [[GFK-Spiele]]
+* [[Wolfsbörse]]
