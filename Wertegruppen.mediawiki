@@ -26,6 +26,6 @@
 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Geh nicht kaputt]]
+----
+* [[GFK-Spiele]]
+* [[Geh nicht kaputt]]
