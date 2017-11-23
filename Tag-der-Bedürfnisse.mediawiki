@@ -13,6 +13,6 @@
 * Jeder Mitspieler zieht mehrere Karten und lässt sich eine Kurzgeschichte oder einen Traumurlaub dazu einfallen. 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Bedürfniskartenempathie]]
+----
+* [[GFK-Spiele]]
+* [[Bedürfniskartenempathie]]
