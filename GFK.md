@@ -450,4 +450,12 @@ Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielst
 
 Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachgespürt, wann der eigene **Körper eine Resonanz zeigt**.
 
-[[Inhaltsverzeichnis|GFK]]
+----
+> [[Inhaltsverzeichnis GFK|GFK]]
+
+> [[Inhaltsverzeichnis Prozessarbeit|Prozessarbeit]]
+
+> [[Der Beziehungsschal]]
+
+
+
