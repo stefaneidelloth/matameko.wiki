@@ -18,4 +18,5 @@
 |-
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
+----
+* [[GFK-Spiele]]
