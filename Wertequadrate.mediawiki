@@ -21,6 +21,6 @@
 * Für welchen der zwei positiven Werte würdest du lieber den "Anwalt" spielen? 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Wertegruppen]]
+----
+* [[GFK-Spiele]]
+* [[Wertegruppen]]
