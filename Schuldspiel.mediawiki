@@ -10,6 +10,6 @@
 * Danach sagt die Person, welche Bedürfnisse für ihn/sie am meisten auf die Situation zutreffen.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Ärgerspiel]]
+----
+* [[GFK-Spiele]]
+* [[Ärgerspiel]]
