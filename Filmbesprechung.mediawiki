@@ -12,6 +12,6 @@
 * Hätten sich Gewaltszenen vermeiden lassen?
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Geschenke als Verpackung]]
+----
+* [[GFK-Spiele]]
+* [[Geschenke als Verpackung]]
