@@ -33,6 +33,6 @@
 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Prozessarbeit#Das_Seminar|Das Seminar]]
+----
+* [[GFK-Spiele]]
+* [[Das Seminar]]
