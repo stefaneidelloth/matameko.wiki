@@ -11,6 +11,5 @@ Quellen:
 * https://de.wikipedia.org/wiki/Gespr%C3%A4chspsychotherapie_nach_Rogers
 
 ----
-> [[Prozessarbeit|Inhaltsverzeichnis]]  
-
-> [[Daniel Casriel / Bonding]]
+* [[Prozessarbeit]] 
+* [[Daniel Casriel / Bonding]]
