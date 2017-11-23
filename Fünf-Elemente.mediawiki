@@ -13,4 +13,7 @@ Das (moderne) Modell der fünf Elemente ist kein physikalisches Modell und es be
 
 Hier ist eine Liste mit '''Gefühlen und Bedürfnissen''', wie ich sie nach dem Modell der fünf Elemente sortieren würde: [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wortschatz.pdf Wortschatz.pdf]
 
-[[Prozessarbeit|Inhaltsverzeichnis]]  
+----
+> [[Prozessarbeit|Inhaltsverzeichnis]]  
+
+> [[Zwölf Meridiane]]
