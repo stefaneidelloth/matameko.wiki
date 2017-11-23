@@ -11,7 +11,6 @@
 * Die Spielerin versucht das Gefühlswort oder ein passendes Synonym zu erraten. 
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Domino]]
-
+----
+* [[GFK-Spiele]]
+* [[Domino]]
