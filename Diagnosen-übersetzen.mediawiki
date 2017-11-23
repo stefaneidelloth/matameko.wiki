@@ -12,6 +12,6 @@
 * Tauchen bestimmte Gefühle/Bedürfnisse bei den Übersetzungen besonders häufig auf? Gibt es von Person zu Person unterschiedliche Übersetzungsvorschläge?
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Vorwurfslotto]]
+----
+* [[GFK-Spiele]]
+* [[Vorwurfslotto]]
