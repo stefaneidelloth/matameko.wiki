@@ -13,4 +13,7 @@ Siehe auch:
 
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png]]
 
-[[Prozessarbeit|Inhaltsverzeichnis]]  
+----
+> [[Prozessarbeit|Inhaltsverzeichnis]]  
+
+> [[Bindeseil und Abstandspuffer]]
