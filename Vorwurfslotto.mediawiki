@@ -20,6 +20,6 @@
 * Nachdem eine Ohrenart durchgespielt wurde, kann die Ohrenart für die Gruppe gewechselt werden.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Vier Schritte gehen]]
+----
+* [[GFK-Spiele]]
+* [[Vier Schritte gehen]]
