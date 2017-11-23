@@ -16,6 +16,6 @@
 * Ähnlich kann das Spiel auch mit Gefühlen und Bedürfnissen gespielt werden.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Ping Pong]]
+----
+* [[GFK-Spiele]]
+* [[Ping Pong]]
