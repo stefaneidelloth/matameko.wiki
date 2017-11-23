@@ -9,6 +9,6 @@
 * Die Aufgabe der Gruppe ist es herauszufinden welches Bedürfnis gerade ein Ja erhalten hat.
 |}
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Künstliche Intelligenz]]
+----
+* [[GFK-Spiele]]
+* [[Künstliche Intelligenz]]
