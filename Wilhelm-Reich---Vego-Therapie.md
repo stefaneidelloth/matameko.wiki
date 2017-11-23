@@ -32,7 +32,7 @@ Siehe auch:
 * http://www.lifechangehealthinstitute.ie/body-armoring/
 
 ---
-=> [[Inhaltsverzeichnis|Prozessarbeit]]
+> [[Inhaltsverzeichnis|Prozessarbeit]]
 
-=> [[Carl Rogers / Gesprächstherapie]]
+> [[Carl Rogers / Gesprächstherapie]]
 
