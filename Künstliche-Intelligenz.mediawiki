@@ -8,8 +8,7 @@
 * Die Roboter sind mit künstlicher Intelligenz ausgestattet und sollen möglichst selbstständig Informationen über den Planeten sammeln.
 * Welche Gefühle und Bedürfnisse würden wir im Betriebssystem der Roboter verankern um ihr nachhaltiges Überleben in der entfernten Galaxie zu sichern? 
 |}
-
-[[GFK-Spiele|Inhaltsverzeichnis]]
-
-[[Gefühle raten]]
+----
+* [[GFK-Spiele]]
+* [[Gefühle raten]]
 
