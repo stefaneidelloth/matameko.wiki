@@ -31,6 +31,7 @@ Siehe auch:
 * http://energeticsinstitute.com.au/psychotherapy-counselling/characterology/reichs-segmental-armouring-theory/
 * http://www.lifechangehealthinstitute.ie/body-armoring/
 
+--
 => [[Inhaltsverzeichnis|Prozessarbeit]]
 
 => [[Carl Rogers / Gesprächstherapie]]
