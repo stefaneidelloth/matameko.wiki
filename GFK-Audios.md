@@ -70,3 +70,7 @@ Diese kostenlosen Audio-Dateien magst du dir vielleicht als Als **Einstieg in di
 10/12/01: (144Kb) [most important need of all](http://www.cnvc.org/sites/cnvc.org/files/sbytes/20011012.mp3)<br>
 
 Quelle: http://www.cnvc.org/en/what-nvc/nvc-sound-bytes/nvc-sound-bytes
+
+----
+* [[GFK Quellenübersicht]]
+* [[GFK Videos]]
