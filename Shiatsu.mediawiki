@@ -4,6 +4,44 @@
 * Hier gibt es eine Sammlung von kostenlosen Informationen und Materialien für alle, die sich für Shiatsu interessieren. 
 * Die [[TCM#Meridiankarten&Merkhilfen|Meridiankarten&Merkhilfen ]] und [[TCM#TCM-Lernkärtchen|TCM-Lernkärtchen]] findest du unter [[TCM]].
 
+== Stammbaum ==
+Hier ensteht eine Sammlung von aktuellen und vergangenen Persönlichkeiten aus der Shiatsu-Welt. <br>
+Kein Anspruch auf Vollständigkeit... Vorschläge zur Ergänzung bitte an [mailto:info@matameko.de info@matameko.de] schicken.<br> <br>
+Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu  
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu-Stammbaum.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf Shiatsu-Stammbaum.pdf]  || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg Shiatsu-Stammbaum.svg]
+|-
+|}
+
+[[Shiatsu|Inhaltsverzeichnis]]
+
+== Literatur ==
+* [http://www.bookbutler.de/compare?isbn=9783442135967 Shiatsu für Anfänger], Wilfried Rappenecker 
+* [http://www.bookbutler.de/compare?isbn=9783437558023 Shiatsu-Grundlagen und Praxis], Beresford-Cooke
+* [http://www.bookbutler.de/compare?isbn=9781856752145&in=uk Shiatsu-Vitality and health through the art of touch], Paul Lundberg
+* [http://www.bookbutler.de/compare?isbn=9783897672673&in=uk Ohashi's Buch der Körperarbeit], Wataru Ohashi
+* [http://www.bookbutler.de/compare?isbn=9780140196320&in=uk Do-it-yourself Shiatsu], Wataru Ohashi
+* [http://www.bookbutler.de/compare?isbn=9781848190429&in=uk Sei-Ki-The secret art of Shiatsu], Akinobu Kishi
+* [http://www.bookbutler.de/compare?isbn=9783437561405&in=uk Leitfaden Akupunktur], Claudia Focks
+* [http://www.bookbutler.de/compare?isbn=9783927359086&in=uk Meridian-Dehnübungen], Shizuto Masunaga
+* [http://www.bookbutler.de/compare?isbn=9783437230950&in=uk Myofasziale Schmerzen und Triggerpunkte], P. Reilich
+
+[[Shiatsu|Inhaltsverzeichnis]]
+
+== Video-Sammlung == 
+
+* https://youtu.be/jXc6PauQkM4
+* https://youtu.be/h0T21qyUIY4
+* https://youtu.be/uRByE2LXVxc
+* https://youtu.be/83RrhMsn2TI
+* https://youtu.be/mmi8qvvJDEs
+* https://youtu.be/3TFDP6B4r9E
+* https://youtu.be/BNShkKydDIc
+
+[[Shiatsu|Inhaltsverzeichnis]]
+
 == Fragen & Antworten ==
 Siehe auch [[TCM#Fragen & Antworten|Fragen & Antworten zur TCM]]
 
@@ -102,40 +140,3 @@ angespannt, warm, reaktionsaktiv, „wie eine pralle Zahnpastatube“
 
 [[Shiatsu|Inhaltsverzeichnis]]
 
-== Stammbaum ==
-Hier ensteht eine Sammlung von aktuellen und vergangenen Persönlichkeiten aus der Shiatsu-Welt. <br>
-Kein Anspruch auf Vollständigkeit... Vorschläge zur Ergänzung bitte an [mailto:info@matameko.de info@matameko.de] schicken.<br> <br>
-Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu  
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu-Stammbaum.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf Shiatsu-Stammbaum.pdf]  || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg Shiatsu-Stammbaum.svg]
-|-
-|}
-
-[[Shiatsu|Inhaltsverzeichnis]]
-
-== Literatur ==
-* [http://www.bookbutler.de/compare?isbn=9783442135967 Shiatsu für Anfänger], Wilfried Rappenecker 
-* [http://www.bookbutler.de/compare?isbn=9783437558023 Shiatsu-Grundlagen und Praxis], Beresford-Cooke
-* [http://www.bookbutler.de/compare?isbn=9781856752145&in=uk Shiatsu-Vitality and health through the art of touch], Paul Lundberg
-* [http://www.bookbutler.de/compare?isbn=9783897672673&in=uk Ohashi's Buch der Körperarbeit], Wataru Ohashi
-* [http://www.bookbutler.de/compare?isbn=9780140196320&in=uk Do-it-yourself Shiatsu], Wataru Ohashi
-* [http://www.bookbutler.de/compare?isbn=9781848190429&in=uk Sei-Ki-The secret art of Shiatsu], Akinobu Kishi
-* [http://www.bookbutler.de/compare?isbn=9783437561405&in=uk Leitfaden Akupunktur], Claudia Focks
-* [http://www.bookbutler.de/compare?isbn=9783927359086&in=uk Meridian-Dehnübungen], Shizuto Masunaga
-* [http://www.bookbutler.de/compare?isbn=9783437230950&in=uk Myofasziale Schmerzen und Triggerpunkte], P. Reilich
-
-[[Shiatsu|Inhaltsverzeichnis]]
-
-== Video-Sammlung == 
-
-* https://youtu.be/jXc6PauQkM4
-* https://youtu.be/h0T21qyUIY4
-* https://youtu.be/uRByE2LXVxc
-* https://youtu.be/83RrhMsn2TI
-* https://youtu.be/mmi8qvvJDEs
-* https://youtu.be/3TFDP6B4r9E
-* https://youtu.be/BNShkKydDIc
-
-[[Shiatsu|Inhaltsverzeichnis]]
