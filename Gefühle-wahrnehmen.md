@@ -11,3 +11,8 @@ Wenn eine Person Empathie für ihre Gefühle erhält, verändert sich oft die **
 Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielstein auf einer [[Körperkarte|GFK-Materialien#Krperkarte_zur_Lokalisierung_von_Gefhlen]] zu bewegen oder in der Vorstellung den eigenen Körper zu "scannen" (Spür ich etwas in den Händen? Spür ich etwas in den Armen? usw.).
 
 Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachgespürt, wann der eigene **Körper eine Resonanz zeigt**.
+
+----
+* [[GFK]]
+* [[Prozessarbeit]]
+* [[Der Beziehungsschal]]
