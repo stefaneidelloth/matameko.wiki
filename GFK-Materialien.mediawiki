@@ -9,6 +9,12 @@
 * Für die pyramidenförmigen Spielhütchen ist nach dem Ausmalen und Ausschneiden noch etwas Falt- und Klebearbeit nötig.
 * Wer schon passende Spielfiguren hat, kann diese natürlich auch verwenden (Figuren von Mensch ärgere dich nicht, Geburtstagskerzen-Halter, Kieselsteinchen, ...).
 
+Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auch direkt hier finden:
+
+https://github.com/stefaneidelloth/matameko/tree/master/pdf
+https://github.com/stefaneidelloth/matameko/tree/master/svg
+https://github.com/stefaneidelloth/matameko/tree/master/images
+
 == Symbolkarten ==
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 {| class="wikitable"
