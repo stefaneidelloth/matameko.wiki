@@ -107,10 +107,10 @@ angespannt, warm, reaktionsaktiv, „wie eine pralle Zahnpastatube“
 Hier ensteht eine Sammlung von aktuellen und vergangenen Persönlichkeiten aus der Shiatsu-Welt. <br>
 Kein Anspruch auf Vollständigkeit... Vorschläge zur Ergänzung bitte an [mailto:info@matameko.de info@matameko.de] schicken.<br> <br>
 Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu  
-[[Image: Shiatsu-Stammbaum.png|800px]]
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu-Stammbaum.png">
 {| class="wikitable"
 |-
-| [[Media: Shiatsu-Stammbaum.pdf]]  || [[Media:Shiatsu-Stammbaum.svg]]
+| [[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf|Shiatsu-Stammbaum.pdf]]  || [[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg|Shiatsu-Stammbaum.svg]]
 |-
 |}
 
