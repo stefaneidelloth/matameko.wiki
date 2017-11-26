@@ -7,8 +7,9 @@
 == Stammbaum ==
 Hier ensteht eine Sammlung von aktuellen und vergangenen Persönlichkeiten aus der Shiatsu-Welt. <br>
 Kein Anspruch auf Vollständigkeit... Vorschläge zur Ergänzung bitte an [mailto:info@matameko.de info@matameko.de] schicken.<br> <br>
-Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu  
+ 
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu-Stammbaum.png">
+Nachtrag: Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu 
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf Shiatsu-Stammbaum.pdf]  || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg Shiatsu-Stammbaum.svg]
