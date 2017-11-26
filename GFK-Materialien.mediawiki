@@ -125,7 +125,7 @@ Siehe auch:
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeldkarten.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeldkarten.pdf Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeldkarten.svg Spielfeldkarten.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.svg]
 |-
 |}
 
