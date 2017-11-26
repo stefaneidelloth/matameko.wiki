@@ -3,8 +3,8 @@ Die '''vier Schritte der Gewaltfreien Kommunikation''' nach Marshall Rosenberg k
 Siehe auch:
 * [[GFK#zwei-teile-und-vier-schritte|Zwei Teile und vier Schritte]] 
 * [[GFK#grammatik-der-gfk|Grammatik der GFK]]
-* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Vier_Schritte_gehen||Vier Schritte gehen]]
-* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#Dankbarkeit_ausdrcken||Dankbarkeit ausdrücken]]
+* [[Vier Schritte gehen]]
+* [[Dankbarkeit ausdrücken]]
 * [[Prozessarbeit#tanzparkett|Tanzparkett]]
 
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/GFK-Maennchen.png]]
