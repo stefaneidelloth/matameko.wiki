@@ -1,5 +1,5 @@
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
-1 [[Einleitung und Quellenübersicht]]<br>
+1 [[GFK Einleitung und Quellenübersicht]]<br>
 &nbsp;&nbsp;1.1 [[Einleitung GFK]]<br>
 &nbsp;&nbsp;1.2 [[Audios, Videos und Texte]]<br>
 &nbsp;&nbsp;1.3 [[GFK Favoriten]]<br>
