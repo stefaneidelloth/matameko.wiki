@@ -2,9 +2,10 @@
 
 Manchmal fällt es mir schwer, passende Worte für meine Bedürfnisse und Gefühle zu finden.
 Deshalb habe ich für die folgende Tabelle jeweils 32 Begriffe ausgewählt, um einen GFK-Grundwortschatz aufzubauen:
-        Bedürfnisse
-        Gefühle bei erfüllten Bedürfnissen
-        Gefühle bei unerfüllten Bedürfnissen
+
+* Bedürfnisse
+* Gefühle bei erfüllten Bedürfnissen
+* Gefühle bei unerfüllten Bedürfnissen
        
 Die Begriffe können von der Tabelle kopiert oder auch bei der GFK-Spielesammlung als pdf-Dateien im Spielkarten-Format heruntergeladen werden.
 
@@ -20,7 +21,7 @@ Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen ei
 
 Tabelle als Online-Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445f
-
+{|
 | Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich |wenn Bedürfnisse nicht erfüllt werden bin ich | 
 | ------------- |:-------------:|:-------------:|
 | Bewegung	 |angeregt	               |angespannt|
@@ -48,7 +49,7 @@ https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445
 | Wertschätzung|wohl|verwirrt|
 | Zuneigung	 |zufrieden|wütend|
 | zur Bereicherung des Lebens beitragen|	zuversichtlich|	zurückhaltend|
-
+|}
 
 == Satzbausteine ==
 
