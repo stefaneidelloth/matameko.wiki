@@ -1,4 +1,3 @@
-----
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu.png">
 == Einleitung ==
 * Hallo und herzlich Willkommen auf der Shiatsu-Seite von [http://www.matameko.de www.matameko.de]. 
@@ -101,8 +100,7 @@ hölzern, schlaff, kalt, „wie ein tiefer leerer Brunnentrog“, „wie ein Loc
 === Wie fühlt sich jitsu an? === 
 angespannt, warm, reaktionsaktiv, „wie eine pralle Zahnpastatube“ 
 
-
-[[Shiatsu#toc|Inhaltsverzeichnis]]
+[[Shiatsu|Inhaltsverzeichnis]]
 
 == Stammbaum ==
 Hier ensteht eine Sammlung von aktuellen und vergangenen Persönlichkeiten aus der Shiatsu-Welt. <br>
@@ -115,7 +113,7 @@ Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu
 |-
 |}
 
-[[Shiatsu#toc|Inhaltsverzeichnis]]
+[[Shiatsu|Inhaltsverzeichnis]]
 
 == Literatur ==
 * [http://www.bookbutler.de/compare?isbn=9783442135967 Shiatsu für Anfänger], Wilfried Rappenecker 
@@ -127,7 +125,8 @@ Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu
 * [http://www.bookbutler.de/compare?isbn=9783437561405&in=uk Leitfaden Akupunktur], Claudia Focks
 * [http://www.bookbutler.de/compare?isbn=9783927359086&in=uk Meridian-Dehnübungen], Shizuto Masunaga
 * [http://www.bookbutler.de/compare?isbn=9783437230950&in=uk Myofasziale Schmerzen und Triggerpunkte], P. Reilich
-[[Shiatsu#toc|Inhaltsverzeichnis]]
+
+[[Shiatsu|Inhaltsverzeichnis]]
 
 == Video-Sammlung == 
 
@@ -139,4 +138,4 @@ Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu
 * https://youtu.be/3TFDP6B4r9E
 * https://youtu.be/BNShkKydDIc
 
-[[Shiatsu#toc|Inhaltsverzeichnis]]
+[[Shiatsu|Inhaltsverzeichnis]]
