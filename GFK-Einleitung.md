@@ -20,9 +20,10 @@ Die unterschiedlichen Wege oder **Strategien**, mit denen wir versuchen unsere B
 Als didaktisches Hilfsmittel verwendet Marshall Rosenberg öfters die Begriffe **Wolfssprache** und **Giraffensprache**. Diese Begriffe sind nützlich um zu verstehen, welche Art von Sprache unser Leben bereichern kann. In Rollenspielen werden oft entsprechende Handpuppen eingesetzt. Das finde ich manchmal sehr witzig, z. B. wenn der kleine Wolf aus bestimmten Gründen ein Zungenpiercing trägt *g*. (Siehe [DVDs zur Einführung in die GFK](http://www.bookbutler.com/movie/compare?ean=4026411350189)  .) Die Begriffe **Wolfssprache** und **Giraffensprache** wollen nicht aussagen, dass der Wolf einem "schlechten Tier" (wie manchmal in Märchen dargestellt) und die Giraffe einem "gutes Tier" entsprechen. Solche Bilder sind allerdings tief in unserer Kultur verwurzelt (gut/böse, Himmel/Hölle, Cowboy mit weißen Hut/Cowboy mit  schwarzen Hut, Superheld/Bösewicht).
 
 Unter den Menschen gibt es auch keine wirklichen Wölfe oder Giraffen. Dazu einige Statements:
-** "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
-** "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
-** "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
+
+* "Seeing wulf means being wulf." (Wölfe zu sehen bedeutet selbst einer zu sein.)
+* "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
+* "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
 
 ----
 * [[GFK]]
