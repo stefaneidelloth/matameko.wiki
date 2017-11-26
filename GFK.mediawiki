@@ -1,4 +1,4 @@
-Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de. Hier gibt es kostenlose Informationen und Materialien zur *Gewaltfreien Kommunikantion* (GFK) nach *Marshall Rosenberg*.
+Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de. Hier gibt es kostenlose Informationen und Materialien zur '''Gewaltfreien Kommunikantion''' (GFK) nach '''Marshall Rosenberg'''.
 
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
 
