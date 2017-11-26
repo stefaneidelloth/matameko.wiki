@@ -11,9 +11,9 @@
 
 Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auch direkt hier finden:
 
-https://github.com/stefaneidelloth/matameko/tree/master/pdf
-https://github.com/stefaneidelloth/matameko/tree/master/svg
-https://github.com/stefaneidelloth/matameko/tree/master/images
+* [https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]
+* [https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]
+* [https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
 
 == Symbolkarten ==
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
