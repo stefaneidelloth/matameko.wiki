@@ -50,7 +50,7 @@
 == Körperkarte zur Lokalisierung von Gefühlen ==
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Koerperkarte_114px.png">
 
-Siehe auch Karte bei der [http://www.aalto.fi/en/current/news/view/2013-12-31/ Finnischen Studie zur Lokalisation von Gefühlen]
+Siehe auch [http://www.aalto.fi/en/current/news/view/2013-12-31/ Finnish research team reveals how emotions are mapped in the body]
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
