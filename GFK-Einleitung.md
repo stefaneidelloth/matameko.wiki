@@ -25,6 +25,9 @@ Unter den Menschen gibt es auch keine wirklichen Wölfe oder Giraffen. Dazu eini
 * "Es gibt keine Wölfe, es gibt nur Giraffen mit Kommunikationsproblemen."
 * "Es gibt keine Monster. Es gibt nur den Teil in mir, der nicht gut genug für sich sorgt."
 
+
+Am Ende dieser Einleitung der wahrscheinlich wichtigste Hinweis zur GFK: **Der Zweck/das Ziel** der Gewaltfreien (einfühlsamen, wertschätzenden) Kommunikation ist es, eine einfühlsame Verbindung mit sich selbst und anderen herzustellen und diese Verbindung aufrecht zu erhalten.
+
 ----
 * [[GFK]]
 * [[GFK Quellenübersicht]]
