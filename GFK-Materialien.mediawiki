@@ -112,7 +112,7 @@ Siehe auch:
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielmarken ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png" width="100px">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png" width="42">
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielmarken.pdf Spielmarken.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielmarken.svg Spielmarken.svg]
