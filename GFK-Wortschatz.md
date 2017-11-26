@@ -142,4 +142,6 @@ Hier sammle ich Sätze mit denen erfolgreich Empathie ausgedrückt wurde.
 
 Siehe https://docs.zoho.eu/sheet/published.do?rid=8hh4g8fc554199a16468cb25d4e881cd09bcb
 
-[[Inhaltsverzeichnis|GFK]]
+----
+* [[GFK]] 
+* [[Gefühle wahrnehmen]]
