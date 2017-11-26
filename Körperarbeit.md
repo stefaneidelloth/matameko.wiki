@@ -14,6 +14,7 @@ Du kannst mir gerne deine Meinungen dazu schreiben und von deinen eigenen Erfahr
 
 Ich wünsche dir viel Spaß bei deiner nächsten Session, unabhängig davon<br>ob es Massage, Shiatsu, Reiki, Yoga, Spiraldynamik, Watsu, Wata, ect. ist und<br>unabhänig davon ob du gibst oder bekommst!
 
+----
 * [[Shiatsu]]
 * [[ADEMA]]
 * [[TCM]]
