@@ -23,7 +23,7 @@ Tabelle als Online-Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445f
 {|
 |+
-| Bedürfnisse   |wenn Bedürfnisse erfüllt werden bin ich |wenn Bedürfnisse nicht erfüllt werden bin ich 
+|! Bedürfnisse   |! wenn Bedürfnisse erfüllt werden bin ich |! wenn Bedürfnisse nicht erfüllt werden bin ich 
 |-
 | Bewegung	 |angeregt	               |angespannt
 |-
@@ -41,39 +41,39 @@ https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445
 |-
 | Kreativität |entspannt|gestresst
 |-
-| Liebe	     |entzückt|hungrig|
+| Liebe	     |entzückt|hungrig
 |-
-| Nähe	     |erfreut|irritiert|
+| Nähe	     |erfreut|irritiert
 |-
-| Rücksichtnahme|erleichtert|kalt|
+| Rücksichtnahme|erleichtert|kalt
 |-
-| Ruhe	     |erregt|müde|
+| Ruhe	     |erregt|müde
 |-
-| Schönheit   |erstaunt|nervös|
+| Schönheit   |erstaunt|nervös
 |-
-| Sinn	     |fasziniert|traurig|
+| Sinn	     |fasziniert|traurig
 |-
-| Spiel	     |fit|ungeduldig|
+| Spiel	     |fit|ungeduldig
 |-
-| Toleranz    |froh|unsicher|
+| Toleranz    |froh|unsicher
 |-
-| Trauer	     |gemütlich|peinlich berührt|
+| Trauer	     |gemütlich|peinlich berührt
 |-
-| Unterstützung|gerührt|sauer|
+| Unterstützung|gerührt|sauer
 |-
-| Verbindung	 |neugierig|träge|
+| Verbindung	 |neugierig|träge
 |-
-| Verständnis |ruhig|unentschlossen|
+| Verständnis |ruhig|unentschlossen
 |-
-| Vertrauen	 |satt|unzufrieden|
+| Vertrauen	 |satt|unzufrieden
 |-
-| Wärme	     |stolz|verärgert|
+| Wärme	     |stolz|verärgert
 |-
-| Wertschätzung|wohl|verwirrt|
+| Wertschätzung|wohl|verwirrt
 |-
-| Zuneigung	 |zufrieden|wütend|
+| Zuneigung	 |zufrieden|wütend
 |-
-| zur Bereicherung des Lebens beitragen|	zuversichtlich|	zurückhaltend|
+| zur Bereicherung des Lebens beitragen|	zuversichtlich|	zurückhaltend
 |}
 
 == Satzbausteine ==
