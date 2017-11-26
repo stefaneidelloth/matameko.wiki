@@ -110,7 +110,7 @@ Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu-Stammbaum.png">
 {| class="wikitable"
 |-
-| [[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf|Shiatsu-Stammbaum.pdf]]  || [[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg|Shiatsu-Stammbaum.svg]]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.pdf Shiatsu-Stammbaum.pdf]  || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Shiatsu-Stammbaum.svg Shiatsu-Stammbaum.svg]
 |-
 |}
 
@@ -129,13 +129,13 @@ Kazunori Sasaki, Schüler von Masunaka: Iokai Meridian Shiatsu
 [[Shiatsu#toc|Inhaltsverzeichnis]]
 
 == Video-Sammlung == 
-<videoflash>jXc6PauQkM4</videoflash><br>
-<br>
-<videoflash>h0T21qyUIY4</videoflash><br>
-<videoflash>uRByE2LXVxc</videoflash><br>
-<br>
-<videoflash>83RrhMsn2TI</videoflash><br>
-<videoflash>mmi8qvvJDEs</videoflash><br>
-<videoflash>3TFDP6B4r9E</videoflash><br>
-<videoflash>BNShkKydDIc</videoflash><br>
+
+* https://youtu.be/jXc6PauQkM4
+* https://youtu.be/h0T21qyUIY4
+* https://youtu.be/uRByE2LXVxc
+* https://youtu.be/83RrhMsn2TI
+* https://youtu.be/mmi8qvvJDEs
+* https://youtu.be/3TFDP6B4r9E
+* https://youtu.be/BNShkKydDIc
+
 [[Shiatsu#toc|Inhaltsverzeichnis]]
