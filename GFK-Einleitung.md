@@ -1,7 +1,3 @@
-## Einleitung
-
-Hallo und herzlich Willkommen auf der GFK-Seite von www.matameko.de. Hier gibt es kostenlose Informationen und Materialien zur **Gewaltfreien Kommunikantion** (GFK) nach **Marshall Rosenberg**.
-
 Als ich das erste Mal von der GFK hörte dachte ich **Was will mir jemand vom Militär schon über gewaltfreie Kommunikation erzählen?** Als mir dann klar wurde, dass "Marshall" kein militärischer Titel, sondern ein jüdischer Vorname ist, habe ich mich verurteilt: **Poah, den hab ich gleich in eine Schublade gesteckt. Das ist aber böse von mir!** Diese Gedanken sind anschauliche Beispiele für Verurteilungen und damit gewalthaltige Kommunikation. :) Die Frage wie ich solche Denkmuster auflösen kann beschäftigt mich noch heute. 
 
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Anvc_observing-without-evaluating_de.png"><br> 
