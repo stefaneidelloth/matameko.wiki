@@ -8,7 +8,7 @@ Manchmal setzt man sich gerne als '''Anwalt für einen Wert''' ein und verliert 
 Siehe auch:
 
 * https://www.schulz-von-thun.de/die-modelle/das-werte-und-entwicklungsquadrat
-* [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Spiele#wertequadrate|Spiel: Wertequadrate]] 
+* [[Wertequadrate]] 
 * [[https://github.com/stefaneidelloth/matameko/wiki/GFK-Materialien#WerteEntwicklungsQuadrate|Materialien: Wertequadrate]]
 
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png]]
