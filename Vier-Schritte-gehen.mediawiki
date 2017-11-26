@@ -8,7 +8,7 @@
 * Die Spielfigur startet auf der Beobachtungs-Karte.
 * Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
 * Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
-* Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, folgenden Wiki-Artikel zum [[https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit#Das_Tanzparkett|Tanzparkett]] und http://nvcdancefloors.com.
+* Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, [[Das Tanzparkett]] und http://nvcdancefloors.com.
 |}
 
 ----
