@@ -1,20 +1,20 @@
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
-1 [[Einleitung und Quellenübersicht|GFK#einleitung-und-quellen%C3%BCbersicht]]<br>
-&nbsp;&nbsp;1.1 [[Einleitung|GFK#einleitung]]<br>
-&nbsp;&nbsp;1.2 [[Audios, Videos und Texte|GFK#audios-videos-und-texte]]<br>
-&nbsp;&nbsp;1.3 [[Favoriten|GFK#favoriten]]<br>
-&nbsp;&nbsp;1.4 [[Foren & Chats|GFK#foren-&-chats]]<br>
-&nbsp;&nbsp;1.5 [[Termine|GFK#termine]]<br>
+1 [[Einleitung und Quellenübersicht]]<br>
+&nbsp;&nbsp;1.1 [[Einleitung GFK]]<br>
+&nbsp;&nbsp;1.2 [[Audios, Videos und Texte]]<br>
+&nbsp;&nbsp;1.3 [[GFK Favoriten]]<br>
+&nbsp;&nbsp;1.4 [[GFK Foren & Chats|GFK#foren-&-chats]]<br>
+&nbsp;&nbsp;1.5 [[GFK Termine|GFK#termine]]<br>
 &nbsp;&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
-&nbsp;&nbsp;1.7 [[Zweck der GFK|GFK#zweck-der-gfk]]<br>
-2 [[Zwei Teile und vier Schritte|GFK#zwei-teile-und-vier-schritte]]<br>
-3 [[Grammatik der GFK|GFK#grammatik-der-gfk]]<br>
-4 [[Vier Möglichkeiten|GFK#vier-m%C3%B6glichkeiten]]<br>
-5 [[Wunschkarte|GFK#wunschkarte]]<br>
-6 [[GFK-Spiele|GFK#gfk-spiele]]<br>
-7 [[Videos|GFK#videos]]<br>
-8 [[Audios|GFK#audios]]<br>
-9 [[GFK-Wortschatz|GFK#gfk-wortschatz]]<br>
+&nbsp;&nbsp;1.7 [[Zweck der GFK]]<br>
+2 [[Zwei Teile und vier Schritte]]<br>
+3 [[Grammatik der GFK]]<br>
+4 [[Vier Möglichkeiten]]<br>
+5 [[GFK Wunschkarte]]<br>
+6 [[GFK-Spiele]]<br>
+7 [[GFK Videos]]<br>
+8 [[GFK Audios]]<br>
+9 [[GFK Wortschatz]]<br>
 &nbsp;&nbsp;9.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
 &nbsp;&nbsp;9.2 [[Satzbausteine|GFK#satzbausteine]]<br>
 &nbsp;&nbsp;9.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
