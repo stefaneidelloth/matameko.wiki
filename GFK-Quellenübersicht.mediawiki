@@ -1,60 +1,19 @@
-&nbsp;&nbsp;1.2 [[Audios, Videos und Texte]]<br>
-&nbsp;&nbsp;1.3 [[GFK Favoriten]]<br>
-&nbsp;&nbsp;1.4 [[GFK Foren & Chats|GFK#foren-&-chats]]<br>
-&nbsp;&nbsp;1.5 [[GFK Termine|GFK#termine]]<br>
-&nbsp;&nbsp;1.6 [[Verwandte Modelle|GFK#verwandte-modelle]]<br>
-&nbsp;&nbsp;1.7 [[Zweck der GFK]]<br>
-
-
-== Audios == 
-
-Siehe [[GFK Audios]]
-
-== Videos  ==
-
-Siehe [[GFK Videos]]
-
-== Texte ==
-
-
-
-
-Es gibt natürlich auch viele **Texte**. Hier kannst du das erste Kapitel des Buchs "Gewaltfreie Kommunikation" lesen (auf Englisch,"Nonviolent Communication: A Language of Compassion"): http://www.cnvc.org/node/393
-
-Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junfermann Verlag und in einigen lässt sich hier ein bisschen schmökern: www.junfermann.de. Bei Google books gibt es zu einigen weiteren Büchern eine Vorschau: [[Übersicht|http://books.google.com/books?hl=de&q=nonviolent+communication&btnG=Nach+B%C3%BCchern+suchen]]
-
-Hier gibt es ein englische Manuals zu GFK-Workshops: [pdf-Manuals](http://wordsthatwork.us/site/resources/articles/) (von www.wordsthatwork.us)
-
-Einen wöchentlichen **Newsletter** mit GFK-Tipps kannst du hier abbonieren: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
-
-[[Inhaltsverzeichnis|GFK]]
-
-# Favoriten
-
 Für mich persönlich waren diese [DVDs](http://www.bookbutler.de/movie/compare?ean=4026411350189) und diese 5 [AudioCDs](http://www.cnvc.org/de/bookstore/nvc-cds/dvds/nvc-cdsdvds) (beginnend mit "Giraffe Fuel for Life") von Marshall Rosenberg bisher die hilfreichsten Literaturquellen.
 
 Viele Bücher, Hörbücher und auch DVDs über GFK lassen sich über öffentliche Bibliotheken ausleihen (Fernleihe, falls sie nicht direkt verfügbar sind: www.portal.hebis.de).
 
-[[Inhaltsverzeichnis|GFK]]
+Informationen zu Modellen die '''verwandt zur GFK''' sind findest du unter [[Prozessarbeit]]. 
 
-# Foren & Chats
+Eine Landkarte mit Orten und '''Terminen für Übungsgruppen und Ausbildungen''' zur GFK kannst du hier finden: www.gfk-termine.de
 
-Auf www.gewaltfrei-im-norden.de hast du die Möglichkeit, dich mit GFK-Begeisterten auszutauschen.
+Im '''Forum''' www.gewaltfrei-im-norden.de hast du die Möglichkeit, dich mit GFK-Begeisterten auszutauschen.
 Ein noch direkterer Austausch ist über Skype möglich: "NVC Hotline" als Kontakt hinzufügen und eine Textnachricht mit dem Inhalt "menu" schicken. Dann erscheint ein Menü, über das du mit einem Gesprächspartner verbunden wirst.
 
-[[Inhaltsverzeichnis|GFK]]
+Siehe auch:
 
-# Termine
-
-Eine Landkarte mit Orten und Terminen für Übungsgruppen und Ausbildungen zur GFK kannst du hier finden: www.gfk-termine.de
-
-[[Inhaltsverzeichnis|GFK]]
-
-# Verwandte Modelle
-
-Siehe [[Prozessarbeit]]
-
-
+* [[GFK Audios]]
+* [[GFK Videos]]
+* [[GFK Texte]]
 
 ----
 * [[GFK]] 
