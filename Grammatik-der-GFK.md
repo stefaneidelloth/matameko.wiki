@@ -8,4 +8,6 @@ Weiter unten findest du Wortschatz-Listen und [Satzbausteine](https://docs.zoho.
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Bgfk_weniger_streit.png"><br>
 Bildquelle: http://anvc.svenhartenstein.de
 
-[[Inhaltsverzeichnis|GFK]]
+----
+* [[GFK]] 
+* [[Vier Möglichkeiten]]
