@@ -3,7 +3,7 @@
 | Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Dankbarkeit.png">
-* Dieses Spiel ist eine Abwandlung von [[GFK-Spile#vier_schritte_gehen|Vier Schritte gehen]]. Die Bitte ist nicht ubedingt nötig, kann bei Bedarf aber gerne hinzugefügt werden, etwa um eine Rückmeldung zu erhalten: "Wie fühlst du dich jetzt nachdem du das gehört hast?" 
+* Dieses Spiel ist eine Abwandlung von [[Vier Schritte gehen]]. Die Bitte ist nicht ubedingt nötig, kann bei Bedarf aber gerne hinzugefügt werden, etwa um eine Rückmeldung zu erhalten: "Wie fühlst du dich jetzt nachdem du das gehört hast?" 
 * Die Symbolkarten für Beobachtung, Gefühl und Bedürfnis werden in einer Reihe auf den Tisch gelegt.
 * Die Spielfigur startet auf der Beobachtungs-Karte: Was ist konkret geschehen, das mein Leben bereichert hat?
 * Als nächstes wandert die Spielfigur auf die Gefühlskarte: Wie fühle ich mich jetzt, in dem Moment in dem ich die Dankbarkeit ausdrücke?
