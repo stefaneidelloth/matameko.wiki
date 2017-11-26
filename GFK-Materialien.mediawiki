@@ -50,7 +50,7 @@
 == Körperkarte zur Lokalisierung von Gefühlen ==
 
 Die folgende Vorlage kannst du ausdrucken und darin Gefühle einzeichnen oder eine Spielfigur darauf bewegen.
-Links ist die Vorderseite und reichts die Rückseite dargestellt. 
+Links ist die Vorderseite und rechts die Rückseite dargestellt. 
 
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Koerperkarte_114px.png">
 
@@ -58,11 +58,14 @@ Siehe auch:
 * [http://www.aalto.fi/en/current/news/view/2013-12-31/ Finnish research team reveals how emotions are mapped in the body]
 * [[Zwölf Meridiane]]
 * [[Sieben Chakren]]
+* [[Gefühle wahrnehmen]]
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
 |-
 |}
+
+
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
