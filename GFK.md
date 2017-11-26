@@ -24,7 +24,7 @@
 &nbsp;&nbsp;9.7 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
 &nbsp;&nbsp;9.8 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
 &nbsp;&nbsp;9.9 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
-10 [[Gefühle wahrnehmen|GFK#gef%C3%BChle-wahrnehmen]]<br>
+10 [[Gefühle wahrnehmen]]<br>
 
 # Einleitung und Quellenübersicht
 ## Einleitung
