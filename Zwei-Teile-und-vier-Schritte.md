@@ -24,3 +24,4 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 * [[GFK]] 
 * [[Grammatik der GFK]]
 * [[Vier Schritte gehen]]
+* [[Vier Möglichkeiten]]
