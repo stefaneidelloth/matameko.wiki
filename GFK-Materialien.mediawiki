@@ -112,7 +112,7 @@ Siehe auch:
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielmarken ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png">
+<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png" width="100px">
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielmarken.pdf Spielmarken.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielmarken.svg Spielmarken.svg]
@@ -144,7 +144,7 @@ Siehe auch:
 Startplätze für Spielfiguren und Spielhütchen:<br>
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Figuren&Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Figuren&Haeuser.svg Figuren&Haeuser.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.svg Figuren&Haeuser.svg]
 |-
 |}
 
