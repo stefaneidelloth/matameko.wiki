@@ -1,4 +1,12 @@
-# GFK-Wortschatz
+&nbsp;&nbsp;9.1 [[Grundwortschatz|GFK#grundwortschatz]]<br>
+&nbsp;&nbsp;9.2 [[Satzbausteine|GFK#satzbausteine]]<br>
+&nbsp;&nbsp;9.3 [[Wortschatz für den Ausdruck von Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.4 [[Wortschatz für den Ausdruck von Gefühlen bei unerfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.5 [[Wortschatz für den Ausdruck von Gefühlen bei erfüllten Bedürfnissen|GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-erf%C3%BCllten-bed%C3%BCrfnissen]]<br>
+&nbsp;&nbsp;9.6 [[Diagnosen, Interpretationen und Urteile, die mit Gefühlen verwechselt werden|GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden]]<br>
+&nbsp;&nbsp;9.7 [[Übersetzungen Wolfssprache => Giraffensprache|GFK#%C3%9Cbersetzungen-wolfssprache--giraffensprache]]<br>
+&nbsp;&nbsp;9.8 [[Übersetzungen Wünsche => Bitten|https://github.com/stefaneidelloth/matameko/wiki/GFK#%C3%9Cbersetzungen-w%C3%BCnsche--bitten]]<br>
+&nbsp;&nbsp;9.9 [[Sätze der Empathie|GFK#s%C3%A4tze-der-empathie]]<br>
 
 ## Grundwortschatz
 
