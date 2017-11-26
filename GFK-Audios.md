@@ -1,3 +1,6 @@
+Diese kostenlosen Audio-Dateien magst du dir vielleicht als Als **Einstieg in die GFK** anhören, z. B. jetzt gleich, bei einem Spaziergang oder auf dem Weg zur Arbeit:
+
+
 * Die folgende Datei ist eine Aufzeichnung einer Radiosendung mit Marshall Rosenberg:
     02/2005: (30.8Mb) [peace_talks_rosenberg75.mp3](http://www.goodradioshows.org/ramFiles/Podcast/PeaceTalksRosenberg75.mp3) (Englisch)
     Quelle: http://www.goodradioshows.org/peaceTalksL36.html
