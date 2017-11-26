@@ -1,4 +1,4 @@
-[[Image: Shiatsu.png|rechts]]
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Shiatsu.png" align="right">
 == Einleitung ==
 * Hallo und herzlich Willkommen auf der Shiatsu-Seite von [http://www.matameko.de www.matameko.de]. 
 * Hier gibt es eine Sammlung von kostenlosen Informationen und Materialien für alle, die sich für Shiatsu interessieren. 
