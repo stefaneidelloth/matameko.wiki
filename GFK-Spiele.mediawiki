@@ -294,4 +294,7 @@ oder gar den Angreifer in sein Starthaus zurückschicken.
 http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de
 ----
 
-[[GFK-Spiele|Inhaltsverzeichnis]]
+----
+* [[GFK]] 
+* [[GFK Wortschatz]]
+
