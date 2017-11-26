@@ -134,7 +134,7 @@ Siehe auch:
 == Zielkarten, Bereitschaftstachometer & Kreiselwürfel ==
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Zielkarten&Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Zielkarten&Wuerfel.svg Zielkarten&Wuerfel.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.svg Zielkarten&Wuerfel.svg]
 |-
 |}
 
