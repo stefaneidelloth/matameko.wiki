@@ -22,7 +22,9 @@ Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen ei
 Tabelle als Online-Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445f
 {|
-!| Bedürfnisse   |! wenn Bedürfnisse erfüllt werden bin ich |! wenn Bedürfnisse nicht erfüllt werden bin ich 
+!| Bedürfnisse   
+|wenn Bedürfnisse erfüllt werden bin ich 
+|wenn Bedürfnisse nicht erfüllt werden bin ich 
 |-
 | Bewegung	 |angeregt	               |angespannt
 |-
