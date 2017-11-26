@@ -1,4 +1,5 @@
 <img align="right" src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gfk.png"/>
+
 * [[GFK Einleitung und Quellenübersicht]]
 * [[Zwei Teile und vier Schritte]]
 * [[Grammatik der GFK]]
