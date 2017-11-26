@@ -11,10 +11,7 @@
 10 [[Gefühle wahrnehmen]]<br>
 
 
-----
-* [[GFK]]
-* [[Prozessarbeit]]
-* [[Der Beziehungsschal]]
+
 
 
 
