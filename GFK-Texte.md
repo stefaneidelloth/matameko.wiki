@@ -5,3 +5,7 @@ Viele **Bücher** über Gewaltfreie Kommunikation erscheinen über den Junferman
 Hier gibt es ein englische Manuals zu GFK-Workshops: [pdf-Manuals](http://wordsthatwork.us/site/resources/articles/) (von www.wordsthatwork.us)
 
 Einen wöchentlichen **Newsletter** mit GFK-Tipps kannst du hier abbonieren: www.nonviolentcommunication.com/general_tips/nvctips_subscribe.htm
+
+----
+* [[GFK]]
+* [[GFK Quellenübersicht]]
