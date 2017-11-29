@@ -1,15 +1,9 @@
 * [[Meridiankarten & Merkhilfen]] 
 * [[Grober Verlauf der Meridiane]]
 * [[TCM-Lernkärtchen]]
+* [[Wortschatz zu den fünf Wandlungsphasen]]
 
 
-== Wortschatz zu den fünf Wandlungsphasen ==
-Hier ist eine Sammlung von Bedürfnissen und Gefühlen (siehe auch [[GFK]]), die nach den fünf Wandlungsphasen sortiert sind:
-{| class="wikitable"
-|-
-| [[Media: Wortschatz_Wandlungsphasen.rtf]]
-|-
-|}
 
 == Fragen & Antworten ==
 Siehe auch [[Shiatsu#Fragen & Antworten|Fragen & Antworten zu Shiatsu]]
