@@ -25,3 +25,7 @@ Um mich für eine **differenzierte Ausdrucksweise** einzusetzen biete ich hier e
 
 Online Spreadsheet:<br>
 https://docs.zoho.eu/sheet/published.do?rid=8hh4g9edd83e4cd6e4d0789d853a6932dd2e6
+
+----
+* [[Körperarbeit]]
+* [[Herausforderung der Sprachfindung]]
