@@ -1,6 +1,6 @@
 Hier entsteht eine Sammlung von Anatomie-Lernkarten. Viel Spaß damit!
 
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/pdf/AnatomieKarten.pdf">
+[https://github.com/stefaneidelloth/matameko/raw/master/pdf/AnatomieKarten.pdf Anatomiekarten.pdf]
 
 Siehe auch:
 * [http://www.info-radiologie.ch/roentgenbild-halswirbelsaule.php www.info-radiologie.ch]
