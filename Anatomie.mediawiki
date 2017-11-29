@@ -5,5 +5,5 @@
 * [[Körperarbeit]]
 * [[Wortschatz Energie]]
 * [http://www.info-radiologie.ch/roentgenbild-halswirbelsaule.php www.info-radiologie.ch]
-* [http://ect.downstate.edu/courseware/rad-atlas http://ect.downstate.edu/courseware]
+* [http://ect.downstate.edu/courseware/rad-atlas Radiology Atlas]
 * [http://www.fallsammlung-radiologie.de/download/anatomieatlas.pdf Beispiele Röntgenbilder als *.pdf]
