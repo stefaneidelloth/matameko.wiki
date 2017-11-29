@@ -126,4 +126,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Le13 befindet sich am Ende der 11. Rippe. 
 * Der Endpunkt Le14 ist im 6. Zwischenrippenraum, senkrecht unter der Brustwarze.
 
-[[TCM#toc|Inhaltsverzeichnis]]
+----
+* [[TCM]]
+* [[TCM-Lernkärtchen]]
+
