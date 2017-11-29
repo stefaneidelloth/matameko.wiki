@@ -44,4 +44,7 @@ Fürs Lernen von Akupunkturpunkten nach dem Karteikastensystem.
 ** Beim Ausdruck auf Papier oder Pappe den Drucker möglichst auf zweiseitigen Druck einstellen.
 ** Kann der Drucker nur einseitig drucken, zunächst alle geraden Seiten ausgeben. Danach die Blätter um die Längsachse drehen und wieder in den Papierschacht legen. Dann die ungeraden Seiten drucken.
 ** Das Ausschneiden der Kärtchen kann etwas Zeit brauchen ... ein Papierschneidegerät ist da eine sehr praktische Sache.
-[[TCM#toc|Inhaltsverzeichnis]]
+
+----
+* [[TCM]]
+* [[TCM Fragen & Antworten]]
