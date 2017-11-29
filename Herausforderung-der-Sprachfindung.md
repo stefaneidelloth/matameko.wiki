@@ -10,3 +10,4 @@ Der Sprachgebrauch für die Beschreibung der TCM-Modelle kann manchmal sehr verw
 ----
 * [[TCM]]
 * [[Wortschatz zu den fünf Wandlungsphasen]]
+* [[Wortschatz Energie]]
