@@ -1,5 +1,5 @@
 __Inhaltsverzeichnis_erzwingen__
-[[Image: Beruehrungskuenste.png|150px|rechts]]
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Beruehrungskuenste.png" align="right"> 
 == Einleitung ==
 * '''ADEMA''' bedeutet '''A'''tem -'''De'''hnung & -'''Ma'''ssage 
 * Wie der Name schon vermuten lässt, ist sie eine Mischung aus Dehnnung, Massage und Atemübung. 
