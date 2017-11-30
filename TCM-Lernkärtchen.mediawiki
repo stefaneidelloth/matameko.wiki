@@ -55,10 +55,10 @@ Fürs Lernen von Akupunkturpunkten nach dem Karteikastensystem.
 || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_He.anki Txt_He.anki] 
 |-
 | Dünndarm 
-|| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Dü.pdf Img_Dü.pdf] 
-|| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Dü.pdf Txt_Dü.pdf] 
-|| [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Dü.zip Img_Dü.zip] 
-|| [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Dü.anki Txt_Dü.anki] 
+|| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Due.pdf Img_Due.pdf] 
+|| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Due.pdf Txt_Due.pdf] 
+|| [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Due.zip Img_Due.zip] 
+|| [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Due.anki Txt_Due.anki] 
 |-
 | Blase 
 || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Bl.pdf Img_Bl.pdf] 
