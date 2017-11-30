@@ -7,7 +7,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * radial neben Pulstaststelle vor Handgelenk
 * über Daumenballen zwischen dunkler und heller Haut
 * Endpunkt am radialer Nagelwinkel des Daumens
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Dickdarm === 
 * Beginnt an radialem Nagelwinkel des Zeigefingers,
@@ -16,7 +16,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * über Oberarm zur Spitze des Deltamuskels (Oberarm zur Nase führen),
 * Mulde seitlich unter Schulterhöhe
 * über Schulter, Hals, Wange zum gegenüberliegenden Nasenflügel
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Magen === 
 * Beginnt mittig unter Augapfel,
@@ -30,7 +30,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * außen am Knie vorbei,
 * auf Fußgelenk zwischen zwei Sehnen,
 * zum fibularen Nagelwinkel des 2. Zehs
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Milz === 
 * Beginnt am tibularen Nagelwinkel des großen Zehs,
@@ -43,7 +43,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * gerade hoch bis 1 cun unter Lu1.
 * Wendet sich in spitzem Winkel nach unten und endet auf der Körperseite, etwa eine Handbreit unter Achsel.  
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Herz === 
 * Beginnt in Zentrum der Achselhöhle,
@@ -52,7 +52,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * zwischen 4. und 5. Mittelhandknochen bis zu 
 * Endpunkt am radialen Nagelwinkel des kleinen Fingers.
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Dünndarm === 
 * Beginnt am ulnaren Nagelwinkel des kleinen Fingers und
@@ -63,7 +63,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 *  Verlauf über Schulter und Hals zur Unterkante des Jochbeins,
 * endet vor Mitte des Tragus. 
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Blase === 
 * Beginnt am inneren Augenwinkel,
@@ -72,7 +72,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Beide Äste laufen übers Kreuzbein und den Oberschenkel und vereinen sich wieder in der Kniekehle. 
 * Von der Mitte der Kniekehle verläuft der Blasenmeridian über die Wade, hinter dem Außenknöchel vorbei zur kleinen Zehe.  
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Niere === 
 * Beginnt unter dem Fuß auf Mittellinie des Fußes. Der Startpunkt Ni1 liegt 1/3 von Zehengrundgelenk aus in Richtung Ferse.
@@ -83,7 +83,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Ni22 liegt etwas weiter außen (2 cun von der Körpermitte) und im 5. Zwischenrippenraum.
 * Die letzte Strecke verläuft wieder gerade nach oben bis unters Schlüsselbein. 
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Pericard === 
 * Beginnt 1 cun seitlich (lateral) der Brustwarze.
@@ -91,7 +91,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Pe3 liegt in der Ellenbogenfalte, ulnar der Bizepssehne.   
 * Der Pericard* Meridian verläuft mittig über Unterarm  und Handgelenk, auch mittig über  die Handfläche und endet an der Spitze des Mittelfingers. 
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Dreifacher Wärmer === 
 * Beginnt am ulnaren Nagelwinkel des Ringfingers.
@@ -101,7 +101,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Von dort zieht der Dreifache Erwärmer hoch bis hinter das Ohrläppchen und umkurvt das Ohr bis nach vorne.  
 * Das letzte Stück verläuft gerade vom oberen Rand des Tragus zum äußeren Ende der Augenbraue.
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Gallenblase === 
 * Beginnt in Vertiefung, ca. 0.5 cun lateral des äußeren Augenwinkels.
@@ -117,7 +117,7 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Gb30 liegt am Po, auf 1/3 der Strecke zwischen Oberschenkelprominenz und Steißbein.
 * Am Bein verläuft der Gb* Meridian relativ gerade auf der „Hosennaht“, dann vor dem Außenknöchel vorbei und zum äußeren Nagelfalzwinkel des „Ringzehs“.  
 
-[[TCM#toc|Inhaltsverzeichnis]]
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 === Leber ===
 * Beginnt am äußeren Nagelwinkel der großen Zehe.
@@ -125,6 +125,8 @@ Hier wird der grobe Verlauf der Meridiane beschrieben (innere Verläufe nicht be
 * Auf der Innenseite des Unterschenkels am Schienbein entlang, vor der Kniegelenksfalte bis hoch zur Leiste, Le12, 2.5 cun von Körpermitte.
 * Le13 befindet sich am Ende der 11. Rippe. 
 * Der Endpunkt Le14 ist im 6. Zwischenrippenraum, senkrecht unter der Brustwarze.
+
+[[Grober Verlauf der Meridiane|Inhaltsverzeichnis]]
 
 ----
 * [[TCM]]
