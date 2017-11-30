@@ -98,7 +98,7 @@ Fürs Lernen von Akupunkturpunkten nach dem Karteikastensystem.
 |-
 |}
 
-* Alle Lokalisationstexte als Excel-Datei: [https://github.com/stefaneidelloth/matameko/raw/master/xls/Lokalisation.xls]
+* Alle Lokalisationstexte als Excel-Datei: [https://github.com/stefaneidelloth/matameko/raw/master/xls/Lokalisation.xls Lokalisation.xls]
 
 * Weitere Hinweise zum Drucken:
 ** Beim Ausdruck auf Papier oder Pappe den Drucker möglichst auf zweiseitigen Druck einstellen.
