@@ -18,7 +18,7 @@ Das Yin-Yang Konzept erlaubt es, die Welt in zwei Kategorien einzuteilen. Dabei 
 *Yin Meridiane verlaufen von unten nach oben und befinden sich auf der Innenseite/Vorderseite. Den Yin-Meridiane werden Speicherorgane zugeordnet. Alle Yin-Meridiane verlaufen durch den Brustkorb. 
 
 === Wie sieht die grobe Verteilung der Meridiane in Querschnitten des Körpers aus? === 
-[[Image: Meridiane_Querschnitt.png|400px]]
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Meridiane_Querschnitt.png">
 
 === Gibt es einen Zusammenhang zwischen den Meridianen an den Beinen und den Meridianen an den Armen? === 
 Es gibt Paare von Meridianen, bei denen jeweils ein Meridian an den Armen und der andere an den Beinen verläuft, die als Zwillingsmeridiane bezeichnet werden. Man spricht auch von Energieschichten. Beispielsweise gehören Gb und 3E zur gleichen Energieschicht. Wenn der Körper beim Gallenblasen-Meridian angespannt ist, kommt es häufig vor, dass er auch am Dreifachen Erwärmer-Meridian angespannt ist. Wenn der 3E nicht zugänglich ist (z.B. im Gips) kann auch der Gb-Meridian verwendet werden um Einfluss zu nehmen. 
