@@ -1,4 +1,4 @@
-Hier entsteht eine Sammlung von Anatomie-Lernkarten. Viel Spaß damit!
+Hier entsteht eine Sammlung von Anatomie-Lernkarten:
 
 [https://github.com/stefaneidelloth/matameko/raw/master/pdf/AnatomieKarten.pdf Anatomiekarten.pdf]
 
