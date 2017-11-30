@@ -6,35 +6,39 @@ Fürs Lernen von Akupunkturpunkten nach dem Karteikastensystem.
 
 {| class="wikitable"
 |-
-| '''Name''' || '''.pdf mit Bildantwort''' || '''.pdf mit Textantwort''' || '''.anki mit Bildantwort (gezippt)''' || '''.anki mit Textantwort''' 
+| '''Name''' 
+|| '''.pdf mit Bildantwort''' 
+|| '''.pdf mit Textantwort''' 
+|| '''.anki mit Bildantwort (gezippt)''' 
+|| '''.anki mit Textantwort''' 
 |-
-| Fünf Elemente und Meridiane || x || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Elemente.pdf Txt_Elemente.pdf] || x || [[Media: Txt_Elemente.anki]] 
+| Fünf Elemente und Meridiane || x || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Elemente.pdf Txt_Elemente.pdf] || x || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Elemente.anki Txt_Elemente.anki] 
 |-
-| Start-/Endpunkte || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_start-end.pdf Img_start-end.pdf] || x || [[Media: img_start-end.zip]] || x 
+| Start-/Endpunkte || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_start-end.pdf Img_start-end.pdf] || x || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_start-end.zip Img_start-end.zip] || x 
 |-
-| Lunge || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Lu.pdf Img_Lu.pdf] || [[Media: txt_Lu.pdf]] || [[Media: img_Lu.zip]] || [[Media: txt_Lu.anki]] 
+| Lunge || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Lu.pdf Img_Lu.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Lu.pdf Txt_Lu.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Lu.zip Img_Lu.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Lu.anki Txt_Lu.anki] 
 |-
-| Dickdarm || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Di.pdf Img_Di.pdf] || [[Media: txt_Di.pdf]] || [[Media: img_Di.zip]] || [[Media: txt_Di.anki]] 
+| Dickdarm || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Di.pdf Img_Di.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Di.pdf Txt_Di.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Di.zip Img_Di.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Di.anki Txt_Di.anki] 
 |-
-| Magen || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Ma.pdf Img_Ma.pdf] || [[Media: txt_Ma.pdf]] || [[Media: img_Ma.zip]] || [[Media: txt_Ma.anki]] 
+| Magen || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Ma.pdf Img_Ma.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Ma.pdf Txt_Ma.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Ma.zip Img_Ma.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Ma.anki Txt_Ma.anki] 
 |-
-| Milz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Mi.pdf Img_Mi.pdf] || [[Media: txt_Mi.pdf]] || [[Media: img_Mi.zip]] || [[Media: txt_Mi.anki]] 
+| Milz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Mi.pdf Img_Mi.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Mi.pdf Txt_Mi.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Mi.zip Img_Mi.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Mi.anki Txt_Mi.anki] 
 |-
-| Herz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_He.pdf Img_He.pdf] || [[Media: txt_He.pdf]] || [[Media: img_He.zip]] || [[Media: txt_He.anki]] 
+| Herz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_He.pdf Img_He.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_He.pdf Txt_He.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_He.zip Img_He.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_He.anki Txt_He.anki] 
 |-
-| Dünndarm || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Dü.pdf Img_Dü.pdf] || [[Media: txt_Dü.pdf]] || [[Media: img_Dü.zip]] || [[Media: txt_Dü.anki]] 
+| Dünndarm || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Dü.pdf Img_Dü.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Dü.pdf Txt_Dü.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Dü.zip Img_Dü.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Dü.anki Txt_Dü.anki] 
 |-
-| Blase || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Bl.pdf Img_Bl.pdf] || [[Media: txt_Bl.pdf]] || [[Media: img_Bl.zip]] || [[Media: txt_Bl.anki]] 
+| Blase || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Bl.pdf Img_Bl.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Txt_Bl.pdf Txt_Bl.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/Img_Bl.zip Img_Bl.zip] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/Txt_Bl.anki Txt_Bl.anki] 
 |-
-| Niere || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Ni.pdf Img_Ni.pdf] || [[Media: txt_Ni.pdf]] || [[Media: img_Ni.zip]] || [[Media: txt_Ni.anki]] 
+| Niere || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Ni.pdf Img_Ni.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/txt_Ni.pdf]] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/img_Ni.zip]] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/txt_Ni.anki]] 
 |-
-| Perikard || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Pe.pdf Img_Pe.pdf] || [[Media: txt_Pe.pdf]] || [[Media: img_Pe.zip]] || [[Media: txt_Pe.anki]] 
+| Perikard || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Pe.pdf Img_Pe.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/txt_Pe.pdf]] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/img_Pe.zip]] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/txt_Pe.anki]] 
 |-
-| Dreifacher Erwärmer || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_3E.pdf Img_3E.pdf] || [[Media: txt_3E.pdf]] || [[Media: img_3E.zip]] || [[Media: txt_3E.anki]] 
+| Dreifacher Erwärmer || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_3E.pdf Img_3E.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/txt_3E.pdf]] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/img_3E.zip]] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/txt_3E.anki]] 
 |-
-| Gallenblase || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Gb.pdf Img_Gb.pdf] || [[Media: txt_Gb.pdf]] || [[Media: img_Gb.zip]] || [[Media: txt_Gb.anki]] 
+| Gallenblase || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Gb.pdf Img_Gb.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/txt_Gb.pdf]] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/img_Gb.zip]] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/txt_Gb.anki]] 
 |-
-| Leber || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Le.pdf Img_Le.pdf] || [[Media: txt_Le.pdf]] || [[Media: img_Le.zip]] || [[Media: txt_Le.anki]] 
+| Leber || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Img_Le.pdf Img_Le.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/txt_Le.pdf]] || [https://github.com/stefaneidelloth/matameko/raw/master/zip/img_Le.zip]] || [https://github.com/stefaneidelloth/matameko/raw/master/anki/txt_Le.anki]] 
 |-
 |}
 
