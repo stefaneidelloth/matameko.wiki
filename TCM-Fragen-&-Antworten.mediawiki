@@ -1,45 +1,60 @@
 Siehe auch [[Shiatsu#Fragen__Antworten|Fragen & Antworten zu Shiatsu]]
 
-=== Was bedeutet „Meridiane“? === 
-Das System der Meridiane bildet eine Art Landkarte auf dem Körper, an der ich mich während einer Shiatsu-Anwendung orientieren kann. Nach der traditionellen chinesischen Medizin sind die Meridiane Leitbahnen, die den Körper mit Lebensenergie versorgen. Die Meridiane sind auch eine lebendige Verbindung zwischen den inneren Organen und der Körperoberfläche. Über die Meridiane kann man das Körperinnere beeinflussen. In einer erweiterten Bedeutung ist der Begriff „Meridian“ ein Synonym für „Funktionskreis“. Mit den Meridianen werden dann z.B. auch psychologische Aspekte assoziiert. 
+=== Was bedeutet Meridian? === 
+Das System der Meridiane bildet eine Art Landkarte auf dem Körper, an der man sich während einer Shiatsu-Anwendung orientieren kann. Nach der traditionellen chinesischen Medizin sind die Meridiane Leitbahnen, die den Körper mit Lebensenergie versorgen. 
+Nach diesem Modell sind die Meridiane auch eine lebendige Verbindung zwischen den inneren Organen und der Körperoberfläche. Über die Meridiane kann man das Körperinnere beeinflussen. 
+In einer erweiterten Bedeutung ist der Begriff "Meridian" ein Synonym für "Funktionskreis" oder "Wirkungsbereich". Mit einem Funktionskreis werden auch psychologische Aspekte assoziiert. 
  
-===  Was bedeutet „Qi“ === 
-Der Begriff Qi (auch Chi, japanisch: Ki) steht für ein Energiekonzept nach der traditionellen chinesischen Medizin. Qi wird als die Grundlage allen Lebens aufgefasst, ist die Lebensenergie. Störungen im Fluß des Qi sind die Ursachen von Krankheiten. Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff Qi wird auch öfters als Synonym für „Funktion“ eingesetzt (z.B. Abwehr-Funktion = Abwehr-Qi). 
+===  Was bedeutet Qi? === 
+Der Begriff Qi (auch Chi, japanisch: Ki) steht für ein Energiekonzept nach der traditionellen chinesischen Medizin. Qi wird als die Grundlage allen Lebens aufgefasst, ist die "Lebensenergie". 
+Störungen im Fluß des Qi gelten nach der TCM als Ursache für Krankheiten. 
+Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff "Qi" wird auch öfters als Synonym für "Funktion" eingesetzt (z. B. Abwehr-Funktion = Abwehr-Qi). 
 
 === Was bedeutet Yin / Yang? === 
-Das Yin-Yang Konzept erlaubt es, die Welt in zwei Kategorien einzuteilen. Dabei entsteht keine statische Einteilung, sondern ein dynamisches Zusammenspiel zweier Komponenten, welches sich zyklisch wiederholt. Die chinesischen Schriftzeichen für Yin und Yang bedeuten „schattige Seite eines Berges“ und „sonnige Seite eines Berges“. Die Muskeln haben im Vergleich zur Haut Yin-Charakter und Yang-Charakter im Bezug auf die Knochen. Im besten Fall würden alle Lebewesen ein Gleichgewicht von Yin und Yang besitzen. Die Lehre von Yin-Yang enthält vier Aspekte, die meistens als Gesamtheit betrachtet werden:
-*Gegensätzlichkeit,
-*Abhängigkeit, 
-*Ergänzung und Begrenzung, 
-*Umwandlung. 
+Das Yin-Yang Konzept erlaubt es, die Welt in zwei Kategorien einzuteilen. Dabei entsteht keine statische Einteilung, sondern ein dynamisches Zusammenspiel zweier Komponenten, welches sich zyklisch wiederholt. 
+Die chinesischen Schriftzeichen für Yin und Yang bedeuten „schattige Seite eines Berges“ und „sonnige Seite eines Berges“. Die Muskeln haben im Vergleich zur Haut Yin-Charakter und Yang-Charakter im Bezug auf die Knochen. Im besten Fall würden alle Lebewesen ein Gleichgewicht von Yin und Yang besitzen. Die Lehre von Yin-Yang enthält vier Aspekte, die meistens als Gesamtheit betrachtet werden:
 
-=== Wie unterscheiden sich Yin- und Yang-Meridiane? === 
-*Yang Meridiane verlaufen bei nach oben gestreckten Armen von oben nach unten. Sie befinden sich auf der Rückseite des Körpers (Außnahme Magenmeridian) und der Außenseite. Den Yang-Meridianen werden Hohlorgane zugeordnet. Alle Yang-Meridiane verlaufen durch den Kopf.
-*Yin Meridiane verlaufen von unten nach oben und befinden sich auf der Innenseite/Vorderseite. Den Yin-Meridiane werden Speicherorgane zugeordnet. Alle Yin-Meridiane verlaufen durch den Brustkorb. 
+* Gegensätzlichkeit
+* Abhängigkeit
+* Ergänzung und Begrenzung
+* Umwandlung
+
+=== Wie unterscheiden sich Yin- und Yang-Meridiane? ===
+
+* Yang Meridiane verlaufen bei nach oben gestreckten Armen von oben nach unten. Sie befinden sich auf der Rückseite des Körpers (Außnahme Magenmeridian) und der Außenseite. Den Yang-Meridianen werden "Hohlorgane" zugeordnet. Alle Yang-Meridiane verlaufen durch den Kopf.
+
+* Yin Meridiane verlaufen von unten nach oben und befinden sich auf der Innenseite/Vorderseite. Den Yin-Meridiane werden "Speicherorgane" zugeordnet. Alle Yin-Meridiane verlaufen durch den Brustkorb. 
 
 === Wie sieht die grobe Verteilung der Meridiane in Querschnitten des Körpers aus? === 
+
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Meridiane_Querschnitt.png">
 
-=== Gibt es einen Zusammenhang zwischen den Meridianen an den Beinen und den Meridianen an den Armen? === 
-Es gibt Paare von Meridianen, bei denen jeweils ein Meridian an den Armen und der andere an den Beinen verläuft, die als Zwillingsmeridiane bezeichnet werden. Man spricht auch von Energieschichten. Beispielsweise gehören Gb und 3E zur gleichen Energieschicht. Wenn der Körper beim Gallenblasen-Meridian angespannt ist, kommt es häufig vor, dass er auch am Dreifachen Erwärmer-Meridian angespannt ist. Wenn der 3E nicht zugänglich ist (z.B. im Gips) kann auch der Gb-Meridian verwendet werden um Einfluss zu nehmen. 
+=== Gibt es einen Zusammenhang zwischen den Meridianen an den Beinen und den Meridianen an den Armen? ===
+ 
+Es gibt Paare von Meridianen, die als Zwillingsmeridiane bezeichnet werden und bei denen jeweils ein Meridian an den Armen und der andere an den Beinen verläuft. 
+Man spricht auch von "Energieschichten". Beispielsweise gehören Gb und 3E zur gleichen Energieschicht. Wenn der Körper beim Gallenblasen-Meridian angespannt ist, kommt es häufig vor, dass er auch am Dreifachen Erwärmer-Meridian angespannt ist. Wenn der 3E nicht zugänglich ist (z. B. im Gips) kann auch der Gb-Meridian verwendet werden um Einfluss zu nehmen. 
 
 === Welche Meridiane beginnen an den Händen, im Gesicht, dem Brustkorb, den Füßen? === 
+
 * Hände: Di, 3E, Dü
 * Gesicht: Ma, Bl, Gb
 * Brustkorb: Lu, Pe, He
 * Füße: Mi, Le, Ni
 
 === Welche Meridiane enden an den Händen, im Gesicht, am Brustkorb, den Füßen? === 
+
 * Hände: Lu, Pe, He
 * Gesicht: Di, 3E, Dü
 * Bustkorb: Ni, Mi, Le
 * Füße: Ma, Gb, Bl
 
 === Welche Meridiane beginnen oder enden an den Händen? === 
-„LuDiPeDreHeDü“
+
+"LuDiPeDreHeDü"
 
 === Welche Meridiane beginnen oder enden an den Füßen? === 
-„MiLeMaGaBl-Ni!“
+
+"MiLeMaGaBl-Ni"
 
 ===  Wie kann man sich die Reihenfolge der Shu-Punkte merken? === 
 '''Lu'''stiges '''Pe'''rsönlich '''He'''rstellen und '''Le'''bendigen '''Ga'''rnelen '''Mi'''t '''Ma'''ndeln '''Dr'''ohen. '''Ni'''e '''Di'''e '''Dü'''se '''Bl'''asen!<br>(Zusätzliche Wirbel/Lücken in der Abfolge gibt es vor und nach „und“ und vor und nach „Die“)
@@ -66,6 +81,7 @@ Di 4, Mi 6, Mi 9, Bl 60, Bl 67, Ni 3, Gb 21, KG4, KG6, kein direkter Druck auf d
 * Nahrung
 * Luft
 * ursprüngliche/vererbte/vorgeburtliche Energie
+Siehe auch [[Aufnahme und Verbrauch von Energie]]
 
 === Welches sind die fünf "krankmachenden klimatischen Faktoren"? === 
 Wind, Hitze, Trockenheit, Feuchtigkeit, Kälte 
@@ -76,147 +92,13 @@ Wind, Hitze, Trockenheit, Feuchtigkeit, Kälte
 * Perikard: wird mit Sinnlichkeit und Lust assoziiert
 
 === Welche chinesischen Seelenaspekte werden mit den fünf Wandlungsphasen assoziiert? ===  
-* Holz: Hun, Wanderseele, „Speicherbewusstsein“ in dem alle emotionalen Erinnerungen gespeichert werden
+* Holz: Hun, Wanderseele, "Speicherbewusstsein" in dem alle emotionalen Erinnerungen gespeichert werden
 * Feuer: Shen, Bewusstsein, repräsentiert unseren Wesenskern und unsere Aufmerksamkeit
 * Erde:  Yi, Ratio, Verstand
 * Metall: Po, Körper-Seele, verantwortlich körperliche Grundbedürfnisse und Instinkte
 * Wasser: Zhi, Willenskraft, Urkraft des Lebens, Überlebenswille
 
-== Modellbildung ==
-* Bei der Traditionellen Chinesischen Medizin (TCM) steht der Arzt vor der Herausforderung, das vorliegende "Disharmoniemuster" eines Patienten zu erkennen. Danach kann er dem Muster eine Therapie zuordnen. Wenn es gut läuft heilt die Therapie schließlich den Patienten / stellt das harmonische Gleichgewicht wieder her. Für eine wirksame Behandlung braucht es im Prinzip nur diese drei Schritte: Mustererkennung, Therapiezuordung, Therapieausführung.
-* Dabei spielt es in der TCM kaum eine Rolle, wieso die Therapie wirkt oder welche "inneren Rädchen sich im Patienten drehen." Die Bedeutung der theoretischen Modelle der TCM liegt vor allem im Lenken der Wahrnehmung des Arztes und dient dem schnellen Auffinden der Disharmoniemuster.
-* Die Modelle liefern keine quantitativen Aussagen und sind in ihren Anwendungsgebieten häufig stark eingeschränkt. Sie sind eher als Merkhilfen/Eselsbrücken/Assoziations-Sammlungen aufzufassen als Modelle im Sinne der Physik.
-* Dennoch sind sie sehr wertvolle Hilfsmittel. Auch "falsche" Modelle können einen Wert besitzen wenn sie Jahrhunderte lang angewendet wurden. Die Erfahrungen mit den Modellen, ihre Ausnahmen, Erweiterungen zur Verbesserung usw. sind sehr detailliert dokumentiert.
-* Das wichtigste Buch der TCM ist das Nei Jing. Alle späteren Beiträge kann man als Kommentare und Ergänzungen zu diesem Werk betrachten.
-* Zitate (teilweise geringfügig angepasst um sie lesbarer zu machen) :
-|| Alle relevanten Informationen, einschließlich der Symptome und
-generellen Charakteristika des Patienten, werden gesammelt und zusammengewoben, bis das,
-was die Chinesen ein „Muster der Disharmonie“ nennen, erkennbar wird …
-Die Frage nach der Ursache und Wirkung steht zweitrangig neben der
-Wahrnehmung des Gesamtmusters [1, Seite 15]. ||
-|| Nachdem der traditionelle chinesische Arzt ein bestimmtes Disharmoniemuster diagnostiziert hat,
-wählt er gewöhnlich unter etwa 500 klassischen Mitteln das entsprechende aus.
-Diese Verordnungen schlägt er in den großen klinischen Handbüchern nach,
-die neben den amtlichen Arzneimittelbüchern existieren. So ist der Arzt mit Wissen ausgestattet,
-das über viele Jahrhunderte medizinischer Geschichte erprobt ist [1, Seite 95] ||
-|| Da der Körper eines jeden Patienten spezifisch ist, beginnt der Arzt mit einem generellen Rezept,
-das sich auf die klassischen Texte stützt, und schneidet die Mixtur dann auf den jeweiligen
-Patienten zu, indem er verschiedene Kräuter heraus oder dazu nimmt beziehungsweise die
-Dosis der Substanzen verändert [1, Seite 96]. ||
-|| Den kaiserlichen medizinischen Gelehrten war durchaus bewusst, dass die Leitbahnen und die
-meisten anderen Bestandteile ihres medizinischen Systems bei einer Sezierung und Untersuchung
-des Körpers nicht zum Vorschein kommen [1, Seite 83]. ||
-|| Der Wert der chinesischen Theorie liegt in ihrer Organisation der Beobachtung,
-dem Herausarbeiten von Mustern, dem Aufdecken von Beziehungen und Qualitäten des Seins.
-Kann man eine poetische Vorstellung beweisen? Man kann sie teilen, sie benutzen.
-Man kann entscheiden, ob man sich damit beschäftigen will … [1, Seite 83]. ||
-|| Die westliche Medizin muss hinter einem Schleier von Symptomen nach einem pathologischen
-Mechanismus suchen und benötigt deshalb eine Theorie, die über die Arzt-Patient-Situation
-hinausgeht und auf ein zusätzliches Wissen zurückgreift. Der chinesische Arzt hingegen
-schaut selten weiter als bis zum Patienten selbst;
-die Theorie ist lediglich zur Führung der Wahrnehmung notwendig[1, Seite 45]. ||
-|| Das Nei Jing wird die Bibel der chinesischen Medizin genannt; der Rest der chinesichen Medizin
-kann mit der Bibelauslegung durch die Schriftgelehrten und Theologen verglichen werden [1, Seite 36]. ||
-|| Das Nei Jing ist mit seiner archaischen Sprache oft unklar und widersprüchlich und kann nur nach
-gründlicher Vorbereitung verstanden werden. Ohne die Kommentare und Modifikationen
-späterer Zeitalter würde das Nei Jing heute fast unverständlich sein [1, Seite 37]. ||
-|| Manche Menschen bewerten das traditionelle chinesische System wegen seines Alters oder
-aufgrund seines spirituellen und ganzheitlichen Charakters als „wahrer“. Mit dieser Einstellung
-läuft man jedoch Gefahr, aus einem rationalen Wissenskomplex ein
-religiöses Glaubenssystem zu machen [1, Seite 13]. ||
-[[TCM#toc|Inhaltsverzeichnis]]
 
-== Organe == 
-|| Die Erscheinung eines chinesischen Organs lässt sich nur
-durch seine Funktionen und Beziehungen definieren [1, Seite 65]. ||
-|| Die TCM kann „Organe“ identifizieren, die von der westlichen Medizin gar nicht wahrgenommen werden,
-z.B. den „Dreifachen Erwärmer“ und nimmt von Organen und Drüsen,
-die in der westlichen Medizin klar definiert sind – z.B. der Bauchspeicheldrüse oder den Nebennieren –
-keine Notiz [1, Seite 63]. ||
-|| Die Leber ist in der TCM zuallererst durch die mit ihr assoziierten Funktionen definiert,
-im Westen dagegen durch ihre physische Struktur [1, Seite 63]. ||
-|| Die TCM besitzt kennt kein Nervensystem und auch keine Definition des Hormonsystems.
-Dennoch werden die im Westen so genannten endokrinen Krankheiten durch die TCM behandelt. [1, Seite 13]. ||
-|| Die moderne westliche Medizin kennt den Begriff „Feuchtigkeit“ nicht, kann aber trotzdem das,
-was die TCM als „Feuchtigkeit der Milz“ beschreibt, behandeln [1, Seite 14]. ||
-[[TCM#toc|Inhaltsverzeichnis]]
-
-== Leitbahnen == 
-|| In der chinesischen Medizin wird keine strenge Unterscheidung zwischen Blutgefäßen und
-Leitbahnen getroffen, und man hält sich selten mit detaillierten physischen Lokalisierungen auf:
-Das Magen-Qi „fließt aufwärts“, das Blut „zirkuliert“ - aber meist ist nicht genau klar, wohin oder auf
-welchen inneren Bahnen sich die Substanzen sich nun eigentlich bewegen [1, Seite 53]. ||
-|| Der chinesische Begriff „jing-luo“ kann mit „Leitbahnen“ übersetzt werden. Das chinesische Schriftzeichen
-jing in jing-luo unterscheided sich von dem, welches die Grundsubstanz „Jing“ („Essenz“) bezeichnet.
-Jing heißt „durchgehen“ oder „der Faden eines Stoffes“; „luo“ heißt „etwas das verbindet oder anknüpft“
-beziehungsweise „ein Netz“. Die Leitbahnen stellen die Wege oder Kanäle dar, auf denen Qi und Blut
-durch den Körper befördert werden [1, Seite 90]. ||
-|| Das Nei Jing sagt: „Die Leitbahnen transportieren Qi und Blut, regulieren Yin und Yang,
-halten Sehnen und Knochen elastisch und fördern die Gelenke.“ [1, Seite 90] ||
-|| Eine französiche Übersetzung hatte das Wort „Meridian“
-in die Literatur eingeführt [1, Seite 124]. ||
-|| Manfred Porkert bezeichnet die Leitbahnen mit dem
-chinesisch-lateinischen Kunstwort "Sinarterien" [1, Seite 124]. ||
-|| In der Sammlung "Die Seidentücher aus dem Grabhügel Han Ma-wang" aus
-der Zeit vor dem Nei Jing werden nur 11 Leitbahnen beschrieben,
-die nicht zu einem System verbunden sind. Es werden keine Punkte erwähnt,
-nur die Leitbahnen, die als Einflusszonen dargestellt sind, die durch Moxibustion
-stimuliert werden können. Diese Dokumente lassen vermuten, dass die Leitbahnen
-vor den Punkten bekannt waren [1, Seite 124]. ||
-|| Der Brauch von vierzehn Leitbahnen zu sprechen begann mit
-Hua Shous Werk „Ausarbeitung der vierzehn Leitbahnen“ ,
-das 1341 n. Chr. veröffentlicht wurde [1, Seite 125]. ||
-|| Die älteste Beschreibung der Leitbahnen, jedoch ohne Reizpunkte,
-findet sich im Ling Shu, 3. Abschn., 10. Kap. [1, Seite 129]. ||<br>
-[[TCM#toc|Inhaltsverzeichnis]]
-
-== Akupunktur == 
-
-|| Die Anzahl der regulären Punkte wurde im Laufe der Zeit immer wieder
-revidiert und erhöht [1, Seite 125]. ||
-|| Ein kontrolliertes Experiment, in dem der Blutkreislauf von zwei Ratten
-in Reihe verbunden wurde, brachte den ersten Beweis,
-dass Akupunktur neurochemische Substanzen freisetzt [1, Seite 126]. ||
-|| Der Text "Systematischer Klassiker der Akupunktur" von Huang-fu Mi
-stellt das älteste noch existierende Akupunktur-Handbuch dar [1, Seite 89]. ||
-|| Die Lokalisierung der Reizpunkte ist in der zeitgenössischen Literatur
-normalerweise an der modernen Anatomie orientiert. ...
-Die klassische Literatur lokalisiert die Punkte mittels einfach zu
-beschreibender, aber präziser körperlicher Merkmale [1, Seite 93]. ||
-|| Selten werden die Punkte einzeln benutzt; normalerweise wird eine
-Kombination von Punkten ausgewählt. Eine typische Behandlung bringt
-etwa fünf bis fünfzehn Nadeln zum Einsatz [1, Seite 93]. ||
-<br>
-[[TCM#toc|Inhaltsverzeichnis]]
-
-== Heilkräuter == 
-
-|| Von der Tang-Dynastie (618-907 n. chr.) an entwickelte sich die Heilkräutertherapie eindeutig
-zum dominierenden Zweig der chinesischen Medizin. In früheren Zeitperioden scheint
-man sich mehr auf Akupunktur konzentriert zu haben.
-Das Nei Jing erwähnt z.B. nur zwei Kräuterrezepte [1, Seite 129] ||
-|| Die Wissenschaft der Heilkräuter nimmt aber tatsächlich die zentrale Stellung in der
-chinesischen Medizin ein. Während der letzten zwei Jahrtausende in China wurden in China
-wesentlich mehr Bücher dem Thema der Kräuterheilkunde als der Akupunktur gewidmet.
-Und obwohl die chinesischen Ärzte dazu tendieren, beide Techniken zu praktizieren,
-gibt es auf jeden Fall mehr Ärzte die nur Heilkräuter anwenden,
-als solche, die nur akupunktieren [1, Seite 95]. ||
-|| Auch die Heilkräuter werden selten einzeln gebraucht, sondern normalerweise
-in Rezepten mit fünf bis fünfzehn Substanzen kombiniert [1, Seite 95]. ||
-
-
-== Qi == 
-|| Weder klassische noch moderne chinesische Texte spekulieren über die Natur des Qi,
-noch versuchen sie, diese begreiflich zu machen.
-Qi wird vielmehr funktional verstanden: durch sein Wirken [1, Seite 47]. ||
-|| Das Qi kann in viele unterschiedliche Arten unterteilt werden. Ein Sinologe hat in der
-Literatur der letzten 2500 Jahre 32 unterschiedliche Kategorien gefunden [1, Seite 47]. ||
-|| Es gibt diagnostische Methoden zur Feststellung von Stärke und Funktion des Qi,
-und es gibt spezielle Behandlungen zur Behebung von Funktionsstörungen des Qi:
-mangelndes Qi wird „aufgefüllt“, übermäßiges Qi wird „abgeleitet“ oder „zerstreut“,
-der Qi-Fluß wird „reguliert“ [1, Seite 48]. ||
-<br>
-[[TCM#toc|Inhaltsverzeichnis]]
 
 == Sonstige Zitate ==
 
