@@ -73,9 +73,32 @@ Man spricht auch von "Energieschichten". Beispielsweise gehören Gb und 3E zur g
 '''Lu'''mpen, '''Di'''e '''Ma'''n '''Mi'''ttags '''He'''izt, '''Dü'''rren '''Bl'''ass. '''Ni'''e '''Pe'''rsönlich '''Dr'''ei '''Ga'''leeren '''Le'''eren!
 
 === Wie ist die Zuordnung der Mu (Bo) - Punkte? === 
-Lunge Lu1, Pericard KG17, Herz KG14, Leber Le14, Gallenblase Gb24, Milz Le13, Magen KG12, Dreifacher Wärmer KG5, Niere Gb25, Dickdarm Ma25, Dünndarm Kg4, Blase Kg3
+* Lunge Lu1 
+* Pericard KG17
+* Herz KG14
+* Leber Le14
+* Gallenblase Gb24
+* Milz Le13
+* Magen KG12
+* Dreifacher Wärmer KG5
+* Niere Gb25
+* Dickdarm Ma25
+* Dünndarm Kg4
+* Blase Kg3
 
 === Wie ist die Zuordnung der Shu (Yu) - Punkte? === 
+* Lunge B13
+* Perikard B14
+* Herz B15
+* Leber B18
+* Gallenblase B19
+* Milz B20
+* Magen B21
+* Dreifacher Wärmer B22
+* Niere B23
+* Dickdarm B25
+* Dünndarm B27
+* Blase B28
 
 === Welcher Akupunkturpunkt am Arm entspricht Ma 36 am Bein? === 
 Der „Drei-Meilen-Punkt“ am Arm ist Di 10.
