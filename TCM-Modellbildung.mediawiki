@@ -4,9 +4,15 @@ Hier geht es darum wie die Modelle der Traditionallen chinesischen Medizin entst
 
 Bei der Traditionellen Chinesischen Medizin (TCM) steht der Arzt vor der Herausforderung, das vorliegende "Disharmoniemuster" eines Patienten zu erkennen: Alle relevanten Informationen, einschließlich der Symptome und generellen Charakteristika des Patienten, werden gesammelt und zusammengewoben, bis das, was die Chinesen ein „Muster der Disharmonie“ nennen, erkennbar wird.
 
-Danach ordnet der Arzt dem Muster eine Therapie zu. Dafür hat er eine Auswahl an etwa 500 klassischen Mitteln. Diese Verordnungen schlägt er in den großen klinischen Handbüchern nach, die neben den amtlichen Arzneimittelbüchern existieren. So ist der Arzt mit Wissen ausgestattet, das über viele Jahrhunderte medizinischer Geschichte entstanden ist. 
+Überlegungen bestehen dabei zum Beispiel darin, ob ein Symptom einen Yin-Aspekt innerhalb einer Yang-Konfiguration darstellt, ein "trügerisches" Zeichen ist, oder ob es vielleicht als Teil eines zweitrangigen Musters besteht, welches zum vorrangigen Muster keinen Bezug hat.
+
+Mit fast unglaublicher Widerborstigkeit fallen die wirklichen menschlichen Erkrankungen immer gerade in die von Mustern und Worten nicht abgedeckten Zwischenräume. Die chinesische Medizin hat ihre eigenen blinden Flecke, weil sie nur äußerliche Zeichen sammelt, um eine Gesamtform wahrzunehmen.
+
+Nachdem das Disharmoniemuster identifiziert wurde ordnet der Arzt dem Muster eine Therapie zu. Dafür hat er eine Auswahl an etwa 500 klassischen Mitteln. Diese Verordnungen schlägt er in den großen klinischen Handbüchern nach, die neben den amtlichen Arzneimittelbüchern existieren. So ist der Arzt mit Wissen ausgestattet, das über viele Jahrhunderte medizinischer Geschichte entstanden ist. 
 
 Da der Körper eines jeden Patienten spezifisch ist, beginnt der Arzt mit einem generellen Rezept, das sich auf die klassischen Texte stützt, und schneidet die Mixtur dann auf den jeweiligen Patienten zu, indem er verschiedene Kräuter heraus oder dazu nimmt beziehungsweise die Dosis der Substanzen verändert.
+
+Die Therapie dient dem Patienten auf zweifache Art: sie bringt seine Disharmonie zum Ausdruck und versucht, sie zu heilen.
 
 Wenn es gut läuft heilt die Therapie schließlich den Patienten, stellt das "harmonische Gleichgewicht" wieder her. Für eine wirksame Behandlung braucht es im Prinzip nur diese drei Schritte: 
 
@@ -37,6 +43,13 @@ Das wichtigste Buch der TCM ist das "Nei Jing". Alle späteren Beiträge können
 
 Manche Menschen bewerten das traditionelle chinesische System wegen seines Alters oder aufgrund seines spirituellen und ganzheitlichen Charakters als "wahrer". Mit dieser Einstellung läuft man jedoch Gefahr, aus einem rationalen Wissenskomplex ein religiöses Glaubenssystem zu machen.
 
+Die Menschen haben der Medizin schon immer übertriebene Erwartungen entgegengebracht - und auf den chinesischen Arzt können nur allzu leicht jene ihre Hoffnungen projizieren, die sich ein Allheilmittel, ein unfehlbares Elixier, einen geheimnisumwitterten Zaubertrank erhoffen, den das medizinische Establishment entweder nicht kennt oder den es zu unterdrücken sich verschworen hat.
+
+Vollständig und in sich geschlossen, ist die chinesische Medizin unfähig, sich etwas anzueignen, das ihren fundamentalen Schlussfolgerungen nicht entspricht. Neue Ideen und Substanzen können identifiziert und sogar zu einem gewissen Grad aufgenommen, die fundamentale Matrix aber niemals erweitert oder verändert werden.
+Also ist Vitamin B12 sehr Yang, Penicillin ist sehr Yin – aber es gibt eben nichts, das über Yin und Yang hinausgeht.
+
+Westliche Wissenschaft steht – im Gegensatz zum traditionellen chinesischen Denken – dem Neuen notwendigerweise aufgeschlossen gegenüber.
+
 == Organe in der TCM == 
 
 Ein chinesisches "Organ" lässt sich nur durch seine Funktionen und Beziehungen definieren. Die TCM kann "Organe" identifizieren, die von der westlichen Medizin gar nicht wahrgenommen werden, z. B. den "Dreifachen Erwärmer". Sie nimmt von Organen und Drüsen, die in der westlichen Medizin klar definiert sind – z. B. der Bauchspeicheldrüse oder den Nebennieren – keine Notiz.
@@ -46,6 +59,9 @@ Die Leber ist in der TCM zuallererst durch die mit ihr assoziierten Funktionen d
 Die TCM kennt kein Nervensystem und auch keine Definition des Hormonsystems. Dennoch werden die im Westen so genannten endokrinen Krankheiten durch die TCM behandelt. 
 
 Die moderne westliche Medizin kennt den Begriff „Feuchtigkeit“ nicht, kann aber trotzdem das, was die TCM als „Feuchtigkeit der Milz“ beschreibt, behandeln.
+
+Chinesiche Medizin beginnt und endet mit Yin und Yang und bewegt sich niemals außerhalb von Yin und Yang. Abzugrenzen, welche Organe bei den Mustern mitspielen, hilft lediglich der Feststellung, wo das Hauptgewicht
+der Yin-Yang-Disharmonie liegt.
 
 == Leitbahnen == 
 
@@ -99,3 +115,35 @@ Es gibt diagnostische Methoden zur Feststellung von Stärke und Funktion des Qi,
 * mangelndes Qi wird "aufgefüllt"
 * übermäßiges Qi wird "abgeleitet" oder "zerstreut"
 * der Qi-Fluß wird "reguliert"
+
+== Pulsdiagnose ==
+
+Die Pulsuntersuchung stellt oft die wichtigste der Vier Untersuchungen dar und bildet auch häufig den kritischen Punkt zur Unterscheidung der Muster.
+
+Man muß sich darüber klar sein, daß die verschiedenen Pulsarten äußerst selten einzeln und für sich zu fühlen sind, sondern der Arzt normalerweise eine Kombination von zwei oder auch mehreren Pulsarten vorfindet.
+
+Weder die chinesischen Zungen- und Pulszeichen noch die anderen allgemeinen Zeichen, die in den Vier Untersuchungen hervorgehoben werden, befähigen einen westlichen Arzt dazu, eine Diagnose zu erstellen. Gleichermaßen besitzt eine
+westliche Krankheitskategorie kein genaues Gegenstück in der östlichen Medizintheorie.
+
+== Wandlungsphasen ==
+
+You Zen (ca. 350-270 v. Chr.) und seine Schüler systematisierten als erste die Fünf-Phasen-Theorie, die ursprünglich vor allem auf politische wie auf wissenschaftliche Phänomene angewandt wurde.
+
+Die Fünf-Phasen-Theorie unterlag auch nach ihrem Eingang in die chinesische Medizin fortwährenden Veränderungen, und erst ab der Song Dynastiewurden die Beziehungen zwischen den Phasen dazu genutzt, Krankheitsätiologie und -prozesse zu erklären.
+
+Seit sie ins Leben gerufen wurde, war die Fünf-Phasen-Theorie Gegenstand der Kritik. Die Infragestellung geht bis auf die mohistischen Zeitgenossen Zou Yens (viertes Jahrhundert vor Christus) zurück. Die Hauptschwierigkeit der Anwendung der Fünf-Phasen-Theorie in der Medizin liegt in ihrem Mangel an Folgerichtigkeit.
+
+Trotz der scheinbar erfolgreichen Verbindung von Fünf-Phasen- und Yin-Yang-Theorie führten die beiden Bezugssysteme doch immer wieder zu unterschiedlichen Interpretationen von Gesundheit und Krankheit.
+
+Diese Abweichungen in der Interpretation beruhen auf der Tatsache, dass die Fünf-Phasen-Therie Eins-zu-eins-Entsprechungen betont, die Yin-Yang-Theorie aber die Notwendigkeit des Verständnisses der Gesamtkonfiguration unterstreicht, von der jedes einzelne Teil abhängig ist.
+
+Die Fünf-Phasen-Theorie koppelt z. B. Herz mit Feuer, während in der traditionellen Medizin die Nieren als physiologische Grundlage des Feuers anderer Organe bezeichnet wird. In solch einem Fall werden die formalen
+Entsprechungen der Fünf-Phasen-Theorie schlicht und einfach ignoriert.
+
+Da die Abhängigkeit von der Tradition den Chinesen nicht erlaubte, die Fünf-Phasen-Theroie ganz und gar aufzugeben,
+machten sie von beiden Theorien Gebrauch.
+
+Im besten Fall stellen die Zuordnungen eine brauchbare Art und Weise der Organisation wichtiger klinischer Situationen dar. Die Fünf Phasen werden hauptsächlich dazu gebraucht, klinische Prozesse und Beziehungen zu beschreiben und den begrifflichen Rahmen für die angemessene Behandlung zu liefern. Als erklärende Theorie stellt sie
+keine bindende Lehrmeinung dar.
+
+Ein Praktiker, der die Fünf-Phasen-Theorie immer und auf alle Fälle benutzen möchte, muss sie ein wenig zurecht pfuschen. Dennoch stellt die Fünf-Phasen-Theorie ein wichtiges Hilfssystem von Symbolen dar, das zur Einschätzung und Diskussion klinischer Realität gebraucht wird.
