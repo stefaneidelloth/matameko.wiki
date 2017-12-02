@@ -7,12 +7,14 @@ Nach diesem Modell sind die Meridiane auch eine lebendige Verbindung zwischen de
 
 In einer erweiterten Bedeutung ist der Begriff "Meridian" ein Synonym für "Funktionskreis" oder "Wirkungsbereich". Mit einem Funktionskreis werden auch psychologische Aspekte assoziiert. 
 
-Siehe auch [[TCM-Modellbildung#Leitbahnen]]
+Siehe auch [[TCM-Modellbildung#Leitbahnen|Leitbahnen]]
  
 ===  Was bedeutet Qi? === 
 Der Begriff Qi (auch Chi, japanisch: Ki) steht für ein Energiekonzept nach der traditionellen chinesischen Medizin. Qi wird als die Grundlage allen Lebens aufgefasst, ist die "Lebensenergie". 
 Störungen im Fluß des Qi gelten nach der TCM als Ursache für Krankheiten. 
 Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff "Qi" wird auch öfters als Synonym für "Funktion" eingesetzt (z. B. Abwehr-Funktion = Abwehr-Qi). 
+
+Siehe auch [[TCM-Modellbildung#Qi]]
 
 === Was bedeutet Yin / Yang? === 
 Das Yin-Yang Konzept erlaubt es, die Welt in zwei Kategorien einzuteilen. Dabei entsteht keine statische Einteilung, sondern ein dynamisches Zusammenspiel zweier Komponenten, welches sich zyklisch wiederholt. 
