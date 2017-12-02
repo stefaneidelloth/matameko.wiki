@@ -1,18 +1,19 @@
 Siehe auch [[Shiatsu#Fragen__Antworten|Fragen & Antworten zu Shiatsu]]
 
-=== Was bedeutet Meridian? === 
-Das System der Meridiane bildet eine Art Landkarte auf dem Körper, an der man sich während einer Shiatsu-Anwendung orientieren kann. Nach der traditionellen chinesischen Medizin sind die Meridiane Leitbahnen, die den Körper mit Lebensenergie versorgen. 
+=== Was bedeutet Meridian? ===
 
-Nach diesem Modell sind die Meridiane auch eine lebendige Verbindung zwischen den inneren Organen und der Körperoberfläche. Über die Meridiane kann man das Körperinnere beeinflussen. 
+Das System der Meridiane bildet eine Art Landkarte auf dem Körper, an der man sich während einer Shiatsu-Anwendung orientieren kann. Nach der traditionellen chinesischen Medizin sind die Meridiane Leitbahnen, die den Körper mit Lebensenergie versorgen.
 
-In einer erweiterten Bedeutung ist der Begriff "Meridian" ein Synonym für "Funktionskreis" oder "Wirkungsbereich". Mit einem Funktionskreis werden auch psychologische Aspekte assoziiert. 
+Nach diesem Modell sind die Meridiane auch eine lebendige Verbindung zwischen den inneren Organen und der Körperoberfläche. Über die Meridiane kann man das Körperinnere beeinflussen.
+
+In einer erweiterten Bedeutung ist der Begriff "Meridian" ein Synonym für "Funktionskreis" oder "Wirkungsbereich". Mit einem Funktionskreis werden auch psychologische Aspekte assoziiert.
 
 Siehe auch [[TCM-Modellbildung#Leitbahnen|Leitbahnen]]
- 
+
 ===  Was bedeutet Qi? === 
 Der Begriff Qi (auch Chi, japanisch: Ki) steht für ein Energiekonzept nach der traditionellen chinesischen Medizin. Qi wird als die Grundlage allen Lebens aufgefasst, ist die "Lebensenergie". 
 Störungen im Fluß des Qi gelten nach der TCM als Ursache für Krankheiten. 
-Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff "Qi" wird auch öfters als Synonym für "Funktion" eingesetzt (z. B. Abwehr-Funktion = Abwehr-Qi). 
+Je nach Bedeutung werden verschiedene Arten von Qi unterschieden. Der Begriff "Qi" wird auch öfters als Synonym für "Funktion" eingesetzt (z. B. Abwehr-Funktion = Abwehr-Qi).
 
 Siehe auch [[TCM-Modellbildung#Qi]]
 
@@ -31,23 +32,23 @@ Die chinesischen Schriftzeichen für Yin und Yang bedeuten „schattige Seite ei
 
 * Yin Meridiane verlaufen von unten nach oben und befinden sich auf der Innenseite/Vorderseite. Den Yin-Meridiane werden "Speicherorgane" zugeordnet. Alle Yin-Meridiane verlaufen durch den Brustkorb. 
 
-=== Wie sieht die grobe Verteilung der Meridiane in Querschnitten des Körpers aus? === 
+=== Wie sieht die grobe Verteilung der Meridiane in Querschnitten des Körpers aus? ===
 
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Meridiane_Querschnitt.png">
 
 === Gibt es einen Zusammenhang zwischen den Meridianen an den Beinen und den Meridianen an den Armen? ===
- 
+
 Es gibt Paare von Meridianen, die als Zwillingsmeridiane bezeichnet werden und bei denen jeweils ein Meridian an den Armen und der andere an den Beinen verläuft. 
 Man spricht auch von "Energieschichten". Beispielsweise gehören Gb und 3E zur gleichen Energieschicht. Wenn der Körper beim Gallenblasen-Meridian angespannt ist, kommt es häufig vor, dass er auch am Dreifachen Erwärmer-Meridian angespannt ist. Wenn der 3E nicht zugänglich ist (z. B. im Gips) kann auch der Gb-Meridian verwendet werden um Einfluss zu nehmen. 
 
-=== Welche Meridiane beginnen an den Händen, im Gesicht, dem Brustkorb, den Füßen? === 
+=== Welche Meridiane beginnen an den Händen, im Gesicht, dem Brustkorb, den Füßen? ===
 
 * Hände: Di, 3E, Dü
 * Gesicht: Ma, Bl, Gb
 * Brustkorb: Lu, Pe, He
 * Füße: Mi, Le, Ni
 
-=== Welche Meridiane enden an den Händen, im Gesicht, am Brustkorb, den Füßen? === 
+=== Welche Meridiane enden an den Händen, im Gesicht, am Brustkorb, den Füßen? ===
 
 * Hände: Lu, Pe, He
 * Gesicht: Di, 3E, Dü
