@@ -50,6 +50,41 @@ Also ist Vitamin B12 sehr Yang, Penicillin ist sehr Yin – aber es gibt eben ni
 
 Westliche Wissenschaft steht – im Gegensatz zum traditionellen chinesischen Denken – dem Neuen notwendigerweise aufgeschlossen gegenüber.
 
+== Wandlungsphasen ==
+
+You Zen (ca. 350-270 v. Chr.) und seine Schüler systematisierten als erste die Fünf-Phasen-Theorie, die ursprünglich vor allem auf politische wie auf wissenschaftliche Phänomene angewandt wurde.
+
+Die Fünf-Phasen-Theorie unterlag auch nach ihrem Eingang in die chinesische Medizin fortwährenden Veränderungen, und erst ab der Song Dynastiewurden die Beziehungen zwischen den Phasen dazu genutzt, Krankheitsätiologie und -prozesse zu erklären.
+
+Seit sie ins Leben gerufen wurde, war die Fünf-Phasen-Theorie Gegenstand der Kritik. Die Infragestellung geht bis auf die mohistischen Zeitgenossen Zou Yens (viertes Jahrhundert vor Christus) zurück. Die Hauptschwierigkeit der Anwendung der Fünf-Phasen-Theorie in der Medizin liegt in ihrem Mangel an Folgerichtigkeit.
+
+Trotz der scheinbar erfolgreichen Verbindung von Fünf-Phasen- und Yin-Yang-Theorie führten die beiden Bezugssysteme doch immer wieder zu unterschiedlichen Interpretationen von Gesundheit und Krankheit.
+
+Diese Abweichungen in der Interpretation beruhen auf der Tatsache, dass die Fünf-Phasen-Therie Eins-zu-eins-Entsprechungen betont, die Yin-Yang-Theorie aber die Notwendigkeit des Verständnisses der Gesamtkonfiguration unterstreicht, von der jedes einzelne Teil abhängig ist.
+
+Die Fünf-Phasen-Theorie koppelt z. B. Herz mit Feuer, während in der traditionellen Medizin die Nieren als physiologische Grundlage des Feuers anderer Organe bezeichnet wird. In solch einem Fall werden die formalen
+Entsprechungen der Fünf-Phasen-Theorie schlicht und einfach ignoriert.
+
+Da die Abhängigkeit von der Tradition den Chinesen nicht erlaubte, die Fünf-Phasen-Theroie ganz und gar aufzugeben,
+machten sie von beiden Theorien Gebrauch.
+
+Im besten Fall stellen die Zuordnungen eine brauchbare Art und Weise der Organisation wichtiger klinischer Situationen dar. Die Fünf Phasen werden hauptsächlich dazu gebraucht, klinische Prozesse und Beziehungen zu beschreiben und den begrifflichen Rahmen für die angemessene Behandlung zu liefern. Als erklärende Theorie stellt sie
+keine bindende Lehrmeinung dar.
+
+Ein Praktiker, der die Fünf-Phasen-Theorie immer und auf alle Fälle benutzen möchte, muss sie ein wenig zurecht pfuschen. Dennoch stellt die Fünf-Phasen-Theorie ein wichtiges Hilfssystem von Symbolen dar, das zur Einschätzung und Diskussion klinischer Realität gebraucht wird.
+
+== Qi == 
+
+Weder klassische noch moderne chinesische Texte spekulieren über die Natur des Qi, noch versuchen sie, diese begreiflich zu machen.
+
+Qi wird vielmehr funktional verstanden: durch sein Wirken. Das Qi kann in viele unterschiedliche Arten unterteilt werden. Ein Sinologe hat in der Literatur der letzten 2500 Jahre 32 unterschiedliche Kategorien gefunden. 
+
+Es gibt diagnostische Methoden zur Feststellung von Stärke und Funktion des Qi, und es gibt spezielle Behandlungen zur Behebung von Funktionsstörungen des Qi:
+
+* mangelndes Qi wird "aufgefüllt"
+* übermäßiges Qi wird "abgeleitet" oder "zerstreut"
+* der Qi-Fluß wird "reguliert"
+
 == Organe in der TCM == 
 
 Ein chinesisches "Organ" lässt sich nur durch seine Funktionen und Beziehungen definieren. Die TCM kann "Organe" identifizieren, die von der westlichen Medizin gar nicht wahrgenommen werden, z. B. den "Dreifachen Erwärmer". Sie nimmt von Organen und Drüsen, die in der westlichen Medizin klar definiert sind – z. B. der Bauchspeicheldrüse oder den Nebennieren – keine Notiz.
@@ -87,6 +122,15 @@ nur die Leitbahnen, die als Einflusszonen dargestellt sind, die durch Moxibustio
 
 Diese Dokumente lassen vermuten, dass die Leitbahnen vor den Punkten bekannt waren. Der Brauch von vierzehn Leitbahnen zu sprechen begann mit Hua Shous Werk "Ausarbeitung der vierzehn Leitbahnen", das 1341 n. Chr. veröffentlicht wurde.  Die älteste Beschreibung der Leitbahnen, jedoch ohne Reizpunkte, findet sich im "Ling Shu".
 
+== Pulsdiagnose ==
+
+Die Pulsuntersuchung stellt oft die wichtigste der Vier Untersuchungen dar und bildet auch häufig den kritischen Punkt zur Unterscheidung der Muster.
+
+Man muß sich darüber klar sein, daß die verschiedenen Pulsarten äußerst selten einzeln und für sich zu fühlen sind, sondern der Arzt normalerweise eine Kombination von zwei oder auch mehreren Pulsarten vorfindet.
+
+Weder die chinesischen Zungen- und Pulszeichen noch die anderen allgemeinen Zeichen, die in den Vier Untersuchungen hervorgehoben werden, befähigen einen westlichen Arzt dazu, eine Diagnose zu erstellen. Gleichermaßen besitzt eine
+westliche Krankheitskategorie kein genaues Gegenstück in der östlichen Medizintheorie.
+
 == Akupunktur == 
 
 Die Anzahl der Akkupunkturpunkte wurde im Laufe der Zeit immer wieder revidiert und erhöht. Der Text "Systematischer Klassiker der Akupunktur" von Huang-fu Mi stellt das älteste noch existierende Akupunktur-Handbuch dar. 
@@ -103,47 +147,3 @@ Von der Tang-Dynastie an entwickelte sich die Heilkräutertherapie zum dominiere
 Das Nei Jing erwähnt nur zwei Kräuterrezepte. Die Wissenschaft der Heilkräuter nimmt aber tatsächlich die zentrale Stellung in der chinesischen Medizin ein. Während der letzten zwei Jahrtausende wurden in China wesentlich mehr Bücher dem Thema der Kräuterheilkunde als der Akupunktur gewidmet. Obwohl die chinesischen Ärzte dazu tendieren, beide Techniken zu praktizieren, gibt es auf jeden Fall mehr Ärzte die nur Heilkräuter anwenden, als solche, die nur akupunktieren.
 
 Auch die Heilkräuter werden selten einzeln gebraucht, sondern normalerweise in Rezepten mit fünf bis fünfzehn Substanzen kombiniert.
-
-== Qi == 
-
-Weder klassische noch moderne chinesische Texte spekulieren über die Natur des Qi, noch versuchen sie, diese begreiflich zu machen.
-
-Qi wird vielmehr funktional verstanden: durch sein Wirken. Das Qi kann in viele unterschiedliche Arten unterteilt werden. Ein Sinologe hat in der Literatur der letzten 2500 Jahre 32 unterschiedliche Kategorien gefunden. 
-
-Es gibt diagnostische Methoden zur Feststellung von Stärke und Funktion des Qi, und es gibt spezielle Behandlungen zur Behebung von Funktionsstörungen des Qi:
-
-* mangelndes Qi wird "aufgefüllt"
-* übermäßiges Qi wird "abgeleitet" oder "zerstreut"
-* der Qi-Fluß wird "reguliert"
-
-== Pulsdiagnose ==
-
-Die Pulsuntersuchung stellt oft die wichtigste der Vier Untersuchungen dar und bildet auch häufig den kritischen Punkt zur Unterscheidung der Muster.
-
-Man muß sich darüber klar sein, daß die verschiedenen Pulsarten äußerst selten einzeln und für sich zu fühlen sind, sondern der Arzt normalerweise eine Kombination von zwei oder auch mehreren Pulsarten vorfindet.
-
-Weder die chinesischen Zungen- und Pulszeichen noch die anderen allgemeinen Zeichen, die in den Vier Untersuchungen hervorgehoben werden, befähigen einen westlichen Arzt dazu, eine Diagnose zu erstellen. Gleichermaßen besitzt eine
-westliche Krankheitskategorie kein genaues Gegenstück in der östlichen Medizintheorie.
-
-== Wandlungsphasen ==
-
-You Zen (ca. 350-270 v. Chr.) und seine Schüler systematisierten als erste die Fünf-Phasen-Theorie, die ursprünglich vor allem auf politische wie auf wissenschaftliche Phänomene angewandt wurde.
-
-Die Fünf-Phasen-Theorie unterlag auch nach ihrem Eingang in die chinesische Medizin fortwährenden Veränderungen, und erst ab der Song Dynastiewurden die Beziehungen zwischen den Phasen dazu genutzt, Krankheitsätiologie und -prozesse zu erklären.
-
-Seit sie ins Leben gerufen wurde, war die Fünf-Phasen-Theorie Gegenstand der Kritik. Die Infragestellung geht bis auf die mohistischen Zeitgenossen Zou Yens (viertes Jahrhundert vor Christus) zurück. Die Hauptschwierigkeit der Anwendung der Fünf-Phasen-Theorie in der Medizin liegt in ihrem Mangel an Folgerichtigkeit.
-
-Trotz der scheinbar erfolgreichen Verbindung von Fünf-Phasen- und Yin-Yang-Theorie führten die beiden Bezugssysteme doch immer wieder zu unterschiedlichen Interpretationen von Gesundheit und Krankheit.
-
-Diese Abweichungen in der Interpretation beruhen auf der Tatsache, dass die Fünf-Phasen-Therie Eins-zu-eins-Entsprechungen betont, die Yin-Yang-Theorie aber die Notwendigkeit des Verständnisses der Gesamtkonfiguration unterstreicht, von der jedes einzelne Teil abhängig ist.
-
-Die Fünf-Phasen-Theorie koppelt z. B. Herz mit Feuer, während in der traditionellen Medizin die Nieren als physiologische Grundlage des Feuers anderer Organe bezeichnet wird. In solch einem Fall werden die formalen
-Entsprechungen der Fünf-Phasen-Theorie schlicht und einfach ignoriert.
-
-Da die Abhängigkeit von der Tradition den Chinesen nicht erlaubte, die Fünf-Phasen-Theroie ganz und gar aufzugeben,
-machten sie von beiden Theorien Gebrauch.
-
-Im besten Fall stellen die Zuordnungen eine brauchbare Art und Weise der Organisation wichtiger klinischer Situationen dar. Die Fünf Phasen werden hauptsächlich dazu gebraucht, klinische Prozesse und Beziehungen zu beschreiben und den begrifflichen Rahmen für die angemessene Behandlung zu liefern. Als erklärende Theorie stellt sie
-keine bindende Lehrmeinung dar.
-
-Ein Praktiker, der die Fünf-Phasen-Theorie immer und auf alle Fälle benutzen möchte, muss sie ein wenig zurecht pfuschen. Dennoch stellt die Fünf-Phasen-Theorie ein wichtiges Hilfssystem von Symbolen dar, das zur Einschätzung und Diskussion klinischer Realität gebraucht wird.
