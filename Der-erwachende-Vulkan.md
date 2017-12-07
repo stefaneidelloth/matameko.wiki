@@ -8,3 +8,6 @@
 * Bevor der Vulkan ausbricht lässt du Druck ab indem du wieder ausatmest.
 * Atme tief ein und aus und spüre in die kleinen Bewegungen und die Dehnung hinein die dadurch entstehen. 
 
+----
+* [[ADEMA Anleitungen]]
+* 
