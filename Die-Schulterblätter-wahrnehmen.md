@@ -18,3 +18,5 @@ Teil3:
 * Lass die Bewegung von der Atmung und den Schulterblättern führen. 
 * Nimm wahr wie sich die Bewegung anfühlt.
 * Welche Unterschiede gibt es zur Wahrnehmung während Teil1?
+
+Tauscht die Rollen und sprecht danach über eure Wahrnehmungen. 
