@@ -22,4 +22,4 @@ Teil3:
 Tauscht die Rollen und sprecht danach über eure Wahrnehmungen. 
 
 ----
-* [ADEMA Anleitungen]]
+* [[ADEMA Anleitungen]]
