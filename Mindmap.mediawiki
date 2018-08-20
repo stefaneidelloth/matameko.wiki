@@ -3,6 +3,7 @@
 | Materialien ||  [[GFK-Materialien#Symbolkarten|Symbolkarten]]
 |-
 | Anleitung || 
+Aufbau
 * Die obigen Symbolkarten werden gemischt und auf einem Tisch oder auf dem Boden verteilt.
 * Die Mitspieler erstellen zusammen eine Mindmap indem sie die Karten auf dem Tisch sortieren. 
 * Dabei wird nicht gesprochen. Konzentriert euch auf die visuellen Reize der Karten und versucht euch ohne Worte zu verständigen. 
@@ -10,6 +11,7 @@
 * Gibt es Kombinationen aus Karten die Workflows darstellen?
 * Zu welchen Karten hast du schnell Assoziationen und mit welchen Begriffen kannst du kaum etwas anfangen?
 * Fehlen dir noch Begriffe in der Mindmap? 
+Auswertung
 * Am Ende darf sich jede SpielerIn eine Lieblingskarte wählen und sagt in der Gruppe ein paar Worte zur Karte.
 * Gab es beim Erstellen der Karte Aha-Effekte die du in der Gruppe teilen möchtest? 
 * Welche der Karten stehen im Zentrum und sind von vielen anderen Karten umgeben?
