@@ -10,8 +10,7 @@ euch ohne Worte zu verständigen.
 * Welche Karten bilden Pärchen (z.B. "Giraffensprache" und "Wolfssprache")
 * Gibt es Kombinationen aus Karten die Workflows darstellen?
 * Zu welchen Karten hast du schnell Assoziationen und mit welchen Begriffen kannst du kaum etwas anfangen?
-* Fehlen dir noch Begriffe in der Mindmap?
- 
+* Fehlen dir noch Begriffe in der Mindmap? 
 * Am Ende darf sich jede SpielerIn eine Lieblingskarte wählen und sagt in der Gruppe ein paar Worte zur Karte.
 * Gab es beim Erstellen der Karte Aha-Effekte die du in der Gruppe teilen möchtest? 
 * Welche der Karten stehen im Zentrum und sind von vielen anderen Karten umgeben?
