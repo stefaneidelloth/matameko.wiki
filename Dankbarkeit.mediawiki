@@ -1,4 +1,6 @@
-# Dankbarkeit in der GFK
+{{>toc}}
+
+==Dankbarkeit in der GFK==
 
 Dankbarkeit wird in der GFK nicht als Bedürfnis gesehen sondern als eine Form von Rückmeldung. Die Dankbarkeit erlaubt uns beurteilen zu können ob unser wichtiges Bedürfnis, das Leben zu bereichern, erfüllt ist. 
 
@@ -11,7 +13,7 @@ http://www.cnvc.org/sites/cnvc.org/files/sbytes/20020619.mp3
 
 Um Dankbarkeit auszudrücken können wir die vier Schritte der GFK nutzen, wobei die Bitte optional ist: [[Dankbarkeit-ausdrücken]]
 
-h2. Methoden um Dankbarkeit zu üben
+==Methoden um Dankbarkeit zu üben==
 
 Um Dankbarkeit mehr zu leben und in den Alltag zu integrieren gibt es eine Vielzahl an Möglichkeiten und hier entsteht ine Sammlung dazu. Die meisten Methoden stammen aus 
 
@@ -20,8 +22,7 @@ Um Dankbarkeit mehr zu leben und in den Alltag zu integrieren gibt es eine Vielz
 * 
  
 
-
-h2. Weitere Quellen zum Thema Dankbarkeit
+==Weitere Quellen zum Thema Dankbarkeit==
 
 * https://www.youtube.com/watch?v=DskpPwkE_yw
 * https://www.youtube.com/watch?v=NOfjD05QLGM
