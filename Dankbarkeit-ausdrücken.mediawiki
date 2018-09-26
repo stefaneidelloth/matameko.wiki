@@ -10,6 +10,8 @@
 * Auf der Bedürfniskarte drücke ich aus, welche meiner Bedürfnisse durch die beobachtete Handlung erfüllt wurden.
 * Durch diese Art uns auszudrücken bekommt unser Gegenüber die Gelegenheit unsere Dankbarkeit voll auszukosten.
 * Das Spiel kann auch alleine gespielt werden um die Dankbarkeit zu feiern. 
+
+Siehe auch [[Dankbarkeit]]
 |}
 
 ----
