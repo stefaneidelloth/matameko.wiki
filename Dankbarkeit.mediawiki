@@ -93,13 +93,19 @@ Siehe auch
 https://agile4life.blog/2017/03/26/the-power-of-family-kudo-cards/
 
 
-=== "Ein toller Tag" Affirmation ===
+=== Aufsteh-Affirmation ===
 
 Die Art und Weise wie du aufstehtst kann den ganzen Tag beeinflusssen, im Positiven wie im Negativen. Nutze den Moment, in dem du dich aus dem Bett bewegst und deine Füße auf den Boden stellst, um dir selbst du sagen:
 "Das wird ein toller Tag". 
 
 Wenn du vergesslich bist kannst du dir z.B. auch eine kleine Erinnerungskarte "Ein toller Tag" an den Spiegel hängen,
-die dir vielleicht beim Zähne putzen ein Lächeln ins Gesicht zaubert. So lenkst du die Aufmerksamkeit eher auf Dinge für die du dankbar bist.  
+die dir vielleicht beim Zähne putzen ein Lächeln ins Gesicht zaubert. So lenkst du die Aufmerksamkeit eher auf Dinge für die du dankbar bist. 
+
+=== Passwort-Affirmation ===
+
+Suche dir schönes Passwort für deinen Computer ect. aus, mit dem du eine Botschaft an dich codierst, z. B.
+
+“Th@nkUs000much!”  “1@mgr8#!” “!chb7ns0to#” “Unst0pp@b!E” 
 
 === Priming Karten ===
 
@@ -126,8 +132,22 @@ dass durch die Dankbarkeit ein ausgewogeneres Bild der Situation entsteht.
 
 === Kleine Geschenke (an Unbekannte) ===
 
+Besorge dir einige Gutscheine (z.B. 10 Euro), die du ständig dabei hast. Wenn du im Alltag erlebst dass jemand
+was tollles macht (es wird z. B. jemanden wird über die Straße geholfen, du begegnest einem Sanitäter- oder Feuerwehrmann nach einem beendetem Einsatz, ...) kannst du mit dem Gutschein danke sagen. 
+
 === Spenden ===
 
+Wenn du einen miesen Tag hattest und dein Bedarf, das Leben zu bereichern, nicht erfüllt ist kannst du abends
+etwas Geld spenden. Schau dich auf einer Spenden- oder Crowdfunding-Seite.
+
+Siehe auch:
+* http://kiva.org
+* https://www.practicalecommerce.com/13-Crowdfunding-Sites-for-Social-Cause-Entrepreneurs
+* https://www.mein-grundeinkommen.de/ 
+
+=== Dankbarkeitsbörse ===
+
+Siehe [[Dankbarkeitsbörse]]
 
 === TODOs ===
 
