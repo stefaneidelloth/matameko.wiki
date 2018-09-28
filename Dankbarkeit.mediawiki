@@ -45,10 +45,6 @@ Anregungen zu den meisten der folgenden Methoden stammen aus:
 * Videos und Audio CDs von Marshall B. Rosenberg
 * Artikel von Courtney Ackerman und Mike Oppland https://positivepsychologyprogram.com/gratitude-exercises/
 
-=== Vier Schritte der GFK ===
-
-Siehe [[Dankbarkeit-ausdrücken]]
-
 === Tagebuch / Journal ===
 
 Besorge dir ein Notizbuch und halte jeden Tag zu einer bestimmten Zeit ein paar Dinge fest, für die du dankbar bist. 
@@ -84,6 +80,10 @@ Nimm dir z.B. vor, jeden Tag auf dem Weg zur Arbeit eine Sache zu vergegenwärig
 
 Wenn du gerne fotografierst kannst du anstatt eines Tagebuches mit Wörtern auch ein Alpum oder eine Collage mit Fotos anlegen. Manchmal sagt ein Bild ja mehr als tausend Worte.  
 
+=== Vier Schritte der GFK ===
+
+Siehe [[Dankbarkeit-ausdrücken]]
+
 === Dankbarkeits -Glas, -Baum, -Blume, -Box ===
 
 Suche dir einen Behälter und verziere ihn wenn du magst. Immer wenn dir etwas einfällt wofür du dankbar bist beschreibst du einen kleinen Zettel und gibt ihn ins Glas. Mit der Zeit füllt sich das Glas mit einer Vielzahl
@@ -117,8 +117,8 @@ Lass dir zu jeder der folgenden Kategorien drei Sachen einfallen wofür du dankb
 * Freunde
 * Lehrer
 * Familienmitglieder
-* Etwas in meinem Zuhause
-* Jemand der mich angestellt hat
+* Etwas das sich zuhause befindet
+* Etwas das sich bei meinem Arbeitsplatz befindet
 * ...
 
 Siehe auch:
