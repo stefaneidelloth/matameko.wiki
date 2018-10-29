@@ -16,6 +16,7 @@ Ich wünsche dir viel Spaß bei deiner nächsten Session, unabhängig davon<br>o
 
 ----
 * [[Shiatsu]]
+* [[Massage]]
 * [[ADEMA]]
 * [[TCM]]
 * [[Anatomie]]
