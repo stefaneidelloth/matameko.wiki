@@ -67,7 +67,64 @@ Den letzten Punkt finde ich besonders spannend. Deshalb ist ihm der nächste Abs
 
 === Spannungszustand der Muskulatur ===
 
-Muskelzellen enthalten Element, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/]].
+Wann ist ein Muskel angespannt und wann entspannt und wie wirkt sich Massage auf den Spannungszustand aus?
+Um das verstehen zu können holen wir etwas weiter aus... 
+
+==== Kontraktion ====
+
+Muskelzellen enthalten Element, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/Muskelfibrille]].
+
+Dei Kontraktion erfolgt, wenn eine Muskelfaßer von einem (motorischen) Nerv Impulse erhält. 
+Dabei gibt es unterschiedliche Sorten von Muskelfaßern. 
+
+Der Großteil der Muskelfaßern unterliegt einem Alles- oder Nichts-Gesetz (zu den anderen
+Muskelfasern siehe unten). Auf einem Reiz folgt eine Kontraktion der gesamten Muskelfaser. 
+Nach einer Kontraktion ist eine Muskelfaster für kurze Zeit unempfindlich gegenüber neuen Reizen. 
+Erst nach einer Erschlaffung kann sie sich erneut kontrahieren. 
+
+Eine Dauerkontraktion einer einzelnen Muskelfaser gibt es nicht. Die Stärke einer Muskelkontraktion
+hängt von der Anzahl der gleichzeitig kontrakhierten Muskelfasern ab. Bei maximaler Kontraktion
+eines Muskels ist maximal die Hälfte der Muskelfasern tätig. 
+
+Eine Dauerkontraktion eines Muskels erfordert dass ständig Impulse über den Nerv einströmen. Diese
+bringen eben erschlaffte Muskelfasern wieder zur Kontraktion. Die einzelnen Fasern wechseln ständig
+zwischen Kontraktion und Erschlaffung. Die Anzahl der gleichzeitig kontrahierten Fastern bestimmt
+das Ausmaß der Verkürzung und der Kraftentfaltung.
+
+==== Rückmeldung ====
+
+Es gibt mehrere Arten von Sensoren (genauer [[Rezeptoren|https://de.wikipedia.org/wiki/Rezeptor]]), die mit Nerven verbunden sind und unserem Gehirn etwas über den Spannungszustand eines Muskels mitteilen können. 
+
+a) Drucksensoren in den Faszien (Gewebe, welches die Muskulatur umhüllt) 
+
+b) Spannungssensoren in den Sehnen ([[Golgi-Körperchen|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]])
+
+c) Dehnungssensoren, die in Längsrichtung in den Muskeln eingebettet sind: sogenannte [[Muskelspindeln|https://de.wikipedia.org/wiki/Muskelspindel]] 
+
+Die Regulation des Spannungszustands erfolgt allerdings nicht nur (willkürlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln eine besondere Bedeutung. 
+
+==== Muskelspindel ====
+
+Eine Muskelspindel ist ein Dehnungssensoer, der in Muskelfasern eingebettet ist und selbst eine ("intrafusale") Muskelfaster enthält. Die eingeschlossene Muskelfaser verhält sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. Etwa ein drittel aller motorischen Nerven steuert
+diese speziellen Muskelfasern. 
+
+==== Regelkreise ====
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
