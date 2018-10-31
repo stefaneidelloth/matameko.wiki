@@ -17,13 +17,19 @@ folgendes Zitat ganz gut:
 Eine Möglichkeit, die Auswirkungen zu klassifizieren, ist folgende Aufteilung:
 
 I. Fernwirkungen
+
 a) Allgemeinwirkung
+
 b) Segmentale Wirkung
 
 II. Örtliche Wirkungen
+
 a) auf Blut- und Lymphgefäße
+
 b) auf Muskulatur
+
 c) auf Bindegewebe/Faszien
+
 d) auf sonstige Strukturen
 
 Beispiele:
@@ -59,10 +65,10 @@ g) Auswirkung auf den Spannungszustand der Muskulatur
 
 Den letzten Punkt finde ich besonders spannend. Deshalb ist ihm der nächste Abschnitt gewidmet. 
 
-=== Beeinflussung des Spannungszustandes der Muskulatur ===
+=== Spannungszustand der Muskulatur ===
 
 Muskelzellen enthalten Element, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/]].
-Das sind die 
+
 
 
 
