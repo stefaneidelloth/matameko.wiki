@@ -113,7 +113,7 @@ Der mittlere Bereich der Muskelspindel summiert sozusagen zwei Dehnungen:
 a) die Dehnung durch die umliegenden Muskelfasern, in die die Muskelspindel eingebettet ist
 b) die Dehnung durch die äußeren Bereiche der Muskelspindel, die durch die Eingangsnerven angesteuert werden
 
-[[https://de.wikipedia.org/wiki/Muskelspindel#/media/File:Muskelspindel2.png]]    
+!https://de.wikipedia.org/wiki/Muskelspindel#/media/File:Muskelspindel2.png!   
 
 Die Muskelfasern der  Muskelspindel verhalten sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
 
