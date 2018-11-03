@@ -105,8 +105,17 @@ Die Regulation des Spannungszustands erfolgt allerdings nicht nur (willkürlich)
 
 ==== Muskelspindel ====
 
-Eine Muskelspindel ist ein Dehnungssensoer, der in Muskelfasern eingebettet ist und selbst eine ("intrafusale") Muskelfaster enthält. Die eingeschlossene Muskelfaser verhält sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. Etwa ein drittel aller motorischen Nerven steuert
-diese speziellen Muskelfasern. 
+Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die Muskelspindel vergleicht ein Sollsignal, welches über "Eingangsnerven" vorliegt, mit der vorhandenen Muskeldehnung. Wenn die Dehnung größer ist als nötig erzeugt die Muskelspindel wiederum Signale in "Ausgangsnerven".  
+
+Die Muskelfasern in der Muskelspindel bestehen aus drei Bereichen. Die beiden äußeren Bereiche werden durch Eingangsnerven angesteuert. Der mittlere Bereich ist mit Ausgangsnerven verbunden. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
+
+Der mittlere Bereich der Muskelspindel summiert sozusagen zwei Dehnungen:
+a) die Dehnung durch die umliegenden Muskelfasern, in die die Muskelspindel eingebettet ist
+b) die Dehnung durch die äußeren Bereiche der Muskelspindel, die durch die Eingangsnerven angesteuert werden
+
+[[https://de.wikipedia.org/wiki/Muskelspindel#/media/File:Muskelspindel2.png]]    
+
+Die Muskelfasern der  Muskelspindel verhalten sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
 
 ==== Regelkreise ====
 
