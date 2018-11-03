@@ -65,12 +65,12 @@ g) Auswirkung auf den Spannungszustand der Muskulatur
 
 Den letzten Punkt finde ich besonders spannend. Deshalb ist ihm der nächste Abschnitt gewidmet. 
 
-=== Spannungszustand der Muskulatur ===
+== Spannungszustand der Muskulatur ==
 
 Wann ist ein Muskel angespannt und wann entspannt und wie wirkt sich Massage auf den Spannungszustand aus?
 Um das verstehen zu können holen wir etwas weiter aus... 
 
-==== Kontraktion ====
+=== Kontraktion ===
 
 Muskelzellen enthalten Element, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/Muskelfibrille]].
 
@@ -91,7 +91,7 @@ bringen eben erschlaffte Muskelfasern wieder zur Kontraktion. Die einzelnen Fase
 zwischen Kontraktion und Erschlaffung. Die Anzahl der gleichzeitig kontrahierten Fastern bestimmt
 das Ausmaß der Verkürzung und der Kraftentfaltung.
 
-==== Rückmeldung ====
+=== Rückmeldung ===
 
 Es gibt mehrere Arten von Sensoren (genauer [[Rezeptoren|https://de.wikipedia.org/wiki/Rezeptor]]), die mit Nerven verbunden sind und unserem Gehirn etwas über den Spannungszustand eines Muskels mitteilen können. 
 
@@ -103,7 +103,7 @@ c) Dehnungssensoren, die in Längsrichtung in den Muskeln eingebettet sind: soge
 
 Die Regulation des Spannungszustands erfolgt allerdings nicht nur (willkürlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln eine besondere Bedeutung. 
 
-==== Muskelspindel ====
+=== Muskelspindel ===
 
 Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die Muskelspindel vergleicht ein Sollsignal für die Muskelkontraktion, welches über "Eingangsnerven" vorliegt, mit der vorhandenen Muskelkontraktion. Wenn Sollwert und Istwert voneinander abweichen, erzeugt die Muskelspindel wiederum Signale in "Ausgangsnerven".  
 
@@ -125,7 +125,7 @@ Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders a
 
 Der Dehnungszustand von Muskelspindeln (und damit auch die Erzeugung der Ausgangssignale) lässt sich durch Massage beeinflussen.
 
-==== Regelkreise ====
+=== Regelkreise ===
 
 
 
