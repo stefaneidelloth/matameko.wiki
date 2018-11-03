@@ -105,17 +105,24 @@ Die Regulation des Spannungszustands erfolgt allerdings nicht nur (willkürlich)
 
 ==== Muskelspindel ====
 
-Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die Muskelspindel vergleicht ein Sollsignal, welches über "Eingangsnerven" vorliegt, mit der vorhandenen Muskeldehnung. Wenn die Dehnung größer ist als nötig erzeugt die Muskelspindel wiederum Signale in "Ausgangsnerven".  
+Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die Muskelspindel vergleicht ein Sollsignal für die Muskelkontraktion, welches über "Eingangsnerven" vorliegt, mit der vorhandenen Muskelkontraktion. Wenn Sollwert und Istwert voneinander abweichen, erzeugt die Muskelspindel wiederum Signale in "Ausgangsnerven".  
 
-Die Muskelfasern in der Muskelspindel bestehen aus drei Bereichen. Die beiden äußeren Bereiche werden durch Eingangsnerven angesteuert. Der mittlere Bereich ist mit Ausgangsnerven verbunden. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
+Die Muskelfasern in der Muskelspindel bestehen aus drei Bereichen. Die beiden äußeren Bereiche werden durch Eingangsnerven (motorische Gamma-Fasern) angesteuert. Der mittlere Bereich ist mit Ausgangsnerven (sensible Ia Fasern) verbunden. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
+
+<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png"><br>
 
 Der mittlere Bereich der Muskelspindel summiert sozusagen zwei Dehnungen:
+
 a) die Dehnung durch die umliegenden Muskelfasern, in die die Muskelspindel eingebettet ist
+
 b) die Dehnung durch die äußeren Bereiche der Muskelspindel, die durch die Eingangsnerven angesteuert werden
 
-<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png">
+Wenn der umliegende Muskel arbeitet und sich kontrahiert, erfährt der mittlere Teil der Muskelspindel weniger Dehnung.  
+Wenn sich die äußeren Bereiche der Muskelspindel kontrahieren, erfährt der mittlere Teil der Muskelspindel mehr Dehnung.
 
-Die Muskelfasern der  Muskelspindel verhalten sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
+Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders als die übrigen Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. So kann der Sollwert der Muskelspindel sehr fein eingestellt werden. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
+
+Der Dehnungszustand von Muskelspindeln (und damit auch die Erzeugung der Ausgangssignale) lässt sich durch Massage beeinflussen.
 
 ==== Regelkreise ====
 
