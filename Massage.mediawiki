@@ -109,7 +109,8 @@ Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist u
 
 Die Muskelfasern in der Muskelspindel bestehen aus drei Bereichen. Die beiden äußeren Bereiche werden durch Eingangsnerven (motorische Gamma-Fasern) angesteuert. Der mittlere Bereich ist mit Ausgangsnerven (sensible Ia Fasern) verbunden. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png"><br><br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png">
+Bildquelle: https://de.wikipedia.org/wiki/Muskelspindel
 
 Der mittlere Bereich der Muskelspindel summiert sozusagen zwei Dehnungen:
 
