@@ -152,7 +152,7 @@ Für schnelle Willkürbewegungen muss die Signalstärke eine Schwelle überschre
 
 Die Hauptaufgabe der Muskelspindeln ist [[vegetativer|https://de.wikipedia.org/wiki/Vegetatives_Nervensystem] Natur: sie sind nötig, um die Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen. 
 
-=== Beeinflussung der Muskelspannung === 
+== Beeinflussung der Muskelspannung == 
 
 Nach dem obigen Modell der gekoppelten Regelkreise haben wir prinzipiell '''drei Möglichkeiten um die Muskelspannung zu beeinflussen''':
 
@@ -162,7 +162,7 @@ II. Beeinflussung der Rückmeldung der Muskelspindeln zum Rückenmark.
 
 III. Beeinflussung der motorischen Steuersignale, die vom Rückenmark aus an die (umgebenden, Alles- oder Nichts-) Muskelfasern gesendet werden.
 
-==== Absenkung der Muskelspannung ====
+=== Absenkung der Muskelspannung ===
 
-==== Erhöhung der Muskelspannung ====
+=== Erhöhung der Muskelspannung ===
 
