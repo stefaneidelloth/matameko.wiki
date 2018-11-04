@@ -154,6 +154,8 @@ Die Hauptaufgabe der Muskelspindeln ist [[vegetativer|https://de.wikipedia.org/w
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tonusregulierung.png">
 
+(Schema nach Hoffa-Gocht-Storck: "Technik der Massage")
+
 == Beeinflussung der Muskelspannung == 
 
 Nach dem obigen Modell der gekoppelten Regelkreise haben wir prinzipiell '''drei Möglichkeiten um die Muskelspannung zu beeinflussen''':
