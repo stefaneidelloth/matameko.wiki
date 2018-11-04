@@ -67,8 +67,7 @@ Den letzten Punkt finde ich besonders spannend. Deshalb ist ihm der nächste Abs
 
 == Spannungszustand der Muskulatur ==
 
-Wann ist ein Muskel angespannt und wann entspannt und wie wirkt sich Massage auf den Spannungszustand aus?
-Um das verstehen zu können holen wir etwas weiter aus... 
+Wann ist ein Muskel angespannt und wann entspannt und wie wirkt sich Massage auf den Spannungszustand (= [[Muskeltonus|https://de.wikipedia.org/wiki/Tonus]]) aus? Wir holen etwas weiter aus, um das verstehen zu können...
 
 === Kontraktion ===
 
@@ -127,26 +126,43 @@ Der Dehnungszustand von Muskelspindeln (und damit auch die Erzeugung der Ausgang
 
 === Regelkreise ===
 
+Um die Auswirkung von Massage auf den Spannungszustand von Muskeln besser zu verstehen kann man sich vereinfacht vorstellen dass es zwei miteinander gekoppelte Regelkreise gibt.
 
+==== Kleiner Regelkreis ====
 
- 
+Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jender Muskulatur führt, die die Muskelspindeln umgibt. 
 
+Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktion zu gering ist, läuft dieses Signal ins Rückenmark. Dort werden Steuersignale an die umliegende Muskulatur im Oberschenkel gesendet. Der Muskel kontrahiert sich und der Istzustand nähert sich dem Sollzustand. 
 
+So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
 
+==== Großer Regelkreis ====
 
+Das Rückenmark ist nicht nur mit den motorischen Nerven verbunden, die direkt die Muskulatur ansteuern. Es ist auch mit den Eingangsnerven der eingebetteten Muskelspindeln verbunden. So kann der Sollwert des kleinen Regelkreises verändern werden. Die Sollwertsignale sind im Rückenmark vielfältig verschaltet, sowohl mit den Signalen innerhalb eines Segments als auch mit Impulsen des Nervensystems auf "höheren Ebenen" und dem Gehirn. 
 
+Der Sollwert wird z. B. angehoben durch Abkühlung, Schmerz- und Berührungsreize, von optischen und akustischen Reizen und emotionalen Erregungen. Die Synthese aller Einflüsse findet im [[Hirnstamm|https://de.wikipedia.org/wiki/Hirnstamm]] statt. 
 
+Für die Einleitung willentlich herbeigeführter (=willkürlicher) Bewegungen gibt es zwei zu unterscheidende Abläufe:
 
+a) Die "normale" Bewegungssteuerung erfolgt über eine '''Veränderung des Sollwerts''' für den kleinen Regelkreis ("sekundäre Ansteuerung").
 
+b) Nur bei '''schnellen Willkürbewegungen''' werden die (umgegebenden, Alles- oder Nichts-) Muskelfasern '''direkt''' vom Rückenmark angesteuert ("primäre Ansteuerung", ohne Umweg über Muskelspindeln). 
 
+Für schnelle Willkürbewegungen muss die Signalstärke eine Schwelle überschreiten. Als Voraussetzung dafür muss der kleine Regelkreis bereits eine gewisse Grundaktivität vorweisen.   
 
+Die Hauptaufgabe der Muskelspindeln ist [[vegetativer|https://de.wikipedia.org/wiki/Vegetatives_Nervensystem] Natur: sie sind nötig, um die Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen. 
 
+=== Beeinflussung der Muskelspannung === 
 
+Nach dem obigen Modell der gekoppelten Regelkreise haben wir prinzipiell '''drei Möglichkeiten um die Muskelspannung zu beeinflussen''':
 
+I. Beeinflussung des Sollwerts, der vom Rückenmark aus zu den Muskelspindeln übertragen wird.
 
+II. Beeinflussung der Rückmeldung der Muskelspindeln zum Rückenmark.
 
+III. Beeinflussung der motorischen Steuersignale, die vom Rückenmark aus an die (umgebenden, Alles- oder Nichts-) Muskelfasern gesendet werden.
 
+==== Absenkung der Muskelspannung ====
 
-
-
+==== Erhöhung der Muskelspannung ====
 
