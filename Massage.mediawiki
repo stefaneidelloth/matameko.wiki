@@ -71,7 +71,7 @@ Wann ist ein Muskel angespannt und wann entspannt und wie wirkt sich Massage auf
 
 === Kontraktion ===
 
-Muskelzellen enthalten Element, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/Muskelfibrille]].
+Muskelzellen enthalten Elemente, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/Muskelfibrille]].
 
 Dei Kontraktion erfolgt, wenn eine Muskelfaßer von einem (motorischen) Nerv Impulse erhält. 
 Dabei gibt es unterschiedliche Sorten von Muskelfaßern. 
@@ -96,11 +96,11 @@ Es gibt mehrere Arten von Sensoren (genauer [[Rezeptoren|https://de.wikipedia.or
 
 a) Drucksensoren in den Faszien (Gewebe, welches die Muskulatur umhüllt) 
 
-b) Spannungssensoren in den Sehnen ([[Golgi-Körperchen|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]])
+b) Spannungssensoren in den Sehnen ([[Golgi-Körperchen|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]]). Die Signale dieser Sensoren sind so verschaltet, dass sie hemmend auf die Muskelkontraktion wirken.  
 
-c) Dehnungssensoren, die in Längsrichtung in den Muskeln eingebettet sind: sogenannte [[Muskelspindeln|https://de.wikipedia.org/wiki/Muskelspindel]] 
+c) Dehnungssensoren, die in Längsrichtung in den Muskeln eingebettet sind: sogenannte n [[Muskelspindeln|https://de.wikipedia.org/wiki/Muskelspindel]]. Die Signale dieser Sensoren sind so verschaltet, dass sie fördernt auf die Muskelkontraktion wirken.  
 
-Die Regulation des Spannungszustands erfolgt allerdings nicht nur (willkürlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln eine besondere Bedeutung. 
+Die Regulation des Spannungszustands erfolgt nicht nur (willkürlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln eine besondere Bedeutung. Für Regulation der Muskelspannung ist das ausgewogene Zusammenspiel zwischen Muskelspindeln und Golgi-Körperchen wichtig. 
 
 === Muskelspindel ===
 
@@ -130,9 +130,9 @@ Um die Auswirkung von Massage auf den Spannungszustand von Muskeln besser zu ver
 
 ==== Kleiner Regelkreis ====
 
-Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jender Muskulatur führt, die die Muskelspindeln umgibt. 
+Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jener Muskulatur führt, die die Muskelspindeln umgibt. 
 
-Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktion zu gering ist, läuft dieses Signal ins Rückenmark. Dort werden Steuersignale an die umliegende Muskulatur im Oberschenkel gesendet. Der Muskel kontrahiert sich und der Istzustand nähert sich dem Sollzustand. 
+Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktion zu gering ist, läuft dieses Signal ins Rückenmark. Dort werden Steuersignale an die umliegende Muskulatur im Oberschenkel gesendet. Der Muskel kontrahiert und der Istzustand nähert sich dem Sollzustand. 
 
 So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
 
