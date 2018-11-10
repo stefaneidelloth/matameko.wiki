@@ -129,9 +129,9 @@ Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Ko
 
 Die Signale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
-Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). 
+Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. Die Reziproke Hemmung kann man z. B. nutzen, wenn man hoch springen möchte. Indem man vorher kurz in die Knie geht wird der Oberschenkelmuskel gedehnt. Dadurch wird die Spannung im Gegenmuskel geringer und beim Sprung kann sich der vorher gedehnte Muskel besser kontrahieren.  
 
-Zusätzlich wird dem Gehirn gemeldet, dass benachbarte Gelenke und Gewebe Gefahr laufen überdehnt zu werden. 
+Die Signale werden nicht nur für Reflexe genutzt. Zusätzlich wird dem Gehirn gemeldet, dass benachbarte Gelenke und Gewebe Gefahr laufen überdehnt zu werden. 
 
 Der Dehnungszustand der Muskelspindeln (und damit auch die Erzeugung der Ausgangssignale) lässt sich durch Massage beeinflussen.
 
