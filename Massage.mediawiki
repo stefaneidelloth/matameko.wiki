@@ -129,7 +129,7 @@ Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Ko
 
 Die Signale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
-Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://flexikon.doccheck.com/de/Reziproke_Hemmung]]). 
+Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). 
 
 Zusätzlich wird dem Gehirn gemeldet, dass benachbarte Gelenke und Gewebe Gefahr laufen überdehnt zu werden. 
 
