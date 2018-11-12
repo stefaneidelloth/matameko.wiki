@@ -149,9 +149,11 @@ a) Wenn die Golgi-Zellen durch eine (zu starke) Kontraktion aktiviert werden, be
 
 b) Wenn die Golgi-Zellen während einer Dehnung aktiviert werden, werden die Signale der Muskelspindeln gehämmt. Danach ist eine stärkere Dehnung des Muskels möglich als zuvor. Wenn du einen Muskel mit geringer Kraft für mehr als sieben Sekunden dehnst, aktiviert die Spannung in den Sehnen die Golgi-Zellen. Das Signal der Golgi-Zellen hämmt kurzzeitig die Signale der Muskelspindeln und verkleinert so die Spannung im Muskel. Das erlaubt dann eine noch größere Dehnung.
 
-Die Autogene Hemmung kann genutzt werden indem ein Muskel passiv gedehnt wird nachdem er direkt vorher aktiv kontrahiert wurde (proprioceptive neuromuscular facilitation (PNF)). Erzeuge eine geringe Kontraktion (50 % der Maximalkraft) für 6 bis 15 Sekunden und lass den Muskel direkt danach von einem Partner passiv dehnen. Die vorherige Kontraktion reduziert die Spindel-Signale. Dadurch ist das Gehirn bereit einen größeren Bewegungsspielraum für die ausgeführte Dehnung zu gewähren.  
+Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, nachdem er direkt vorher aktiv kontrahiert wurde (proprioceptive neuromuscular facilitation (PNF)). Erzeuge eine geringe Kontraktion (50 % der Maximalkraft) für 6 bis 15 Sekunden und lass den Muskel direkt danach von einem Partner passiv dehnen. Die vorherige Kontraktion reduziert die Spindel-Signale. Dadurch ist das Gehirn bereit einen größeren Bewegungsspielraum für die ausgeführte Dehnung zu gewähren.  
 
-(Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained)  
+(Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained) 
+
+Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden.  
 
 
 Auch die Golgi-Zellen lassen sich durch Massage/Vibration beeinflussen. 
