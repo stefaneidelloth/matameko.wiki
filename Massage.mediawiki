@@ -125,7 +125,7 @@ Wenn sich die äußeren Bereiche der Muskelspindel kontrahieren, erfährt der mi
 
 Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven.
 
-Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom absoluten Längenzuwachs als auch von der Geschwindigkeit der Längenänderung ab. 
+Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom absoluten Längenzuwachs als auch von der Geschwindigkeit der Längenänderung ab. Eine schnelle Längenänderung auf kurzer Strecke kann auch schon starke Signale auslösen.
 
 Die Signale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
