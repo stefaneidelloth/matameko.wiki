@@ -153,8 +153,9 @@ Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, 
 
 (Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained) 
 
-Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden.  
+Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden. 
 
+Wenn sowohl die Muskelspindeln als auch die Golgi-Zellen aktiviert werden, setzt sich nach etwa 6 Sekunden das Signal der Golgi-Zellen durch. Stell dir vor du hast ein Tablet in beiden Händen und jemand stellt etwas sehr schweres darauf. Das Signal der Muskelspindeln lässt deine Muskulatur kontrahieren, so dass dir das Tablet nicht direkt auf die Füße fällt. Du hast jetzt einige Sekunden Zeit, das Tablet abzustellen. Danach schützt das Signal der Golgi-Zellen deine Muskulatur vor Überlastung: du kannst das Tablet nicht mehr halten/die Muskulatur kann nicht länger kontrahieren. 
 
 Auch die Golgi-Zellen lassen sich durch Massage/Vibration beeinflussen. 
 
@@ -203,4 +204,6 @@ III. Beeinflussung der motorischen Steuersignale, die vom Rückenmark aus an die
 === Absenkung der Muskelspannung ===
 
 === Erhöhung der Muskelspannung ===
+
+https://www.youtube.com/watch?v=oNxfEObvBdQ
 
