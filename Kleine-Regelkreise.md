@@ -1,0 +1,5 @@
+Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jener Muskulatur führt, die die Muskelspindeln umgibt. 
+
+Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktion zu gering ist, läuft dieses Signal ins Rückenmark. Dort werden Steuersignale an die umliegende Muskulatur im Oberschenkel gesendet. Der Muskel kontrahiert und der Istzustand nähert sich dem Sollzustand. 
+
+So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
