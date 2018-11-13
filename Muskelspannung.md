@@ -10,3 +10,5 @@ Wann ist ein Muskel angespannt? Wann ist er entspannt? Wie wirkt sich Massage au
 
 * [[Regelkreise]]
 
+* [[Beeinflussung der Muskelspannung]]
+
