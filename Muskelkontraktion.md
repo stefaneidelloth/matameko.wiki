@@ -17,11 +17,10 @@ bringen eben erschlaffte Muskelfasern wieder zur Kontraktion. Die einzelnen Fase
 zwischen Kontraktion und Erschlaffung. Die Anzahl der gleichzeitig kontrahierten Fastern bestimmt
 das Ausmaß der Verkürzung und der Kraftentfaltung.
 
-Wie viel Muskelspannung ein Muskel aufbringen kann hängt von seiner Länge ab. Ein etwas gebeugter
-Arm kann mehr Spannung aufbringen als ein komplett gebeugter oder komplett gestreckter Arm. Dazu gibt es 
+Wie viel Muskelspannung ein Muskel aufbringen kann hängt von seiner momentanen Länge/Kontraktion ab. Dazu gibt es 
 ein charakteristisches Diagramm:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg">
-Bildquelle: https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg
+Bildquelle: https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg<br>
 Siehe auch https://www.youtube.com/watch?v=xqx3jrFnbFQ
  
