@@ -17,7 +17,12 @@ Bildquelle: https://en.wikipedia.org/wiki/Muscle_contraction
 
 Siehe auch: 
 
-* Zum Spannungs-Längen-Diagramm: https://www.youtube.com/watch?v=xqx3jrFnbFQ
+* Zum Spannungs-Längen-Diagramm: 
+https://www.youtube.com/watch?v=xqx3jrFnbFQ
 
-* Zur "Rekrutierung" von Muskelfasern und der Kontraktionsdauer: https://www.youtube.com/watch?v=UEO24cbba0s
+* Zur "Rekrutierung" von Muskelfasern und der Kontraktionsdauer: 
+https://www.youtube.com/watch?v=UEO24cbba0s
+
+----
+[[]]
  
