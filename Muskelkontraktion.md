@@ -21,6 +21,8 @@ Wie viel Muskelspannung ein Muskel aufbringen kann hängt von seiner momentanen 
 ein charakteristisches Diagramm:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg">
-Bildquelle: https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg<br>
-Siehe auch https://www.youtube.com/watch?v=xqx3jrFnbFQ
+
+Bildquelle: https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg
+
+Siehe auch: https://www.youtube.com/watch?v=xqx3jrFnbFQ
  
