@@ -1,8 +1,8 @@
 Eine Muskelspindel ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die Muskelfasern in der Muskelspindel bestehen aus drei Bereichen. Die beiden äußeren Bereiche werden durch "Eingangsnerven" angesteuert ([[efferent, motorische A-Gamma-Fasern|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]]). Der mittlere Bereich ist mit "Ausgangsnerven" verbunden ([[afferent, sensible [Ia|https://en.wikipedia.org/wiki/Type_Ia_sensory_fiber] [[A-Alpha und A-Beta|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]] Fasern). 
 
-Über die Eingangsnerven liegt ein Signal an, dass den Sollwert für die Dehnung vorgibt (je Stärker das Signal, desto geringer ist die gewünschte Dehnung bzw. desto stärker ist die gewünschte Kontraktion). Durch ein einkommendes Signal ziehen sich die äußeren Bereiche der Spindel zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
+Über die Eingangsnerven liegt ein Signal an, dass den Sollwert für die Dehnung vorgibt. Je stärker das Signal ist (je höher seine Frequenz ist), desto geringer ist die gewünschte Dehnung bzw. desto stärker ist die gewünschte Kontraktion. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche der Spindel zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. 
 
-Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders als die umliegenden Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. So kann der Sollwert der Muskelspindel sehr fein eingestellt werden. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
+Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders als die umliegenden ([[extrafusalen|https://en.wikipedia.org/wiki/]]) Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die ([[intrafusale|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Muskelfaser stufenweise kontrahieren, je nach Frequenz der ankommenden Nervensignale. So kann der Sollwert der Muskelspindel sehr fein eingestellt werden. Etwa ein drittel aller motorischen Nerven steuert diese speziellen Muskelfasern. 
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png"><br>
 Bildquelle: https://de.wikipedia.org/wiki/Muskelspindel
@@ -20,10 +20,14 @@ Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wen
 
 Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom absoluten Längenzuwachs als auch von der Geschwindigkeit der Längenänderung ab. Eine schnelle Längenänderung auf kurzer Strecke (z. B. bei einem Schlag mit einem Reflexhammer) kann auch schon starke Signale auslösen.
 
-Die Signale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
+Die Ausgangssignale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
-Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. Die Reziproke Hemmung kann man z. B. nutzen, wenn man hoch springen möchte. Indem man vorher kurz in die Knie geht wird der Oberschenkelmuskel gedehnt. Dadurch wird die Spannung im Gegenmuskel geringer und beim Sprung kann sich der vorher gedehnte Muskel besser kontrahieren.  
+Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. 
 
-Die Signale werden nicht nur für Reflexe genutzt. Zusätzlich wird dem Gehirn gemeldet, dass benachbarte Gelenke und Gewebe Gefahr laufen überdehnt zu werden. 
+Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y  
+
+Die Ausgangssignale der Muskelspindeln werden nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das Gehirn weiß dann z. B., dass benachbarte Gelenke und Gewebe Gefahr laufen überdehnt zu werden.
+
+Das Eingangssignal (der Sollwert) für die Muskelspindel kommt vom Rückenmark und kann z. B. auch durch Schmerzen beeinflusst werden. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.    
 
 Der Dehnungszustand der Muskelspindeln (und damit auch die Erzeugung der Ausgangssignale) lässt sich durch Massage beeinflussen.
