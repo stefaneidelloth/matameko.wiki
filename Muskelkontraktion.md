@@ -9,7 +9,7 @@ Eine Dauerkontraktion einer einzelnen Muskelfaser gibt es nicht. Die Stärke ein
 
 Eine Dauerkontraktion eines Muskels erfordert dass ständig Impulse über den Nerv einströmen. Diese bringen eben erschlaffte Muskelfasern wieder zur Kontraktion. Die einzelnen Fasern wechseln ständig zwischen Kontraktion und Erschlaffung. Die Anzahl der gleichzeitig kontrahierten Fastern bestimmt das Ausmaß der Verkürzung und der Kraftentfaltung.
 
-Wie viel Muskelspannung ein Muskel aufbringen kann, hängt von seiner momentanen Länge/Kontraktion ab. Dieser Zusammenhang wird z. B. in folgendem Diagramm dargestellt und lässt sich verstehen wenn man den Aufbau der Miofibrillen näher betrachtet:
+Wie viel Muskelspannung ein Muskel aufbringen kann, hängt von seiner momentanen Länge/Kontraktion ab. Dieser Zusammenhang wird z. B. in folgendem Diagramm dargestellt (und lässt sich gut verstehen wenn man den Aufbau der Miofibrillen näher betrachtet, siehe Videolink dazu):
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg">
 
