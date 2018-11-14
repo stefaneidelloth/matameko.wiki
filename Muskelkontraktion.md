@@ -22,7 +22,7 @@ ein charakteristisches Diagramm:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg">
 
-Bildquelle: https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg
+Bildquelle: https://en.wikipedia.org/wiki/Muscle_contraction
 
 Siehe auch: https://www.youtube.com/watch?v=xqx3jrFnbFQ
  
