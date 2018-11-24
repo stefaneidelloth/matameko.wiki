@@ -4,3 +4,6 @@ Um die Auswirkung von Massage auf den Spannungszustand von Muskeln besser zu ver
 
 * [[Große Regelkreise]]
 
+----
+* [[Muskelspannung]]
+
