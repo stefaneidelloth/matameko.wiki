@@ -25,3 +25,4 @@ Auch die Golgi-Zellen lassen sich durch Massage/Vibration beeinflussen.
 
 ----
 * [[Muskelspannung]]
+* [[Regelkreise]]
