@@ -17,5 +17,5 @@ g) Auswirkung auf den [[Spannungszustand der Muskulatur|Muskelspannung]]
 Den letzten Punkt finde ich besonders spannend. Deshalb ist ihm der nächste Abschnitt gewidmet. 
 
 ----
-* [[Wirkungen]]
+* [[Wirkung]]
 * [[Muskelspannung]]
