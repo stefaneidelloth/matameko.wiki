@@ -6,4 +6,5 @@ Um die Auswirkung von Massage auf den Spannungszustand von Muskeln besser zu ver
 
 ----
 * [[Muskelspannung]]
+* [[Beeinflussung der Muskelspannung]]
 
