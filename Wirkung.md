@@ -8,7 +8,7 @@ folgendes Zitat:
 
 Quelle: [[Hoffa-Gocht-Storck: "Technik der Massage"|http://www.bookbutler.de/search?author=Dr.+med.+Hans+-+Joachim+L%C3%BCdke]]
 
-Die Wirkungen lassen sich nach der Lokalisation klassifizieren und es gibt bestimmte Workflows oder Mechanismen, wie sich Massagereize im Körper bemerkbar machen:
+Die Wirkungen lassen sich nach ihrer Lokalisation klassifizieren und es gibt bestimmte Mechanismen, wie sich Massagereize im Körper bemerkbar machen:
 
 * [[Klassifizierung]]
 * [[Wirkmechanismen]]
