@@ -27,3 +27,8 @@ d) auf sonstige Strukturen
 4) Wenn ein verspannter **Muskel nach einer Massage lockerer** wird, sprechen wir auch von einer **örtlichen Wirkung**. Diese Wirkung, die sich auf den Kontraktionszustand / Tonus des Muskels bezieht, wird als verschieden von der Gefäßwirkung betrachtet.
 
 Es ist nicht möglich, eine Wirkung **isoliert** zu erzielen. Es ist allerdings möglich, durch **geeignete Handgriffe eine Wirkung besonders zu betonen**. 
+
+----
+
+* [[Wirkung]]
+* [[Wirkmechanismen]]
