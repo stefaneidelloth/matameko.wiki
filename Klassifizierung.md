@@ -16,7 +16,7 @@ c) auf Bindegewebe/Faszien
 
 d) auf sonstige Strukturen
 
-Beispiele:
+### Beispiele:
 
 1) Wenn jemand bei einer Massage einschläft, sich die Atmung vertieft, sich jemand danach erfrischt fühlt... bezeichnen wir das als Fernwirkungen. Es sind auch Allgemeinwirkungen, die unabhängig vom Ort der Anwendung auftreten.
 
