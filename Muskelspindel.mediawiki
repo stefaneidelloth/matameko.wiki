@@ -31,3 +31,7 @@ Die Ausgangssignale der Muskelspindeln werden nicht nur für Reflexe genutzt. Di
 Das Eingangssignal (der Sollwert) für die Muskelspindel kommt vom Rückenmark und kann z. B. auch durch Schmerzen beeinflusst werden. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.    
 
 Der Dehnungszustand der Muskelspindeln (und damit auch die Erzeugung der Ausgangssignale) lässt sich durch Massage beeinflussen.
+
+----
+* [[Muskelspannung]]
+* [[Golgi-Zelle]]
