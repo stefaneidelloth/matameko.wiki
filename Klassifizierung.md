@@ -1,14 +1,12 @@
+Eine Möglichkeit, die Wirkungen von Massage zu klassifizieren, ist folgende Aufteilung:
 
-
-Eine Möglichkeit, die Auswirkungen zu klassifizieren, ist folgende Aufteilung:
-
-I. Fernwirkungen
+### I. Fernwirkungen
 
 a) Allgemeinwirkung
 
 b) Segmentale Wirkung
 
-II. Örtliche Wirkungen
+### II. Örtliche Wirkungen
 
 a) auf Blut- und Lymphgefäße
 
