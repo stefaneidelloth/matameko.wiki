@@ -22,3 +22,6 @@ Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei ras
 
 
 Auch die Golgi-Zellen lassen sich durch Massage/Vibration beeinflussen. 
+
+----
+* [[Muskelspannung]]
