@@ -13,4 +13,7 @@ Die Wirkungen lassen sich nach der Lokalisation klassifizieren und es gibt besti
 * [[Klassifizierung]]
 * [[Wirkmechanismen]]
 
+----
 
+* [[Massage]]
+* [[]]
