@@ -8,11 +8,11 @@ b) Segmentale Wirkung
 
 ### II. Örtliche Wirkungen
 
-a) auf Blut- und Lymphgefäße
+a) auf Blut- und [[Lymphgefäße|https://de.wikipedia.org/wiki/Lymphgef%C3%A4%C3%9F]]
 
-b) auf Muskulatur
+b) auf [[Muskulatur|https://de.wikipedia.org/wiki/Muskulatur]]
 
-c) auf Bindegewebe/Faszien
+c) auf Bindegewebe/[[Faszien|https://de.wikipedia.org/wiki/Faszie]]
 
 d) auf sonstige Strukturen
 
