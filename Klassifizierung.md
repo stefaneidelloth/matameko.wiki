@@ -32,3 +32,4 @@ Es ist nicht möglich, eine Wirkung **isoliert** zu erzielen. Es ist allerdings 
 
 * [[Wirkung]]
 * [[Wirkmechanismen]]
+* [[Muskelspannung]]
