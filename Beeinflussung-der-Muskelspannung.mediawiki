@@ -1,10 +1,10 @@
 Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir prinzipiell '''drei Möglichkeiten, um die Muskelspannung zu beeinflussen''':
 
-I. Beeinflussung des Sollwerts, der vom Rückenmark aus zu den [[Muskelspindel|Muskelspindeln]] übertragen wird.
+'''I.''' Beeinflussung des Sollwerts, der vom Rückenmark aus zu den [[Muskelspindel|Muskelspindeln]] übertragen wird.
 
-II. Beeinflussung der [[Rückmeldung]] der Muskelspindeln zum Rückenmark.
+'''II.''' Beeinflussung der [[Rückmeldung]] der Muskelspindeln zum Rückenmark.
 
-III. Beeinflussung der motorischen Steuersignale, die vom Rückenmark aus an die (umgebenden, Alles- oder Nichts-) Muskelfasern gesendet werden um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
+'''III.''' Beeinflussung der motorischen Steuersignale, die vom Rückenmark aus an die (umgebenden, Alles- oder Nichts-) Muskelfasern gesendet werden um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
 == Erhöhung der Muskelspannung ==
 
