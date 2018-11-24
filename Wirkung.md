@@ -16,4 +16,4 @@ Die Wirkungen lassen sich nach der Lokalisation klassifizieren und es gibt besti
 ----
 
 * [[Massage]]
-* [[]]
+* [[Muskelspannung]]
