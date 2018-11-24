@@ -20,7 +20,7 @@ d) auf sonstige Strukturen
 
 1) Wenn jemand bei einer Massage einschläft, sich die Atmung vertieft, sich jemand danach erfrischt fühlt... bezeichnen wir das als **Fernwirkungen**. Es sind auch **Allgemeinwirkungen, die unabhängig vom Ort der Anwendung auftreten**.
 
-2) Wenn durch eine Massage der linken Schulter-Nacken-Region Brustschmerzen ("stenokardisch") aufgelöst werden, wird dies auch als **Fernwirkung** bezeichnet. Da die Wirkung in einem Organ auftritt, das dem bearbeiteten Haut-und Muskelgebiet / [[Segment|de.wikipedia.org/wiki/Dermatom_(Anatomie)]] zugeordnet ist, wird die Wirkung **segmental** genannt und von der Allgemeinwirkung abgegrenzt.
+2) Wenn durch eine Massage der linken Schulter-Nacken-Region Brustschmerzen ("stenokardisch") aufgelöst werden, wird dies auch als **Fernwirkung** bezeichnet. Da die Wirkung in einem Organ auftritt, das dem bearbeiteten Haut-und Muskelgebiet / [[Segment|https://de.wikipedia.org/wiki/Dermatom_(Anatomie)]] zugeordnet ist, wird die Wirkung **segmental** genannt und von der Allgemeinwirkung abgegrenzt.
 
 3) Ein Beispiel für eine **örtliche Wirkung** ist die Hautrötung, die nach intensiver Streichung oder Reibung auftritt. Hautrötung ist eine Wirkung, die mit dem **System der Blutgefäße** zusammenhängt.
 
