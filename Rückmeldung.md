@@ -7,3 +7,7 @@ b) [[Golgi-Zellen|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]]: Messen die 
 c) [[]], [[]] Drucksensoren in den Faszien (Gewebe, welches die Muskulatur umhüllt)    
 
 Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln und die Golgi-Zellen eine besondere Bedeutung. Für die Regulation der Muskelspannung ist das ausgewogene Zusammenspiel dieser Sensoren wichtig. 
+
+----
+* [[Muskelspannung]]
+* [[Muskelspindel]]
