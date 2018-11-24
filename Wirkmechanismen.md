@@ -1,6 +1,6 @@
 In der Literatur werden u.a. folgende Reiz- und Wirkmechanismen der Massage beschrieben:
 
-a) Reizung von Nerven in der Haut (z.B. durch [[Streichungen]])
+a) Reizung von Nerven in der Haut (z.B. durch [[Streichung]])
 
 b) Mechanische Auspressung von Blut- und Lymphgefäßen
 
