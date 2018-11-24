@@ -18,13 +18,12 @@ d) auf sonstige Strukturen
 
 ### Beispiele:
 
-1) Wenn jemand bei einer Massage einschläft, sich die Atmung vertieft, sich jemand danach erfrischt fühlt... bezeichnen wir das als Fernwirkungen. Es sind auch Allgemeinwirkungen, die unabhängig vom Ort der Anwendung auftreten.
+1) Wenn jemand bei einer Massage einschläft, sich die Atmung vertieft, sich jemand danach erfrischt fühlt... bezeichnen wir das als **Fernwirkungen**. Es sind auch **Allgemeinwirkungen, die unabhängig vom Ort der Anwendung auftreten**.
 
-2) Wenn durch eine Massage der linken Schulter-Nacken-Region Brustschmerzen ("stenokardisch") aufgelöst werden, wird dies auch als Fernwirkung bezeichnet. Da die Wirkung in einem Organ auftritt, das dem bearbeiteten Haut-und Muskelgebiet / Segment zugeordnet ist, wird die Wirkung "segmental" genannt und von der Allgemeinwirkung abgegrenzt.
+2) Wenn durch eine Massage der linken Schulter-Nacken-Region Brustschmerzen ("stenokardisch") aufgelöst werden, wird dies auch als **Fernwirkung** bezeichnet. Da die Wirkung in einem Organ auftritt, das dem bearbeiteten Haut-und Muskelgebiet / Segment zugeordnet ist, wird die Wirkung **segmental** genannt und von der Allgemeinwirkung abgegrenzt.
 
-3) Ein Beispiel für eine örtliche Wirkung ist die Hautrötung, die nach intensiver Streichung oder Reibung auftritt.
-Hautrötung ist eine Wirkung, die mit dem System der Blutgefäße zusammenhängt.
+3) Ein Beispiel für eine **örtliche Wirkung** ist die Hautrötung, die nach intensiver Streichung oder Reibung auftritt. Hautrötung ist eine Wirkung, die mit dem **System der Blutgefäße** zusammenhängt.
 
-4) Wenn ein verspannter Muskel nach einer Massage lockerer wird, sprechen wir auch von einer örtlichen Wirkung. Diese Wirkung, die sich auf den Kontraktionszustand / Tonus des Muskels bezieht, wird als verschieden von der Gefäßwirkung betrachtet.
+4) Wenn ein verspannter **Muskel nach einer Massage lockerer** wird, sprechen wir auch von einer **örtlichen Wirkung**. Diese Wirkung, die sich auf den Kontraktionszustand / Tonus des Muskels bezieht, wird als verschieden von der Gefäßwirkung betrachtet.
 
-Es ist nicht möglich, eine Wirkung isoliert zu erzielen. Es ist allerdings möglich, durch geeignete Handgriffe eine Wirkung besonders zu betonen. 
+Es ist nicht möglich, eine Wirkung **isoliert** zu erzielen. Es ist allerdings möglich, durch **geeignete Handgriffe eine Wirkung besonders zu betonen**. 
