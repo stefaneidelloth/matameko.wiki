@@ -1,9 +1,9 @@
 Eine '''Muskelspindel''' ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die '''Muskelfasern in der Muskelspindel''' bestehen aus '''drei Bereichen'''. 
 
-== Äußere Bereiche ==
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png"><br>
 Bildquelle: https://de.wikipedia.org/wiki/Muskelspindel
+
+=== Äußere Bereiche ===
 
 Die beiden '''äußeren''' Bereiche werden durch '''Eingangsnerven''' angesteuert ([[efferent, motorische A-Gamma-Fasern|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]]). 
 
@@ -11,7 +11,7 @@ Die beiden '''äußeren''' Bereiche werden durch '''Eingangsnerven''' angesteuer
 
 Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders als die umliegenden ([[extrafusalen|https://en.wikipedia.org/wiki/]]) Muskelfasern. Sie unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die ([[intrafusale|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Muskelfaser '''stufenweise kontrahieren''', je nach Frequenz der ankommenden Nervensignale. So kann der Sollwert der Muskelspindel sehr fein eingestellt werden. Etwa ein '''drittel''' aller motorischen Nerven steuert diese '''speziellen Muskelfasern'''. 
 
-== Mittlerer Bereich ==
+=== Mittlerer Bereich ===
 
 Der '''mittlere''' Bereich ist mit '''Ausgangsnerven''' verbunden ([[afferent, sensible [Ia|https://en.wikipedia.org/wiki/Type_Ia_sensory_fiber] [[A-Alpha und A-Beta|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]] Fasern). Er summiert zwei Dehnungen:
 
@@ -27,7 +27,7 @@ Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wen
 
 Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom '''absoluten Längenzuwachs''' als auch von der '''Geschwindigkeit''' der Längenänderung ab. Eine '''schnelle Längenänderung auf kurzer Strecke''' (z. B. bei einem Schlag mit einem Reflexhammer) kann daher auch schon starke Signale auslösen.
 
-== Verschaltung ==
+=== Verschaltung ===
 
 Die Ausgangssignale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
