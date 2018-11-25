@@ -19,8 +19,8 @@ a) die Dehnung durch die umliegenden Muskelfasern, in die die Muskelspindel eing
 
 b) die Dehnung durch die äußeren Bereiche der Muskelspindel, die durch die Eingangsnerven angesteuert werden
 
-Wenn der '''umliegende Muskel''' arbeitet und sich '''kontrahiert''', erfährt der mittlere Teil der Muskelspindel '''weniger Dehnung'''. 
- 
+Wenn der '''umliegende Muskel''' arbeitet und sich '''kontrahiert''', erfährt der mittlere Teil der Muskelspindel '''weniger Dehnung'''.
+
 Wenn sich die '''äußeren Bereiche''' der Muskelspindel '''kontrahieren''', erfährt der mittlere Teil der Muskelspindel '''mehr Dehnung'''.
 
 Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven.
