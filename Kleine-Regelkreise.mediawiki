@@ -23,4 +23,21 @@ Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktio
 
 So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
 
-=== Golgi-Zelle ===
+=== Golgi-Zellen ===
+
+Ihre Signale sind wie folgt verschaltet:
+
+a) Wenn die Golgi-Zellen durch eine (zu) starke Kontraktion aktiviert werden, bewirken die Signale eine Hemmung der Kontraktion ([[Autonome Hemmung|https://flexikon.doccheck.com/de/Autogene_Hemmung]]). Zusätzlich fördern die Signale die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]).
+
+b) Wenn die Golgi-Zellen während einer Dehnung aktiviert werden, werden die Signale der Muskelspindeln gehämmt. Danach ist eine stärkere Dehnung des Muskels möglich als zuvor. Wenn du einen Muskel mit geringer Kraft für mehr als sieben Sekunden dehnst, aktiviert die Spannung in den Sehnen die Golgi-Zellen. Das Signal der Golgi-Zellen hämmt kurzzeitig die Signale der Muskelspindeln und verkleinert so die Spannung im Muskel. Das erlaubt dann eine noch größere Dehnung.
+
+Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, nachdem er direkt vorher aktiv kontrahiert wurde (proprioceptive neuromuscular facilitation (PNF)). Erzeuge eine geringe Kontraktion (50 % der Maximalkraft) für 6 bis 15 Sekunden und lass den Muskel direkt danach von einem Partner passiv dehnen. Die vorherige Kontraktion reduziert die Spindel-Signale. Dadurch ist das Gehirn bereit einen größeren Bewegungsspielraum für die ausgeführte Dehnung zu gewähren.  
+
+(Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained) 
+
+Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden. 
+
+Wenn sowohl die Muskelspindeln als auch die Golgi-Zellen aktiviert werden, setzt sich nach etwa 6 Sekunden das Signal der Golgi-Zellen durch. Stell dir vor du hast ein Tablet in beiden Händen und jemand stellt etwas sehr schweres darauf. Das Signal der Muskelspindeln lässt deine Muskulatur kontrahieren, so dass dir das Tablet nicht direkt auf die Füße fällt. Du hast jetzt einige Sekunden Zeit, das Tablet abzustellen. Danach schützt das Signal der Golgi-Zellen deine Muskulatur vor Überlastung: du kannst das Tablet nicht mehr halten/die Muskulatur kann nicht länger kontrahieren. 
+
+Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei rascher passiver Dehnung zunächst die Muskelspannung anwächst, und dann bei starker Dehnung plötzlich nachläßt (Taschenmesserklapphänomen), wofür die Golgi-Zellen verantwortlich gemacht werden.
+
