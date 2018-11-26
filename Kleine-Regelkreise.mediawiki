@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/KleinerRegelgreis.png"><br>
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/KleinerRegelkreis.png"><br>
 
 
 
