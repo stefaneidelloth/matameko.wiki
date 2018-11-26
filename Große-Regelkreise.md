@@ -14,4 +14,6 @@ Die Hauptaufgabe der Muskelspindeln ist daher wohl [[vegetativer|https://de.wiki
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tonusregulierung.png">
 
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/GrosserRegelkreis.png"><br>
+
 (Schema nach Hoffa-Gocht-Storck: "Technik der Massage")
