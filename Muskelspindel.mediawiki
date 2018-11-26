@@ -1,7 +1,6 @@
 Eine '''Muskelspindel''' ist ein Dehnungssensor, der in Muskelfasern eingebettet ist und selbst spezielle Muskelfasern enthält. Die '''Muskelfasern in der Muskelspindel''' bestehen aus '''drei Bereichen'''. 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Muskelspindel2.png"><br>
-Bildquelle: https://de.wikipedia.org/wiki/Muskelspindel
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Muskelspindel.png"><br>
 
 === Äußere Bereiche ===
 
