@@ -23,7 +23,7 @@ Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktio
 
 So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
 
-=== Golgi-Zellen ===
+=== Golgi-Sehnenorgan ===
 
 Ihre Signale sind wie folgt verschaltet:
 
