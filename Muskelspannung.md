@@ -8,7 +8,7 @@ Wir holen etwas weiter aus, um das verstehen zu können:
 
 * [[Muskelspindel]]
 
-* [[Golgi-Zelle]]
+* [[Golgi-Sehnenorgan]]
 
 * [[Regelkreise]]
 
