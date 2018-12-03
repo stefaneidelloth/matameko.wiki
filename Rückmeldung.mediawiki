@@ -8,55 +8,59 @@ c) [[Ruffini-Körperchen]], [[Vater-Pacini-Körperchen]] Drucksensoren in den Fa
 
 Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln und die Golgi-Zellen eine besondere Bedeutung. Für die Regulation der Muskelspannung ist das ausgewogene Zusammenspiel dieser beiden Sensoren wichtig. Zur Bedeutung der Sensoren in den Faszien konnte ich noch keine Angaben finden.  
 
-Zusätzlich zu den Sensoren in der Muskulatur gibt es auch noch Sensoren in der Haut, den Gelenken und Bändern, deren Signale auch die Muskelspannung mit beeinflussen können.
+Zusätzlich zu den Sensoren in der Muskulatur gibt es z. B. auch noch Sensoren in der Haut, den Gelenken und Bändern, deren Signale auch die Muskelspannung mit beeinflussen können.
 
+Einige Sensoren, welche die Muskelspannung beeinflussen:
 {|
-|Sensor/Rezeptor
 |Lokalisation
+|Sensor/Rezeptor
 |Messgröße
-|Effekt
+|Haupteffekt
 |Fasertyp
 |-
+|Muskulatur
 |[[Muskelspindel]]
 |
-|
-|
-|
+|Verstärkung der Muskelkontraktion
+|Ia, II 
 |-
+|Muskelsehnenübergang
 |[[Golgi-Sehnenorgan]]
 |
-|
-|
+|Hemmung der Muskelkontraktion
 |
 |-
+|Faszien
+|
 |[[Ruffini-Körperchen]]
-|
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
-|
+| Lagesinn
 |
 |-
 |[[Vater-Pacini-Körperchen]]
 |Faszien, Haut
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 |
-|
+| Bewegungssinn
 |
 |-
-|[[Merkel-Zellen]]
 |Haut
+|[[Merkel-Zellen]]
+
 |Druck- und Berührungsreize (Tastsinn)
 |
 |
 |-
-|[[Meissner-Tastkörperchen]]
 |Haut
+|[[Meissner-Tastkörperchen]]
+
 |Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
 |
 |
 |
 |-
-|[[Freie Nervenendigungen]]
 |Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
+|[[Freie Nervenendigungen]]
 |Reagieren auf Schmerz-, Wärme- und Kältereize
 |
 |
