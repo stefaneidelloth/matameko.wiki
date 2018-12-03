@@ -10,14 +10,30 @@ Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehi
 
 Zusätzlich zu den Sensoren in der Muskulatur gibt es auch noch Sensoren in der Haut, den Gelenken und Bändern, deren Signale auch die Muskelspannung mit beeinflussen können.
 
-|Sensor/Rezeptor|Lokalisation|Messgröße|Effekt|Fasertyp|
+{|
+|Sensor/Rezeptor
+|Lokalisation
+|Messgröße
+|Effekt
+|Fasertyp
+|-
 |[[Muskelspindel]]|||
+|-
 |[[Golgi-Sehnenorgan]]|||
+|-
 |[[Ruffini-Körperchen]]||Reagieren auf Druck und Zug und adaptieren sehr langsam|
+|-
 |[[Vater-Pacini-Körperchen]]|Faszien, Haut|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen|
+|-
 |[[Merkel-Zellen]]|Haut|Druck- und Berührungsreize (Tastsinn)||
+|-
 |[[Meissner-Tastkörperchen]]|Haut|Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell|
+|-
 |[[Freie Nervenendigungen]]|Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert|Reagieren auf Schmerz-, Wärme- und Kältereize|
+|}
+
+
+
 
 
 ----
