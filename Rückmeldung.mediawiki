@@ -16,72 +16,57 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Sensor/Rezeptor
 |Reize
 |Haupteffekt
-|Fasertyp Ausgangsnerv
 |-
 |Muskulatur
 |[[Muskelspindel]]
 |Längenänderung, Geschwindigkeit der Längenänderung
 |Verstärkung der Muskelkontraktion
-|Ia, II 
 |-
 |Muskel-Sehnen-Übergang
 |[[Golgi-Sehnenorgan]]
 |Spannung
 |Hemmung der Muskelkontraktion
-|Ib
 |-
 |rowspan="2"|Faszien
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | ?
-| ?
 |-
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
-| ?
 | ?
 |-
 |rowspan="2"|Gelenk-kapseln und Bänder
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 |Lagesinn
-|TypI
 |-
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | Bewegungssinn
-|TypII
 |-
 |rowspan="5"|Haut
 |[[Merkel-Zellen]]
 |Druck- und Berührungsreize (Tastsinn)
 | ?
-| ?
 |-
 |[[Meissner-Tastkörperchen]]
 |Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
-| ?
 | ?
 |-
 |[[Freie Nervenendigungen]]
 |Reagieren auf Schmerz-, Wärme- und Kältereize. Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
 | ?
-| ?
 |-
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
-| ?
 | ?
 |-
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | ?
-| ?
 |-
 |}
-
-
-
 
 
 ----
