@@ -39,7 +39,7 @@ Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 | ?
 |-
 |[[Freie Nervenendigungen]]
-|Reagieren auf Schmerz-, Wärme- und Kältereize. Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
+|Reagieren auf Schmerz-, Wärme- und Kältereize
 | ?
 |-
 |rowspan="2"|Gelenk-kapseln und Bänder
