@@ -36,7 +36,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | ?
 | ?
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | ?
@@ -48,7 +48,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Lagesinn
 |TypI
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | Bewegungssinn
@@ -60,25 +60,25 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | ?
 | ?
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Meissner-Tastkörperchen]]
 |Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
 | ?
 | ?
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Freie Nervenendigungen]]
 |Reagieren auf Schmerz-, Wärme- und Kältereize. Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
 | ?
 | ?
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | ?
 | ?
 |-
-| style="border-top:none"
+|style="border-top:none"
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | ?
