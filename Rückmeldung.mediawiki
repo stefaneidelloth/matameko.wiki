@@ -1,5 +1,5 @@
-Es gibt mehrere Arten von Sensoren (genauer [[Rezeptoren|https://de.wikipedia.org/wiki/Rezeptor]]), die mit Nerven verbunden sind und uns etwas über den Spannungszustand eines Muskels mitteilen können: 
- 
+Es gibt mehrere Arten von Sensoren (genauer [[Rezeptoren|https://de.wikipedia.org/wiki/Rezeptor]]), die mit Nerven verbunden sind und uns etwas über den Spannungszustand eines Muskels mitteilen können:
+
 a) [[Muskelspindeln|https://de.wikipedia.org/wiki/Muskelspindel]]: Messen die Länge/Dehnung von Muskeln und die Geschwindigkeit, mit der sich die Länge ändert. Sie sind in Längsrichtung in den Muskeln eingebettet. Die Signale dieser Sensoren sind so verschaltet, dass sie fördernt auf die Muskelkontraktion wirken.
 
 b) [[Golgi-Sehnenorgan|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]]: Messen die Spannung am Ende des Muskels / in den Sehnen. Die Signale dieser Sensoren sind so verschaltet, dass sie hemmend auf die Muskelkontraktion wirken. 
@@ -17,19 +17,49 @@ Zusätzlich zu den Sensoren in der Muskulatur gibt es auch noch Sensoren in der 
 |Effekt
 |Fasertyp
 |-
-|[[Muskelspindel]]|||
+|[[Muskelspindel]]
+|
+|
+|
+|
 |-
-|[[Golgi-Sehnenorgan]]|||
+|[[Golgi-Sehnenorgan]]
+|
+|
+|
+|
 |-
-|[[Ruffini-Körperchen]]||Reagieren auf Druck und Zug und adaptieren sehr langsam|
+|[[Ruffini-Körperchen]]
+|
+|Reagieren auf Druck und Zug und adaptieren sehr langsam
+|
+|
 |-
-|[[Vater-Pacini-Körperchen]]|Faszien, Haut|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen|
+|[[Vater-Pacini-Körperchen]]
+|Faszien, Haut
+|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
+|
+|
+|
 |-
-|[[Merkel-Zellen]]|Haut|Druck- und Berührungsreize (Tastsinn)||
+|[[Merkel-Zellen]]
+|Haut
+|Druck- und Berührungsreize (Tastsinn)
+|
+|
 |-
-|[[Meissner-Tastkörperchen]]|Haut|Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell|
+|[[Meissner-Tastkörperchen]]
+|Haut
+|Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
+|
+|
+|
 |-
-|[[Freie Nervenendigungen]]|Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert|Reagieren auf Schmerz-, Wärme- und Kältereize|
+|[[Freie Nervenendigungen]]
+|Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
+|Reagieren auf Schmerz-, Wärme- und Kältereize
+|
+|
 |}
 
 
