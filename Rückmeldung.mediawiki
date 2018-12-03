@@ -16,7 +16,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Sensor/Rezeptor
 |Reize
 |Haupteffekt
-|Typ der Ausgangsnerven
+|Fasertyp Ausgangsnerven
 |-
 |Muskulatur
 |[[Muskelspindel]]
