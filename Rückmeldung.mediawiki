@@ -24,7 +24,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Verstärkung der Muskelkontraktion
 |Ia, II 
 |-
-|Muskelsehnenübergang
+|Muskel-Sehnen-Übergang
 |[[Golgi-Sehnenorgan]]
 |Spannung
 |Hemmung der Muskelkontraktion
@@ -52,7 +52,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | Bewegungssinn
 |TypII
 |-
-|rowspan="4"|Haut
+|rowspan="5"|Haut
 |[[Merkel-Zellen]]
 |Druck- und Berührungsreize (Tastsinn)
 | ?
