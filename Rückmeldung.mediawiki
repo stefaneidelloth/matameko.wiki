@@ -17,7 +17,7 @@ Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 |Lokalisation
 |Sensor/Rezeptor
 |Reize
-|Haupteffekt
+|Hauptaufgabe
 |-
 |Muskulatur
 |[[Muskelspindel]]
@@ -42,7 +42,7 @@ Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 |Reagieren auf Schmerz-, Wärme- und Kältereize
 | ?
 |-
-|rowspan="2"|Gelenk-kapseln und Bänder
+|rowspan="3"|Gelenk-kapseln und Bänder
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 |Lagesinn
@@ -50,6 +50,10 @@ Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | Bewegungssinn
+|-
+|[[Golgi-Sehnenorgan]]
+|Spannung
+|Spannungssinn
 |-
 |rowspan="5"|Haut
 |[[Merkel-Zellen]]
