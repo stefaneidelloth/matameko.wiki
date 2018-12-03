@@ -4,21 +4,21 @@ a) [[Muskelspindeln|https://de.wikipedia.org/wiki/Muskelspindel]]: Messen die L�
 
 b) [[Golgi-Sehnenorgan|https://de.wikipedia.org/wiki/Golgi-Sehnenorgan]]: Messen die Spannung am Ende des Muskels / in den Sehnen. Die Signale dieser Sensoren sind so verschaltet, dass sie hemmend auf die Muskelkontraktion wirken. 
 
-c) [[]], [[]] Drucksensoren in den Faszien (Gewebe, welches die Muskulatur umhüllt)  
+c) [[Ruffini-Körperchen]], [[Vater-Pacini-Körperchen]] Drucksensoren in den Faszien (Gewebe, welches die Muskulatur umhüllt)  
 
-   
+Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln und die Golgi-Zellen eine besondere Bedeutung. Für die Regulation der Muskelspannung ist das ausgewogene Zusammenspiel dieser beiden Sensoren wichtig. Zur Bedeutung der Sensoren in den Faszien konnte ich noch keine Angaben finden.  
 
-Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehirn, sondern auch über "kleinere Regelkreise". Dabei haben die Muskelspindeln und die Golgi-Zellen eine besondere Bedeutung. Für die Regulation der Muskelspannung ist das ausgewogene Zusammenspiel dieser Sensoren wichtig.
+Zusätzlich zu den Sensoren in der Muskulatur gibt es auch noch Sensoren in der Haut, den Gelenken und Bändern, deren Signale auch die Muskelspannung mit beeinflussen können.
 
-Zusätzlich zu den Sensoren in der Muskulatur gibt es auch Sensoren in der Haut, deren Signale auch die Muskelspannung beeinflussen können:
+|Sensor/Rezeptor|Lokalisation|Messgröße|Effekt|Fasertyp|
+|[[Muskelspindel]]|||
+|[[Golgi-Sehnenorgan]]|||
+|[[Ruffini-Körperchen]]||Reagieren auf Druck und Zug und adaptieren sehr langsam|
+|[[Vater-Pacini-Körperchen]]|Faszien, Haut|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen|
+|[[Merkel-Zellen]]|Haut|Druck- und Berührungsreize (Tastsinn)||
+|[[Meissner-Tastkörperchen]]|Haut|Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell|
+|[[Freie Nervenendigungen]]|Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert|Reagieren auf Schmerz-, Wärme- und Kältereize|
 
-a) Merkel-Zellen: Druck- und Berührungsreize (Tastsinn)
-b) Vater-Pacini-Körperchen: Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen.
-c) Ruffini-Körperchen: Reagieren auf Druck und Zug und adaptieren sehr langsam.
-d) Meissner-Tastkörperchen: Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell.
-e) Freie Nervenendigungen: Reagieren auf Schmerz-, Wärme- und Kältereize. Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert.
-
-Quelle: Kolster
 
 ----
 * [[Muskelspannung]]
