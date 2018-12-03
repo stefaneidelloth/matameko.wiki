@@ -3,6 +3,13 @@
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
+=== Effekte ===
+
+Bei den direkten Einflüssen auf das Rückenmark spielen folgende Faktoren eine Rolle:
+* Gate-Control-Theorie
+* Verstärkung des Muskeltonus
+* autogene Hemmung
+* Beeinflussung der Erregbarkeit der Motoneurone
 
 === Muskelspindel ===
 
@@ -41,3 +48,4 @@ Wenn sowohl die Muskelspindeln als auch die Golgi-Zellen aktiviert werden, setzt
 
 Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei rascher passiver Dehnung zunächst die Muskelspannung anwächst, und dann bei starker Dehnung plötzlich nachläßt (Taschenmesserklapphänomen), wofür die Golgi-Zellen verantwortlich gemacht werden.
 
+"Die Aktivierung dieser Afferenzen wird den großen, verformenden, ruhigen und intensiven Bewegungen zugeschrieben, die bei Knetungen, Walkungen und Funktionsmassagen entstehen, womit der tonussenkende Effekt dieser Techniken erklärbar wird. Knetungen und Walkungen sollten daher grundsätzlich das Maximum schermzfreier Verforumun erreichen, um die Tonussenkung zu steigern." 
