@@ -10,7 +10,7 @@ Die Regulation des Spannungszustands erfolgt nicht nur (willentlich) durchs Gehi
 
 Zusätzlich zu den Sensoren in der Muskulatur gibt es z. B. auch noch Sensoren in der Haut, den Gelenken und Bändern, deren Signale auch die Muskelspannung mit beeinflussen können.
 
-Einige Sensoren, welche die Muskelspannung beeinflussen:
+Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 {| class="wikitable"
 |Lokalisation
 |Sensor/Rezeptor
