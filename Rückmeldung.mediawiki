@@ -14,79 +14,75 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 {|
 |Lokalisation
 |Sensor/Rezeptor
-|Messgröße
+|Reize
 |Haupteffekt
 |Typ der Ausgangsnerven
 |-
 |Muskulatur
 |[[Muskelspindel]]
-|
+|Längenänderung, Geschwindigkeit der Längenänderung
 |Verstärkung der Muskelkontraktion
 |Ia, II 
 |-
 |Muskelsehnenübergang
 |[[Golgi-Sehnenorgan]]
-|
+|Spannung
 |Hemmung der Muskelkontraktion
-|
+|Ib
 |-
 |Faszien
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
-| Lagesinn
-|
+| ?
+| ?
 |-
 |Faszien
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
-|
-| Bewegungssinn
-|
+| ?
+| ?
 |-
 |Gelenkkapseln und Bänder
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
-| Lagesinn
-|
+|Lagesinn
+|TypI
 |-
 |Gelenkkapseln und Bänder
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
-|
 | Bewegungssinn
-|
+|TypII
 |-
 |Haut
 |[[Merkel-Zellen]]
 |Druck- und Berührungsreize (Tastsinn)
-|
-|
+| ?
+| ?
 |-
 |Haut
 |[[Meissner-Tastkörperchen]]
 |Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
-|
-|
-|
+| ?
+| ?
 |-
-|Haut, Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
+|Haut
 |[[Freie Nervenendigungen]]
-|Reagieren auf Schmerz-, Wärme- und Kältereize
-|
-|
+|Reagieren auf Schmerz-, Wärme- und Kältereize. Kälterezeptoren sind eher in der Oberhaut, Wärmerezeptoren in der Unterhaut lokalisiert
+| ?
+| ?
 |-
 |Haut
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
-| Lagesinn
-|
+| ?
+| ?
 |-
 |Haut
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
-|
-| Bewegungssinn
-|
+| ?
+| ?
 |-
 |}
 
