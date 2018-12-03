@@ -41,7 +41,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | ?
 | ?
 |-
-|rowspan="2"|Gelenkkapseln und Bänder
+|rowspan="2"|Gelenk-kapseln und Bänder
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 |Lagesinn
