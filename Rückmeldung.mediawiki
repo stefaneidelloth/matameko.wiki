@@ -16,7 +16,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Sensor/Rezeptor
 |Messgröße
 |Haupteffekt
-|Fasertyp
+|Typ der Ausgangsnerven
 |-
 |Muskulatur
 |[[Muskelspindel]]
@@ -37,8 +37,22 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | Lagesinn
 |
 |-
+|Faszien
 |[[Vater-Pacini-Körperchen]]
-|Faszien, Haut
+|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
+|
+| Bewegungssinn
+|
+|-
+|Gelenkkapseln und Bänder
+|
+|[[Ruffini-Körperchen]]
+|Reagieren auf Druck und Zug und adaptieren sehr langsam
+| Lagesinn
+|
+|-
+|Gelenkkapseln und Bänder
+|[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 |
 | Bewegungssinn
@@ -64,6 +78,21 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Reagieren auf Schmerz-, Wärme- und Kältereize
 |
 |
+|-
+|Haut
+|
+|[[Ruffini-Körperchen]]
+|Reagieren auf Druck und Zug und adaptieren sehr langsam
+| Lagesinn
+|
+|-
+|Haut
+|[[Vater-Pacini-Körperchen]]
+|Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
+|
+| Bewegungssinn
+|
+|-
 |}
 
 
