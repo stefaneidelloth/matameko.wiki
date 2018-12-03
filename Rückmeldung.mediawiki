@@ -36,7 +36,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 | ?
 | ?
 |-
-|style="border-top:none"
+|style="border-top:none;" 
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | ?
@@ -48,7 +48,7 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Lagesinn
 |TypI
 |-
-|style="border-top:none"
+|style="border-top:none;" 
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | Bewegungssinn
