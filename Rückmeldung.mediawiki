@@ -30,25 +30,25 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |Hemmung der Muskelkontraktion
 |Ib
 |-
-|Faszien
+|rowspan="2"|Faszien
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | ?
 | ?
 |-
-|style="border-top:none;" 
+|
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | ?
 | ?
 |-
-|Gelenkkapseln und Bänder
+|rowspan="2"|Gelenkkapseln und Bänder
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 |Lagesinn
 |TypI
 |-
-|style="border-top:none;" 
+|
 |[[Vater-Pacini-Körperchen]]
 |Überwiegend Druckreize, adaptieren schnell, optimal reizbar durch Vibrationen
 | Bewegungssinn
