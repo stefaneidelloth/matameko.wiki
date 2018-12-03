@@ -31,7 +31,6 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |
 |-
 |Faszien
-|
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | Lagesinn
@@ -45,7 +44,6 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |
 |-
 |Gelenkkapseln und Bänder
-|
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | Lagesinn
@@ -60,14 +58,12 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |-
 |Haut
 |[[Merkel-Zellen]]
-
 |Druck- und Berührungsreize (Tastsinn)
 |
 |
 |-
 |Haut
 |[[Meissner-Tastkörperchen]]
-
 |Reagieren auf feine Berührungs-,Tast- und Druckreize, adaptieren schnell
 |
 |
@@ -80,7 +76,6 @@ Einige Sensoren, welche die Muskelspannung beeinflussen:
 |
 |-
 |Haut
-|
 |[[Ruffini-Körperchen]]
 |Reagieren auf Druck und Zug und adaptieren sehr langsam
 | Lagesinn
