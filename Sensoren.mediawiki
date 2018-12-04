@@ -64,3 +64,8 @@ Sensoren, welche die Muskelspannung (indirekt) beeinflussen:
 | ?
 |-
 |}
+
+----
+* [[Rückmeldung]]
+* [[Muskelspannung]]
+* [[Muskelspindel]]
