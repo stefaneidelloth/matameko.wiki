@@ -7,6 +7,7 @@ Wenn eine Muskelfaßer von einem (motorischen) Nerv Impulse erhält erfolgt eine
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg">
 Bildquelle: https://en.wikipedia.org/wiki/Muscle_contraction
 
+
 Wie viel Muskelspannung eine Muskelfaser aufbringen kann, hängt von ihrer momentanen Länge/ihrem Kontraktionszustand ab. Das liegt daran, dass die Miofibrillen bei unterschiedlichen Muskelstellungen unterschiedlich viel Überlapp aufweisen, siehe auch https://www.youtube.com/watch?v=xqx3jrFnbFQ.
 
 Es werden "rote" ("dunkle", tonische, S(slow)-, Typ1) Muskelfasern und  "blasse" ("helle", phasische, F(fast)-) Muskelfasern unterschieden. Die roten Muskelfasern leisten vor allem Haltearbeit. Die blassen Muskelfasern werden vor allem bei schnellen Bewegungen eingesetzt. Siehe auch https://de.wikipedia.org/wiki/Muskelfaser
