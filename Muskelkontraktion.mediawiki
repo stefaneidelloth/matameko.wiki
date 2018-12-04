@@ -6,9 +6,9 @@ Wenn eine Muskelfaser von einem (motorischen) Nerv Impulse erhält erfolgt eine 
 
 Nach einer Kontraktion ist eine Muskelfaster '''für kurze Zeit unempfindlich gegenüber neuen Reizen'''. Erst nach einer Erschlaffung kann sie sich erneut kontrahieren. '''Eine Dauerkontraktion einer einzelnen Muskelfaser gibt es nicht'''. 
 
-[[File:https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg|50px]]
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg" style="width: 10px">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lengthtension.jpg" width="48">
 Bildquelle: https://en.wikipedia.org/wiki/Muscle_contraction
 
 
