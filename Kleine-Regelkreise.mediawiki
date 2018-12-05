@@ -3,6 +3,11 @@
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
+=== Renshaw Hemmung ===
+
+Die sogenannte Renshaw-Zelle bewirkt eine Hemmung des Alpha-Motoneurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des Alpha-Motoneurons ab. Dadurch entsteht eine Art Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Daher sind an dieser Stelle selektierende Hemmungsmechanismen möglich. 
+
+
 === Effekte ===
 
 Bei den direkten Einflüssen auf das Rückenmark spielen folgende Faktoren eine Rolle:
@@ -34,7 +39,7 @@ So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regel
 
 Ihre Signale sind wie folgt verschaltet:
 
-a) Wenn die Golgi-Zellen durch eine (zu) starke Kontraktion aktiviert werden, bewirken die Signale eine Hemmung der Kontraktion ([[Autonome Hemmung|https://flexikon.doccheck.com/de/Autogene_Hemmung]]). Zusätzlich fördern die Signale die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]).
+a) Wenn die Golgi-Zellen durch eine (zu) starke Kontraktion aktiviert werden, wirken sie hemmend auf die Alpha-Motoneuronen: sie bewirken ein plötzliches Nachlassen der Kontraktion ([[Autonome Hemmung|https://flexikon.doccheck.com/de/Autogene_Hemmung]]). Zusätzlich fördern die Signale die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]).
 
 b) Wenn die Golgi-Zellen während einer Dehnung aktiviert werden, werden die Signale der Muskelspindeln gehämmt. Danach ist eine stärkere Dehnung des Muskels möglich als zuvor. Wenn du einen Muskel mit geringer Kraft für mehr als sieben Sekunden dehnst, aktiviert die Spannung in den Sehnen die Golgi-Zellen. Das Signal der Golgi-Zellen hämmt kurzzeitig die Signale der Muskelspindeln und verkleinert so die Spannung im Muskel. Das erlaubt dann eine noch größere Dehnung.
 
