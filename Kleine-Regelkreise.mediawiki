@@ -1,6 +1,11 @@
 === Einleitung ===
 
-Um die Verschaltung der [[Muskelspindeln|Muskelspindel]]
+Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel. 
+
+Wir stellen uns vor, dass wir mit einer Hand ein Tablett tragen und konzentrieren uns auf die Bizeps-Muskulatur:
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tablett.png">
+  
 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/KleinerRegelkreis.png"><br>
