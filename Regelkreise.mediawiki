@@ -4,7 +4,7 @@ Um die Wirkung von Massage auf den Spannungszustand der Muskulatur zu verstehen,
 
 * [[Große Regelkreise]] Hier steurn auch deaxs zentrale Nervensystem und das Gehirn. Es geht eher um [[Fremdreflexe|https://de.wikipedia.org/wiki/Fremdreflex]]. 
 
-(Schema nach Hoffa-Gocht-Storck: "Technik der Massage")
+(Schema nach Hoffa, Gocht, Storck: "Technik der Massage")
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Regelkreise.png"><br>
 
 
