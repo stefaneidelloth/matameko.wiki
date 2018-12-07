@@ -7,7 +7,9 @@ Um die Wirkung von Massage auf den Spannungszustand der Muskulatur zu verstehen,
 Aus diesem Modell der gekoppelten Regelkreise ergeben sich die wichtigsten Einflussmöglichkeiten
 der Massage auf die Muskelspannung. 
 
-(Schema nach Hoffa, Gocht, Storck: "Technik der Massage")
+
+Schema nach Hoffa, Gocht, Storck: "Technik der Massage":
+
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Regelkreise.png"><br>
 
 
