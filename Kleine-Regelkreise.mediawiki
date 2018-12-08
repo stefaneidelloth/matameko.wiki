@@ -44,14 +44,14 @@ Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innervi
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so verschaltet sind, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden ("Dehungsreflex"). 
 
-Die Ausgangssignale der Muskelspindeln sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann. Dieser Effekt wird als [[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]) bezeichnet. 
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Hemmung.png">
 
+Die Ausgangssignale der Muskelspindeln sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann. Dieser Effekt wird als [[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]) bezeichnet. 
 
 Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. 
 
 Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y 
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Hemmung.png">
 
 ==== Reziproke (antagonistische) Bahnung ====
 
