@@ -1,12 +1,23 @@
-=== Eigenreflex ===
+=== Wie wir Bücher halten ===
 
 Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel. 
 
-Wir stellen uns vor, dass jemand mit der Hand ein Buch trägt und konzentrieren uns auf die '''Beuge-Muskulatur''' (Bizeps):
+Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-Muskulatur''' (Bizeps):
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten_Kleiner_Regelkreis.png">
 
-Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und sogenannte γ-Neurone haben den Sollwert für die Muskelspindeln eingestellt.  
+Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt. 
+
+Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang der Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die einebetteten Muskelspindeln entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Du hast die stärkere Belastung erfolgreich ausgeglichen. 
+
+Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du mit deinem Gehirn etwas willentlich beiträgst.  
+
+Die größere Belastung wird auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch vernachlässigbar. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering. 
+
+Jetzt stellen wir uns vor, dass jemand zusätzlich einen '''schweren Stapel Bücher''' auf deine Hand legt. Die Sehne gelangt an ihre '''Belastungsgrenze''' und eine starke Aktivität des Golgi-Sehnenorgans wird ans α-Neuron gemeldet.
+Das Ausgangssignal des Golgi-Sehnenorgans ist über das α-Neuron so verschaltet, dass die '''Kontraktion gehemmt''' wird. 
+
+Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' bleiben, '''setzt sich nach etwa 6 Sekunden das Signal der Golgi-Sehnenorgange durch'''. Du hast einige Sekunden Zeit, den Stabel Bücher abzustellen. Das Signal der Golgi-Sehnenorgane '''schützt dann deine Muskulatur vor Überlastung'''. Die Muskulatur kann nicht länger kontrahieren und du kannst die Bücher nicht mehr halten: sie fallen dir auf die Füße.  
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
@@ -56,7 +67,7 @@ Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, 
 
 Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden. 
 
-Wenn sowohl die Muskelspindeln als auch die Golgi-Zellen aktiviert werden, setzt sich nach etwa 6 Sekunden das Signal der Golgi-Zellen durch. Stell dir vor du hast ein Tablet in beiden Händen und jemand stellt etwas sehr schweres darauf. Das Signal der Muskelspindeln lässt deine Muskulatur kontrahieren, so dass dir das Tablet nicht direkt auf die Füße fällt. Du hast jetzt einige Sekunden Zeit, das Tablet abzustellen. Danach schützt das Signal der Golgi-Zellen deine Muskulatur vor Überlastung: du kannst das Tablet nicht mehr halten/die Muskulatur kann nicht länger kontrahieren. 
+
 
 Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei rascher passiver Dehnung zunächst die Muskelspannung anwächst, und dann bei starker Dehnung plötzlich nachläßt (Taschenmesserklapphänomen), wofür die Golgi-Zellen verantwortlich gemacht werden.
 
