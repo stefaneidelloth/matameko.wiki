@@ -20,7 +20,7 @@ Der dazugehörige "Regelkreis" wird auch als [[Reflexbogen|https://de.wikipedia.
 
 Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch vernachlässigbar. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering. 
 
-==== Inverser Dehungsreflex ====
+==== Autogene Hemmung ====
 
 Jetzt stellen wir uns vor, dass jemand einen '''richtig schweren Stapel Bücher''' auf deine Hand legt. Die Bizeps-Sehne gelangt an ihre '''Belastungsgrenze''' und eine starke Aktivität des Golgi-Sehnenorgans wird ans α-Neuron gemeldet. Das Ausgangssignal des Golgi-Sehnenorgans ist über das α-Neuron so verschaltet, dass die '''Kontraktion gehemmt''' wird. 
 
@@ -38,9 +38,9 @@ Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannt
 
 Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|Plexus brachialis]]) kommen. 
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
-==== Reziproke Hemmung ====
+==== Reziproke (antagonistische) Hemmung ====
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so verschaltet sind, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden ("Dehungsreflex"). 
 
@@ -51,17 +51,26 @@ Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen.
 
 Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y 
 
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Hemmung.png">
+
+==== Reziproke Bahnung ====
+
+Die Ausgangssignale der Golgi-Sehnenorgane sind so verschaltet, dass sie eine Kontraktion des Antagonisten fördern. 
+Ich habe dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das eigentlich "Reziproke Bahnung" heißen. 
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
+
 ==== Meldung ans Gehirn ==== 
 
 Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
 Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
 
-==== Renshaw Hemmung ====
+==== Rekurrente Renshaw Hemmung ====
 
 Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogennante Renshaw-Zellen hinzugefügt.
 
-Die Renshaw-Zelle bewirkt im Schema eine Hemmung des α-Neurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Sie wurde ins Schema aufgenommen um zu zeigen, dass an dieser Stelle weitere hemmende Effekte möglich sind (zu denen ich in der Literatur bisher noch nichts weiter gefunden habe). 
+Die Renshaw-Zelle bewirkt im Schema eine Hemmung des α-Neurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Sie wurde ins Schema aufgenommen um zu zeigen, dass an dieser Stelle weitere hemmende Effekte möglich sind (zu denen ich in der Literatur bisher noch nichts weiter gefunden habe). 
 
 === Muskelspindel ===
 
