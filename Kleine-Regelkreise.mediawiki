@@ -6,7 +6,7 @@ Wir stellen uns vor, dass jemand mit der Hand ein Buch trägt und konzentrieren 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten_Kleiner_Regelkreis.png">
 
-Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[https://en.wikipedia.org/wiki/Alpha_motor_neuron|α-(Motor-)Neurone]] haben dazu die Muskelfasern angesteuert und sogenannte γ-Neurone haben den Sollwert für die Muskelspindeln eingestellt.  
+Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und sogenannte γ-Neurone haben den Sollwert für die Muskelspindeln eingestellt.  
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
