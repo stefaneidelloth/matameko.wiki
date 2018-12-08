@@ -29,7 +29,9 @@ Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in d
 
 Bisher haben wir die Streckmuskulatur vernachlässigt und die Realität sieht tatsächlich noch etwas komplexer aus. 
 
-=== Einfluss auf Muskelgruppen ===
+=== Noch mehr Verschaltungen ===
+
+
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
@@ -38,13 +40,6 @@ Bisher haben wir die Streckmuskulatur vernachlässigt und die Realität sieht ta
 Die sogenannte Renshaw-Zelle bewirkt eine Hemmung des Alpha-Motoneurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des Alpha-Motoneurons ab. Dadurch entsteht eine Art Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Daher sind an dieser Stelle selektierende Hemmungsmechanismen möglich. 
 
 
-=== Effekte ===
-
-Bei den direkten Einflüssen auf das Rückenmark spielen folgende Faktoren eine Rolle:
-* Gate-Control-Theorie
-* Verstärkung des Muskeltonus
-* autogene Hemmung
-* Beeinflussung der Erregbarkeit der Motoneurone
 
 === Muskelspindel ===
 
