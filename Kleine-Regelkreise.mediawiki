@@ -8,6 +8,7 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 
 Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
+==== Dehnungsreflex ====
 Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht stellt sich ein und du hast die stärkere Belastung erfolgreich ausgeglichen. 
 
 Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du mit deinem Gehirn etwas willentlich beiträgst. 
@@ -18,6 +19,8 @@ Der dazugehörige "Regelkreis" wird auch als [[Reflexbogen|https://de.wikipedia.
 </blockquote>
 
 Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch vernachlässigbar. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering. 
+
+==== Inverser Dehungsreflex ====
 
 Jetzt stellen wir uns vor, dass jemand einen '''richtig schweren Stapel Bücher''' auf deine Hand legt. Die Bizeps-Sehne gelangt an ihre '''Belastungsgrenze''' und eine starke Aktivität des Golgi-Sehnenorgans wird ans α-Neuron gemeldet. Das Ausgangssignal des Golgi-Sehnenorgans ist über das α-Neuron so verschaltet, dass die '''Kontraktion gehemmt''' wird. 
 
@@ -34,8 +37,6 @@ Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Mus
 Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannte "Agonist" wird bei einer betrachteten Bewegung gebeugt und der Antagonist gestreckt. In unserem Beispiel ist der Bizeps der Agonist und der Trizeps der [[Antagonist|https://neueswort.de/antagonist/]].)
 
 Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|Plexus brachialis]]) kommen. 
-  
-Zusätzlich zur Streckmuskulatur fügen wir unserem Modell auch noch sogennante Renshaw-Zellen hinzu:
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
@@ -48,15 +49,19 @@ Die Ausgangssignale der Muskelspindeln sorgen auch dafür, dass die Kontraktion 
 
 Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. 
 
-Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y  
+Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y 
+
+==== Meldung ans Gehirn ==== 
+
+Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
+
+Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
 
 ==== Renshaw Hemmung ====
 
-Die sogenannte Renshaw-Zelle bewirkt eine Hemmung des Alpha-Motoneurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des Alpha-Motoneurons selbst ab. Dadurch entsteht eine Art Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Daher sind an dieser Stelle selektierende Hemmungsmechanismen möglich. 
+Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogennante Renshaw-Zellen hinzugefügt.
 
-
-
-Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
+Die Renshaw-Zelle bewirkt im Schema eine Hemmung des α-Neurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Sie wurde ins Schema aufgenommen um zu zeigen, dass an dieser Stelle weitere hemmende Effekte möglich sind (zu denen ich in der Literatur bisher noch nichts weiter gefunden habe). 
 
 === Muskelspindel ===
 
@@ -82,9 +87,6 @@ b) Wenn die Golgi-Zellen während einer Dehnung aktiviert werden, werden die Sig
 Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, nachdem er direkt vorher aktiv kontrahiert wurde (proprioceptive neuromuscular facilitation (PNF)). Erzeuge eine geringe Kontraktion (50 % der Maximalkraft) für 6 bis 15 Sekunden und lass den Muskel direkt danach von einem Partner passiv dehnen. Die vorherige Kontraktion reduziert die Spindel-Signale. Dadurch ist das Gehirn bereit einen größeren Bewegungsspielraum für die ausgeführte Dehnung zu gewähren.  
 
 (Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained) 
-
-Die Signale der Golgi-Zellen werden auch ins Gehirn geleietet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Zellen in unseren Armen die Belastung ans Gehirn melden. 
-
 
 
 Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei rascher passiver Dehnung zunächst die Muskelspannung anwächst, und dann bei starker Dehnung plötzlich nachläßt (Taschenmesserklapphänomen), wofür die Golgi-Zellen verantwortlich gemacht werden.
