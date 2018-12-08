@@ -70,7 +70,7 @@ Das Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des
 
 Leider konnte ich zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.  
 
-Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Großen Regelkreise|Große Regelkreise]].
+Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Große Regelkreise|Großen Regelkreise]].
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
@@ -82,7 +82,7 @@ Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir ein
 
 ==== Rekurrente Renshaw Hemmung ====
 
-Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogenannte [[Renshaw-Zellen]] hinzugefügt.
+Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogenannte [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] hinzugefügt.
 
 Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle diet dazu,  eine überschießende Antwort auf einen Reiz zu verhindern. 
 
