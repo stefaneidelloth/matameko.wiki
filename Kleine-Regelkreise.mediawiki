@@ -24,10 +24,12 @@ Jetzt stellen wir uns vor, dass jemand einen '''richtig schweren Stapel Bücher'
 Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' bleiben, '''setzt sich nach etwa 6 Sekunden das Signal der Golgi-Sehnenorgange durch'''. Du hast einige Sekunden Zeit, den Stabel Bücher abzustellen. Das Signal der Golgi-Sehnenorgane '''schützt dann deine Muskulatur vor Überlastung'''. Die Muskulatur kann nicht länger kontrahieren und du kannst die Bücher nicht mehr halten: sie fallen dir auf die Füße.
 
 <blockquote>
-Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition reflex", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].    
+Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].    
 </blockquote>
 
-Bisher haben wir die Streckmuskulatur und weitere Effekte vernachlässigt. 
+Bisher haben wir die Streckmuskulatur vernachlässigt und die Realität sieht tatsächlich noch etwas komplexer aus. 
+
+=== Einfluss auf Muskelgruppen ===
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
