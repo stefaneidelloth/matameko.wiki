@@ -53,12 +53,26 @@ Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Hemmung.png">
 
-==== Reziproke Bahnung ====
+==== Reziproke (antagonistische) Bahnung ====
 
 Die Ausgangssignale der Golgi-Sehnenorgane sind so verschaltet, dass sie eine Kontraktion des Antagonisten fördern. 
 Ich habe dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das eigentlich "Reziproke Bahnung" heißen. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
+
+==== Beeinflussung der Sollwerte ====
+
+Die γ-Neurone geben den Sollwert für die Muskelspindeln vor. 
+
+Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten. 
+
+Das Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des γ-Neurons des Antagonisten. 
+
+Leider konnte ich zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.  
+
+Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Großen Regelkreise]].
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
 ==== Meldung ans Gehirn ==== 
 
