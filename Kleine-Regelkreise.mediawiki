@@ -70,7 +70,7 @@ Das Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des
 
 Leider konnte ich zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.  
 
-Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Großen Regelkreise]].
+Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Großen Regelkreise|Große Regelkreise]].
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
