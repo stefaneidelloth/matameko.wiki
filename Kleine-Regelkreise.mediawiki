@@ -2,10 +2,11 @@
 
 Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel. 
 
-Wir stellen uns vor, dass jemand mit der Hand ein Buch oder Tablett trägt und konzentrieren uns auf die Beuge-Muskulatur (Bizeps):
+Wir stellen uns vor, dass jemand mit der Hand ein Buch trägt und konzentrieren uns auf die Beuge-Muskulatur (Bizeps):
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten_Kleiner_Regelkreis.png">
 
+Um ein Buch willentlich so halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die Muskelspindeln gesendet. Die α-Neurone steuern dazu die Muskelfasern an und die γ-Neurone stellen den Sollwert der Muskelspindeln ein.  
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
