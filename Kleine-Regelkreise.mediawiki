@@ -76,15 +76,19 @@ Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Großen Regelkreise
 
 ==== Meldung ans Gehirn ==== 
 
-Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
+Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B. dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
 Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
 
 ==== Rekurrente Renshaw Hemmung ====
 
-Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogennante Renshaw-Zellen hinzugefügt.
+Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogenannte [[Renshaw-Zellen]] hinzugefügt.
 
-Die Renshaw-Zelle bewirkt im Schema eine Hemmung des α-Neurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Sie wurde ins Schema aufgenommen um zu zeigen, dass an dieser Stelle weitere hemmende Effekte möglich sind (zu denen ich in der Literatur bisher noch nichts weiter gefunden habe). 
+Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle diet dazu,  eine überschießende Antwort auf einen Reiz zu verhindern. 
+
+Ein Ausschalten dieser Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt dann zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
+
+Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich.
 
 === Muskelspindel ===
 
