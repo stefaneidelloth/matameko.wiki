@@ -2,9 +2,9 @@
 
 Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel. 
 
-Wir stellen uns vor, dass jemand mit der Hand ein Buch oder Tablett trägt und konzentrieren uns auf die Bizeps-Muskulatur:
+Wir stellen uns vor, dass jemand mit der Hand ein Buch oder Tablett trägt und konzentrieren uns auf die Beuge-Muskulatur (Bizeps):
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten.png">
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten.png" width="50">
   
 
 
