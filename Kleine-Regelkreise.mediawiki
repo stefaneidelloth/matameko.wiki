@@ -6,7 +6,7 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten_Kleiner_Regelkreis.png">
 
-Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]). 
+Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
 Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht stellt sich ein und du hast die stärkere Belastung erfolgreich ausgeglichen. 
 
@@ -27,31 +27,42 @@ Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' b
 Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].    
 </blockquote>
 
-Bisher haben wir die Streckmuskulatur vernachlässigt und die Realität sieht tatsächlich noch etwas komplexer aus. 
+Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch viel komplexer.  
 
 === Noch mehr Verschaltungen ===
 
+Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannte "Agonist" wird bei einer betrachteten Bewegung gebeugt und der Antagonist gestreckt. In unserem Beispiel ist der Bizeps der Agonist und der Trizeps der [[Antagonist|https://neueswort.de/antagonist/]].)
 
+Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|Plexus brachialis]]) kommen. 
+  
+Zusätzlich zur Streckmuskulatur fügen wir unserem Modell auch noch sogennante Renshaw-Zellen hinzu:
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png"><br>
 
-=== Renshaw Hemmung ===
+==== Reziproke Hemmung ====
 
-Die sogenannte Renshaw-Zelle bewirkt eine Hemmung des Alpha-Motoneurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des Alpha-Motoneurons ab. Dadurch entsteht eine Art Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Daher sind an dieser Stelle selektierende Hemmungsmechanismen möglich. 
+Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so verschaltet sind, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden ("Dehungsreflex"). 
+
+Die Ausgangssignale der Muskelspindeln sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann. Dieser Effekt wird als [[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]) bezeichnet. 
 
 
+Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. 
+
+Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y  
+
+==== Renshaw Hemmung ====
+
+Die sogenannte Renshaw-Zelle bewirkt eine Hemmung des Alpha-Motoneurons. Die Hemmung der Renshaw-Zelle hängt vor allem vom Signal des Alpha-Motoneurons selbst ab. Dadurch entsteht eine Art Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. Daher sind an dieser Stelle selektierende Hemmungsmechanismen möglich. 
+
+
+
+Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
 === Muskelspindel ===
 
 Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jener Muskulatur führt, die die Muskelspindeln umgibt.
 
-Die Ausgangssignale der Muskelspindeln sind so verschaltet, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden. 
 
-Die Signale sorgen auch dafür, dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann ([[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]). Durch die Hemmung der Kontraktion ist der Gegenmuskel leichter zu dehnen. 
-
-Die Signale der Muskelspindel lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man hoch springen oder weit werfen möchte. Siehe dazu auch https://www.youtube.com/watch?v=jBCHYKjXq-Y  
-
-Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B., dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
 Das Eingangssignal (der Sollwert) für die Muskelspindel kommt vom Rückenmark und kann z. B. auch durch '''Schmerzen''' beeinflusst werden. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.    
 
