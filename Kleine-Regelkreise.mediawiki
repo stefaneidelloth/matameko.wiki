@@ -9,7 +9,11 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
 ==== Dehnungsreflex ====
-Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht stellt sich ein und du hast die stärkere Belastung erfolgreich ausgeglichen. 
+Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
+
+Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht stellt sich ein und du hast die stärkere Belastung erfolgreich ausgeglichen. 
 
 Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du mit deinem Gehirn etwas willentlich beiträgst. 
 
