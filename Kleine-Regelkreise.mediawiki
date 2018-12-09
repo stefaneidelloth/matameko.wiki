@@ -50,12 +50,11 @@ Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innervi
 
 Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig steuerst du das α-Neuron des Streckers so an, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
 
-Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den mechanischen Effekt, dass über den Hebel des Unterarms automatisch der Strecker gedehnt wird, während der Beuger kontrahiert.
+Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den '''mechanischen Effekt, dass über den Hebel des Unterarms automatisch der Strecker gedehnt wird, während der Beuger kontrahiert'''.
 
-Nach unserem bisherigen Modell würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen.
+Nach unserem '''bisherigen Modell''' würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es '''zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen'''.
 
 Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren sondern zusätzlich gehemmt, während die Kontraktion des Bizeps angeregt wird.
-
 
 
 ==== Reziproke (antagonistische) Hemmung ====
