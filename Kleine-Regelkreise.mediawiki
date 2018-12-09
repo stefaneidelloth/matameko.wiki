@@ -44,7 +44,11 @@ Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannt
 
 Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|https://en.wikipedia.org/wiki/Brachial_plexus]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
 
+Hier ist ein erweitertes Schema, das meben dem Beuer auch den Strecker enthält: 
+
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
+
+Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte an. 
 
 ==== Reziproke (antagonistische) Innervation ====
 
