@@ -42,17 +42,17 @@ Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Mus
 
 Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannte "Agonist" wird bei einer betrachteten Bewegung gebeugt und der Antagonist gestreckt. In unserem Beispiel ist der Bizeps der Agonist und der Trizeps der [[Antagonist|https://neueswort.de/antagonist/]].)
 
-Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|Plexus brachialis]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
+Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|https://en.wikipedia.org/wiki/Brachial_plexus]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
 
 ==== Reziproke (antagonistische) Innervation ====
 
-Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig wird das α-Neuron des Streckers so angesteuert, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Es wurde bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat. 
+Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig steuerst du das α-Neuron des Streckers so an, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat. 
  
-Dennoch wird über den Hebel des Unterarms automatisch der Strecker gedehnt wenn der Beuger kontrahiert. 
+Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den mechanischen Effekt, dass über den Hebel des Unterarms automatisch der Strecker gedehnt wird, während der Beuger kontrahiert. 
 
-Nach unserem bisherigen Modell würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde dann (auch bei reziproker Innervation) anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es zusätzliche Mechanismen gibt um unerwünschte Muskelaktivität zu hemmen. 
+Nach unserem bisherigen Modell würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen. 
 
-Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren sondern aktiv gehemmt, während die Kontraktion des Bizeps angeregt wird.     
+Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren sondern zusätzlich gehemmt, während die Kontraktion des Bizeps angeregt wird.     
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
@@ -62,9 +62,13 @@ Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so v
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Hemmung.png">
 
-Die Ausgangssignale der Muskelspindeln '''sorgen auch dafür''', dass die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]) gehemmt wird, so dass dieser nicht mehr zu einer Dehnung beitragen kann. Dieser Effekt wird als [[Reziproke Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]) bezeichnet. 
+Die Ausgangssignale der Muskelspindeln '''sorgen auch dafür, dass die Kontraktion des Gegenmuskels gehemmt wird''', so dass dieser nicht mehr zu einer Dehnung beitragen kann. Dieser Effekt wird als [[Reziproke Hemmung|https://de.wikipedia.org/wiki/Reziproke_Hemmung]]) bezeichnet. 
 
 Durch die Hemmung der Kontraktion des Antagonisten ist der Agonist leichter zu dehnen. 
+
+Der Begriff der Reziproken Hemmung wurde 1906 von Sherrington eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. 
+
+Siehe auch [[Unterschied zwischen Autogener und Reziproker Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]
 
 ==== Reziproke (antagonistische) Bahnung ====
 
