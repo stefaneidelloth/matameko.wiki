@@ -16,5 +16,10 @@ Nach Hoffa, Gocht, Storck ist die Hauptaufgabe der Muskelspindeln [[vegetativer|
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tonusregulierung.png">
 
+----
+
+* [[Kleine Regelkreise]]
+* [[Regelkreise]]
+* [[Beeinflussing der Muskelspannung]]
 
 
