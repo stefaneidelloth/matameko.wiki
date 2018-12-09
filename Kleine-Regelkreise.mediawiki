@@ -136,6 +136,8 @@ Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wund
 
 Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
 
+== Zusätzliche Informationen ==
+
 === Innervationsstille ===
 
 Nach dem Ablauf eines monosynaptischen Reflexes ist die Erregbarkeit des Neurons für einige Zeit (bis zu 0.5 s) herabgesetzt. Wenn während einer andauernden, willentlichen Kontraktion ein Dehnungsreflex ausgelöst wird (z. B. per Schlag auf die Sehne), ist nach Ende des Reflexes die Kontraktion für einen Moment geringer als vor dem Reflex.
