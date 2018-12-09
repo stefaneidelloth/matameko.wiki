@@ -1,4 +1,4 @@
-=== Wie wir Bücher halten ===
+== Wie wir Bücher halten ==
 
 Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel. 
 
@@ -8,7 +8,7 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 
 Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
-==== Dehnungsreflex ====
+=== Dehnungsreflex ===
 Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
@@ -28,7 +28,7 @@ Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtl
 
 '''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung!''' 
 
-==== Autogene Hemmung ====
+=== Autogene Hemmung ===
 
 Jetzt stellen wir uns vor, dass jemand einen '''richtig schweren Stapel Bücher''' auf deine Hand legt. Die Bizeps-Sehne gelangt an ihre '''Belastungsgrenze''' und eine starke Aktivität des Golgi-Sehnenorgans wird ans α-Neuron gemeldet. Das Ausgangssignal des Golgi-Sehnenorgans ist über das α-Neuron so verschaltet, dass die '''Kontraktion gehemmt''' wird. 
 
@@ -48,7 +48,7 @@ In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werde
 
 Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch viel komplexer.  
 
-=== Noch mehr Verschaltungen ===
+== Noch mehr Verschaltungen ==
 
 Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannte "Agonist" wird bei einer betrachteten Bewegung gebeugt und der Antagonist gestreckt. In unserem Beispiel ist der Bizeps der Agonist und der Trizeps der [[Antagonist|https://neueswort.de/antagonist/]].)
 
@@ -62,7 +62,7 @@ Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker
 
 Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte an. 
 
-==== Reziproke Innervation ====
+=== Reziproke Innervation ===
 
 Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von '''Descartes''' erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
 
@@ -74,7 +74,7 @@ Nach unserem '''bisherigen Modell''' würde dadurch im Strecker ein Dehungsrefle
 
 Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren (Reziproke Innervation) sondern zusätzlich gehemmt (Reziproke Hemmung), während die Kontraktion des Bizeps angeregt wird.
 
-==== Reziproke Hemmung ====
+=== Reziproke Hemmung ===
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so verschaltet sind, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden ([[Kleine Regelkreise#Dehnungsreflex|Dehnungsreflex]]). 
 
@@ -94,7 +94,7 @@ Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auc
 
 https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
-==== Reziproke Bahnung ====
+=== Reziproke Bahnung ===
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane so verschaltet sind, dass sie eine Hemmung der Kontraktion des Muskels bewirken, mit dem sie in Serie geschaltet sind ([[Kleine Regelkreise#Augogene Hemmung|Autogene Hemmung]]). 
 
@@ -104,7 +104,7 @@ Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
 
-==== Beeinflussung der Sollwerte ====
+=== Beeinflussung der Sollwerte ===
 
 Die γ-Neurone geben den Sollwert für die Muskelspindeln vor. 
 
@@ -118,13 +118,13 @@ Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensys
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
-==== Meldung ans Gehirn ==== 
+=== Meldung ans Gehirn === 
 
 Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B. dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
 Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine volle Getränkekiste anheben bemerken wir, dass die Kiste schwer ist. Das ist möglich, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
 
-==== Rekurrente Renshaw Hemmung ====
+=== Rekurrente Renshaw Hemmung ===
 
 Dem erweitertem Schema mit Beuer und Strecker wurden auch noch sogenannte [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] hinzugefügt.
 
