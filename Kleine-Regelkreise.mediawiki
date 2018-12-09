@@ -114,7 +114,17 @@ Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität 
 
 (Leider konnte ich auch zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.)  
 
-Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.   
+Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist auch Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.   
+
+Für die Erzeugung willentlich herbeigeführter (=willkürlicher) Bewegungen kann man zwei Abläufe unterscheiden:
+
+a) Die "normale" Bewegungssteuerung mit langsamen Willkürbewegungen erfolgt über eine '''Veränderung des Sollwerts''' 
+
+b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern '''direkt''' vom Rückenmark angesteuert ("primäre Ansteuerung", ohne Umweg über Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es auch zu einer Aktivierung von γ-Neuronen.
+
+Für schnelle Willkürbewegungen muss die Signalstärke eine Schwelle überschreiten. Als Voraussetzung dafür muss der kleine Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen.  
+
+siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
