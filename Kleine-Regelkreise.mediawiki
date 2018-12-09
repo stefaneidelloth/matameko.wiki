@@ -37,7 +37,7 @@ Jetzt stellen wir uns vor, dass jemand einen '''richtig schweren Stapel Bücher'
 Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' bleiben, '''setzt sich nach etwa 6 Sekunden das Signal der Golgi-Sehnenorgange durch'''. Du hast einige Sekunden Zeit, den Stabel Bücher abzustellen. Das Signal der Golgi-Sehnenorgane '''schützt dann deine Muskulatur vor Überlastung'''. Die Muskulatur kann nicht länger kontrahieren und du kannst die Bücher nicht mehr halten: sie fallen dir auf die Füße.
 
 <blockquote>
-Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].    
+Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].     
 </blockquote>
 
 Im Beispiel wurde die zu hemmende Aktivität von den Muselspindeln während einer '''passiven Dehnung''' durch eine starke Belastung von außen ausgelöst. Die autogene Hemmung setzt auch dann ein, wenn man den Muskel-Sehnenübergang  während einer '''aktiven Kontraktion''' willentlich zu sehr anspannt. 
@@ -84,11 +84,11 @@ Die Ausgangssignale der Muskelspindeln '''sorgen auch dafür, dass die Kontrakti
 
 Durch die Hemmung der Kontraktion des Antagonisten ist der Agonist leichter zu dehnen. 
 
-Der Begriff der Reziproken Hemmung wurde 1906 von '''Sherrington''' eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. 
+<blockquote>
+Der Begriff der Reziproken Hemmung wurde 1906 von '''Sherrington''' eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. In Englischer Sprache wird meinstens [[reciprocal inhibition|https://en.wikipedia.org/wiki/Reciprocal_inhibition]] und manchmal auch "reflexive antagonism" verwendet. Siehe auch [[Unterschied zwischen Autogener und Reziproker Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]].
+</blockquote>
 
-Siehe auch [[Unterschied zwischen Autogener und Reziproker Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]].
-
-Die Reziproke Hemmung ist eine sehr wichtige '''Grundlage für die Senkung der Muskelspannung''' in der Körperarbeit, siehe [[Beeinflussung der Muskelspannung]]. Bei der Nutzung der Reziproken Hemmung werden immer Muskelgruppen betrachtet. Über den zugehörigen Beuger wird Einfluss auf den gewünschten Strecker ausgeübt (oder umgekehrt).
+Die Reziproke Hemmung ist eine wichtige '''Grundlage für die Senkung der Muskelspannung''' in der Körperarbeit, siehe [[Beeinflussung der Muskelspannung]]. Bei der Nutzung der Reziproken Hemmung werden immer ganze Muskelgruppen betrachtet. Über einen zugehörigen Beuger wird Einfluss auf den gewünschten Strecker ausgeübt (oder umgekehrt).
 
 Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auch sehr gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man besonders hoch springen oder weit werfen möchte. Siehe dazu auch 
 
