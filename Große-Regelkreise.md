@@ -20,6 +20,6 @@ Nach Hoffa, Gocht, Storck ist die Hauptaufgabe der Muskelspindeln [[vegetativer|
 
 * [[Kleine Regelkreise]]
 * [[Regelkreise]]
-* [[Beeinflussing der Muskelspannung]]
+* [[Beeinflussung der Muskelspannung]]
 
 
