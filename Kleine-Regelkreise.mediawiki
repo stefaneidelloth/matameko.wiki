@@ -148,10 +148,10 @@ Siehe auch: http://opazolab.de/onewebmedia/Praktikum%20Neurophysiologie%20Felipe
 
 === Neuronale Plastizität ===
 
-Sowohl Aktivität als auch Inaktivität können die Verschaltung von Neuronen mit der Zeit ändern. Dabei wird zwischen pre-synaptischer Plastizität und post-synaptischer Plastizität unterschieden. 
+Sowohl Aktivität als auch Inaktivität können die Verschaltung von Neuronen mit der Zeit ändern. Dabei wird zwischen pre-synaptischer Plastizität und post-synaptischer Plastizität unterschieden.
 
 Siehe auch https://en.wikipedia.org/wiki/Motor_unit_plasticity
- 
+
 ----
 
 * [[Große Regelkreise]]
