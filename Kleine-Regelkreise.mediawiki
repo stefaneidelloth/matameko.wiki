@@ -22,7 +22,11 @@ Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''D
 Der dazugehörige "Regelkreis" wird meistens als [[Reflexbogen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]] bezeichnet. 
 </blockquote>
 
-Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch '''vernachlässigbar'''. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering. 
+Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch '''vernachlässigbar'''. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering.
+
+Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden.  
+
+'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung!''' 
 
 ==== Autogene Hemmung ====
 
@@ -36,15 +40,23 @@ Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' b
 Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].    
 </blockquote>
 
+Im Beispiel wurde die zu hemmende Aktivität von den Muselspindeln während einer '''passiven Dehnung''' durch eine starke Belastung von außen ausgelöst. Die autogene Hemmung setzt auch dann ein, wenn man den Muskel-Sehnenübergang  während einer '''aktiven Kontraktion''' willentlich zu sehr anspannt. 
+
+In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werden, um quasi Superkräfte zu entwickeln. Dann besteht allerdings auch aktute Gefahr, dass z.B. der Sehnnenansatz aus dem Knochen gerissen wird. (Zur tatsächlichen [[Bedeutung der Augogenen Hemmung als Schutz vor Überlastungen|https://forums.t-nation.com/t/gto-inhibition-and-super-strength/94211/5]] gibt es unterschiedliche Meinungen.)
+
+'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt hemmend und führt zum (plötzlichen) Nachlassen der Muskelspannung.'''
+
 Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch viel komplexer.  
 
 === Noch mehr Verschaltungen ===
 
 Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannte "Agonist" wird bei einer betrachteten Bewegung gebeugt und der Antagonist gestreckt. In unserem Beispiel ist der Bizeps der Agonist und der Trizeps der [[Antagonist|https://neueswort.de/antagonist/]].)
 
-Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|https://en.wikipedia.org/wiki/Brachial_plexus]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
+Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ([[innerviert|https://www.duden.de/rechtschreibung/Innervation]]), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|https://en.wikipedia.org/wiki/Brachial_plexus]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
 
-Hier ist ein erweitertes Schema, das meben dem Beuer auch den Strecker enthält: 
+Du kannst dir im Rückenmark kleine Steuerzentralen vorstellen, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern.
+
+Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker (Trizeps) enthält: 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
@@ -52,7 +64,7 @@ Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne
 
 ==== Reziproke (antagonistische) Innervation ====
 
-Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
+Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von '''Descartes''' erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Innervation.png">
 
@@ -72,34 +84,38 @@ Die Ausgangssignale der Muskelspindeln '''sorgen auch dafür, dass die Kontrakti
 
 Durch die Hemmung der Kontraktion des Antagonisten ist der Agonist leichter zu dehnen. 
 
-Der Begriff der Reziproken Hemmung wurde 1906 von Sherrington eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. 
+Der Begriff der Reziproken Hemmung wurde 1906 von '''Sherrington''' eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. 
 
-Siehe auch [[Unterschied zwischen Autogener und Reziproker Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]]
+Siehe auch [[Unterschied zwischen Autogener und Reziproker Hemmung|https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/2868/what-s-the-difference-between-autogenic-and-reciprocal-inhibition]].
+
+Die Reziproke Hemmung ist eine sehr wichtige '''Grundlage für die Senkung der Muskelspannung''' in der Körperarbeit, siehe [[Beeinflussung der Muskelspannung]]. Bei der Nutzung der Reziproken Hemmung werden immer Muskelgruppen betrachtet. Über den zugehörigen Beuger wird Einfluss auf den gewünschten Strecker ausgeübt (oder umgekehrt).
+
+Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auch sehr gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man besonders hoch springen oder weit werfen möchte. Siehe dazu auch 
+
+https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
 ==== Reziproke (antagonistische) Bahnung ====
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane so verschaltet sind, dass sie eine Hemmung der Kontraktion des Muskels bewirken, mit dem sie in Serie geschaltet sind ([[Kleine Regelkreise#Augogene Hemmung|Autogene Hemmung]]). 
 
-Die Ausgangssignale der Golgi-Sehnenorgane sind so verschaltet, dass sie eine Kontraktion des Antagonisten fördern. 
-Ich habe dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das eigentlich "Reziproke Bahnung" heißen. 
+'''Die Ausgangssignale der Golgi-Sehnenorgane sind auch so verschaltet, dass sie eine Kontraktion des Antagonisten fördern'''. 
+
+(Ich habe in der Literatur dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das "Reziproke Bahnung" heißen?) 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
 
-Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich gut für die Vorbereitung athletischer Bewegungen nutzen, z. B. wenn man besonders hoch springen oder weit werfen möchte. Siehe dazu auch 
-
-https://www.youtube.com/watch?v=jBCHYKjXq-Y 
 
 ==== Beeinflussung der Sollwerte ====
 
 Die γ-Neurone geben den Sollwert für die Muskelspindeln vor. 
 
-Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten. 
+Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck '''hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten'''. 
 
-Das Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des γ-Neurons des Antagonisten. 
+Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des γ-Neurons des Antagonisten'''. 
 
-Leider konnte ich zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.  
+(Leider konnte ich auch zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.)  
 
-Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Große Regelkreise|Großen Regelkreise]].
+Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.   
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
 
@@ -107,44 +123,16 @@ Eine Beeinflussung der γ-Neurone "von oben" ist Thema der [[Große Regelkreise|
 
 Die Ausgangssignale der Muskelspindeln werden von unserem Körper nicht nur für Reflexe genutzt. Die Signale werden auch dem Gehirn gemeldet. Das '''Gehirn''' weiß dann z. B. dass benachbarte Gelenke und Gewebe '''Gefahr laufen überdehnt zu werden'''.
 
-Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine Getränkekiste anheben, dann bemerken wir dass die Kiste schwer ist, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
+Die Signale der Golgi-Sehnenorgane werden auch ins Gehirn geleitet. Wenn wir eine volle Getränkekiste anheben bemerken wir, dass die Kiste schwer ist. Das ist möglich, weil die Golgi-Sehnenorgane in unseren Armen die Belastung ans Gehirn melden. 
 
 ==== Rekurrente Renshaw Hemmung ====
 
-Zusätzlich zur Streckmuskulatur wurden dem obigen Schema auch noch sogenannte [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] hinzugefügt.
+Dem erweitertem Schema mit Beuer und Strecker wurden auch noch sogenannte [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] hinzugefügt.
 
-Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine Rückwärtshemmung, eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle diet dazu,  eine überschießende Antwort auf einen Reiz zu verhindern. 
+Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine '''Rückwärtshemmung''', eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle dient dazu, eine '''überschießende Antwort auf einen Reiz zu verhindern'''. 
 
-Ein Ausschalten dieser Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt dann zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
+Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich.
 
-Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion. Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich.
+Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
 
-=== Muskelspindel ===
-
-Die Ausgangsnerven der Muskelspindeln führen zum Rückenmark. Dort stellen wir uns kleine Steuerzentralen vor, die sich jeweils um bestimmte Körperbereiche ([[Segmente|https://de.wikipedia.org/wiki/R%C3%BCckenmark#Gliederung]]) kümmern. Dort sind die Nerven u.a. mit Eingangsnerven verbunden, die zu jener Muskulatur führt, die die Muskelspindeln umgibt.
-
-
-
-Das Eingangssignal (der Sollwert) für die Muskelspindel kommt vom Rückenmark und kann z. B. auch durch '''Schmerzen''' beeinflusst werden. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.    
-
-
-Wenn die Muskelspindeln im Oberschenkel ein Signal ausgeben, dass die Kontraktion zu gering ist, läuft dieses Signal ins Rückenmark. Dort werden Steuersignale an die umliegende Muskulatur im Oberschenkel gesendet. Der Muskel kontrahiert und der Istzustand nähert sich dem Sollzustand. 
-
-So reguliert sich der Spannungszustand der Muskulatur über diesen kleinen Regelkreis ("myostatischer Reflexbogen") wie von selbst (= ohne dass wir vom Gehirn aus bewusst gewählte Signale absenden brauchen). 
-
-=== Golgi-Sehnenorgan ===
-
-Ihre Signale sind wie folgt verschaltet:
-
-a) Wenn die Golgi-Zellen durch eine (zu) starke Kontraktion aktiviert werden, wirken sie hemmend auf die Alpha-Motoneuronen: sie bewirken ein plötzliches Nachlassen der Kontraktion ([[Autonome Hemmung|https://flexikon.doccheck.com/de/Autogene_Hemmung]]). Zusätzlich fördern die Signale die Kontraktion des Gegenmuskels ([[Antagonist|https://de.wikipedia.org/wiki/Antagonist_(Muskel)]]).
-
-b) Wenn die Golgi-Zellen während einer Dehnung aktiviert werden, werden die Signale der Muskelspindeln gehämmt. Danach ist eine stärkere Dehnung des Muskels möglich als zuvor. Wenn du einen Muskel mit geringer Kraft für mehr als sieben Sekunden dehnst, aktiviert die Spannung in den Sehnen die Golgi-Zellen. Das Signal der Golgi-Zellen hämmt kurzzeitig die Signale der Muskelspindeln und verkleinert so die Spannung im Muskel. Das erlaubt dann eine noch größere Dehnung.
-
-Die Autogene Hemmung kann genutzt werden, indem ein Muskel passiv gedehnt wird, nachdem er direkt vorher aktiv kontrahiert wurde (proprioceptive neuromuscular facilitation (PNF)). Erzeuge eine geringe Kontraktion (50 % der Maximalkraft) für 6 bis 15 Sekunden und lass den Muskel direkt danach von einem Partner passiv dehnen. Die vorherige Kontraktion reduziert die Spindel-Signale. Dadurch ist das Gehirn bereit einen größeren Bewegungsspielraum für die ausgeführte Dehnung zu gewähren.  
-
-(Quelle: https://www.acefitness.org/fitness-certifications/resource-center/exam-preparation-blog/5336/golgi-tendon-organs-and-muscle-spindles-explained) 
-
-
-Bei Patienten mit spastisch erhöhtem Muskeltonus wurde beobachtet, dass bei rascher passiver Dehnung zunächst die Muskelspannung anwächst, und dann bei starker Dehnung plötzlich nachläßt (Taschenmesserklapphänomen), wofür die Golgi-Zellen verantwortlich gemacht werden.
-
-"Die Aktivierung dieser Afferenzen wird den großen, verformenden, ruhigen und intensiven Bewegungen zugeschrieben, die bei Knetungen, Walkungen und Funktionsmassagen entstehen, womit der tonussenkende Effekt dieser Techniken erklärbar wird. Knetungen und Walkungen sollten daher grundsätzlich das Maximum schermzfreier Verforumun erreichen, um die Tonussenkung zu steigern." 
+Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
