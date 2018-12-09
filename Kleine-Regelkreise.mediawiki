@@ -44,7 +44,7 @@ Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannt
 
 Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|Plexus brachialis]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
 
-==== Reziproke Innervation ====
+==== Reziproke (antagonistische) Innervation ====
 
 Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig wird das α-Neuron des Streckers so angesteuert, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Es wurde bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat. 
  
