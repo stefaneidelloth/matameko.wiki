@@ -44,17 +44,19 @@ Wir stellen uns jetzt ein Muskelpaar aus Beuger und Strecker vor. (Der sogenannt
 
 Sowohl der Bizeps als auch der Trizeps werden durch Nerven angesteuert ("innerviert"), die aus dem sogenannten Armgeflecht ([[Plexus brachialis|https://en.wikipedia.org/wiki/Brachial_plexus]]), also aus einem bestimmten Bereich des Rückenmarks kommen.
 
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
+
 ==== Reziproke (antagonistische) Innervation ====
 
-Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig steuerst du das α-Neuron des Streckers so an, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat. 
- 
-Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den mechanischen Effekt, dass über den Hebel des Unterarms automatisch der Strecker gedehnt wird, während der Beuger kontrahiert. 
+Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du das α-Neuron des Beugers so an, dass es die Muskelfasern häufiger kontrahiert. Gleichzeitig steuerst du das α-Neuron des Streckers so an, dass es die Muskelfasern des Streckers seltener kontrahiert. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von René Descartes erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
 
-Nach unserem bisherigen Modell würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen. 
+Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den mechanischen Effekt, dass über den Hebel des Unterarms automatisch der Strecker gedehnt wird, während der Beuger kontrahiert.
 
-Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren sondern zusätzlich gehemmt, während die Kontraktion des Bizeps angeregt wird.     
+Nach unserem bisherigen Modell würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen.
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
+Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren sondern zusätzlich gehemmt, während die Kontraktion des Bizeps angeregt wird.
+
+
 
 ==== Reziproke (antagonistische) Hemmung ====
 
