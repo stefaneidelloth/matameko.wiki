@@ -26,10 +26,16 @@ Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wen
 
 Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom '''absoluten Längenzuwachs''' als auch von der '''Geschwindigkeit''' der Längenänderung ab. Eine '''schnelle Längenänderung auf kurzer Strecke''' (z. B. bei einem Schlag mit einem Reflexhammer) kann daher auch schon starke Signale auslösen.
 
+=== Muskelarten ===
+
+Muskelspindeln sind in der [[Skelettmuskulatur|https://flexikon.doccheck.com/de/Skelettmuskulatur]] zu finden. [[Glatte Muskulatur|https://flexikon.doccheck.com/de/Glatte_Muskulatur]] und [[Herzmuskulatur|https://flexikon.doccheck.com/de/Herzmuskulatur]] enthalten keine Muskelspindeln. 
+
 === Verschaltung ===
 Zur Verschaltung der Ein- und Ausgangssignale der Muskelspindeln siehe [[Kleine Regelkreise#Muskelspindel|Kleine Regelkreise]]
 
 Der Dehnungszustand der '''Muskelspindeln''' (und damit auch die Erzeugung der Ausgangssignale) lässt sich '''durch Massage beeinflussen'''.
+
+
 
 ----
 * [[Muskelspannung]]
