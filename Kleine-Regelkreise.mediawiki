@@ -135,3 +135,20 @@ Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle si
 Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
 
 Die Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
+
+=== Innervationsstille ===
+
+Nach dem Ablauf eines monosynaptischen Reflexes ist die Erregbarkeit des Neurons für einige Zeit (bis zu 0.5 s) herabgesetzt. Wenn während einer andauernden, willentlichen Kontraktion ein Dehnungsreflex ausgelöst wird (z. B. per Schlag auf die Sehne), ist nach Ende des Reflexes die Kontraktion für einen Moment geringer als vor dem Reflex.
+Die Muskelspannung wird also durch den Reflex kurz stark erhöht, sinkt dann unter ihren Ausgangswert und steigt dann wieder zum Ausgangswert an. Das Intervall mit verminderter Aktivität wird auch [[silent period|https://www.gesundheit.de/lexika/medizin-lexikon/silent-period]] genannt. 
+
+=== Neuronale Plastizität ===
+
+Siehe https://en.wikipedia.org/wiki/Motor_unit_plasticity
+ 
+
+
+
+----
+
+* [[Große Regelkreise]]
+* [[Regelkreise]]
