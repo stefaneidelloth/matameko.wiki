@@ -114,19 +114,19 @@ Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität 
 
 (Leider konnte ich auch zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.)  
 
-Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist auch Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.   
+Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist auch Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.  
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png"> 
 
 Für die Erzeugung willentlich herbeigeführter (=willkürlicher) Bewegungen kann man zwei Abläufe unterscheiden:
 
-a) Die "normale" Bewegungssteuerung mit langsamen Willkürbewegungen erfolgt über eine '''Veränderung des Sollwerts''' 
+a) Die "normale" Bewegungssteuerung mit langsamen Willkürbewegungen erfolgt mit einer '''Veränderung des Sollwerts''' über die γ-Neuronen
 
-b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern '''direkt''' vom Rückenmark angesteuert ("primäre Ansteuerung", ohne Umweg über Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es auch zu einer Aktivierung von γ-Neuronen.
+b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern vom Rückenmark direkt über die α-Neuronen angesteuert ("primäre Ansteuerung", ohne Umweg über γ-Neuronen und Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es dann allerdings auch hier zu einer Aktivierung der γ-Neuronen (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
-Für schnelle Willkürbewegungen muss die Signalstärke eine Schwelle überschreiten. Als Voraussetzung dafür muss der kleine Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen.  
+Für schnelle Willkürbewegungen muss die Signalstärke der α-Neuronen eine gewisse Schwelle überschreiten und als Voraussetzung dafür muss der kleine Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen. "Wenn man total entspannt am Lagerfeuer liegt kann man nicht sofort vom Säbelzahntiger wegrennen."
 
-siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]
-
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Beeinflussung_Sollwerte.png">
+Die γ-Neuronen und Muskelspindeln sind nötig, um die '''Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen'''.
 
 === Meldung ans Gehirn === 
 
