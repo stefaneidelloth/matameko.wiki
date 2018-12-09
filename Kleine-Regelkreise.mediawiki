@@ -62,7 +62,7 @@ Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker
 
 Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte an. 
 
-==== Reziproke (antagonistische) Innervation ====
+==== Reziproke Innervation ====
 
 Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von '''Descartes''' erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
 
@@ -74,7 +74,7 @@ Nach unserem '''bisherigen Modell''' würde dadurch im Strecker ein Dehungsrefle
 
 Um eine optimale Effizenz beim Beugen zu erreichen, wird die Kontraktion des Trizeps nicht nur heruntergefahren (Reziproke Innervation) sondern zusätzlich gehemmt (Reziproke Hemmung), während die Kontraktion des Bizeps angeregt wird.
 
-==== Reziproke (antagonistische) Hemmung ====
+==== Reziproke Hemmung ====
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Muskelspindeln so verschaltet sind, dass sie eine Kontraktion des Muskels bewirken, in dem sie sich befinden ([[Kleine Regelkreise#Dehnungsreflex|Dehnungsreflex]]). 
 
@@ -94,7 +94,7 @@ Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auc
 
 https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
-==== Reziproke (antagonistische) Bahnung ====
+==== Reziproke Bahnung ====
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane so verschaltet sind, dass sie eine Hemmung der Kontraktion des Muskels bewirken, mit dem sie in Serie geschaltet sind ([[Kleine Regelkreise#Augogene Hemmung|Autogene Hemmung]]). 
 
@@ -103,7 +103,6 @@ Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane 
 (Ich habe in der Literatur dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das "Reziproke Bahnung" heißen?) 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
-
 
 ==== Beeinflussung der Sollwerte ====
 
