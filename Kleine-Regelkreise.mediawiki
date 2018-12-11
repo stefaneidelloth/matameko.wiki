@@ -29,7 +29,7 @@ Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch dur
 
 Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden, z. B. durch eine lokale Knetung des Muskels.  
 
-'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung!''' 
+'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
 
 === Autogene Hemmung ===
 
@@ -97,6 +97,8 @@ Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auc
 
 https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
+'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) hemmend und führt dort (meist) zu niedrigerer Muskelspannung!''' 
+
 === Reziproke Bahnung ===
 
 Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane so verschaltet sind, dass sie eine Hemmung der Kontraktion des Muskels bewirken, mit dem sie in Serie geschaltet sind ([[Kleine Regelkreise#Augogene Hemmung|Autogene Hemmung]]). 
@@ -106,6 +108,8 @@ Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane 
 (Ich habe in der Literatur dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das "Reziproke Bahnung" heißen?) 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
+
+'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt verstärkend auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) und führt dort (meist) zu einer Zunahme der Muskelspannung.'''
 
 === Beeinflussung der Sollwerte ===
 
