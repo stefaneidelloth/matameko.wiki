@@ -9,11 +9,14 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
 === Dehnungsreflex ===
-Jetzt legt jemand ein weiteres Buch auf deine Hand. Dadurch werden die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln gedehnt'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
+Jetzt legt jemand ein weiteres Buch auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln werden gedehnt'''. Die Dehnung aktiviert die Muskelspindeln. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
 
-Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht stellt sich ein und du hast die stärkere Belastung erfolgreich ausgeglichen. 
+Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Die Muskelkraft ist jetzt groß genug um
+beide Bücher zu halten. 
+
+Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht hat sich eingestellt und du hast die stärkere Belastung durch das zusätzliche Buch erfolgreich ausgeglichen. 
 
 Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du mit deinem Gehirn etwas willentlich beiträgst. 
 
@@ -24,9 +27,9 @@ Der dazugehörige "Regelkreis" wird meistens als [[Reflexbogen|https://de.wikipe
 
 Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch '''vernachlässigbar'''. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering.
 
-Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden.  
+Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden, z. B. durch eine lokale Knetung des Muskels.  
 
-'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung!''' 
+'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung!''' 
 
 === Autogene Hemmung ===
 
@@ -40,13 +43,13 @@ Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' b
 Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].     
 </blockquote>
 
-Im Beispiel wurde die zu hemmende Aktivität von den Muselspindeln während einer '''passiven Dehnung''' durch eine starke Belastung von außen ausgelöst. Die autogene Hemmung setzt auch dann ein, wenn man den Muskel-Sehnenübergang  während einer '''aktiven Kontraktion''' willentlich zu sehr anspannt. 
+Im Beispiel wurde die von den Muselspindeln zu hemmende Aktivität während einer '''passiven Dehnung''' ausgelöst, durch eine starke Belastung von außen. Die autogene Hemmung setzt auch dann ein, wenn man den Muskel-Sehnenübergang  während einer '''aktiven Kontraktion''' willentlich zu sehr anspannt. 
 
-In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werden, um quasi Superkräfte zu entwickeln. Dann besteht allerdings auch aktute Gefahr, dass z.B. der Sehnnenansatz aus dem Knochen gerissen wird. (Zur tatsächlichen [[Bedeutung der Augogenen Hemmung als Schutz vor Überlastungen|https://forums.t-nation.com/t/gto-inhibition-and-super-strength/94211/5]] gibt es unterschiedliche Meinungen.)
+In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werden, um quasi Superkräfte zu entwickeln. Dann besteht allerdings auch akute Verletzungsgefahr (Sehnnenansatz wird z.B. aus Knochen gerissen). (Zur tatsächlichen [[Bedeutung der Augogenen Hemmung als Schutz vor Überlastungen|https://forums.t-nation.com/t/gto-inhibition-and-super-strength/94211/5]] gibt es unterschiedliche Meinungen.)
 
 '''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt hemmend und führt zum (plötzlichen) Nachlassen der Muskelspannung.'''
 
-Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch viel komplexer.  
+Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch "etwas" komplexer...  
 
 == Noch mehr Verschaltungen ==
 
@@ -60,11 +63,11 @@ Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
-Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte an. 
+Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte daraus an. 
 
 === Reziproke Innervation ===
 
-Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Diese Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von '''Descartes''' erkannt, der sich schon damals Gedanken über '''Muskelpaare''' gemacht hat.
+Wenn du deinen Arm willentlich (weiter) beugen möchtest, steuerst du die Neurone des Beugers so an, dass die Muskelfasern häufiger kontrahieren. Gleichzeitig steuerst du die Neurone des Streckers so an, dass die Muskelfasern des Streckers seltener kontrahieren. Dieses Prinzip bezeichnet man als [[Reziproke Innervation|https://en.wikipedia.org/wiki/Reciprocal_innervation]]. Reziproke Innervation wurde im ersten Ansatz bereits 1626 von '''Descartes''' erkannt, der sich schon damals Gedanken über '''Muskelgruppen''' gemacht hat.
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Innervation.png">
 
