@@ -12,6 +12,10 @@ Wir holen etwas weiter aus, um das verstehen zu können:
 
 * [[Regelkreise]]
 
+** [[Kleine Regelkreise]] 
+
+** [[Große Regelkreise]]
+
 * [[Beeinflussung der Muskelspannung]]
 
 ----
