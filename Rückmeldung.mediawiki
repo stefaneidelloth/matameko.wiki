@@ -15,5 +15,6 @@ Die Sensoren in den '''Faszien''' tragen zur Bewegungssteuerung bei, indem sie e
 
 
 ----
-* [[Muskelspannung]]
 * [[Muskelspindel]]
+* [[Golgi-Sehnenorgan]]
+* [[Muskelspannung]]
