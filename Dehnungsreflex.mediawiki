@@ -2,7 +2,7 @@ Jetzt legt jemand ein '''weiteres Buch''' auf deine Hand. Der Unterarm sinkt lei
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
 
-Das Ausgangssignal der Muskelspindel ist über das α-Neuron so '''verschaltet''', dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Die Muskelkraft ist jetzt groß genug um
+Das Ausgangssignal der Muskelspindel ist über das α-Neuron so '''verschaltet''', dass das '''Eingangssignal für die Muskelfasern zunimmt'''. Dadurch '''kontrahiert der Muskel stärker'''. Die Muskelkraft ist jetzt groß genug um
 beide Bücher zu halten. 
 
 Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein '''neues Gleichgewicht''' hat sich eingestellt und du hast die stärkere Belastung durch das zusätzliche Buch erfolgreich ausgeglichen. 
