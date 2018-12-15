@@ -18,7 +18,7 @@ Wenn du aus dem Raum Karlruhe kommst interssiert dich vermutlich folgende Meetup
 
 Sonnige Grüße,<br>
 Stefan<br>
-[info@matameko.de](mailto:info@matameko.de)
+[[info@matameko.de|mailto:info@matameko.de]]
 
 ----
 * [[Prozessarbeit]]
