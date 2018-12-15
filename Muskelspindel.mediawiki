@@ -4,7 +4,7 @@ Eine '''Muskelspindel''' ist ein Dehnungssensor, der in ([[extrafusale|https://e
 
 === Äußere Bereiche ===
 
-Die beiden '''äußeren''' Bereiche werden durch '''Eingangsnerven''' angesteuert ([[efferent, motorische A-Gamma-Fasern|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]]). 
+Die beiden '''äußeren''' Bereiche sind kontrahierbar. Sie werden durch '''Eingangsnerven''' angesteuert ([[efferent, motorische A-Gamma-Fasern|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]]). 
 
 Am Spindel-Eingang liegt ein Signal an, dass den '''Sollwert''' für die Dehnung vorgibt. Je stärker das Signal ist (je höher seine Frequenz ist), desto geringer ist die gewünschte Dehnung bzw. desto stärker ist die gewünschte Kontraktion. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche der Spindel zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. Bei sich '''verändernter Lage''' des Muskels während einer Bewegung kann der Sollwert der Muskelspindel '''nachjustiert''' werden.
 
@@ -12,7 +12,7 @@ Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders a
 
 === Mittlerer Bereich ===
 
-Der '''mittlere''' Bereich ist mit '''Ausgangsnerven''' verbunden ([[afferent, sensible [Ia|https://en.wikipedia.org/wiki/Type_Ia_sensory_fiber] [[A-Alpha und A-Beta|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]] Fasern). Er summiert zwei Dehnungen:
+Der '''mittlere''' Bereich ist nicht kontrahierbar aber dehnbar. Er ist mit '''Ausgangsnerven''' verbunden ([[afferent, sensible [Ia|https://en.wikipedia.org/wiki/Type_Ia_sensory_fiber] [[A-Alpha und A-Beta|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]] Fasern). Er summiert zwei Dehnungen:
 
 a) die '''Dehnung durch die umliegenden Muskelfasern''', in die die Muskelspindel eingebettet ist
 
