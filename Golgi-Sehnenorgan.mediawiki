@@ -1,16 +1,20 @@
-Die Golgi-Sehnenorgane befinden sich nicht wie die Muskelspindeln im Muskel, sondern am Ende des Muskels. Sie sind '''in Serie zu den den Muskelfasern geschaltet''' und befinden sich zwischen den kollagenen Fasern der Sehnen. 
+Die Golgi-Sehnenorgane befinden sich nicht wie die Muskelspindeln im Muskel, sondern am Ende des Muskels. Sie sind nicht parallel sondern '''in Serie zu den den Muskelfasern geschaltet'''. Sie befinden sich zwischen den kollagenen Fasern der Sehnen. 
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Gray938.png"/>
 Bildquelle: https://de.wikipedia.org/wiki/Golgi-Sehnenorgan
 
-Wenn sich ein Muskel kontrahiert werden die entsprechenden '''Sehnen gespannt'''. Dies gilt auch, wenn ein Muskel von seinem Gegenmuskel (Antagnonisten) gedehnt wird. Die Fasern der Sehnen nähern sich aneinander an und es kommt zu einer '''räumlichen Verengung im Bereich der Sehnen'''. Die Golgi-Sehnenorgane werden so komprimiert und stimuliert. 
-Die Stimulation hängt sowohl von der absoluten Spannung als auch von der Geschwindigkeit der Spannungszunahme ab. 
+Wenn sich ein Muskel kontrahiert, werden die entsprechenden '''Sehnen gespannt'''. Dies gilt auch, wenn ein Muskel von seinem Gegenmuskel (Antagnonisten) gedehnt wird. Die Fasern der Sehnen nähern sich aneinander an und es kommt zu einer '''räumlichen Verengung im Bereich der Sehnen'''. Die Golgi-Sehnenorgane werden so komprimiert und stimuliert. 
+Die Stimulation hängt sowohl von der '''absoluten Spannung''' als auch von der '''Geschwindigkeit''' der Spannungszunahme ab. 
 
-(Quelle: [[Massage, Bernard C. Kolster|https://www.springer.com/us/book/9783642129230]])
+(Quelle: [[Bernard C. Kolster: Massage|https://www.springer.com/us/book/9783642129230]])
 
-Die Golgi-Sehnenorgane schützen die Muskulatur und die Sehnen vor Überlastungen. Zur Verschaltung der Signale der Golgi-Sehnenorgane siehe [[Kleine Regelkreise#Golgi-Sehnenorgan|Kleine Regelkreise]] 
+In älteren Quellen wird vor allem beschrieben, dass die Golgi-Sehnenorgane die Muskulatur und die Sehnen vor Überlastungen schützen. Man ging davon aus, dass die Golgi-Sehnenorgane nur bei starken Belastungen aktiviert würden. 
 
-Auch die Golgi-Sehnenorgane lassen sich durch Massage/Vibration beeinflussen. 
+Aktuellere Veröffentlichungen beschreiben, dass Golgi-Sehnenorgane auch eine Rolle bei normalen Bewegungungen spielen. Ihre Signale werden zur gleichmäßigen Lastverlagerung über mehrere Muskelfasern hinweg verwendet.  
+   
+Zur Verschaltung der Signale der Golgi-Sehnenorgane siehe [[Kleine Regelkreise#Golgi-Sehnenorgan|Kleine Regelkreise]] 
+
+Auch die Golgi-Sehnenorgane lassen sich durch Körperarbeit beeinflussen, siehe [[Beeinflussung der Muskelspannung]]. 
 
 ----
 * [[Muskelspannung]]
