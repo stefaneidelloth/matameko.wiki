@@ -2,8 +2,8 @@ Oben wurde bereits beschrieben, dass die Ausgangssignale der Golgi-Sehnenorgane 
 
 '''Die Ausgangssignale der Golgi-Sehnenorgane sind auch so verschaltet, dass sie eine Kontraktion des Antagonisten fördern'''. 
 
-(Ich habe in der Literatur dafür keine extra Bezeichnung gefunden. Von der Logik her müsste das "Reziproke Bahnung" heißen?) 
+Diesen Effekt kann man auch als Reziproke Bahnung bei der Autogenen Hemmung oder [[Reciprocal excitation|https://nba.uth.tmc.edu/neuroscience/s3/chapter02.html#Reciprocal%20excitation%20in%20the%20autogenic%20inhibition%20reflex]] bezeichnen.
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
 
-'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt verstärkend auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) und führt dort (meist) zu einer Zunahme der Muskelspannung.'''
+'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt verstärkend auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) und führt dort (tendenziell) zu einer Zunahme der Muskelspannung.'''
