@@ -19,3 +19,8 @@ b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern vom Rückenmar
 Für schnelle Willkürbewegungen muss die Signalstärke der α-Neuronen eine gewisse Schwelle überschreiten und als Voraussetzung dafür muss der kleine Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen. "Wenn man total entspannt am Lagerfeuer liegt kann man nicht sofort vom Säbelzahntiger wegrennen."
 
 Die γ-Neuronen und Muskelspindeln sind nötig, um die '''Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen'''.
+
+----
+
+* [[Meldung ans Gehirn]] 
+* [[Kleine Regelkreise]]
