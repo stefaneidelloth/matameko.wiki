@@ -10,7 +10,7 @@ und Du bist eingeladen, an diesem "Open-Source-Wiki-Projekt" mitzuwirken
 Die Inhalte von matameko sind frei verfügbar und möchten zu deinem Wohlbefinden beitragen.<br>
 Über die Navigation rechts gelangst du zu den Inhalten.<br> 
 
-nd Es gibt eine bunte Sammlung zu [[Körperarbeit]] und [[Prozessarbeit]].
+s gibt eine bunte Sammlung zu [[Körperarbeit]] und [[Prozessarbeit]].
 
 Wenn du aus dem Raum Karlruhe kommst interssiert dich vielleicht folgende Meetup Gruppe:
 
