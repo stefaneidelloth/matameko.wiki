@@ -35,7 +35,7 @@ Zur Verschaltung der Ein- und Ausgangssignale der Muskelspindeln siehe [[Kleine 
 
 Der Dehnungszustand der '''Muskelspindeln''' (und damit auch die Erzeugung der Ausgangssignale) lässt sich '''durch Körperarbeit beeinflussen''', siehe [[Beeinflussung der Muskelspannung]].
 
-Neben den Muskelspindeln sind für die Regulation der Muskelspannnung auch die [[Golig-Sehnenorgan|Golgi-Sehnenorgane]]  sehr wichtig. 
+Neben den Muskelspindeln sind für die Regulation der Muskelspannnung auch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]]  sehr wichtig. 
 
 ----
 * [[Golgi-Sehnenorgan]]
