@@ -4,7 +4,9 @@ Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehneno
 * [[Dehnungsreflex]]
 * [[Autogene Hemmung]]
 
-Bei einem erweitertem Beispiel wird ein Muskelpaar aus Beuger und Strecker betrachtet:<br><br>
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Buch_halten_Kleiner_Regelkreis.png">
+
+Bei einem erweitertem Beispiel wird das Muskelpaar aus Beuger und Strecker betrachtet:<br><br>
 
 * [[Muskelpaar]]
 * [[Reziproke Innervation]]
