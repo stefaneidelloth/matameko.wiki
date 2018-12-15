@@ -1,4 +1,4 @@
-Jetzt legt jemand ein weiteres Buch auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln werden gedehnt'''. Die Dehnung aktiviert die Muskelspindeln. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
+Jetzt legt jemand ein '''weiteres Buch''' auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln werden gedehnt'''. Die Dehnung aktiviert die Muskelspindeln. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
 
