@@ -18,8 +18,12 @@ Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch dur
 
 Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden, z. B. durch eine lokale Knetung des Muskels.  
 
-'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (meist) zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
+'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (tendenziell) zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
+
+Was geschieht wenn jemand einen schweren Stabel Bücher auf deine Hand legt?
+Siehe dazu [[Autogene Hemmung]].
 
 ----
 
 * [[Autogene Hemmung]]
+* [[Kleine Regelkreise]]
