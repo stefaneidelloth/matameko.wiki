@@ -2,10 +2,10 @@ Jetzt legt jemand ein weiteres Buch auf deine Hand. Der Unterarm sinkt leicht na
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
 
-Das Ausgangssignal der Muskelspindel ist über das α-Neuron so verschaltet, dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Die Muskelkraft ist jetzt groß genug um
+Das Ausgangssignal der Muskelspindel ist über das α-Neuron so '''verschaltet''', dass das Eingangssignal für die Muskelfasern zunimmt. Dadurch '''kontrahiert der Muskel stärker'''. Die Muskelkraft ist jetzt groß genug um
 beide Bücher zu halten. 
 
-Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein neues Gleichgewicht hat sich eingestellt und du hast die stärkere Belastung durch das zusätzliche Buch erfolgreich ausgeglichen. 
+Durch die Kontraktion des Muskels werden die eingebetteten Muskelspindeln schließlich wieder entlastet und das Ausgangssignal der Muskelspindeln nimmt ab. Ein '''neues Gleichgewicht''' hat sich eingestellt und du hast die stärkere Belastung durch das zusätzliche Buch erfolgreich ausgeglichen. 
 
 Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du mit deinem Gehirn etwas willentlich beiträgst. 
 
@@ -14,13 +14,15 @@ Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''D
 Der dazugehörige "Regelkreis" wird meistens als [[Reflexbogen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]] bezeichnet. 
 </blockquote>
 
-Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal momentan noch '''vernachlässigbar'''. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering.
+Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal für unser Beispiel momentan noch nicht so wichtig. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist noch gering.
 
-Der Dehnungsreflex kann auch bei der Körperarbeit (abslichtlich oder unabsichtlich) ausgelöst werden, z. B. durch eine lokale Knetung des Muskels.  
+Der Dehnungsreflex kann auch bei der Körperarbeit (absichtlich oder unabsichtlich) ausgelöst werden, z. B. durch Klopfen oder eine lokale Knetung des Muskels.  
 
 '''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (tendenziell) zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
 
-Was geschieht wenn jemand einen schweren Stabel Bücher auf deine Hand legt?
+Im stark vereinfachten Schema oben ist noch nicht enthalten, dass Reflexe '''durch willentliche Ansteuerung beeinflusst''' werden können. Die Bewegung kann sowohl gehemmt als auch verstärkt sein. Wenn man Reflexe gezielt einsetzen möchte, braucht es geeignete Voraussetzungen. Um willentliche Interkation zu vermeiden, kann die Person z. B. mit dem [[Jendrassik-Handgriff|https://de.wikipedia.org/wiki/Jendrassik-Handgriff]] (im Englischen [[Jenndrassik Manoever|https://jcphysiotherapy.com/blog/the-jendrassik-maneuver/]], JM) abgelenkt werden. Bei '''Säuglingen''' sind Reflexe am besten zu beobachten, weil bei ihnen das '''Reflexverhalten im Vergleich zur Großhirnkontrolle''' noch überwiegt. 
+
+Was geschieht im Beispiel, wenn jemand frech genug ist, um einen schweren Stabel Bücher auf deine Hand zu stellen?
 Siehe dazu [[Autogene Hemmung]].
 
 ----
