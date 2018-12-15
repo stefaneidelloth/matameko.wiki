@@ -4,5 +4,5 @@ Die Muskelspannung wird also durch den Reflex kurz stark erhöht, sinkt dann unt
 Siehe auch: http://opazolab.de/onewebmedia/Praktikum%20Neurophysiologie%20Felipe%20Baustein_2.pdf
 
 ----
-
+* [[Neuronale Plastizität]]
 * [[Kleine Regelkreise]]
