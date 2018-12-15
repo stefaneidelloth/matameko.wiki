@@ -14,18 +14,12 @@ Bei einem erweitertem Beispiel wird ein Muskelpaar aus Beuger und Strecker betra
 * [[Meldung ans Gehirn]] 
 * [[Rekurrente Hemmung]]
 
-Zusätzliche Themen:
+Zusätzliche Themen:<br><br>
 
 * [[Innervationsstille]]
+* [[Neuronale Plastizität]]
 
 
-
-
-=== Neuronale Plastizität ===
-
-Sowohl Aktivität als auch Inaktivität können die Verschaltung von Neuronen mit der Zeit ändern. Dabei wird zwischen pre-synaptischer Plastizität und post-synaptischer Plastizität unterschieden.
-
-Siehe auch https://en.wikipedia.org/wiki/Motor_unit_plasticity
 
 ----
 
