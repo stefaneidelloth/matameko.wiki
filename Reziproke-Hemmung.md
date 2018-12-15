@@ -17,3 +17,7 @@ Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auc
 https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
 '''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) hemmend und führt dort (meist) zu niedrigerer Muskelspannung!''' 
+
+----
+* [[Reziproke Verstärkung]]
+* [[Kleine Regelkreise]]
