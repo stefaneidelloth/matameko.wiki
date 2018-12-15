@@ -10,5 +10,12 @@ Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker
 
 Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte daraus an:
 
+* [[Reziproke Innervation]]
+* [[Reziproke Hemmung]]
+* [[Reziproke Verstärkung]]
+* [[Beeinflussung der Sollwerte]]
+* [[Meldung ans Gehirn]] 
+* [[Rekurrente Hemmung]]
+
 ----
 * [[Kleine Regelkreise]] 
