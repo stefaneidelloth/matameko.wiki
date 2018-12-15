@@ -6,7 +6,7 @@ Die Ausgangssignale der Muskelspindeln '''sorgen auch dafür, dass die Kontrakti
 
 Durch die Hemmung der Kontraktion des Antagonisten ist der Agonist leichter zu dehnen. 
 
-Ohne der Reziproken Hemmung könnten beide Muskeln einer Muskelgruppe (unerwünscht) gleichzeitig kontrahieren und gegeneinander arbeiten. 
+Ohne Reziproke Hemmung könnten beide Muskeln einer Muskelgruppe (unerwünscht) gleichzeitig kontrahieren und gegeneinander arbeiten. 
 
 <blockquote>
 Der Begriff der Reziproken Hemmung wurde 1906 von '''Sherrington''' eingeführt und in seinem Buch [[The Integrative Action of the Nervous System|https://openlibrary.org/works/OL1183434W/The_integrative_action_of_the_nervous_system]] beschrieben. In Englischer Sprache wird meinstens [[reciprocal inhibition|https://en.wikipedia.org/wiki/Reciprocal_inhibition]] und manchmal auch "reflexive antagonism" verwendet. Da die Reziproke Hemmung ein zusätzliches Interneuron nutzt ("um das Vorzeichen des Signals umzudrehen") zählt sie zu den [[disynaptischen Reflexen |http://humanphysiology.academy/Neurosciences%202015/Chapter%202/P.2.2p%20Spinal%20Reflex%20Pathways.html]]. 
@@ -20,7 +20,7 @@ Die reziproken Signale der Muskelspindeln und Golgi-Sehnenorgane lassen sich auc
 
 https://www.youtube.com/watch?v=jBCHYKjXq-Y  
 
-'''Merke: Eine starke Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) hemmend und führt dort (tendenziell) zu niedrigerer Muskelspannung!''' 
+'''Merke: Eine Erregung der Muskelspindeln wirkt auf den Gegenmuskel hemmend und führt dort (tendenziell) zu niedrigerer Muskelspannung!''' 
 
 ----
 * [[Reziproke Verstärkung]]
