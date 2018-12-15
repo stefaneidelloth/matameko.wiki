@@ -8,7 +8,7 @@ Hier ist ein erweitertes Schema, das neben dem Beuger (Bizeps) auch den Strecker
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
-Um dieses komplexere Schema zu verstehen, schauen wir uns nach und nach einzelne Effekte daraus an:
+Um dieses komplexe Schema besser zu verstehen, greifen wir uns nach und nach einzelne Effekte daraus heraus:
 
 * [[Reziproke Innervation]]
 * [[Reziproke Hemmung]]
