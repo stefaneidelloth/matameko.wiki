@@ -4,6 +4,10 @@ Stelle dir vor, dass du ein Buch trägst und konzentriere dich auf die '''Beuge-
 
 Um das Buch willentlich halten zu können, wurden bereits Signale aus dem Rückenmark an die Muskulatur und die [[Muskelspindel|Muskelspindeln]] gesendet. Sogenannte [[α-(Motor-)Neurone|https://en.wikipedia.org/wiki/Alpha_motor_neuron]] haben dazu die Muskelfasern angesteuert und [[γ-(Motor-)Neurone|https://en.wikipedia.org/wiki/Gamma_motor_neuron]] haben den Sollwert für die Muskelspindeln eingestellt (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
+Was geschieht, wenn dir jemand ein zusätzliches Buch auf die Hand legt (ohne dass du es siehst)?
+Siehe dazu [[Dehnungsreflex]].
+
 ----
 
 * [[Dehnungsreflex]]
+* [[Kleine Regelkreise]]
