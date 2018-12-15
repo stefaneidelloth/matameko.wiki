@@ -14,4 +14,8 @@ In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werde
 
 '''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt hemmend und führt zum (plötzlichen) Nachlassen der Muskelspannung.'''
 
-Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch "etwas" komplexer...  
+Bisher haben wir die Streckmuskulatur vernachlässigt und die Regulation der Muskelspannung ist durch zusätzliche Effekte in der Realität noch "etwas" komplexer... Siehe dazu [[Muskelpaar]].
+
+----
+* [[Muskelpaar]]
+* [[Kleine Regelkreise]]
