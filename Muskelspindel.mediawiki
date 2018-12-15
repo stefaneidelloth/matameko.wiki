@@ -31,7 +31,7 @@ Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Ko
 Muskelspindeln sind in der [[Skelettmuskulatur|https://flexikon.doccheck.com/de/Skelettmuskulatur]] zu finden. [[Glatte Muskulatur|https://flexikon.doccheck.com/de/Glatte_Muskulatur]] und [[Herzmuskulatur|https://flexikon.doccheck.com/de/Herzmuskulatur]] enthalten keine Muskelspindeln. 
 
 === Verschaltung ===
-Zur Verschaltung der Ein- und Ausgangssignale der Muskelspindeln siehe [[Kleine Regelkreise#Muskelspindel|Kleine Regelkreise]]
+Zur '''Verschaltung''' der Ein- und Ausgangssignale der Muskelspindeln siehe [[Kleine Regelkreise#Muskelspindel|Kleine Regelkreise]]
 
 Der Dehnungszustand der '''Muskelspindeln''' (und damit auch die Erzeugung der Ausgangssignale) lässt sich '''durch Körperarbeit beeinflussen''', siehe [[Beeinflussung der Muskelspannung]].
 
