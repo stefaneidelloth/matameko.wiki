@@ -4,11 +4,10 @@ Um die Wirkung von Massage auf den Spannungszustand der Muskulatur zu verstehen,
 
 * [[Große Regelkreise]] Hier erfolgt die Steuerung auf einer "höheren" Ebene mittels zentralem Nervensystem und Gehirn. Es geht eher um [[Fremdreflexe|https://de.wikipedia.org/wiki/Fremdreflex]]. 
 
-Aus diesem Modell der gekoppelten Regelkreise ergeben sich die wichtigsten Einflussmöglichkeiten
-der Massage auf die Muskelspannung. <br><br>
+Aus diesem Modell der gekoppelten Regelkreise ergeben sich die wichtigsten Möglichkeiten zur [[Beeinflusung der Muskelspannung]]. <br><br>
 
 
-Schema nach Hoffa, Gocht, Storck: "Technik der Massage":
+Schema nach Hoffa-Gocht, Storck, Lüdke: "Technik der Massage":
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Regelkreise.png"><br>
 
