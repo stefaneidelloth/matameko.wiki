@@ -14,7 +14,7 @@ Aktuellere Veröffentlichungen beschreiben, dass Golgi-Sehnenorgane auch eine Ro
 
 Zur '''Verschaltung''' der Signale der Golgi-Sehnenorgane siehe [[Kleine Regelkreise#Golgi-Sehnenorgan|Kleine Regelkreise]] 
 
-Auch die Golgi-Sehnenorgane lassen sich durch Körperarbeit beeinflussen, siehe [[Beeinflussung der Muskelspannung]]. 
+Auch die Golgi-Sehnenorgane lassen sich '''durch Körperarbeit beeinflussen''', siehe [[Beeinflussung der Muskelspannung]]. 
 
 ----
 * [[Muskelspannung]]
