@@ -1,6 +1,6 @@
 Ein herzliches Willkommen auf www.matameko.de ! 
 ----
-* '''matameko''' steht für:
+'''matameko''' steht für:
 * '''Ma'''ssage
 * '''Ta'''nz
 * '''Me'''ditation
