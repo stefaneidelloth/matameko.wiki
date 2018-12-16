@@ -6,7 +6,7 @@ Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir prinzipiell '''drei M
 
 '''III.''' Beeinflussung der motorischen Steuersignale, die von den a-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
-== Abhänggkeit on Ruhespannung ==
+== Abhänggkeit von Ruhespannung ==
 
 Die Wirkung einer Massage auf einen Muskel ist nicht immer die gleiche sondern hängt von der Ruhespannung ab.
 
@@ -28,7 +28,9 @@ Eine mögliche Erklärung für die Wirkung der Massage ist dass passive Dehnung 
 3. Eine Vibration von Muskelansätzen erregt die Golgi-Sehnenorgane und kann den Muskeltonus über [[Autogene Hemmung]] senken.
 
  
+== Muskelspindeln außerhalb ihres Messbereiches ==
 
+Beim [[Dehnungsreflex]] wurde bereits beschrieben, dass Muskelspindeln in dauerhaft angespannter Muskulatur aus ihren Messbereich gelangen können. Die Muskelspannung kann dann nicht über die Muskelspindeln beeinflusst werden und der Dehnungsreflex funktioniert nicht mehr. Die Golgi-Sehnenorgane sind dagegen überreizt
 
    
 
