@@ -8,6 +8,20 @@ Die Stimulation hängt sowohl von der '''absoluten Spannung''' als auch von der 
 
 (Quelle: [[Bernard C. Kolster: Massage|https://www.springer.com/us/book/9783642129230]])
 
+<blockquote>
+Nach dem italienischen Wissenschaftler [[Camillo Golgi|https://de.wikipedia.org/wiki/Camillo_Golgi]] wurde ziemlich viel benannt. Das kann leicht zu Verwechslungen führen. Es gibt nicht nur das 
+
+* Golgi-Sehnenorgan = Golgi-Sehnenrezeptor, Sehnenrezeptor, Sehnenspindel, Tendorezeptor, Golgi-Organ (Englisch: Golgi organ, Golgi tendon organ, neurotendinous spindle)
+
+sondern z. B. auch noch 
+
+* [[Golgi-Apparat|https://flexikon.doccheck.com/de/Golgi-Apparat]] = Golgi-Komplex, Golgi-Region
+* [[Golgi-Mazzoni-Körperchen|https://flexikon.doccheck.com/de/Golgi-Mazzoni-K%C3%B6rperchen]] (Englisch: Golgi-Mazzoni corpuscle)
+* [[Golgi-Zellen|]] (Englisch: Golgi body) 
+
+Im Buch "Massagelehre in Theorie und Praxis" von Bernd Muschinsky werden die Golgi-Sehnenorgane als "Golgi-Körper" bezeichnet, was ich etwas ungeschickt finde. 
+</blockquote>
+
 In älteren Quellen wird vor allem beschrieben, dass die Golgi-Sehnenorgane die Muskulatur und die Sehnen vor '''Überlastungen''' schützen. Man ging davon aus, dass die Golgi-Sehnenorgane nur bei starken Belastungen aktiviert würden. 
 
 Aktuellere Veröffentlichungen beschreiben, dass Golgi-Sehnenorgane auch eine Rolle bei normalen Bewegungungen spielen. Ihre Signale werden zur '''gleichmäßigen Lastverlagerung''' über mehrere Muskelfasern hinweg verwendet.
