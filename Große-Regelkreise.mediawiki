@@ -19,7 +19,6 @@ Nach Hoffa, Gocht, Storck ist die Hauptaufgabe der Muskelspindeln [[vegetativer|
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tonusregulierung.png">
 
-  
 
 == Fremdreflexe ==
 
@@ -27,11 +26,13 @@ Bei Reizung der Haut nimmt die Aktivität der γ- und  α-Neuronen gleichsinnig 
 
 * Beim Eigenreflex werden die zugehörigen α-Neurone aktiviert und die γ-Neuronen gehemmt.
 
-* Beim Fremdreflex werden α- und γ-Neurone dagegen gleichsinnig angesteuert. Normalerweise sprechen die γ-Neurone zuerst an, da sie eine geringere Reizschwelle haben. Das hebt über den Eigenreflex die Aktivität der α-Neurone an, die dann etwas später auch ansprechen.
+* Beim Fremdreflex werden α- und γ-Neurone dagegen gleichsinnig angesteuert. Normalerweise sprechen die γ-Neurone zuerst an, da sie eine geringere Reizschwelle haben. Das hebt über den Eigenreflex die Aktivität der α-Neurone an, die dann etwas später auch ansprechen. Die γ-Neurone stellen sozusagen eine "Starterfunktion" für die α-Neurone dar. 
 
 * Fremdreflexe bahnen meistens die Beugung, während die Streckung gehemmt wird. Die Wirkung auf Agonisten und Antagonisten ist also unterschiedlich. 
 
 * Bei Hautreizung auf nur einer Körperseite werden auf der anderen Körperseite umgekehrte Erregungsverhältnisse angetroffen. Wenn die Kontraktion des linken Bizeps gebahnt und des linken Trizeps gehemmt wird, wird die Kontraktion des rechten Bizeps gehemmt und des rechten Trizeps gebahnt. 
+
+* Beim Fremdreflex ist die Reflexzeit länger als beim Eigenreflex, da eine Reihe von Schaltstationen durchlaufen werden muss. 
 
 Wenn während einer Massage der Hautreiz den "eng begrenzten Einzugsbereich eines Fremreflexes" verlässt, sinkt die Aktivität der zugehörigen γ-Neurone. Schließlich nimmt auch die Aktivität der zugehörigen α-Neurone und die Kontraktion der Muskelfasern ab. (Bei einseitigem Reiz auf der anderen Körperseite umgekehrt).
 
@@ -39,7 +40,9 @@ Diese Effekte sind am besten bei Säuglingen zu beobachten, weil bei ihnen das R
 
 Wenn bei einer Massage der Angriffsort ständig verlagert wird, kann sowohl über Fremd- als über Eigenreflexe eine bessere Muskelfunktion erreicht werden. 
 
-(Quelle: Hoffa-Gocht, Storck: "Technik der Massage".) 
+Quellen: 
+* Hoffa-Gocht, Storck, Lüdke: "Technik der Massage".
+* Muschinsky: "Massage" 
 
 
 
