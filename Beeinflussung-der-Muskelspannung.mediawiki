@@ -6,7 +6,7 @@ Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir prinzipiell '''drei M
 
 '''III.''' Beeinflussung der motorischen Steuersignale, die von den  α-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
-== Abhänggkeit von Ruhespannung ==
+== Abhängigkeit von Ruhespannung ==
 
 Die Wirkung einer Massage auf einen Muskel ist nicht immer die gleiche sondern hängt von der Ruhespannung ab.
 
