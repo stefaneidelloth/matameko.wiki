@@ -2,9 +2,7 @@
 |-
 | Materialien || keine
 |-
-| Anleitung || 
-
-Vorbereitung:
+| Vorbereitung|| 
 
 * In diesem Rollenspiel geht es um Situationen, die sich wiederholen und in denen man mit der eigenen Reaktion nicht zufrieden ist. 
 
@@ -21,8 +19,8 @@ Vorbereitung:
 * Es wird eine begrenzte Fläche/ein Bereich/Raum/Bühne definiert, auf der die Begegnung von A und B stattfindet, z. B. auf einem Teppich. A und B stehen sich gegenüber und außerhalb des Bereiches. Die "Empathietankstelle" (Person C) steht auch außerhalb des Bereiches, in der Nähe von Person A. 
 
 * Während es Spiels wird nicht gesprochen. 
-
-Spielablauf
+|-
+| Spielablauf|| 
 
 * Person A betritt die Bühne.
 * Person B betritt auch die Bühne und zeigt ihre Geste.
@@ -41,12 +39,13 @@ Spielablauf
 * A und B können ihr Verhalten/ihre Gesten intuitiv der Situation anpassen, wenn sie möchten. 
 
 * Am Ende erklärt Person A das Spiel für beendet.
+|-
+| Reflektionsrunde|| 
 
-Reflektionsrunde
-
-Wie ist es den drei Personen während des Rollenspiels gegangen? Was haben sie beobachtet?
-Wie hat sich die Situation auf der Bühne nach der Empathietankstelle verändert?
-Möchten die Zuschauer noch etwas ergänzen?
+* Wie ist es den drei Personen während des Rollenspiels gegangen?
+* Was haben sie beobachtet?
+* Wie hat sich die Situation auf der Bühne nach der Empathietankstelle verändert?
+* Möchten die Zuschauer noch etwas ergänzen?
 
 |}
 
