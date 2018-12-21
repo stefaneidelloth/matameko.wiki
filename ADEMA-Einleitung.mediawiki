@@ -11,5 +11,5 @@
 * Wenn dir zusätzliche ADEMA-Übungen einfallen schick sie mir bitte zu.
 
 ----
-* [[ADEMA]]
 * [[ADEMA Prinzipien]]
+* [[ADEMA]]
