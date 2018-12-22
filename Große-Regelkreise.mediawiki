@@ -54,11 +54,13 @@ Der Schutzreflex wird auch [[Flexor Reflex|https://www.youtube.com/watch?v=RLe9k
 
 Um z. B. den rechten Fuß weg zu ziehen, werden das rechte Knie und die Hüfte gebeugt. Damit die Beugemuskulatur leichter arbeiten kann wird gleichzeitig die Streckmuskulatur gehemmt. Beim Schutzreflex gibt es also auch [[Reziproke Hemmung]]
 
-Das reicht noch nicht aus, da das Gewicht nur noch von einem Bein getragen wird. Damit wir nicht umfallen muss auch das linke Bein angesteuert werden. 
+Das reicht noch nicht aus, da das Gewicht nur noch von einem Bein getragen wird. Damit wir nicht umfallen muss auch das linke Bein angesteuert werden (= "reziproke antagonistische Hemmung", "afferente kollaterale Hemmung", "crossed extensor reflex", "cross-body motor reflex"). 
 
-Für mehr Details siehe 
+Siehe auch
 
-http://humanphysiology.academy/Neurosciences%202015/Chapter%202/P.2.2p%20Spinal%20Reflex%20Pathways.html
+* http://humanphysiology.academy/Neurosciences%202015/Chapter%202/P.2.2p%20Spinal%20Reflex%20Pathways.html
+
+* https://www.dragonsociety.com/the-crossed-extensor-reflex/
 
 ----
 
