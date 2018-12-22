@@ -1,10 +1,29 @@
-Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir prinzipiell '''drei Möglichkeiten, um die Muskelspannung zu beeinflussen''':
+== Prinzipielle Möglichkeiten == 
 
-'''I.''' Beeinflussung des Sollwerts, der von  γ-Neuronen im Rückenmark zu den [[Muskelspindel|Muskelspindeln]] übertragen wird.
+Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichkeiten, um die Muskelspannung zu beeinflussen''':
 
-'''II.''' Beeinflussung der [[Rückmeldung]] der Muskelspindeln zum Rückenmark.
+'''1.''' Beeinflussung der '''motorischen Steuersignale''', die von den  α-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
-'''III.''' Beeinflussung der motorischen Steuersignale, die von den  α-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
+'''2.''' Beeinflussung der [[Rückmeldung]] der Muskelspindeln des Agonisten zum α-Neuron des Agonisten ([[Dehungsreflex]]). Übers α-Neuron erfolgt dann 1. 
+
+'''3.''' Beeinflussung der Rückmeldung der Muskelspindeln des Antagonisten zum α-Neuron des Agonisten ([[Reziproke Hemmung]]). Übers α-Neuron erfolgt dann 1. 
+
+'''4.''' Beeinflussung des '''Sollwerts''', der von  γ-Neuronen im Rückenmark zu den [[Muskelspindel|Muskelspindeln]] übertragen wird. Über den Einfluss auf die Ausgangssignale der Muskelspindel erfolgt dann 2. 
+
+'''5.''' Beeinflussung der Rückmeldung der Golgi-Sehnenorgane des Agonisten zum α-Neuron des Agonisten ([[Autonome Hemmung]]). Übers α-Neuron erfolgt dann 1. 
+
+'''6.''' Beeinflussung der Rückmeldung der Golgi-Sehnenorgane des Antagonisten zum α-Neuron des Agonisten ([[Reziproke Verstärkung]])). Übers α-Neuron erfolgt dann 1. 
+
+'''7.''' Beeinflussung der [[Renshaw-Hemmung|Rekurrente Hemmung]] des α-Neurons des Agonisten durch übergeordente Anteile des Nervensystems. Übers α-Neuron erfolgt dann 1. 
+
+'''8.''' Beeinflussung der α-γ-Coaktivierung durch [[Fremdreflexe|Große-Regelkreise#Fremdreflexe]]. Darüber 2. und 1. 
+8a) Reiz auf gleicher Körperseite
+8b) Reiz auf gegenüberliegender Körperseite
+
+'''9.''' Beeinflussung der α-γ-Coaktivierung durch '''willkürliche Bewegungen'''. Darüber 2. und 1.
+
+
+
 
 == Abhängigkeit von Ruhespannung ==
 
