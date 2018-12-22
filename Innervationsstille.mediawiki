@@ -6,7 +6,7 @@ Das Zeitintervall mit verminderter Aktivität wird auch [[silent period|https://
 
 '''Relative Refraktärzeit''': Es können Signale ausgelöst werden, allerdings ist dazu eine höhere Reizstärke notwendig und die Stärke des augelösten Signals ist vermindert. 
 
-Die Refraktärzeit begrenzt die maximale Signalfrequenz eines Neurons auf ca 500 Signale pro Sekunde und verhindert unerwünschte Rückkopplungen.
+Die Refraktärzeit begrenzt die Signalfrequenz eines Neurons auf ein Maximum von etwa 500 Signalen pro Sekunde.
 
 Wenn während einer andauernden, willentlichen Kontraktion ein Dehnungsreflex ausgelöst wird (z. B. per Schlag auf die Sehne), ist direkt nach der Reflexantwort die Kontraktion für einen Moment geringer als vor dem Reflex.
 
