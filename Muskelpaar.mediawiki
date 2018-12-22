@@ -17,5 +17,16 @@ Um dieses komplexe Schema besser zu verstehen, greifen wir uns nach und nach ein
 * [[Meldung ans Gehirn]] 
 * [[Rekurrente Hemmung]]
 
+Bei dem Beispiel mit dem zusätzlichen Buch laufen viele Reflexvorgänge parallel ab:
+
+1. Die Muskelspindeln des Beugers werden stärker erregt und über den Dehnungsreflex nimmt die Kontraktion des Beugers zu.
+2. Durch die Erregung der Muskelspindel des Beugers und Reziproke Hemmung wird der Strecker gehemmt - ermöglicht Beugung. 
+3. Durch Entdehnug der Muskelspindeln im Strecker wird die Erregung des Streckers vermindert - ermöglicht Beugung. 
+4. Durch Entdehnung der Muskelspindeln im Strecker und abnehmender reziproker Hemmung wird der Beuger weniger gehemmt - ermöglicht Beugung. 
+5. Die Golgi-Sehnenorgane am Ansatz des Beugers werden stärker erregt und helfen bei der Koordination der Lastverteilung im Beuger.
+6. Die Golgi-Sehnenorgane am Ansatz des Streckers werden weniger erregt. 
+
+
+
 ----
 * [[Kleine Regelkreise]] 
