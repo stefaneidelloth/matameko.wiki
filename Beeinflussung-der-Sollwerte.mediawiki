@@ -16,9 +16,13 @@ a) Die "normale" Bewegungssteuerung mit langsamen Willkürbewegungen erfolgt mit
 
 b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern vom Rückenmark direkt über die α-Neuronen angesteuert ("primäre Ansteuerung", ohne Umweg über γ-Neuronen und Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es dann allerdings auch hier zu einer Aktivierung der γ-Neuronen (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
-Für schnelle Willkürbewegungen muss die Signalstärke der α-Neuronen eine gewisse Schwelle überschreiten und als Voraussetzung dafür muss der kleine Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen. "Wenn man total entspannt am Lagerfeuer liegt kann man nicht sofort vom Säbelzahntiger wegrennen."
+Mit anderen Worten: Wird eine Muskelkontraktion nur übers α-Neuron erwirkt, gerät die Muskelspindel aus ihrem idealen Messbereich und damit aus ihrem Gleichgewicht. Wird die Kontraktion nur übers γ-Neuron erwirkt, hat man den Nachteil einer längeren Reaktionszeit.
 
-Die γ-Neuronen und Muskelspindeln sind nötig, um die '''Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen'''.
+Für schnelle Willkürbewegungen muss die Signalstärke der α-Neuronen eine gewisse Schwelle überschreiten. Als Voraussetzung dafür muss der Regelkreis der Muskelspindel bereits eine gewisse Grundaktivität vorweisen. "Wenn man total entspannt am Lagerfeuer liegt kann man nicht sofort vom Säbelzahntiger wegrennen."
+
+Die γ-Neuronen und Muskelspindeln sind also nötig, um die '''Ruhespannung der Muskulatur Inwelt- und Umwelteinflüssen entsprechend einzustellen'''.
+
+
 
 ----
 
