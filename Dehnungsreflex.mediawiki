@@ -1,3 +1,5 @@
+== Einfluss der Muskelspindeln ==
+
 Jetzt legt jemand ein '''weiteres Buch''' auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln werden gedehnt'''. Die Dehnung '''aktiviert die Muskelspindeln'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
@@ -13,9 +15,11 @@ Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du m
 Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''Dehnungsreflex''' oder kurz "Dehnreflex". Da jeweils nur ein Neuron beteiligt ist, zählt der Reflex zu den sogenannten [[monosynaptischen Reflexen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]]. Der Effekt des Reflexes wird im selben Organ (=Muskel) hervorgerufen, das zuvor gereizt wurde. Daher zählt er auch zu den [[Eigenreflexen|https://de.wikipedia.org/wiki/Eigenreflex]] und wird auch als ein "direkter Reflex" bezeichnet. Im Englischen wird als Bezeichnung neben "stretch reflex" auch "myotatic reflex" (nach Sir William Richard Gowers, griechisch τᾰτικός=gedehnt) verwendet. Eine weitere Bezeichnung ist [[Liddell-Sherrington Reflex|http://www.whonamedit.com/synd.cfm/2783.html]]. Ein Muskel kann durch einen Schlag auf seine Sehne gedehnt werden. In dem Zusammenhang wird der durch die Muskelspindeln ausgelöste Reflex auch als [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]] oder "deep tendon reflex" bezeichnet. Der beschriebene "Regelkreis" wird häufig als (Myostatischer) [[Reflexbogen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]]bezeichnet. Zum Unterschied zwischen "myotatic" und "myostatisch" siehe auch noch folgender Beitrag zur [[Historie der Begriffe|https://www.physiowissen.del/forums/topic/10000935-unterschied-zwischen-eigenreflex-und-myostatischen-reflex/]]
 </blockquote>
 
+== Einfluss der Golgi-Sehnenorgane ==
+
 Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal für unser Beispiel momentan noch nicht so wichtig. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist insgesamt noch gering.
 
-Der Dehnungsreflex kann auch bei der Körperarbeit (absichtlich oder unabsichtlich) ausgelöst werden, z. B. durch Klopfen oder eine lokale Knetung des Muskels.  
+== Beeinflussung des Dehnungsreflexes ==
 
 Im stark vereinfachten Schema oben ist noch nicht enthalten, dass Reflexe '''durch übergeordnete Bereiche des Nervensystems beeinflusst''' werden können. Willentliche Beeinflussung kann die Bewegung sowohl hemmen als auch verstärken. Ein zu stark oder zu schwach ausgepräger Reflex kann auch ein Indikator für Schädigungen des übergeordneten Nervensystems sein. 
 
@@ -23,9 +27,15 @@ Wenn man Reflexe gezielt einsetzen möchte, braucht es geeignete Voraussetzungen
 
 Bei '''Säuglingen''' sind Reflexe am besten zu beobachten, weil bei ihnen das '''Reflexverhalten im Vergleich zur Großhirnkontrolle''' noch überwiegt.
 
+Wenn "höhren Anteile" ([[Pyramidenbahnen|https://de.wikipedia.org/wiki/Pyramidales_System]]) des Nervensystems beschädigt sind, kann es zu einer Überempfindlichkeit der Reflexe kommen, weil die Hemmung fehlt. [[Spastik|https://de.wikipedia.org/wiki/Spastik]] kann als Adaption an die Schädigung der Pyramidenbahnen und anderer absteigender motorischer Bahnen aufgefasst werden. Die Tonussteigerung kann durchaus sinnvoll sein, da sie z. B. eine bessere Stabilität beim Gehen ermöglicht.  
+
 Die '''Körperhaltung zu bewahren''' ist eine Hauptaufgabe des Dehnungsreflexes. Wenn jemand aufrecht steht und dann nach links schwankt, werden Muskeln in Beinen und Rumpf gedehnt. Über den Dehnungsreflex wird das '''Schwanken ausgeglichen'''. Auf diese Weise braucht das übergeordnete Nervensystem nur den Befehl "bewahre die Körperhaltung" zu senden und ist dann nicht weiter involviert. Die unteren Anteile der Hierarchie setzen den Befehl um. Den höheren Anteilen steht dann frei, sich um andere Aufgaben zu kümmern, etwa die nächste Sequenz einer Bewegung zu planen. 
 
 Eine Dauerkontraktion eines Muskels kann zur Verkürzung und Verdickung von Muskelfasern und einer erhöhten Grundspannung in Form eines [[Hartspanns|http://www.lexikon-orthopaedie.com/pdx.pl?dv=0&id=01225]] führen. Wir stellen uns vor, dass das α-Neuron feuert, obwohl es kaum Signale von der Muskelspindel erhält. Die Muskelfasern kontrahieren sehr häufig und die '''eingebetteten Muskelspindeln befinden sich in Dauerkontraktion''', sind zusammengezogen, entdehnt. Schließlich geben die Muskelspindeln gar keine Signale mehr ab und können ihre '''Aufgabe bei der Spannungsregulation nicht mehr erfüllen'''. (Dieser Effekt wird z. B. von Muschinky in seinem Buch "Massagelehre in Theorie und Praxis" beschrieben.) Die Muskelspindeln befinden sich sozusagen außerhalb ihres Messbereiches. Der Dehnungsreflex funktioniert nicht mehr, da die laschen Muskelspindeln nicht reagieren. 
+
+Der Dehnungsreflex kann bei der Körperarbeit (absichtlich oder unabsichtlich) ausgelöst werden, z. B. durch Klopfen oder eine lokale Knetung des Muskels. 
+
+== Zusammenfassung ==
 
 '''Merke: Eine Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt (tendenziell) zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
 
