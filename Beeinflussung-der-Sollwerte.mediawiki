@@ -2,9 +2,7 @@ Die γ-Neurone geben den Sollwert für die Muskelspindeln vor.
 
 Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck '''hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten'''. 
 
-Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht (lediglich) die Aktivität des γ-Neurons des Antagonisten'''. 
-
-(Leider konnte ich auch zu diesen Effekten bisher keine weiteren Beschreibungen oder extra Bezeichnungen finden.)  
+Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht die Aktivität des γ-Neurons des Antagonisten'''. 
 
 Eine Beeinflussung der γ-Neurone "von oben" (speziell vom vegetativen Nervensystem) ist auch Thema der [[Große Regelkreise|Großen Regelkreise]]. Insbesondere beeinflussen '''Schmerzsignale''' das γ-Neuron. Die Muskulatur reagiert dann empfindlicher auf Längenänderungen.  
 
