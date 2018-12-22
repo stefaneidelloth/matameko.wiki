@@ -14,9 +14,9 @@ Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichke
 
 '''6.''' Beeinflussung der Rückmeldung der Golgi-Sehnenorgane des Antagonisten zum α-Neuron des Agonisten ([[Reziproke Verstärkung]])). Übers α-Neuron erfolgt dann 1. 
 
-'''7.''' Beeinflussung der [[Renshaw-Hemmung|Rekurrente Hemmung]] des α-Neurons des Agonisten durch übergeordente Anteile des Nervensystems. Übers α-Neuron erfolgt dann 1. 
+'''7.''' Beeinflussung der [[Rekurrente Hemmung|Renshaw-Hemmung]] des α-Neurons des Agonisten durch übergeordente Anteile des Nervensystems. Übers α-Neuron erfolgt dann 1. 
 
-'''8.''' Beeinflussung der α-γ-Coaktivierung durch [[Fremdreflexe|Große-Regelkreise#Fremdreflexe]]. Darüber 2. und 1. 
+'''8.''' Beeinflussung der α-γ-Coaktivierung durch [[Große-Regelkreise#Fremdreflexe|Fremdreflexe]]. Darüber 2. und 1. 
 8a) Reiz auf gleicher Körperseite
 8b) Reiz auf gegenüberliegender Körperseite
 
