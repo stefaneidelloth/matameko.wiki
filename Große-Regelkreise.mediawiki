@@ -66,8 +66,6 @@ Siehe auch
 
 ----
 
-* [[Kleine Regelkreise]]
-* [[Regelkreise]]
 * [[Beeinflussung der Muskelspannung]]
-
+* [[Regelkreise]]
 
