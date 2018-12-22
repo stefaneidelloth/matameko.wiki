@@ -1,7 +1,21 @@
-Nach dem Ablauf eines monosynaptischen Reflexes ist die Erregbarkeit des Neurons für einige Zeit (bis zu 0.5 s) herabgesetzt. Wenn während einer andauernden, willentlichen Kontraktion ein Dehnungsreflex ausgelöst wird (z. B. per Schlag auf die Sehne), ist nach Ende des Reflexes die Kontraktion für einen Moment geringer als vor dem Reflex.
-Die Muskelspannung wird also durch den Reflex kurz stark erhöht, sinkt dann unter ihren Ausgangswert und steigt dann wieder zum Ausgangswert an. Das Intervall mit verminderter Aktivität wird auch [[silent period|https://www.gesundheit.de/lexika/medizin-lexikon/silent-period]] genannt. 
+Nach dem Ablauf eines monosynaptischen Reflexes ist die Erregbarkeit des Neurons für einige Zeit (bis zu 0.5 s) herabgesetzt. 
 
-Siehe auch: http://opazolab.de/onewebmedia/Praktikum%20Neurophysiologie%20Felipe%20Baustein_2.pdf
+Wenn während einer andauernden, willentlichen Kontraktion ein Dehnungsreflex ausgelöst wird (z. B. per Schlag auf die Sehne), ist nach Ende des Reflexes die Kontraktion für einen Moment geringer als vor dem Reflex.
+
+Die Muskelspannung wird also durch den Reflex kurz stark erhöht, sinkt dann unter ihren Ausgangswert und steigt dann wieder zum Ausgangswert an. Das Intervall mit verminderter Aktivität wird auch [[silent period|https://www.gesundheit.de/lexika/medizin-lexikon/silent-period]] oder [[Refaktärzeit|https://de.wikipedia.org/wiki/Refrakt%C3%A4rzeit]] genannt. 
+
+Absolute Refraktärzeit: Während dieser Zeit kann kein Signal ausgelöst werden, unabhängig von der Reizstärke.
+
+Relative Refraktärzeit: Es können Signale ausgelöst werden, allerdings ist dazu eine höhere Reizstärke notwendig und die Stärke des augelösten Signals ist vermindert. 
+
+Die Refraktärzeit begrenzt die maximale Signalfrequenz eines Neurons auf ca 500 Signale pro Sekunde und verhindert unerwünschte Rückkopplungen.
+
+<img src="https://classconnection.s3.amazonaws.com/777/flashcards/1988777/jpg/arp1350081587196.jpg">
+Bildquelle: https://classconnection.s3.amazonaws.com/777/flashcards/1988777/jpg/arp1350081587196.jpg
+
+Siehe auch: 
+
+* http://opazolab.de/onewebmedia/Praktikum%20Neurophysiologie%20Felipe%20Baustein_2.pdf
 
 ----
 * [[Neuronale Plastizität]]
