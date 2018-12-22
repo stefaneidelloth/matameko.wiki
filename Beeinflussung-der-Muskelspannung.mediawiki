@@ -22,12 +22,12 @@ Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichke
 
 '''9.''' Beeinflussung der α-γ-Coaktivierung durch '''willkürliche Bewegungen'''. Darüber 2. und 1.
 
-
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
 
 == Abhängigkeit von Ruhespannung ==
 
-Die Wirkung einer Massage auf einen Muskel ist nicht immer die gleiche sondern hängt von der Ruhespannung ab.
+Die Wirkung einer Massage auf einen Muskel ist nicht immer die gleiche, sondern hängt vom Ausgangszustand ab. 
 
 a) '''Bei Massage eines gesunden Muskels mit normalem Ruhetonus wird der Tonus nicht beeinflusst.''' Die Massage bahnt die Eigenreflexe und führt damit zur Erleichterung harmonischer Willkürbewegungen. Da Muskelmassage den Eigenreflexapparat direkt reizt, ist die Wirkung intensiver als bei alleinigem Hautreiz. Die Massage von Sportlern vor Wettkämpfen hat  einen leistungssteigernden Effekt.  
 
