@@ -17,7 +17,7 @@ Um dieses komplexe Schema besser zu verstehen, greifen wir uns nach und nach ein
 * [[Meldung ans Gehirn]] 
 * [[Rekurrente Hemmung]]
 
-Bei dem Beispiel mit dem zusätzlichen Buch '''laufen viele Reflexvorgänge parallel''' ab:<br>
+Bei dem Beispiel mit dem zusätzlichen Buch '''laufen viele Reflexvorgänge parallel''' ab:<br><br>
 
 1. Die Muskelspindeln des Beugers werden stärker erregt und über den Dehnungsreflex nimmt die Kontraktion des Beugers zu.
 
