@@ -2,9 +2,9 @@ Nach dem Ablauf eines monosynaptischen Reflexes ist die Erregbarkeit des Neurons
 
 Das Zeitintervall mit verminderter Aktivität wird auch [[silent period|https://www.gesundheit.de/lexika/medizin-lexikon/silent-period]] oder [[Refaktärzeit|https://de.wikipedia.org/wiki/Refrakt%C3%A4rzeit]] genannt. 
 
-Absolute Refraktärzeit: Während dieser Zeit kann kein Signal ausgelöst werden, unabhängig von der Reizstärke.
+'''Absolute Refraktärzeit''': Während dieser Zeit kann kein Signal ausgelöst werden, unabhängig von der Reizstärke.
 
-Relative Refraktärzeit: Es können Signale ausgelöst werden, allerdings ist dazu eine höhere Reizstärke notwendig und die Stärke des augelösten Signals ist vermindert. 
+'''Relative Refraktärzeit''': Es können Signale ausgelöst werden, allerdings ist dazu eine höhere Reizstärke notwendig und die Stärke des augelösten Signals ist vermindert. 
 
 Die Refraktärzeit begrenzt die maximale Signalfrequenz eines Neurons auf ca 500 Signale pro Sekunde und verhindert unerwünschte Rückkopplungen.
 
