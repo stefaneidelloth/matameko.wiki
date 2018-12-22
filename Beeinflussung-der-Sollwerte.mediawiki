@@ -12,7 +12,7 @@ Für die Erzeugung willentlich herbeigeführter (=willkürlicher) Bewegungen kan
 
 a) Die "normale" Bewegungssteuerung mit langsamen Willkürbewegungen erfolgt mit einer '''Veränderung des Sollwerts''' über die γ-Neuronen
 
-b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern vom Rückenmark direkt über die α-Neuronen angesteuert ("primäre Ansteuerung", ohne Umweg über γ-Neuronen und Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es dann allerdings auch hier zu einer Aktivierung der γ-Neuronen (siehe auch [[α-γ-Koaktivierung|http://notizblog.digital/2008/08/reflexe/#diega]]).
+b) Bei '''schnellen Willkürbewegungen''' werden die Muskelfasern vom Rückenmark direkt über die α-Neuronen angesteuert ("primäre Ansteuerung", ohne Umweg über γ-Neuronen und Muskelspindeln). Damit bei der Kontraktion die Muskelspindeln nicht aus ihrem Messbereich gelangen, kommt es dann allerdings auch hier zu einer Aktivierung der γ-Neuronen (siehe auch [[α-γ-Koaktivierung|https://www.sportbachelor.com/lexikon/alpha-gamma-koaktivierung/]]).
 
 Mit anderen Worten: Wird eine Muskelkontraktion nur übers α-Neuron erwirkt, gerät die Muskelspindel aus ihrem idealen Messbereich und damit aus ihrem Gleichgewicht. Wird die Kontraktion nur übers γ-Neuron erwirkt, hat man den Nachteil einer längeren Reaktionszeit.
 
