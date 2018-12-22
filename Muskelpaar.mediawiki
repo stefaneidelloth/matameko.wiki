@@ -31,11 +31,13 @@ Bei dem Beispiel mit dem zusätzlichen Buch '''laufen viele Reflexvorgänge para
 
 6. Die Golgi-Sehnenorgane am Ansatz des Streckers werden weniger erregt. 
 
-Bei der Beschreibung der Wechselwirkung von Reflexen unterschiedes Sharringtion 1906 in "The Integrative Action of the Nervous System" zwischen verbündeten und antagonistischen Reflexen.
+Bei der Beschreibung der Wechselwirkung von Reflexen unterschiedes Sharringtion 1906 in "The Integrative Action of the Nervous System" zwischen verbündeten und antagonistischen Reflexen:
 
->In the simultaneous correlation of reflexes some reflexes combine harmoniously, being reactions that mutually
+<blockquote>
+In the simultaneous correlation of reflexes some reflexes combine harmoniously, being reactions that mutually
 reinforce. These may be termed '''allied''' reflexes, and the neural arcs which they employ allied arcs. On the other
-hand, some reflexes, as mentioned above, are antagonistic one to another and incompatible. These do not mutually reinforce, but stand to each other in inhibitory relation. One of them inhibits the other, or a whole group of others. These reflexes may in regard to one another be termed '''antagonistic'''."
+hand, some reflexes, as mentioned above, are antagonistic one to another and incompatible. These do not mutually reinforce, but stand to each other in inhibitory relation. One of them inhibits the other, or a whole group of others. These reflexes may in regard to one another be termed '''antagonistic'''.
+</blockquote>
 
 ----
 * [[Kleine Regelkreise]] 
