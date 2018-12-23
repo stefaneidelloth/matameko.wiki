@@ -1,10 +1,10 @@
-Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel, siehe: 
+Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel mit Fokus auf die '''Beugemuskulatur''', siehe: 
 
 * [[Wie wir Bücher halten]]
 * [[Dehnungsreflex]]
 * [[Autogene Hemmung]]
 
-Bei einem erweitertem Beispiel wird das Muskelpaar aus Beuger und Strecker betrachtet:<br><br>
+Bei einem erweitertem Beispiel wird das '''Muskelpaar''' aus Beuger und Strecker betrachtet:<br><br>
 
 * [[Muskelpaar]]
 * [[Reziproke Innervation]]
@@ -13,6 +13,7 @@ Bei einem erweitertem Beispiel wird das Muskelpaar aus Beuger und Strecker betra
 * [[Beeinflussung der Sollwerte]]
 * [[Meldung ans Gehirn]] 
 * [[Rekurrente Hemmung]]
+* [[Koaktivierung von Beuger und Strecker]]
 
 Zusätzliche Themen:<br><br>
 
