@@ -12,7 +12,7 @@ Oft möchten wir bei der Körperarbeit den Tonus von verspannter Muskulatur senk
 * optische und akustische Reize
 * emotionale Erregungen
 
-Die Synthese aller Einflüsse findet im [[Hirnstamm|https://de.wikipedia.org/wiki/Hirnstamm]] statt. 
+Die Synthese aller Einflüsse findet im [[Hirnstamm|https://de.wikipedia.org/wiki/Hirnstamm]] statt.<br><br> 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Tonusregulierung.png">
 
