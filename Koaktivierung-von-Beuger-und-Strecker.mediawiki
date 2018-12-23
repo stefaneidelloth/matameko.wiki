@@ -4,7 +4,7 @@ Muscle coactivation occurs when agonist and antagonist (or synergist) muscles su
 
 ...<br>
 
-In order for muscle coactivation to occur, it must inhibit reciprocal innervation, which occurs when a muscle contracts and the synergist muscle relaxes.
+In order for muscle coactivation to occur, it must '''inhibit reciprocal innervation''', which occurs when a muscle contracts and the synergist muscle relaxes.
 </blockquote>
 
 https://en.wikipedia.org/wiki/Muscle_coactivation
