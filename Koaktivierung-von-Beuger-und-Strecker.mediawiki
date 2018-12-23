@@ -1,0 +1,11 @@
+
+<blockquote>
+Muscle coactivation occurs when agonist and antagonist (or synergist) muscles surrounding a joint contract simultaneously to provide joint stability
+...
+In order for muscle coactivation to occur, it must inhibit reciprocal innervation, which occurs when a muscle contracts and the synergist muscle relaxes.
+</blockquote>
+
+https://en.wikipedia.org/wiki/Muscle_coactivation
+
+----
+* [[Kleine Regelkreise]]
