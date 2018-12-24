@@ -47,7 +47,7 @@ It is possible that the lowered excitability levels may allow muscle to relax th
 
 === PNF ===
 
-==== Hold Relax
+==== Hold Relax ====
 HR=Hold relax; 
 Contraction of the muscle through the rotational component of the PNF pattern, followed by stretch
 
