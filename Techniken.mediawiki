@@ -111,8 +111,9 @@ Rhythmic Stabilization (or Stabilizing
 Reversals)
 Hold-Relax
 
-==== Rhythmic Initiation ====
+* [[Rhythmische Bewegungseinleitung]]
 
+Rhythmic Initiation
 Improve coordination and sense of motion
 Teach the motion
 
@@ -132,6 +133,7 @@ independently.
 
 Coordination
 Increase the active range of motion
+
 Th e therapist resists the patient’s moving actively
 through a desired range of motion (concentric
 contraction).
@@ -143,6 +145,11 @@ back to the starting position (eccentric contraction).
 Th ere is no relaxation between the diff erent
 types of muscle activities and the therapist’s
 hands remain on the same surface.
+
+* [[Agonistische Umkehr]]
+
+* [[Antagonistische Umkehr]]
+
 
 ==== Reversal of Antagonists ====
 
@@ -159,7 +166,7 @@ of successive induction (Sherrington 1961).
 ===== Repeated Stretch from beginning of range =====
 ===== Repeated Stretch through range =====
 
-
+* [[Anspannen-Entspannen]]
 
 ==== Contract Relax ====
 
@@ -221,7 +228,7 @@ rotation. “Squeeze my hand and pull your
 arm down and across. Keep turning your
 hand down.”
 
-
+* [[Anspannen-Entspannen-Gegenmuskel anspannen]]
 
 ==== Contract Relax - Agonist Contract ====
 
@@ -243,6 +250,8 @@ preferred
 When the contraction of the restricting
 (antagonist) muscles is painful or weak,
 use the agonist
+
+* [[Halten-Entspannen]]
 
 ==== Hold Relax ====
 HR=Hold relax; 
@@ -313,28 +322,9 @@ a level below that which causes pain.
 During relaxation the resistance decreases
 slowly.
 
-==== Replication ====
+* [[Replikation]]
 
-Exercise or teach functional activities
 
-Place the patient in the “end” position of the
-activity where all the agonist muscles are
-shortened.
-Th e patient holds that position while the therapist
-resists all the components. Use all the basic
-procedures to facilitate the patient’s muscles.
-Ask the patient to relax. Move the patient, passively
-a short distance back in the opposite direction,
-then ask the patient to return to the
-’end’ position.
-
-For each replication of the movement start farther
-toward the beginning of the movement to
-challenge the patient through a greater range
-of the motion.
-At the end the patient should perform the activity
-or motion alone, without facilitation or
-manual contact by the therapist.
 
 === Weitere Techniken ===
 
