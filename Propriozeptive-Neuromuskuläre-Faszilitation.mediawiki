@@ -7,8 +7,7 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !rowspan="2"|Rhythmische Bewegungs-einleitung
 !rowspan="2"|Agonistische Umkehr
 !colspan="3"|Antagonistische Umkehr
-!rowspan="2"|Wiederholte Dehnung bei Bewegungs-anfang
-!rowspan="2"|Wiederholte Dehnung während Bewegung
+!colspan="2"|Wiederholte Dehnung
 !rowspan="2"|Anspannen & Entspannen
 !rowspan="2"|Halten & Entspannen
 !rowspan="2"|Nachbildung
@@ -16,6 +15,8 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !Dynamische Umkehr
 !Stabilisierende Umkehr
 !Rhythmische Stabilisierung
+!Bei Bewegungs-anfang
+!Während Bewegung
 |-
 |Bewegung starten
 |X
