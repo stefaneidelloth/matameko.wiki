@@ -7,4 +7,4 @@ Negative auxotone Kontraktion: die Spannung sinkt bei der Verkürzung
 
 ----
 * [[Isotonische Kontraktion]]
-* [[Muskelkontraktion|Muskelkontraktion#Kontraktionsarten]]
+* [[Muskelkontraktion#Kontraktionsarten|Muskelkontraktion]]
