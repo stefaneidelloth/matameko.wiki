@@ -25,7 +25,7 @@ Eine '''Dauerkontraktion''' eines Muskels erfordert, dass '''ständig Impulse'''
 
 Bei geringer Fequenz der Nervenimpulse ist der '''Summationseffekt''' der resultierenden Einzelkontraktionen schwach. Er wird größer bei steigender Frequenz, woraus sich eine raschere und stärkere Kontraktion ergibt. 
 
-Die Bewegung des ganzen Muskels ist nicht ruckartig, sondern glatt. Das liegt daran, dass die einzelnen Nervenfasern nicht gleichzeitig, sondern '''zeitlich verschoben''' erregt werden. Die elastische Trägheit der Muskelmasse sorgt auch für den '''glatten Ablauf der Kontraktionsbewegung'''. Bei Krankheiten kann ein '''Zittern''' auftreten, bei dem dann die Nervenfasern gleichzeitig Impulse übertragen (siehe auch [[https://de.wikipedia.org/wiki/Tremor|Tremor]] und [[https://de.wikipedia.org/wiki/Klonus|Klonus]]). 
+Die Bewegung des ganzen Muskels ist nicht ruckartig, sondern glatt. Das liegt daran, dass die einzelnen Nervenfasern nicht gleichzeitig, sondern '''zeitlich verschoben''' erregt werden. Die elastische Trägheit der Muskelmasse sorgt auch für den '''glatten Ablauf der Kontraktionsbewegung'''. Bei Krankheiten kann ein '''Zittern''' auftreten, bei dem dann die Nervenfasern gleichzeitig Impulse übertragen (siehe auch [[Tremor|https://de.wikipedia.org/wiki/]] und [[Klonus|https://de.wikipedia.org/wiki/Klonus|]]). 
 
 (Quelle: Hoffa, Gocht, Storck: Technik der Massage)
 
@@ -33,6 +33,80 @@ Siehe auch:
 
 * https://www.youtube.com/watch?v=UEO24cbba0s
 * https://de.wikipedia.org/wiki/Tetanus_(Physiologie)
+
+=== Kontraktionsarten ===
+
+Je nachdem, ob und wie bei einer Muskelkontraktion Körperteile bewegt werden, können unterschiedliche Arten von Kontraktion unterschieden werden. 
+
+.[1] Auch den Muskelkontraktionen zugerechnet werden Anspannungen des Muskels, die keine Verkürzung bewirken, sondern den Muskel gegen Widerstand in einer bestimmten Länge halten (isometrische Kontraktion), und solche, die einer auf den Muskel wirkenden Kraft einen Widerstand entgegensetzen, während er verlängert wird (exzentrische Kontraktion). 
+
+==== Isometrische Kontraktion ====
+
+Wenn sich die Gelenke bei einer Muskelanspannung nicht bewegen ("sich die Länge des Muskels nicht ändert"), spricht man von einer statischen oder isometrischen (isos = gleich, metria=Maß) Muskelanspannung/Kontraktion.
+
+Es besteht ein Kräftegleichgewicht zwischen dem betrachteten Muskel (Agonist) und einem Gegenmuskel (Antagonist) oder einer von außen wirkenden Kraft.  
+
+Bei einer isometrischen Kontraktion hat die ausführende Person das Ziel, keine Bewegung entstehen zu lassen. 
+
+Ein bestimmtes Körperteil (z. B. Unterarm) bleibt an Ort und Stelle, während ein Muskel (z. B. Bizeps) angespannt wird. 
+
+Beispiel für Anleitung: "Bleibe bitte in dieser Stellung und bewege dich nicht. Ich habe gerade auch nicht die Absicht dich zu bewegen. "
+
+'''Merke: isometische Kontraktion = haltende Kontraktion.'''
+
+==== Auxotone Kontraktion ====
+
+Bei der '''auxotonen''' (auch: auxotonische; auxein=wachsen, tonos=Spannung) Kontraktion '''ändert sich sowohl die Muskellänge, als auch die Muskelspannung'''. Realistisch betrachtet findet die auxotonische Kontraktion '''bei fast jeder Körperbewegung''' statt. 
+
+Positiv auxotone Kontraktionen: die Spannung steigt mit der Verkürzung an
+Negative auxotone Kontraktion: die Spannung sinkt bei der Verkürzung
+
+'''Merke: auxotone Kontraktion = häufigste, realistische Kontraktion.'''
+
+==== Isotonische Kontraktion ====
+
+Meistens ist das Ziel einer Muskelsanspannung bestimmte Körperteile zu bewegen. Dabei werden Gelenke bewegt und die Länge des Muskels verändert.
+
+Isotonisch kontrahiert ein Muskel, wenn sich seine Länge verändert und die Spannung, die auf ihn wirkt, dabei gleich bleibt (isos=gleich, tonos=Spannung).    
+
+Bei einer isotonischen Kontraktion hat die ausführende Person das Ziel, Bewegung entstehen zu lassen. 
+
+Die Bezeichnung "isotonisch" wird in Büchern häufig auch noch dann verwendet, wenn sich die Spannung (wenig) ändert. Manchmal genügt sogar die Absicht der ausführenden Person, eine Bewegung entstehen lassen zu '''wollen''', um eine Übung isotonisch zu nennen...auch wenn die Bewegung dann garnicht stattfindet.  
+
+Beispiel: In der Hand ein Gewicht halten, dass durch Anspannung des Bizeps hoch und runter bewegt wird. Das Gewicht sorgt für eine nahezu gleich bleibende Belastung, während sich die Länge des Muskels ändert. (Da das Gewicht auf einem Bogen bewegt wird, wirken während der Bewegung genau genommen unterschiedliche Spannungen. Hier liegt der Fokus aber mehr auf der Längenänderung.) 
+
+'''Merke: isotonische Kontraktion = bewegende Kontraktion.'''
+
+===== Konzentrische isotonische Kontraktion ====
+
+Eine konzentrische ("mit der gleichen Mitte") Kontrkation ist eine aktive Muskelverkürzung. Die Verkürzung des Agonisten erzeugt Bewegung. 
+
+Bei der konzentrischen Kontraktion ist die '''Muskelkraft größer''' als die Kraft, die von außen wirkt. 
+
+Beispiel für Anleitung: "Hebe deine Hand bitte an. Ich gebe dabei etwas Widerstand.".
+
+'''Merke: konzentrische Kontrkation = beschleunigende Kontraktion'''  
+
+===== Exzentrische isotonische Kontraktion =====
+
+Eine Kraft von außen erzeugt die Bewegung. Dabei wird die Bewegung von einer kontrollierten Verlängerung des Agnoisten gebremst. Die Anspannung/Kontraktion des Agonisten bezeichnet man dabei als '''exzentrisch''' ("außerhalb der Mitte").
+
+Bei der konzentrischen Kontraktion ist die '''Muskelkraft kleiner''' als die Kraft, die von außen wirkt. 
+
+Die Verlängerung der Muskeln bei exzentrischen Kontraktionen belastet die arbeitenden Muskeln stark und die Wahrscheinlichkeit einer Verletzung ist größer als bei konzentrischer Kontraktion. 
+
+Die exzentrische Kontraktion hilft bei der Kontrolle der Bewegungsgeschwindigkeit, z. B. wenn man eine Treppe hinunter geht und sich der Quadrizeps kontrahiert, um die Bewegung abzubremsen.
+
+Beispiel für Anleitung: "Lass mich deine Hand bitte langsam nach unten ziehen obwohl ich versuche schneller zu ziehen".
+
+'''Merke: exzentrische Kontrkation = bremsende Kontraktion'''  
+
+===== Stabilisierende isotonische Kontraktion ====
+
+Das Ziel der ausführenden Person ist Bewegung zu erzeugen. Die Bewegung wird jedoch von außen verhindert, z. B. durch eine Person, die bei der Übung unterstützt.
+
+Beispiel für Anleitung: "Lass mich deine Hand bitte nicht nach unten ziehen. Du versuchst sogar deine Hand nach oben zu ziehen. Das werde ich aber verhindern, so dass sich die Kräfte genau ausgleichen.".
+
 
 ----
 * [[Muskelspannung]]
