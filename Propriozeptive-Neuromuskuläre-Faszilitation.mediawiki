@@ -3,8 +3,8 @@
 Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
 
 {|
-|Orange
-|Apple
+!Orange
+!Apple
 |-
 |Bread
 |Pie
