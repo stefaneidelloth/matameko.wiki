@@ -3,54 +3,84 @@
 Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
 
 {|
-!Orange
-!Apple
+!
+!Rhythmische Bewegungseinleitung
+!Agonistische Umkehr
+!Antagonistische Umkehr
+!Wiederholte Dehnung bei Bewegungsanfang
+!Wiederholte Dehnung während Bewegung
+!Anspannen & Entspannen
+!Anspannen & Entspannen => Gegenmuskel anspannen
+!Halten & Entspannen
+!Nachbildung
 |-
-|Bread
-|Pie
+|Bewegung starten
+!X
+!
+!
+!X
+!
+!
+!
+!
+!
 |-
-|Butter
-|Ice cream 
-|}
+|Bewegungsablauf lernen
+!X
+!X
+!
+!X
+!X
+!
+!
+!
+!X
+|-
+|Geschwindigkeit
+!X
+!
+!X (dynamic rev)
+!X
+!X
+!
+!
+!
+!
+|-
+|Kraft
+!
+!X
+!X (dynamic rev, rhythm stab, stab rev)
+!X
+!X
+!
+!
+!
+!
+|-
+|Stabilität
+|
+|X
+|X (stab rev, rhy stab)
+|
+|
+|
+|
+|
+|
+|-
+|Koordination und Kontrolle 
+|X
+|X
+|X (dyn rev, stab rev, rhy stab)
+|X
+|
+|
+|
+|
+|X
+|-
 
-1. Initiate motion
-Rhythmic Initiation
-Repeated Stretch from beginning of
-range
-2. Learn a motion
-Rhythmic Initiation
-Combination of Isotonics
-Repeated Stretch from beginning of
-range
-Repeated Stretch through range
-Replication
-3. Change rate of motion
-Rhythmic Initiation
-Dynamic Reversals
-Repeated Stretch from beginning of
-range
-Repeated Stretch through range
-4. Increase strength
-Combination of Isotonics
-Dynamic Reversals
-Rhythmic Stabilization
-Stabilizing Reversals
-Repeated Stretch from beginning of
-range
-Repeated Stretch through range
-5. Increase stability
-Combination of Isotonics
-Stabilizing Reversals
-Rhythmic Stabilization
-6. Increase coordination and control
-Combination of Isotonics
-Rhythmic Initiation
-Dynamic Reversals
-Stabilizing Reversals
-Rhythmic Stabilization
-Repeated Stretch from beginning of
-range
-Replication
 7. Increase endurance
 Dynamic Reversals
 Stabilizing Reversals
@@ -58,7 +88,19 @@ Rhythmic Stabilization
 Repeated Stretch from beginning of
 range
 Repeated Stretch through range
-8. Increase range of motion
+
+| Ausdauer
+|
+|
+|X (dyn rev, stab rev, rhy stab)
+|X
+|X
+|
+|
+|
+|
+|-
+
 Dynamic Reversals
 Stabilizing Reversals
 Rhythmic Stabilization
@@ -66,14 +108,45 @@ Repeated Stretch from beginning of
 range
 Contract-Relax
 Hold-Relax
+
+|Beweglichkeit
+|
+|
+|X (dyn rev, stab rev, rhyt stab)
+|X
+|
+|X
+|
+|X
+|
+|-
 9. Relaxation
 Rhythmic Initiation
 Rhythmic Stabilization
 Hold-Relax
-10. Decrease pain
-Rhythmic Stabilization (or Stabilizing
-Reversals)
-Hold-Relax
+|Entspannung
+|X
+|Agonistische Umkehr
+|X (rhy stab)
+|
+|
+|
+|
+|X
+|
+|-
+| Schmerzen vermindern
+|
+|
+|X (rhyth stab, stab rev)
+|
+|
+|
+|
+|X
+|
+|}
+
 
 * [[Rhythmische Bewegungseinleitung]]
 * [[Agonistische Umkehr]]
