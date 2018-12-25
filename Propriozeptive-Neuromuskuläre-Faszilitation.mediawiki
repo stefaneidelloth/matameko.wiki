@@ -1,4 +1,17 @@
-=== PNF ===
+'''P'''ropriozeptive '''N'''euromuskuläre '''F'''aszilitation (PNF) ist eine Methode um das Bewegungsverhalten zu beeinflussen, siehe auch [[PNF bei Wikipedia|https://de.wikipedia.org/wiki/Propriozeptive_Neuromuskul%C3%A4re_Fazilitation]].
+
+Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
+
+{|
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
 
 1. Initiate motion
 Rhythmic Initiation
