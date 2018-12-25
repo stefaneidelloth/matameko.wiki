@@ -12,4 +12,4 @@ Beispiel für Anleitung: "Bleibe bitte in dieser Stellung und bewege dich nicht.
 
 ----
 * [[Auxotone Kontraktion]]
-* [[Muskelkontraktion|Muskelkontraktion#Kontraktionsarten]]
+* [[Muskelkontraktion#Kontraktionsarten|Muskelkontraktion]]
