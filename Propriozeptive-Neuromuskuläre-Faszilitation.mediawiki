@@ -1,8 +1,8 @@
 '''P'''ropriozeptive '''N'''euromuskuläre '''F'''aszilitation (PNF) ist eine Methode um das Bewegungsverhalten zu beeinflussen, siehe auch [[PNF bei Wikipedia|https://de.wikipedia.org/wiki/Propriozeptive_Neuromuskul%C3%A4re_Fazilitation]].
 
 * [[Rhythmische Bewegungseinleitung]]
-* [[Agonistische Umkehr]]
 * [[Antagonistische Umkehr]]
+* [[Agonistische Umkehr]]
 * [[Wiederholte Dehnung]]
 * [[Anspannen-Entspannen]]
 * [[Halten-Entspannen]]
@@ -16,14 +16,14 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !rowspan="2"|Rhythmische Bewegungs-einleitung
 !rowspan="2"|Halten & Entspannen
 !rowspan="2"|Anspannen & Entspannen
-!rowspan="2"|Agonistische Umkehr (Komb. isot. Bewegungen)
 !colspan="3"|Antagonistische Umkehr
+!rowspan="2"|Agonistische Umkehr (Komb. isot. Bewegungen)
 !colspan="2"|Wiederholte Dehnung
 !rowspan="2"|Nachbildung
 |-
-!Dynamische Umkehr
-!Stabilisierende Umkehr
 !Rhythmische Stabilisierung
+!Stabilisierende Umkehr
+!Dynamische Umkehr
 !Bei Bewegungs-anfang
 !Während Bewegung
 |-
