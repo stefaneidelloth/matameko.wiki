@@ -9,7 +9,7 @@
 * [[Nachbildung]]
 
 
-Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
+Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden:<br> 
 
 {|
 !rowspan="2"|Ziel
@@ -26,6 +26,30 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !Rhythmische Stabilisierung
 !Bei Bewegungs-anfang
 !Während Bewegung
+|-
+|Entspannung
+|X
+|
+|
+|
+|X
+|
+|
+|
+|X
+|
+|-
+| Schmerzen mindern
+|
+|
+| 
+|X
+|X
+|
+|
+|
+|X
+|
 |-
 |Bewegung starten
 |X
@@ -123,29 +147,6 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |X
 |
 |-
-|Entspannung
-|X
-|
-|
-|
-|X
-|
-|
-|
-|X
-|
-|-
-| Schmerzen mindern
-|
-|
-| 
-|X
-|X
-|
-|
-|
-|X
-|
 |}
 
 
