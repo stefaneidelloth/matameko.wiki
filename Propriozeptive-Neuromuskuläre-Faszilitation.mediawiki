@@ -13,21 +13,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !rowspan="2"|Halten & Entspannen
 !rowspan="2"|Nachbildung
 |-
-!
 !Dynamische Umkehr
 !Stabilisierende Umkehr
 !Rhythmische Stabilisierung
-!Wiederholte Dehnung bei Bewegungs-anfang
-!Wiederholte Dehnung während Bewegung
-!Anspannen & Entspannen
-!Halten & Entspannen
-!Nachbildung
-!
-!
-
-!
-!
-!
 |-
 |Bewegung starten
 |X
