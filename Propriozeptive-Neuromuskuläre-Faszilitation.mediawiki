@@ -22,6 +22,8 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |X
 |
 |
+|
+|
 |X
 |
 |
@@ -32,6 +34,8 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |X
 |X
 |
+|
+|
 |X
 |X
 |
@@ -41,7 +45,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Geschwindigkeit
 |X
 |
-|X (dynamic rev)
+|X
+|
+|
 |X
 |X
 |
@@ -51,7 +57,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Kraft
 |
 |X
-|X (dynamic rev, rhythm stab, stab rev)
+|X
+|X
+|X
 |X
 |X
 |
@@ -61,7 +69,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Stabilität
 |
 |X
-|X (stab rev, rhy stab)
+| 
+|X
+|X
 |
 |
 |
@@ -71,7 +81,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Koordination und Kontrolle 
 |X
 |X
-|X (dyn rev, stab rev, rhy stab)
+|X 
+|X
+|X
 |X
 |
 |
@@ -81,7 +93,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 | Ausdauer
 |
 |
-|X (dyn rev, stab rev, rhy stab)
+|X
+|X
+|X
 |X
 |X
 |
@@ -91,7 +105,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Beweglichkeit
 |
 |
-|X (dyn rev, stab rev, rhyt stab)
+|X 
+|X
+|X
 |X
 |
 |X
@@ -101,7 +117,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |Entspannung
 |X
 |
-|X (rhy stab)
+|
+|
+|X
 |
 |
 |
@@ -111,7 +129,9 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 | Schmerzen mindern
 |
 |
-|X (rhyth stab, stab rev)
+| 
+|X
+|X
 |
 |
 |
