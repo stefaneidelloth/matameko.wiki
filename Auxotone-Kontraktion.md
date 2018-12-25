@@ -6,5 +6,5 @@ Negative auxotone Kontraktion: die Spannung sinkt bei der Verkürzung
 '''Merke: auxotone Kontraktion = häufigste, realistische Kontraktion.'''
 
 ----
-* [[Isotone Kontraktion]]
-* [[Muskelkontraktion]]
+* [[Isotonische Kontraktion]]
+* [[Muskelkontraktion|Muskelkontraktion#Kontraktionsarten]]
