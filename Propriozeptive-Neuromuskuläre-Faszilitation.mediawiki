@@ -82,4 +82,4 @@ Hold-Relax
 * [[Anspannen-Entspannen]]
 * [[Anspannen-Entspannen-Gegenmuskel anspannen]]
 * [[Halten-Entspannen]]
-* [[Replikation]]
+* [[Nachbildung]]
