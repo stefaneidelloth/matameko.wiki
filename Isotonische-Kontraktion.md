@@ -14,22 +14,9 @@ Weiter lässt sich unterschieden:
 
 * [[Konzentrische isotonische Kontraktion]]
  
+* [[Exzentrische isotonische Kontraktion]]
 
-===== Exzentrische isotonische Kontraktion =====
-
-Eine Kraft von außen erzeugt die Bewegung. Dabei wird die Bewegung von einer kontrollierten Verlängerung des Agnoisten gebremst. Die Anspannung/Kontraktion des Agonisten bezeichnet man dabei als '''exzentrisch''' ("außerhalb der Mitte").
-
-Bei der konzentrischen Kontraktion ist die '''Muskelkraft kleiner''' als die Kraft, die von außen wirkt. 
-
-Die Verlängerung der Muskeln bei exzentrischen Kontraktionen belastet die arbeitenden Muskeln stark und die Wahrscheinlichkeit einer Verletzung ist größer als bei konzentrischer Kontraktion. 
-
-Die exzentrische Kontraktion hilft bei der Kontrolle der Bewegungsgeschwindigkeit, z. B. wenn man eine Treppe hinunter geht und sich der Quadrizeps kontrahiert, um die Bewegung abzubremsen.
-
-Beispiel für Anleitung: "Lass mich deine Hand bitte langsam nach unten ziehen obwohl ich versuche schneller zu ziehen".
-
-'''Merke: exzentrische Kontrkation = bremsende Kontraktion'''  
-
-===== Stabilisierende isotonische Kontraktion ====
+* [[Stabilisierende isotonische Kontraktion]]
 
 Das Ziel der ausführenden Person ist Bewegung zu erzeugen. Die Bewegung wird jedoch von außen verhindert, z. B. durch eine Person, die bei der Übung unterstützt.
 
