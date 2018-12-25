@@ -3,7 +3,7 @@
 Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
 
 {|
-!
+!rowspan="2"|
 !rowspan="2"|Rhythmische Bewegungs-einleitung
 !rowspan="2"|Agonistische Umkehr
 !colspan="3"|Antagonistische Umkehr
@@ -14,8 +14,6 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !rowspan="2"|Nachbildung
 |-
 !
-!Rhythmische Bewegungs-einleitung
-!Agonistische Umkehr
 !Dynamische Umkehr
 !Stabilisierende Umkehr
 !Rhythmische Stabilisierung
