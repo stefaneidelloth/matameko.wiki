@@ -41,15 +41,15 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |-
 |Beweglichkeit
 |
-|
+|X
 |
 |X 
 |X
 |X
 |X
 |
-|X
-|X
+|
+|
 |-
 | Schmerzen mindern
 |
