@@ -78,3 +78,8 @@ preferred
 When the contraction of the restricting
 (antagonist) muscles is painful or weak,
 use the agonist
+
+----
+
+* [[Antagonistische Umkehr]]
+* [[Propriozeptive Neuromuskuläre Faszilitation]]
