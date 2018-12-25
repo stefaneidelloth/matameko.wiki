@@ -14,11 +14,11 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 {|
 !rowspan="2"|Ziel
 !rowspan="2"|Rhythmische Bewegungs-einleitung
+!rowspan="2"|Halten & Entspannen
 !rowspan="2"|Agonistische Umkehr (Komb. isot. Bewegungen)
 !colspan="3"|Antagonistische Umkehr
 !colspan="2"|Wiederholte Dehnung
 !rowspan="2"|Anspannen & Entspannen
-!rowspan="2"|Halten & Entspannen
 !rowspan="2"|Nachbildung
 |-
 !Dynamische Umkehr
@@ -29,17 +29,18 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |-
 |Entspannung
 |X
-|
-|
-|
 |X
 |
 |
 |
 |X
+|
+|
+|
 |
 |-
 |Beweglichkeit
+|
 |
 |
 |X 
@@ -49,10 +50,10 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |
 |X
 |X
-|
 |-
 | Schmerzen mindern
 |
+|X
 |
 | 
 |X
@@ -60,16 +61,15 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |
 |
 |
-|X
 |
 |-
 |Stabilität
 |
+|
 |X
 | 
 |X
 |X
-|
 |
 |
 |
@@ -77,37 +77,37 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |-
 |Kraft
 |
-|X
-|X
-|X
-|X
-|X
-|X
 |
+|X
+|X
+|X
+|X
+|X
+|X
 |
 |
 |-
 |Geschwindigkeit
 |X
 |
+|
 |X
 |
 |
 |X
 |X
-|
 |
 |
 |-
 | Ausdauer
 |
 |
-|X
-|X
-|X
-|X
-|X
 |
+|X
+|X
+|X
+|X
+|X
 |
 |
 |-
@@ -117,32 +117,32 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |
 |
 |
-|X
 |
+|X
 |
 |
 |
 |-
 |Bewegungs-ablauf lernen
 |X
-|X
-|
-|
 |
 |X
-|X
 |
+|
+|
+|X
+|X
 |
 |X
 |-
 |Koordination und Kontrolle 
 |X
+|
 |X
 |X 
 |X
 |X
 |X
-|
 |
 |
 |X
