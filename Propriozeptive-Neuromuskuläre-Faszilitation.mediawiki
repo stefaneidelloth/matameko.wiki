@@ -5,7 +5,7 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 {|
 !rowspan="2"|Ziel
 !rowspan="2"|Rhythmische Bewegungs-einleitung
-!rowspan="2"|Agonistische Umkehr
+!rowspan="2"|Agonistische Umkehr (Komb. isot. Bewegungen)
 !colspan="3"|Antagonistische Umkehr
 !colspan="2"|Wiederholte Dehnung
 !rowspan="2"|Anspannen & Entspannen
