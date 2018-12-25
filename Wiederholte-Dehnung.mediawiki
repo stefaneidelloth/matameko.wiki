@@ -2,3 +2,7 @@
 ==== Repeated Stretch (Repeated Contraction) ====
 ===== Repeated Stretch from beginning of range =====
 ===== Repeated Stretch through range =====
+
+----
+* [[Nachbildung]]
+* [[Propriozeptive Neuromuskuläre Faszilitation]]
