@@ -1,24 +1,7 @@
 == Massage ==
 == Dehnung & Mobilisierung ==
 
-=== Kontraktionsarten ===
 
-Isotonic (dynamic): The intent of the patient is
-to produce motion.
-Concentric: Shortening of the agonist
-produces motion.
-Eccentric: An outside force, gravity or
-resistance, produces the motion. The
-motion is restrained by the controlled
-lengthening of the agonist.
-
-Stabilizing isotonic: The intent of the
-patient is motion; the motion is prevented
-by an outside force (usually resistance).
-
-Isometric (static): The intent of both the
-patient and the therapist is that no motion
-occurs.
 
  In general, it appears that static stretching is most beneficial for athletes requiring flexibility for their sports (e.g. gymnastics, dance, etc.). Dynamic stretching may be better suited for athletes requiring running or jumping performance30 during their sport such as basketball players or sprinters.
 
