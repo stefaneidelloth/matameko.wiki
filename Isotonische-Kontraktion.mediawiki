@@ -13,7 +13,8 @@ Beispiel: In der Hand ein Gewicht halten, dass durch Anspannung des Bizeps hoch 
 Weiter lässt sich unterschieden:
 
 * [[Konzentrische isotonische Kontraktion]]
- 
 * [[Exzentrische isotonische Kontraktion]]
-
 * [[Stabilisierende isotonische Kontraktion]]
+
+----
+* [[Muskelkontraktion]]
