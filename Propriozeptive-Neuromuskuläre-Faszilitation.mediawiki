@@ -3,7 +3,7 @@
 Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verfolgt werden. 
 
 {|
-!rowspan="2"|
+!rowspan="2"|Ziel
 !rowspan="2"|Rhythmische Bewegungs-einleitung
 !rowspan="2"|Agonistische Umkehr
 !colspan="3"|Antagonistische Umkehr
