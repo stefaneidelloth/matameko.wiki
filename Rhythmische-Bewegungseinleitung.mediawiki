@@ -13,3 +13,7 @@ Th e therapist resists the active movement,
 maintaining the rhythm with the verbal commands.
 To fi nish the patient should make the motion
 independently.
+
+----
+* [[Halten-Entspannen]]
+* [[Propriozeptive Neuromuskuläre Faszilitation]]
