@@ -8,3 +8,7 @@ of successive induction (Sherrington 1961).
 ===== Stabilizing Reversals =====
 
 ===== Rhythmic Stabilization =====
+
+----
+* [[Agonistische Umkehr]]
+* [[Propriozeptive Neuromuskuläre Faszilitation]]
