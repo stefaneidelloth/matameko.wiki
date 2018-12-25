@@ -4,14 +4,32 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 
 {|
 !
+!rowspan="2"|Rhythmische Bewegungs-einleitung
+!rowspan="2"|Agonistische Umkehr
+!colspan="3"|Antagonistische Umkehr
+!rowspan="2"|Wiederholte Dehnung bei Bewegungs-anfang
+!rowspan="2"|Wiederholte Dehnung während Bewegung
+!rowspan="2"|Anspannen & Entspannen
+!rowspan="2"|Halten & Entspannen
+!rowspan="2"|Nachbildung
+|-
+!
 !Rhythmische Bewegungs-einleitung
 !Agonistische Umkehr
-!Antagonistische Umkehr
+!Dynamische Umkehr
+!Stabilisierende Umkehr
+!Rhythmische Stabilisierung
 !Wiederholte Dehnung bei Bewegungs-anfang
 !Wiederholte Dehnung während Bewegung
 !Anspannen & Entspannen
 !Halten & Entspannen
 !Nachbildung
+!
+!
+
+!
+!
+!
 |-
 |Bewegung starten
 |X
@@ -95,7 +113,7 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |-
 |Entspannung
 |X
-|Agonistische Umkehr
+|
 |X (rhy stab)
 |
 |
@@ -103,7 +121,7 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |X
 |
 |-
-| Schmerzen vermindern
+| Schmerzen mindern
 |
 |
 |X (rhyth stab, stab rev)
