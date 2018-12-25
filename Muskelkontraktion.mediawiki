@@ -39,10 +39,11 @@ Siehe auch:
 Je nachdem, ob und wie bei einer Muskelkontraktion Körperteile bewegt werden, können unterschiedliche Arten von Kontraktion unterschieden werden. 
 
 * [[Isometrische Kontraktion]] 
-
 * [[Auxotone Kontraktion]]
-
 * [[Isotonische Kontraktion]]
+** [[Konzentrische isotonische Kontraktion]]
+** [[Exzentrische isotonische Kontraktion]]
+** [[Stabilisierende isotonische Kontraktion]]
 
 
 ----
