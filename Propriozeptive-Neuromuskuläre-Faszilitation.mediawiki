@@ -10,59 +10,53 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !Wiederholte Dehnung bei Bewegungsanfang
 !Wiederholte Dehnung während Bewegung
 !Anspannen & Entspannen
-!Anspannen & Entspannen => Gegenmuskel anspannen
 !Halten & Entspannen
 !Nachbildung
 |-
 |Bewegung starten
-!X
-!
-!
-!X
-!
-!
-!
-!
-!
+|X
+|
+|
+|X
+|
+|
+|
+|
 |-
 |Bewegungsablauf lernen
-!X
-!X
-!
-!X
-!X
-!
-!
-!
-!X
+|X
+|X
+|
+|X
+|X
+|
+|
+|X
 |-
 |Geschwindigkeit
-!X
-!
-!X (dynamic rev)
-!X
-!X
-!
-!
-!
-!
+|X
+|
+|X (dynamic rev)
+|X
+|X
+|
+|
+|
 |-
 |Kraft
-!
-!X
-!X (dynamic rev, rhythm stab, stab rev)
-!X
-!X
-!
-!
-!
-!
+|
+|X
+|X (dynamic rev, rhythm stab, stab rev)
+|X
+|X
+|
+|
+|
 |-
 |Stabilität
 |
 |X
 |X (stab rev, rhy stab)
-|
 |
 |
 |
@@ -131,7 +125,6 @@ Hold-Relax
 |
 |
 |
-|
 |X
 |
 |-
@@ -139,7 +132,6 @@ Hold-Relax
 |
 |
 |X (rhyth stab, stab rev)
-|
 |
 |
 |
