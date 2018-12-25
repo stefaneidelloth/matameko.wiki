@@ -45,8 +45,6 @@ Je nachdem, ob und wie bei einer Muskelkontraktion Körperteile bewegt werden, k
 ** [[Exzentrische isotonische Kontraktion]]
 ** [[Stabilisierende isotonische Kontraktion]]
 
-
 ----
 * [[Muskelspannung]]
 * [[Rückmeldung]]
- 
