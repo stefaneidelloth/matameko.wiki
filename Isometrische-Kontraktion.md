@@ -11,5 +11,5 @@ Beispiel für Anleitung: "Bleibe bitte in dieser Stellung und bewege dich nicht.
 '''Merke: isometische Kontraktion = haltende Kontraktion.'''
 
 ----
-* [[Isotonische Kontraktion]]
-* [[Muskelkontrkation]]
+* [[Auxotone Kontraktion]]
+* [[Muskelkontraktion#Kontraktionsarten]]
