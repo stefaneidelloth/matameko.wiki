@@ -71,18 +71,8 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 |
 |
 |
-|
 |X
 |-
-
-7. Increase endurance
-Dynamic Reversals
-Stabilizing Reversals
-Rhythmic Stabilization
-Repeated Stretch from beginning of
-range
-Repeated Stretch through range
-
 | Ausdauer
 |
 |
@@ -92,17 +82,7 @@ Repeated Stretch through range
 |
 |
 |
-|
 |-
-
-Dynamic Reversals
-Stabilizing Reversals
-Rhythmic Stabilization
-Repeated Stretch from beginning of
-range
-Contract-Relax
-Hold-Relax
-
 |Beweglichkeit
 |
 |
@@ -110,14 +90,9 @@ Hold-Relax
 |X
 |
 |X
-|
 |X
 |
 |-
-9. Relaxation
-Rhythmic Initiation
-Rhythmic Stabilization
-Hold-Relax
 |Entspannung
 |X
 |Agonistische Umkehr
