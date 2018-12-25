@@ -66,3 +66,7 @@ Th e resistance is built up slowly and remains at
 a level below that which causes pain.
 During relaxation the resistance decreases
 slowly.
+
+----
+* [[Anspannen-Entspannen]]
+* [[Propriozeptive Neuromuskuläre Faszilitation]]
