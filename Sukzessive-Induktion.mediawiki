@@ -1,4 +1,4 @@
-Das Prinzipe der "successive induction" nach Sherringtion beschreibt folgendes:
+Das Prinzipe der "successive induction" nach [[Sherrington|https://de.wikipedia.org/wiki/Charles_Scott_Sherrington]] beschreibt folgendes:
 
 Nachdem ein Reflex stattgefunden hat, ist die Aktivierungsschwelle für einen gegensätzlichen Reflex geringer und die Wirkung des gegensätzlichen Reflexes hält länger an. Der Effekt lässt mit der Zeit nach und kann bis zu 5 Minuten andauern:  
 
