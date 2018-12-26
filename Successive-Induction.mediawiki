@@ -1,0 +1,16 @@
+
+Nachdem ein Beuge-Reflex stattgefunden hat, ist die Aktivierungsschwelle für einen Streck-Reflex geringer und die Wirkung des Streck-Reflexes hält länger an. Der Effekt lässt mit der Zeit nach und kann bis zu 5 Minuten andauern.  
+
+Eine etwas andere Definition von "successive induction" ist:
+
+Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels. 
+
+<blockquote>
+Sherringtion, "The interative action of the nervous system"
+
+The other form of spinal induction is what may be termed '''successive induction'''. It is in several ways the reverse of the preceding.
+...
+Thus, if the crossed-extension reflex of the limb of the spinal dog be elicited at regular intervals, say once a minute, by a carefully adjusted electrical stimulus of defined duration and intensity, the resulting reflex movements are repeated each time with much constancy of character, amplitude, and duration. If in one of the intervals a strong prolonged (e. g. 30") flexion-reflex is induced from the limb yielding the extensor-reflex movement, the latter reflex is found intensified after the intercurrent flexion-reflex. The intercalated flexion-reflex lowers the threshold for the aftercoming extension-reflexes, and especially increases their after-discharge. This effect may endure, progressively diminishing, through four or five minutes, as tested by the extensor-reflexes at successive intervals. Now, as we have seen, during the flexion-reflex the extensor arcs were inhibited: after the flexion-reflex these arcs are in this case evidently in a phase of exalted excitability.
+...
+The '''successive induction''' will tend to induce a compensatory reflex, which brings the moving parts back again to the original position of equilibrium.
+</blockquote>
