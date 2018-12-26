@@ -18,7 +18,7 @@ Hier ist eine Übersicht zu den Techniken der PNF und den Zielen, die damit verf
 !colspan="3"|Antagonistische Umkehr
 !rowspan="2"|Agonistische Umkehr (Komb. isot. Bewegungen)
 !colspan="2"|Wiederholte Dehnung
-!rowspan="2"|Nachbildung
+!rowspan="2"|Nachbildung von Bewegungs-abläufen
 |-
 !Rhythmische Stabilisierung
 !Stabilisierende Umkehr
