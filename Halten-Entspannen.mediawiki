@@ -1,71 +1,25 @@
-==== Hold Relax ====
-HR=Hold relax; 
-Isometric Contraction of the muscle through the rotational component of the PNF pattern, followed by stretch
+Hold relax (HR) dient dazu den '''passiven Bewegunsspielraum''' zu erweitern und '''Schmerzen zu mindern'''. 
 
-For increasing range of motion
+Auf eine haltende ([[isometrische|Isometrische Kontraktion]]) Kontraktion des verkürzten oder schmerzenden Muskels folgt eine '''Entspannung''' des Muskels. 
+
+Es gibt eine '''direkte''' und eine '''inderekte'' Variante.
 
 ===== Direkt =====
 
-Th e therapist or patient moves the joint or
-body segment to the end of the passive or
-pain-free range of motion. Active motion is
-preferred. Th e therapist may resist if that does
-not cause pain.
-Note
-If this position is very painful the patient should
-move slightly out of position until it is no longer
-painful.
+Du bewegst das Gelenk oder Körperteil ans Ende des passiven Bewegungsspielraums. Wenn die Übungspartnerin die Bewegung selbst ausführen kann, ist das noch besser. Dabei im schmerzfreien Bereich bleiben. Wenn es nicht weh tut, darfst du bei der Bewegung etwas Widerstand geben. 
 
+Dann bittest du die Partnerin den Muskel für mindestens 5 Sekunden anzuspannen. Der Widerstand wird langsam erhöht. 
+Weder du noch die Partnerin hat dabei die Absicht eine Bewegung auszuführen.
 
-Th e therapist asks for an isometric contraction
-of the restricting muscle or pattern (antagonists)
-with emphasis on rotation. (Th e authors
-feel that the contraction should be maintained
-for at least 5–8 seconds)
-Th e resistance is increased slowly.
-No motion is intended by either the patient or
-the therapist.
-Aft er holding the contraction for enough time
-the therapist asks the patient to relax.
-Both the therapist and the patient relax gradually.
+Nachdem die Muskelanspannung lange genug gehalten wurde, bittest du die Partnerin den Muskel zu entspannen; nach und nach lässt dein Widerstand nach und ihr entspannt euch beide.    
 
-Th e joint or body part is repositioned either
-actively or passively to the new limit of range.
-Active motion is preferred if it is pain-free. Th e
-motion may be resisted if that does not cause
-pain.
-Repeat all steps in the new limit of range.
-
-
-For decreasing pain
-Th e patient is in a position of comfort
-Th e therapist resists an isometric contraction
-of muscles aff ecting the painful segment
-Points to Remember
-The patient’s active motion is always
-preferred
-Both the therapist and the patient must
-relax
-
+Wiederhole nun alles von vorne. Das Gelenk oder Körperteil wird neu positioniert, wobei der neue Bewegungsspielraum genutzt wird. Eine aktive Bewegung der Partnerin ist dabei wieder bevorzugt, insofern sie schmerzfrei ist. Wenn es nicht weh tut, darfst du bei der Bewegung auch etwas Widerstand geben. 
+ 
 ====== Indirekt ======
 
-In the indirect treatment with Hold-Relax you resist
-the synergists of the shortened or painful muscles
-and not the painful muscles or painful motion.
-If that still causes pain, resist the synergistic muscles
-of the opposite pattern instead (. Fig. 3.7 b).
-Indication
-When the contraction of the restricted muscles
-is too painful.
-Description
-Th e patient is in a position of comfort.
-Th e therapist resists isometric contractions of
-synergistic muscles distant from the painful
-segment.
-Th e resistance is built up slowly and remains at
-a level below that which causes pain.
-During relaxation the resistance decreases
-slowly.
+Wenn die Anspannung des Zielmuskel zu schmerzhaft wäre, kann er auch indirekt beeinflusst werden. Dazu wird Hold relax mit einem etwas entfernten Muskel ausgeführt, der das gleiche Bewegungsmuster unterstützt (=[[Synergist|https://de.wikipedia.org/wiki/Synergist_(Muskel)]]). 
+
+Wenn auch das nicht möglich ist, kann noch indirekter geübt werden: mit einem Synergist der Gegenbewegung.   
 
 Siehe auch:
 
