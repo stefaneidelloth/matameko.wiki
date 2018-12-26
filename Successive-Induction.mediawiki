@@ -6,7 +6,7 @@ Eine etwas andere Definition von "successive induction" ist:
 Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels. 
 
 <blockquote>
-Sherringtion, "The interative action of the nervous system"
+Sherringtion, "The interative action of the nervous system"<br><br>
 
 The other form of spinal induction is what may be termed '''successive induction'''. It is in several ways the reverse of the preceding.
 ...
