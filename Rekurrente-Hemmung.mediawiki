@@ -9,5 +9,5 @@ Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wund
 Die rekurrente Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
 
 ----
-* [[Koaktivierung von Beuger und Strecker]]
+* [[Sukzessive Induktion]]
 * [[Kleine Regelkreise]]
