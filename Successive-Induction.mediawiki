@@ -14,6 +14,6 @@ Mit anderen Worten:
 
 Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt verschwindet die Hemmung wieder. '''Nach der Entspannung ist die Kontraktion des Gegenmuskels gebahnt/verstärkt'''. 
 
-Manchmal wird mit "successive induction" auch nur eine Bewegungssquenz beschrieben:
+Manchmal wird mit "successive induction" auch nur eine '''Bewegungssquenz''' beschrieben:
 
 Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels. 
