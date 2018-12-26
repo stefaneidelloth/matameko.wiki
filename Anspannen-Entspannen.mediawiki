@@ -1,6 +1,6 @@
 Contract Relax (CR) dient dazu, den '''passiven Bewegungsspielraum''' zu vergrößern. 
 
-Auf eine bewegende ([[Konzentrische isotonische Kontraktion|konzentrisch isotonische]]), spiralförmige Kontraktion des verkürzten Muskels folgt eine Entspannung des Muskels und eine Bewegung in den erweiterten Bewegungsspielraum.
+Auf eine bewegende ([[Konzentrische isotonische Kontraktion|konzentrisch isotonische]]), spiralförmige Kontraktion des verkürzten Muskels folgt eine Entspannung des verkürzten  Muskels und eine Bewegung in den erweiterten Bewegungsspielraum.
 
 Es gibt eine '''direkte''', eine '''indirekte''' und eine '''kombinierte''' Variante. 
 
