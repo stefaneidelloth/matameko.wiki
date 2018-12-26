@@ -13,6 +13,7 @@ Bei einem erweitertem Beispiel wird das '''Muskelpaar''' aus Beuger und Strecker
 * [[Beeinflussung der Sollwerte]]
 * [[Meldung ans Gehirn]] 
 * [[Rekurrente Hemmung]]
+* [[Sukzessive Induktion]]
 * [[Koaktivierung von Beuger und Strecker]]
 
 Zusätzliche Themen:<br><br>
