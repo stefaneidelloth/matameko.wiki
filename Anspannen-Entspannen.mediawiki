@@ -1,13 +1,14 @@
-Contract Relax (CR) dient dazu, den passiven Bewegungsspielraum zu vergrößern. 
+Contract Relax (CR) dient dazu, den '''passiven Bewegungsspielraum''' zu vergrößern. 
 
+Auf eine bewegende ([[isotonische|Isotonische Kontraktion]]), spiralförmige Kontraktion des verkürzten Muskels folgt eine Entspannung des Muskels und eine Bewegung in den erweiterten Bewegungsspielraum.
 
+Es gibt eine '''direkte''', eine '''indirekte''' und eine '''kombinierte''' Variante. Wenn sowohl der verkürzte Muskel (wird bei PNF oft als Antagonist bezeichnet) als auch danach sein Gegenmuskel (Agonist) kontrahiert werden, spricht man von CRAC: '''C'''ontract '''R'''elax - '''A'''gonist Contract. (Je nachdem, welcher Muskel als Agonist und welcher als Antagonist bezeichnet wird, taucht auch die Bezeichnung "Contract Relax Antagonist Contract" auf.)
 
-Isotonic Contraction of the muscle through its spiral-diagonal PNF pattern, followed by stretch
+Siehe auch:
 
-Increased passive range of motion
+* https://www.youtube.com/watch?v=L6YDDWdarSk
 
-Resisted isotonic contraction of the restricting muscles (antagonists) followed by relaxation and movement
-into the increased range.
+== Direkt == 
 
 The therapist or the patient moves the joint or body segment to the end of the passive range of motion. 
 Active motion or motion against a little resistance is preferred.
@@ -58,11 +59,7 @@ rotation. “Squeeze my hand and pull your
 arm down and across. Keep turning your
 hand down.”
 
-==== Contract Relax - Agonist Contract ====
-
-CRAC= Contract relax, agonist contract; 
-
-Contraction of the muscle through its spiral-diagonal PNF pattern, followed by contraction of opposite muscle to stretch target muscle
+== Indirekt ===
 
 Th e technique uses contraction of the agonistic
 muscles instead of the shortened muscles.
@@ -79,9 +76,13 @@ When the contraction of the restricting
 (antagonist) muscles is painful or weak,
 use the agonist
 
-Siehe auch:
+== Kombiniert ==
 
-* https://www.youtube.com/watch?v=L6YDDWdarSk
+==== Contract Relax - Agonist Contract ====
+
+Anspannung des verkürzten Muskels, während er eine spiralige Bewegung ausführt. Danach Anspannung des Gegenmuskels um den Zielmuskel zu dehnen.
+
+
 
 ----
 
