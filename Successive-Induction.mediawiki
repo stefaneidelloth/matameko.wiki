@@ -3,7 +3,7 @@ Nachdem ein Beuge-Reflex stattgefunden hat, ist die Aktivierungsschwelle für ei
 </blockquote>
 
 <blockquote>
-Maximale Kontraktion eines Muskels hemmt den Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt verschwindet die Hemmung. '''Danach wird die Bewegung des Gegenmuskels gebahnt/verstärkt'''. 
+Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt verschwindet die Hemmung wieder. '''Danach wird die Kontraktion des Gegenmuskels gebahnt/verstärkt'''. 
 </blockquote>
 
 <blockquote>
