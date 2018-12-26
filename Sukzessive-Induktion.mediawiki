@@ -18,4 +18,8 @@ Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Rez
 
 Manchmal wird mit "successive induction" auch nur eine '''Bewegungssquenz''' beschrieben:
 
-Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels. 
+Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels.
+
+----
+* [[Koaktivierung von Beuger und Strecker]]
+* [[Kleine Regelkreise]] 
