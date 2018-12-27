@@ -14,7 +14,7 @@ Wiederholt die abwechselnden Anspannungen sooft ihr möchtet.
 
 Wenn es euch vor allem um eine verbesserte Beweglichkeit geht, kannst du die Partnerin nach der Stabilisierung bitten, sich weiter in den eingeschränkten Bereich zu bewegen.   
 
-Siehe auch: https://www.youtube.com/watch?v=LXDbHgkCNKo
+Siehe auch: https://www.youtube.com/watch?v=8oahx1SDeIA
 
 ----
 * [[Antagonistische Umkehr]]
