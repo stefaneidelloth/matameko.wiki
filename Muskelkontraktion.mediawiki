@@ -1,6 +1,12 @@
 * [[Kontraktion einzelner Muskelfasern]]
 * [[Kontraktion mehrerer Muskelfasern]]
 * [[Kontraktionsarten]]
+** [[Isometrische Kontraktion]] 
+** [[Auxotone Kontraktion]]
+** [[Isotonische Kontraktion]]
+*** [[Konzentrische isotonische Kontraktion]]
+*** [[Exzentrische isotonische Kontraktion]]
+*** [[Stabilisierende isotonische Kontraktion]]
 
 ----
 * [[Muskelspannung]]
