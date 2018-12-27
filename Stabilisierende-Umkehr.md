@@ -1,6 +1,6 @@
 Bei den "Stabilizing Reversals" wird eine sehr kleine Hin- und Herbewegung gegen Widerstand ausgeführt ([[Stabilisierende isotonische Kontraktion]]). Damit wird die  Stabilität und die Koordination zwischen Agonist und Antagonist verbessert. 
 
-Du bittest die Parnerin, deine Kraft auszugleichen und drückst mit beiden Händen in eine Richtung. Dabei erlaubst du nur sehr wenig Bewegung. Lass zuerst ihre stärkere Muskelgruppe anspannen.
+Du bittest die Parnerin, deine Kraft auszugleichen und drückst mit beiden Händen in eine Richtung. Dabei '''erlaubst du nur sehr wenig Bewegung'''. Lass zuerst ihre stärkere Muskelgruppe anspannen.
 
 Nachdem sie deine Kraft ganz ausgeglichen hat, führst du sie mit einer Hand in die Gegenbewegung. Die zweite Hand gibt dabei noch Stabilität.
 
