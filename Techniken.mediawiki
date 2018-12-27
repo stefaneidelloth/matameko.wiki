@@ -3,12 +3,13 @@
 * [[Reiben]] (Friktion)
 * [[Klopfen]] (Tabotement, Perkussion, Trommeln, Schlagen, Hacken, Tippen)
 
-* [[Drücken]] (Berühren, Hand auflegen, Lehnen, Einsinken, Pressen, Treten, Fixieren, Approximation)
+* [[Drücken]] (Berühren, Hand auflegen, Lehnen, Einsinken, Pressen, Treten, Approximation)
 * [[Dehnen]] (Stretchen, Ziehen, Traktion, Heben)
 * [[Vibrieren]]
 * [[Rollen]]
 * [[Schieben]]
 * [[Mobilisieren]] (Bewegen, Schütteln, Wiegen, Wackeln, Rotieren, Verdrehen, Schnippen, Beugen, Strecken)
+* [[Fixieren]]
 * [[Muskelkontraktion]]
 
 * [[Kombinierte Techniken]]
