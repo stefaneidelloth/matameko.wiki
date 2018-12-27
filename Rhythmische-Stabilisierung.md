@@ -12,6 +12,8 @@ Die neue Kraft nimmt langsam zu. Nachdem die Partnerin darauf reagiert hat nimms
 
 Wiederholt die abwechselnden Anspannungen sooft ihr möchtet.
 
+Bei "Rhythmic Stabilization" forderst du die Partnerin dazu auf, sich nicht zu bewegen ("Bleib hier. Versuche dich nicht zu bewegen"). Im Unterschied dazu wird bei "Stabilizing Reversals" Bewegung gefordert ("Versuche deinen Arm nach oben zu bewegen.").
+
 Wenn es euch vor allem um eine verbesserte Beweglichkeit geht, kannst du die Partnerin nach der Stabilisierung bitten, sich weiter in den eingeschränkten Bereich zu bewegen.   
 
 Siehe auch: https://www.youtube.com/watch?v=8oahx1SDeIA
