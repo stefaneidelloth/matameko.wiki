@@ -5,6 +5,8 @@
 
 In general, it appears that static stretching is most beneficial for athletes requiring flexibility for their sports (e.g. gymnastics, dance, etc.). Dynamic stretching may be better suited for athletes requiring running or jumping performance30 during their sport such as basketball players or sprinters.
 
+Both static and dynamic stretching appear equally effective at improving ROM acutely or over time with training.54–57 Several authors have found no improvement in performance when comparing static and dynamic stretching.55,58–61 In contrast to static stretching, dynamic stretching is not associated with strength or performance deficits, and actually has been shown to improve dynamometer-measured power27,62 as well as jumping and running performance.
+
 Stretching has not been shown to be effective at reducing the incidence of overall injuries.88 While there is some evidence of stretching reducing musculotendinous injuries,88 more evidence is needed to determine if stretching programs alone can reduce muscular injuries.3
 
 
