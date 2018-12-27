@@ -1,4 +1,9 @@
- In general, it appears that static stretching is most beneficial for athletes requiring flexibility for their sports (e.g. gymnastics, dance, etc.). Dynamic stretching may be better suited for athletes requiring running or jumping performance30 during their sport such as basketball players or sprinters.
+* [[Statisches Dehnen]]
+
+* [[Dynamisches Dehnen]]
+
+
+In general, it appears that static stretching is most beneficial for athletes requiring flexibility for their sports (e.g. gymnastics, dance, etc.). Dynamic stretching may be better suited for athletes requiring running or jumping performance30 during their sport such as basketball players or sprinters.
 
 Stretching has not been shown to be effective at reducing the incidence of overall injuries.88 While there is some evidence of stretching reducing musculotendinous injuries,88 more evidence is needed to determine if stretching programs alone can reduce muscular injuries.3
 
@@ -7,11 +12,7 @@ A pre-stretch contraction has been associated with greater acute gains in ROM co
 
  the effectiveness of type of stretching seems to be related to age and sex: men and older adults under 65 years respond better to contract-relax stretching, while women and older adults over 65 benefit more from static stretching.
 
-=== Statisches Dehnen ===
 
-Static stretching is effective at increasing ROM. The greatest change in ROM with a static stretch occurs between 15 and 30 seconds;13,14 most authors suggest that 10 to 30 seconds is sufficient for increasing flexibility.14–17 In addition, no increase in muscle elongation occurs after 2 to 4 repetitions.18
-
-Unfortunately, however, static stretching as part of a warm-up immediately prior to exercise has been shown detrimental to dynamometer-measured muscle strength19–29 and performance in running and jumping.30–39 The loss of strength resulting from acute static stretching has been termed, “stretch-induced strength loss.”3 The specific causes for this type of stretch induced loss in strength is not clear; some suggest neural factors,31,40 while others suggest mechanical factors.19,23 Furthermore, the strength loss may be related to the length of the muscle at the time of testing23 or the duration of the stretch.25 Interestingly, a maximal contraction of the muscle being stretched before static stretching may decrease stretch-induced strength loss.41
 
 === Dynamisches Dehnen ===
 
@@ -40,3 +41,39 @@ Interestingly, electromyographic (EMG) studies have shown that muscle activation
 Some researchers suggest that Hoffman reflexes (H-reflexes) are depressed with a pre-contraction stretch.45,53 The H-reflex is an EMG measurement of the level of excitability of a muscle: lower H-reflexes are associated with lower excitability. 
 
 It is possible that the lowered excitability levels may allow muscle to relax through the gamma motor neuron system despite an increased activation through the alpha system. Obviously, more research is needed to investigate these neurological effects of pre-contraction stretching. 
+
+=== Weitere Techniken ===
+
+==== Sherrington I ====
+
+Sherringtion I ist eine Dehntechnik über Ermüdung der Antagonisten: an die Anspannung des antagonistischen
+ Muskels am Bewegungsende anschließende Entspannung, dann aktiv oder passiv weiter in die eingeschränkte 
+ Richtung bewegen; dient der Bewegungserweiterung bei eingeschränkter Beweglichkeit.
+
+==== Sherringtion II ====
+
+Sherrington 2 ist eine Dehntechnik über Reziproke Hemmung: an die statische Anspannung des
+ Agonisten am Bewegungsende anschließende Weiterbewegung in die gewünschte Richtung durch 
+ nachlassenden Widerstand des Therapeuten; dient der Bewegungserweiterung durch Tonussenkung 
+ der Antagonisten bei eingeschränkter Beweglichkeit.
+
+
+==== Post-isometric relaxation ====
+
+PIR= Post-isometric relaxation; 
+
+This type of technique uses a much smaller amount of muscle contraction (25%) followed by a stretch.
+
+PIR (Postisometrische Relaxation) wird zur Dehnung verkürzter Muskeln eingesetzt. Hierbei werden die intrafusalen 
+Spindelfasern "ausgetrickst" und es entsteht keine Gegenspannung durch die belastungsabhängige, muskuläre Refraktärzeit.
+Zunächst wird der Muskel im entspannten Zustand durch eine von außen auf ihn einwirkende Kraft gedehnt, z.B.
+ durch einen Trainingspartner oder mit dem eigenen Körpergewicht gegen den Erdboden, eine Wand oder ähnliches.
+ Die Stellung, in der zunächst keine weitere Dehnung mehr möglich zu sein scheint, wird nun etwa 30 Sekunden gehalten.
+ Dabei wird jedoch der Muskel mit maximal 90% der Kraft angespannt. Der Muskel wird schließlich wieder entspannt
+ und sofort weitergedehnt, was nun wieder leicht möglich ist.
+
+==== Post-facilitation stretching ====
+
+Post-facilitation stretch (PFS) is a technique developed by Dr. Vladimir Janda that involves a maximal contraction of the muscle at mid-range (Figure 5) with a rapid movement to maximal length followed by a 15-second static stretch
+
+PFS=Post-facilitation stretching, 
