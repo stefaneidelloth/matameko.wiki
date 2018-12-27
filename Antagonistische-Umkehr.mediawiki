@@ -4,7 +4,7 @@ Bei der Methode "Reversal of antagonists" werden in der PNF drei Techniken unter
 * [[Stabilisierende Umkehr]]
 * [[Rhythmische Stabilisierung]]
 
-"Reversal of antagonists" basiert auf [[Sukzessive Induktion]], einem Prinzip nach Sherrington.
+"Reversal of antagonists" basiert auf [[Sukzessive Induktion]], einem Prinzip nach [[Sherrington|https://en.wikipedia.org/wiki/Charles_Scott_Sherrington]].
 ----
 * [[Agonistische Umkehr]]
 * [[Propriozeptive Neuromuskuläre Faszilitation]]
