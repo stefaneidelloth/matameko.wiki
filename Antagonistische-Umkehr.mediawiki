@@ -1,12 +1,10 @@
-"Reversal of antagonists" basiert auf [[Sukzessive Induktion]], einem Prinzip nach Sherrington.
-
 Bei der Methode "Reversal of antagonists" werden in der PNF drei Techniken unterschieden: 
 
 * [[Dynamische Umkehr]]
 * [[Stabilisierende Umkehr]]
 * [[Rhythmische Stabilisierung]]
 
-
+"Reversal of antagonists" basiert auf [[Sukzessive Induktion]], einem Prinzip nach Sherrington.
 ----
 * [[Agonistische Umkehr]]
 * [[Propriozeptive Neuromuskuläre Faszilitation]]
