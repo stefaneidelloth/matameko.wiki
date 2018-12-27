@@ -10,41 +10,7 @@
 
 * [[Propriozeptive Neuromuskuläre Faszilitation]]
 
-=== Weitere Techniken ===
 
-==== Sherrington I ====
-
-Sherringtion I ist eine Dehntechnik über Ermüdung der Antagonisten: an die Anspannung des antagonistischen
- Muskels am Bewegungsende anschließende Entspannung, dann aktiv oder passiv weiter in die eingeschränkte 
- Richtung bewegen; dient der Bewegungserweiterung bei eingeschränkter Beweglichkeit.
-
-==== Sherringtion II ====
-
-Sherrington 2 ist eine Dehntechnik über Reziproke Hemmung: an die statische Anspannung des
- Agonisten am Bewegungsende anschließende Weiterbewegung in die gewünschte Richtung durch 
- nachlassenden Widerstand des Therapeuten; dient der Bewegungserweiterung durch Tonussenkung 
- der Antagonisten bei eingeschränkter Beweglichkeit.
-
-
-==== Post-isometric relaxation ====
-
-PIR= Post-isometric relaxation; 
-
-This type of technique uses a much smaller amount of muscle contraction (25%) followed by a stretch.
-
-PIR (Postisometrische Relaxation) wird zur Dehnung verkürzter Muskeln eingesetzt. Hierbei werden die intrafusalen 
-Spindelfasern "ausgetrickst" und es entsteht keine Gegenspannung durch die belastungsabhängige, muskuläre Refraktärzeit.
-Zunächst wird der Muskel im entspannten Zustand durch eine von außen auf ihn einwirkende Kraft gedehnt, z.B.
- durch einen Trainingspartner oder mit dem eigenen Körpergewicht gegen den Erdboden, eine Wand oder ähnliches.
- Die Stellung, in der zunächst keine weitere Dehnung mehr möglich zu sein scheint, wird nun etwa 30 Sekunden gehalten.
- Dabei wird jedoch der Muskel mit maximal 90% der Kraft angespannt. Der Muskel wird schließlich wieder entspannt
- und sofort weitergedehnt, was nun wieder leicht möglich ist.
-
-==== Post-facilitation stretching ====
-
-Post-facilitation stretch (PFS) is a technique developed by Dr. Vladimir Janda that involves a maximal contraction of the muscle at mid-range (Figure 5) with a rapid movement to maximal length followed by a 15-second static stretch
-
-PFS=Post-facilitation stretching, 
 
 ==== Medical exercise therapy ====
 
