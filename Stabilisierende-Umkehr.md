@@ -7,7 +7,7 @@ Nachdem sie deine Kraft ganz ausgeglichen hat bewegst du eine Hand und kehrst di
 Nachdem sie auf die neue Richtung reagiert hast bewegst du die andere Hand um für die neue Richtung Widerstand zu geben.
 
 Siehe auch:
-* https://www.youtube.com/watch?v=QyBT8lcVwp0 (ab 2:20)
+* https://www.youtube.com/watch?v=AmDdTawR8TM
 
 ----
 * [[Rhythmische Stabilisierung]]
