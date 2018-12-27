@@ -1,14 +1,14 @@
 * [[Streichen]] (Effleurage)
 * [[Kneten]] (Pettrisage, Greifen, Kneifen, Quetschen)
 * [[Reiben]] (Friktion)
-* [[Klopfen]] (Tabotement, Perkussion, Trommeln)
+* [[Klopfen]] (Tabotement, Perkussion, Trommeln, Schlagen, Hacken, Tippen)
 
-* [[Dehnen]] (Stretchen, Ziehen, Heben)
+* [[Drücken]] (Berühren, Hand auflegen, Lehnen, Einsinken, Pressen, Treten, Fixieren, Approximation)
+* [[Dehnen]] (Stretchen, Ziehen, Traktion, Heben)
 * [[Vibrieren]]
 * [[Rollen]]
-* [[Drücken]] (Lehnen, Pressen, Einsinken, Treten)
 * [[Schieben]]
-* [[Mobilisieren]] (Bewegen, Schütteln, Wiegen, Wackeln, Rotieren, Verdrehen, Schnippen)
+* [[Mobilisieren]] (Bewegen, Schütteln, Wiegen, Wackeln, Rotieren, Verdrehen, Schnippen, Beugen, Strecken)
 * [[Muskelkontraktion]]
 
 * [[Kombinierte Techniken]]
