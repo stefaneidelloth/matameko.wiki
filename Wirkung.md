@@ -1,5 +1,5 @@
 Massage ist ein komplexes Geschehen. Die Wirkungen von Massagen sind vielfältig. Das beschreibt
-folgendes Zitat aus [[Hoffa-Gocht-Storck: "Technik der Massage"|http://www.bookbutler.de/search?author=Dr.+med.+Hans+-+Joachim+L%C3%BCdke]] ganz gut: 
+folgendes Zitat aus [[Hoffa, Gocht, Storck, Lüdke: "Technik der Massage"|http://www.bookbutler.de/search?author=Dr.+med.+Hans+-+Joachim+L%C3%BCdke]] ganz gut: 
 
 >Wenn wir im folgendem diesem Gewalt antun müssen, es zerlegen und nacheinander einzelne Teilwirkungen
 >zur Besprechung herausgreifen, so tun wir das nur, weil wir anders die Wirkungen nicht verstehen können.
