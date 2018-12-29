@@ -1,5 +1,5 @@
 Massage ist ein komplexes Geschehen. Die Wirkungen von Massagen sind vielfältig. Das beschreibt
-folgendes Zitat: 
+folgendes Zitat ganz gut: 
 
 >Wenn wir im folgendem diesem Gewalt antun müssen, es zerlegen und nacheinander einzelne Teilwirkungen
 >zur Besprechung herausgreifen, so tun wir das nur, weil wir anders die Wirkungen nicht verstehen können.
