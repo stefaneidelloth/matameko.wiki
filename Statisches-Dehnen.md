@@ -1,3 +1,13 @@
-Static stretching is effective at increasing ROM. The greatest change in ROM with a static stretch occurs between 15 and 30 seconds;13,14 most authors suggest that 10 to 30 seconds is sufficient for increasing flexibility.14–17 In addition, no increase in muscle elongation occurs after 2 to 4 repetitions.18
+Statisches Dehnen ist die traditionellste und am meisten verbreitete Form des Dehnens. Eine bestimmte '''Position''', bei der ein Muskel unter Spannung steht, wird '''für eine Weile gehalten'''. Nachdem ein "Dehngefühl" aufgetreten ist, macht man eine Pause und geht dann wieder in die Dehnposition. 
 
-Unfortunately, however, static stretching as part of a warm-up immediately prior to exercise has been shown detrimental to dynamometer-measured muscle strength19–29 and performance in running and jumping.30–39 The loss of strength resulting from acute static stretching has been termed, “stretch-induced strength loss.”3 The specific causes for this type of stretch induced loss in strength is not clear; some suggest neural factors,31,40 while others suggest mechanical factors.19,23 Furthermore, the strength loss may be related to the length of the muscle at the time of testing23 or the duration of the stretch.25 Interestingly, a maximal contraction of the muscle being stretched before static stretching may decrease stretch-induced strength loss.41
+Beim aktiven statischen Dehnen wird die Dehnung von der Person selbst ausgeführt. Bei einer passiven statischen Dehnung wirkt z. B. ein Übungspartner von außen auf das gedehnte Körperteil ein. 
+
+Statisches Dehnen verbessert den Bewegungsspielraum. Die größte Verbesserung tritt nach einer '''Dauer von 15 bis 30 Sekunden''' ein. Nach '''2 bis 4 Wiederholungen''' wird keine weitere Verbesserung der Beweglichkeit erreicht. 
+
+Statisches Dehnen als Teil des Aufwärmtrainings direkt vor einer sportlichen Aktivität wirkt sich '''negativ''' auf die Muskelkraft und die Leistung beim Laufen oder Springen aus ("stretch-induced strength loss"). Die Ursachen dafür sind nicht geklärt. Manche vermuten neurale, andere mechanische Ursachen. Eine maximale Muskelkontrkation vor der statischen Dehnung kann den Effekt eventuell abmindern.  
+
+Quelle: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
+
+----
+* [[Dynamisches Dehnen]]
+* [[Dehnen]]
