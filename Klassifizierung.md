@@ -28,6 +28,8 @@ d) auf sonstige Strukturen
 
 Es ist nicht möglich, eine Wirkung **isoliert** zu erzielen. Es ist allerdings möglich, durch **geeignete Handgriffe eine Wirkung besonders zu betonen**. 
 
+Quelle: [[Hoffa, Gocht, Storck, Lüdke: "Technik der Massage"|http://www.bookbutler.de/search?author=Dr.+med.+Hans+-+Joachim+L%C3%BCdke]]
+
 ----
 
 * [[Wirkung]]
