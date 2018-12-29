@@ -1,6 +1,6 @@
 == Einfluss der Muskelspindeln ==
 
-Wir setzen das [[Wie wir Bücher halten|Beispiel mit dem Buch]] fort: jetzt legt jemand ein '''weiteres Buch''' auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''Muskelspindeln werden gedehnt'''. Die Dehnung '''aktiviert die Muskelspindeln'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
+Wir setzen das [[Wie wir Bücher halten|Beispiel mit dem Buch]] fort: jetzt legt jemand ein '''weiteres Buch''' auf deine Hand. Der Unterarm sinkt leicht nach unten. Die Muskelfasern der Beuge-Muskulatur und die darin eingebetteten '''[[Muskelspindeln]] werden gedehnt'''. Die Dehnung '''aktiviert die Muskelspindeln'''. Über den Ausgang jeder erregten Muskelspindel wird erhöhte Aktivität an das zugehörige α-Neuron gemeldet. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Dehnungsreflex.png">
 
