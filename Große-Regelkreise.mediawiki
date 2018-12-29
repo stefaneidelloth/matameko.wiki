@@ -1,6 +1,6 @@
 Wie schon unter [[Kleine Regelkreise]] beschrieben, stellen die γ-Neurone den Sollwert für die Muskelspindeln ein. Das '''Eingangssignal für die γ-Neurone ist im Rückenmark vielfältig verschaltet''', sowohl mit den Signalen innerhalb eines Rückenmark-Segments als auch mit Signalen des Nervensystems auf "höheren Ebenen" und dem Gehirn. 
 
-Schema nach Hoffa-Gocht-Storck: "Technik der Massage" (etwas abgewandelt):
+Schema nach Hoffa, Gocht, Storck, Lüdke: "Technik der Massage" (etwas abgewandelt):
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Grosser_Regelkreis.png"><br>
 
 == Beeinflussung des Sollwertes ==
