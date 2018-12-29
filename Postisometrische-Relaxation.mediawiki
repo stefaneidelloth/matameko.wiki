@@ -6,13 +6,15 @@ Zunächst wird der Muskel im entspannten Zustand sanft durch eine von außen auf
 durch einen Trainingspartner oder mit dem eigenen Körpergewicht gegen den Erdboden, eine Wand oder ähnliches.
 
 Die Stellung, in der zunächst keine weitere Dehnung mehr möglich zu sein scheint, wird nun etwa 30 Sekunden gehalten.
-Dabei wird der Muskel mit geringer Kraft (25 %) gegen minimalen Widerstand angespannt, ohne ihn bewegen zu wollen ([[Isometrische Kontraktion]]). 
+Dabei wird der Muskel mit geringer Kraft (< 25 %) gegen minimalen Widerstand angespannt, ohne ihn bewegen zu wollen ([[Isometrische Kontraktion]]). 
 
 Der Muskel wird schließlich wieder entspannt. Er weist kurzfristig eine geringere Grundspannung als vor der Kontraktion auf. Die geringere Grundspannung wird sofort genutzt, um das Körperteil weiter in den neu erschlossenen Bewegungsspielraum zu bewegen.   
 
 Das wird so lange widerholt, bis der Bewegungsspielraum nicht mehr erweitert wird. 
 
-Siehe auch: https://de.wikipedia.org/wiki/Postisometrische_Relaxation
+Siehe auch: 
+* https://de.wikipedia.org/wiki/Postisometrische_Relaxation
+* https://www.physio-pedia.com/Muscle_Energy_Technique
 
 ----
 * [[Kombinierte Techniken]]
