@@ -32,6 +32,5 @@ Quelle: [[Hoffa, Gocht, Storck, Lüdke: "Technik der Massage"|http://www.bookbut
 
 ----
 
-* [[Wirkung]]
 * [[Wirkmechanismen]]
-* [[Muskelspannung]]
+* [[Wirkung]]
