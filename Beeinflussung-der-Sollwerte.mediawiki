@@ -1,6 +1,6 @@
-Die γ-Neurone geben den Sollwert für die Muskelspindeln vor. 
+Die γ-Neuronen geben den Sollwert für die Muskelspindeln vor. 
 
-Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck '''hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten'''. 
+Nach dem Schema aus "Technik der Massage" von Hoffa, Gocht, Storck, Lüdke '''hemmt das Ausgangssignal der Muskelspindel sowohl das eigene γ-Neuron als auch das γ-Neuron des Antagonisten'''. 
 
 Das '''Ausgangssignal des Golgi-Sehnenorgans erhöht die Aktivität des γ-Neurons des Antagonisten'''. 
 
