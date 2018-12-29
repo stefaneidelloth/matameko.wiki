@@ -19,7 +19,7 @@ Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''D
 
 Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch durch die [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] erfasst. Allerdings ist das zugehörige Ausgangssignal für unser Beispiel momentan noch nicht so wichtig. Die Muskelspindeln und die Golgi-Sehnenorgane sind nur für kurze Zeit gleichzeitig aktiv. Die verstärkte Kontraktion entlastet die Muskelspindeln schnell wieder und die Aktivität der Golgi-Sehnenorgane ist insgesamt noch gering.
 
-== Beeinflussung des Dehnungsreflexes ==
+== Beeinflussung und Bedeutung des Dehnungsreflexes ==
 
 Im stark vereinfachten Schema oben ist noch nicht enthalten, dass Reflexe '''durch übergeordnete Bereiche des Nervensystems beeinflusst''' werden können. Willentliche Beeinflussung kann die Bewegung sowohl hemmen als auch verstärken. Ein zu stark oder zu schwach ausgepräger Reflex kann auch ein Indikator für Schädigungen des übergeordneten Nervensystems sein. 
 
