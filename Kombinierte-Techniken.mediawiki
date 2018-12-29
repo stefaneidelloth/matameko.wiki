@@ -1,23 +1,29 @@
-Bei der Körperarbeit wird öfters aktive '''Muskelkontraktion''' mit anschließender '''Dehnung kombiniert''' ("pre-contraction stretching"). Dabei gibt es viele unterschiedliche Variationen.  
+== Übersicht ==
 
-Eine Muskelkontraktion vor einer Dehnung kann dabei helfen, den Bewegungsspielraum zu erweitern. 
+Eine '''Muskelkontraktion vor einer Dehnung''' kann dabei helfen, den Bewegungsspielraum zu erweitern. 
 
-Bei den Techniken der sogenannten [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF) und [[Post-facilitation stretching]] (PFS) werden öfters starke Muskelkontraktionen (75...100 %) eingesetzt. Die Anspannung wird > 5 Sekunden gehalten. Dabei kann ein Übungspartner Widerstand geben oder z.B. auch ein elastisches Band genutzt werden.  
+Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit anschließender '''Dehnung kombiniert''' ("pre-contraction stretching"). Dabei gibt es '''viele unterschiedliche Varianten'''. Es tauchen auch sehr ähnliche Varianten auf, die unterschiedliche Bezeichnungen haben. Je nachdem, wo man nachschaut, werden manche Methoden teils unterschiedlich erklärt. Manche Abkürzungen (z. B. MET) haben mehrere Bedeutungen. Die Bedeutung mancher Begriffe hat sich über die Zeit vermutlich auch verändert.  Sprich, '''es gibt ein ziemliches Durcheinander'''. 
+
+Bei den Techniken der sogenannten [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF) und [[Post-facilitation stretching]] (PFS) werden oft starke Muskelkontraktionen (75...100 %) eingesetzt. Die Anspannung wird > 5 Sekunden gehalten. Dabei kann ein Übungspartner Widerstand geben oder z.B. auch ein elastisches Band genutzt werden.  
 
 Nach [[Feland und Marin|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1724882/]] sind Muskelanspannungen mit weniger Kraft (20...60 %) genauso effektiv.
 
-Bei den Techniken der sogenannten [[Postisometrischen Relaxation]] (PIR) wird weniger Muskelkraft eingesetzt. 
+Bei den Techniken der sogenannten [[Postisometrischen Relaxation]] (PIR) wird nach manchen Erklärungen weniger Muskelkraft eingesetzt als bei PNF. 
 
-Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der verbesserten Beweglichkeit '''beidseitig''' auftauchen, auch wenn '''nur auf einer Seite geübt''' wurde. Das ist ein Indiz dafür, dass die verbesserte Beweglichkeit auf '''neurale Effekte''' beruht. 
+Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der verbesserten Beweglichkeit '''beidseitig''' auftauchen, auch wenn '''nur auf einer Seite geübt''' wurde. Das ist ein Indiz dafür, dass die verbesserte Beweglichkeit durch kombinierte Techniken auf '''neurale Effekte''' beruht. 
 
-Die genaue Ursache ist aber noch unklar. Manche Autoren haben angenommen, dass der Effekt auf [[Autogene Hemmung]] zurückzuführen ist. Messungen haben allerdings gezeigt, dass die Muskelaktivität nach der Kontraktion nicht abnimmt und manchmal sogar zunimmt. 
+Die genaue Ursache ist aber noch unklar. Manche Autoren nehmen beispielsweise an, dass der Effekt auf [[Autogene Hemmung]] zurückzuführen ist. Messungen haben allerdings gezeigt, dass die Muskelaktivität nach der Kontraktion nicht abnimmt, sondern manchmal sogar zunimmt. Das widerspricht dem Erkärungsansatz mit der Autogennen Hemmung.
 
 Quelle: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
 
+== Methoden & Techniken ==
 
+* [[Muscle Energy Techniques]] (MET)
+* [[Medical Exercise Therapy]] (MET)
 * [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF)
 * [[Postisometrischen Relaxation]] (PIR)
 * [[Post-facilitation stretching]] (PFS)
+
 
 
 
