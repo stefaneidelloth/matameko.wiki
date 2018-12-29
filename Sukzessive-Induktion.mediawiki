@@ -14,7 +14,7 @@ The '''successive induction''' will tend to induce a compensatory reflex, which 
 
 Mit anderen Worten:
 
-Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt verschwindet die Hemmung wieder. '''Nach der Entspannung ist die Kontraktion des Gegenmuskels gebahnt/verstärkt'''. 
+Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt, verschwindet die Hemmung wieder. '''Nach der Entspannung ist die Kontraktion des Gegenmuskels gebahnt/verstärkt'''. 
 
 Manchmal wird mit "successive induction" auch nur eine '''Bewegungssquenz''' beschrieben:
 
