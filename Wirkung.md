@@ -13,5 +13,5 @@ Die Wirkungen der Massage lassen sich nach ihrer Lokalisation klassifizieren und
 
 ----
 
-* [[Massage]]
 * [[Muskelspannung]]
+* [[Massage]]
