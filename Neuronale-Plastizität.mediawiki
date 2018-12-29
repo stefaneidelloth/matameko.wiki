@@ -1,4 +1,4 @@
-Sowohl bei Aktivität als auch bei Inaktivität können sich die Verschaltungen von Neuronen mit der Zeit ändern. Dabei wird zwischen pre-synaptischer Plastizität und post-synaptischer Plastizität unterschieden.
+Sowohl bei Aktivität als auch bei Inaktivität können sich die Verschaltungen von Neuronen mit der Zeit ändern. Die Neuronen lernen sozusagen. Dabei wird zwischen pre-synaptischer Plastizität und post-synaptischer Plastizität unterschieden.
 
 Siehe auch https://en.wikipedia.org/wiki/Motor_unit_plasticity
 
