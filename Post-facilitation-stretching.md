@@ -12,5 +12,11 @@ Das Körperteil wird zurück an die Startposition geführt und die Partnerin dar
 
 Der Ablauf wird etwa drei bis fünfmal wiederholt.
 
+Siehe auch:
+
+* https://www.physio-pedia.com/Muscle_Energy_Technique 
+* http://www.bookbutler.de/search?keyword=Assessment+and+Treatment+of+Muscle+Imbalance
+
+
 ----
 * [[Kombinierte Techniken]]
