@@ -12,7 +12,7 @@ https://en.wikipedia.org/wiki/Muscle_coactivation
 <blockquote>
 During maximal coactivation, the monosynaptic excitatory pathway (Ia) as well as the disynaptic reciprocal inhibitory pathway (Ib) are exposed to spinal inhibition via descending supraspinal pathways.
 ...
-The increase in muscle and joint stiffness mainly results from a direct activation from the CNS with the cerebellum playing an important role in switching from reciprocal activation to coactivation
+The increase in muscle and joint stiffness mainly results from a direct activation from the CNS with the cerebellum playing an important role in '''switching from reciprocal activation to coactivation'''
 </blockquote>
 
 https://www.mitchmedical.us/sports-medicine-3/antagonist-muscle-coactivation.html
