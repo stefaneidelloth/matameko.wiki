@@ -1,18 +1,16 @@
-Post-facilitation stretch (PFS) ist eine Technik die von Dr. Vladimir Janda entwickelt wurde. 
+Post-facilitation stretch (PFS) ist eine Technik die 1988 von [[Vladimir Janda|https://en.wikipedia.org/wiki/Vladim%C3%ADr_Janda]] veröffentlicht wurde. 
 
-     The hypertonic and shortened muscle is placed between a fully stretched and a fully relaxed state.
-    The patient is asked to contract the agonist using a maximum degree of effort for 5–10 seconds while the therapist resists thepatients force.
-    The patient is then asked to relax and release the effort, whereas the therapist applies a rapid stretch to a new barrier and is held for 10 seconds.
-    The patient relaxes for approximately 20 seconds and the procedure is repeated between three to five times and five times more.
-    Instead of starting from a new barrier, the muscle is placed between a fully stretched and a fully relaxed state before every repetition.
+Sie ist ähnlich wie die [[Postisometrische Relaxation]] und [[Halten Entspannen]] aber etwas aggresiver.
 
+Bringe den versprannten und verkürzten Muskel in einen Zustand zwischen völliger Entspannung und völliger Dehnung.
 
+Bitte die Partnerin, den Muskel maximal anzuspannen und die Anspannung 5..10 Sekunden zu halten. Dabei gibst du Widerstand. 
 
+Dann bittest du die Partnerin den Muskel zu entspannen. Dabei bewegst du den Muskel schnell zur neuen Bewegungsgrenze und hältst ihn dort für 10 Sekunden. 
 
+Das Körperteil wird zurück an die Startposition geführt und die Partnerin darf etwa 20 Sekunden lang entspannen. 
 
-Zunächst wird ein Muskel in der Mitte des Bewegungsspielraums maximal kontrahiert. 
-
-Dann wird das Körperteil zum Rand des Bewegungsspielraums bewegt und für 15 Sekunden statisch gedehnt. 
+Der Ablauf wird etwa drei bis fünfmal wiederholt.
 
 ----
 * [[Kombinierte Techniken]]
