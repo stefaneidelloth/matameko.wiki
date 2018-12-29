@@ -19,3 +19,6 @@ Kombinationen aus Muskelkontraktion und Dehnung scheinen die Beweglichkeit mehr 
 Ob Dehnen das Verletzungsrisiko beim Sport senkt ist noch nicht klar bewiesen. 
 
 Quelle: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
+
+----
+* [[Techniken]]
