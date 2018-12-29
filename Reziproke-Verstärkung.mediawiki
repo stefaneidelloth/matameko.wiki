@@ -6,7 +6,7 @@ Diesen Effekt kann man auch als Reziproke Bahnung bei der Autogenen Hemmung oder
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Reziproke_Bahnung.png">
 
-'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt verstärkend auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) und führt dort (tendenziell) zu einer Zunahme der Muskelspannung.'''
+'''Merke: Eine starke Erregung der Golgi-Sehnenorgane wirkt verstärkend auf den Antagonisten (Gegenmuskel zum bearbeiteten Muskel) und führt dort tendenziell zu einer Zunahme der Muskelspannung.'''
 
 ----
 
