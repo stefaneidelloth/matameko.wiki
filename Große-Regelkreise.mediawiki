@@ -44,7 +44,7 @@ Quellen:
 
 == Schutzreflexe == 
 
-Fremdreflexe können sowohl von Sensoren ausgelöst werden, die mechanische Reize erfassen, also auch von anderen Sensoren, z.B. Schmerzsensoren. 
+Fremdreflexe können sowohl von Sensoren ausgelöst werden, die mechanische Reize erfassen, als auch von anderen Sensoren, z. B. Schmerzsensoren. 
 
 Wenn du aus Versehen auf eine heiße Ofenplatte fasst oder auf einen spitzen Gegenstand trittst, gibt es einen interessanten Schutzreflex. Du ziehst automatisch die Hand oder den Fuß zurück. Nachträglich realisiert du das Geschehen und fragst dich "Hab ich mir verletzt?". Das Körperteil wird schnell vom gefährlichen Reiz entfernt. Wenn der Schmerz erst zum Gehirn übertragen werden müsste, dort wahrgenommen wird und schließlich nach einer Entscheidung Gegenmaßnahmen eingeleitet werden ... wäre vielleicht schon alles zu spät. 
 
