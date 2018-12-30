@@ -8,7 +8,7 @@
 * [[Medical Exercise Therapy]] (MET)
 * [[Neuromuskuläre Technik]] (NMT)
 
-== Übersicht & Kritik ==
+== Übersicht ==
 
 Eine '''Muskelkontraktion vor einer Dehnung''' kann dabei helfen, den Bewegungsspielraum zu erweitern. 
 
@@ -22,7 +22,9 @@ Bei der sogenannten [[Postisometrische Relaxation|Postisometrischen Relaxation]]
 
 Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der verbesserten Beweglichkeit '''beidseitig''' auftauchen, auch wenn '''nur auf einer Seite geübt''' wurde. Das ist ein Indiz dafür, dass die verbesserte Beweglichkeit durch kombinierte Techniken auf '''neurale Effekte''' beruht. 
 
-Die genaue Ursache für die Wirksamkeit kombinierter Techniken ist aber noch unklar. Früher wurden häufig die sogenannten [[Sherrington Prizipien]] (nach Uwe ) als Erklärungsmodell herangezogen.
+== Kritik ==
+
+Die genaue Ursache für die Wirksamkeit kombinierter Techniken ist noch unklar. Früher wurden häufig die sogenannten [[Sherrington Prizipien]] (nach Uwe ) als Erklärungsmodell herangezogen.
 
 Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] sind [[Reziproke Hemmung]] und
 [[Autogene Hemmung]] nicht relevant: " Previous neurophysiological explanations for mechanisms of PNF stretching appear to be inadequate." [[Sukzessive Induktion]] könnte eine Rolle spielen.
