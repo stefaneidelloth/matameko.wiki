@@ -12,6 +12,15 @@ Die Effektivität des Dehnens scheint vom '''Alter und Geschlecht''' abzuhängen
 
 Wenn es um die Verbesserung des Bewegungsspielraums ("range of motion", ROM) geht, scheinen statisches und dynamisches Dehenen gleich effektiv zu sein.
 
+Zur Geschwindigkeit beim Dehnen:
+
+<blockquote>
+Kathrin Lindel, "Muskeldehnung", 2006<br><br>
+
+Das erklärte Ziel während der Dehnphase ist, die neuronale Aktivierung so gering wie möglich zu halten. Schnell ausgeführte Dehnungen bieten sich daher keinesfalls an, denn dadurch werden monosynaptische Eigenreflexe über die Muskelspindeln ausgelöst und über die reziproke Hemmung eher die Antagonisten entspannt. '''Aus diesem Grund werden
+Dehnungen langsam ausgeführt'''.
+</blockquote>
+
 Im Unterschied zum statischen Dehnen ist '''dynamisches Dehnen nicht mit Kraft- oder Leistungseinbusen verbunden'''. Die sportliche Leistung kann durch dynamisches Dehnen sogar teilweise verbessert werden.  
 
 Kombinationen aus Muskelkontraktion und Dehnung scheinen die Beweglichkeit mehr zu verbessern als statisches Dehnen alleine. Es gibt allerdings auch Studien, die keinen Unterschied festellen. 
@@ -20,12 +29,7 @@ Ob Dehnen das Verletzungsrisiko beim Sport senkt scheint noch nicht klar bewiese
 
 Quelle: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
 
-<blockquote>
-Kathrin Lindel, "Muskeldehnung", 2006<br><br>
 
-Das erklärte Ziel während der Dehnphase ist, die neuronale Aktivierung so gering wie möglich zu halten. Schnell ausgeführte Dehnungen bieten sich daher keinesfalls an, denn dadurch werden monosynaptische Eigenreflexe über die Muskelspindeln ausgelöst und über die reziproke Hemmung eher die Antagonisten entspannt. Aus diesem Grund werden
-Dehnungen langsam ausgeführt.
-</blockquote>
 
 ----
 * [[Techniken]]
