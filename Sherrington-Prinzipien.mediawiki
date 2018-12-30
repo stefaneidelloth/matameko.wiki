@@ -14,9 +14,7 @@ Beispiele für Dehntechniken, die manchmal mit dem 1. Prinzip erklärt werden, s
 
 Beispiele für Dehntechniken, die manchmal mit dem 2. Prinzip erklärt werden, sind das [[Halten Entspannen#Indirekt|Indirekte Halten Entspannen]] (bei Anspannung des nicht verkürzten Gegenmuskels) und die Variation [[Listiger Therapeut]].
 
-Allerdings wird die Erklärung der Wirksamkeit der Techniken mit Hilfe dieser Prinzipien stark bezweifelt, siehe
-
-https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen
+Allerdings wird die Erklärung der Wirksamkeit der Techniken mit Hilfe dieser Prinzipien stark bezweifelt.
 
 Nach [[Azevedo|https://www.sciencedirect.com/science/article/pii/S1466853X11000393]] reicht es auch aus, nichtinvolvierte Muskeln anzuspannen.  
 
@@ -25,9 +23,7 @@ Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] si
 
 Siehe auch:
 
-https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen/
+* https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
 
-https://en.wikipedia.org/wiki/Active_stretching Munrow, A. D. PURE AND APPLIED GYMNASTICS. London: Edward Arnold., 1962. 
 
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
