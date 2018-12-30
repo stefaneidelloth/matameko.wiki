@@ -33,6 +33,6 @@ Nach [[Azevedo|https://www.sciencedirect.com/science/article/pii/S1466853X110003
 
 Siehe auch:
 
-* https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen
-* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
-* https://www.gesundheit.de/lexika/medizin-lexikon/mobilisationstechniken
+* [[https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen]]
+* [[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/]]
+* [[https://www.gesundheit.de/lexika/medizin-lexikon/mobilisationstechniken]]
