@@ -2,7 +2,7 @@ Hold relax (HR) dient dazu, den '''passiven Bewegunsspielraum''' zu erweitern un
 
 Auf eine '''haltende''' ([[Isometrische Kontraktion|isometrische]]), rotierende Kontraktion des verkürzten oder schmerzenden Muskels folgt eine '''Entspannung''' des Muskels. 
 
-Es gibt eine '''direkte''' und eine '''indirekte''' Variante. Eine Spezialversion der direkten Variante ist [[Listiger Therapeut]].
+Es gibt eine '''direkte''' und eine '''indirekte''' Variante. Eine Spezialversion der indirekten Variante mit Anspannung des nicht verkürzten Gegenmuskels ist [[Listiger Therapeut]].
 
 Die Technik ist auch sehr ähnlich zu [[Postisometrische Relaxation]] (PIR). Den einzigen Unterschied, den ich bisher finden konnte, ist, dass bei PIR tendenziell weniger Kraft bei der Muskelanspannung verwendet wird als bei HR.
 
@@ -18,9 +18,12 @@ Wiederhole nun alles von vorne. Das Gelenk oder Körperteil wird '''neu position
 
 == Indirekt ==
 
-Wenn die Anspannung des Zielmuskel '''zu schmerzhaft wäre''', kann er auch indirekt beeinflusst werden. Dazu wird Hold relax mit einem etwas entfernten Muskel ausgeführt, der das '''gleiche Bewegungsmuster''' unterstützt (=[[Synergist|https://de.wikipedia.org/wiki/Synergist_(Muskel)]]). 
+Wenn die Anspannung des Zielmuskel '''zu schmerzhaft wäre''', kann er auch indirekt beeinflusst werden. Dazu wird Hold relax entweder 
 
-Wenn auch das nicht möglich ist, kann noch indirekter geübt werden: mit einem Synergist der Gegenbewegung.   
+* mit einem etwas entfernten Muskel ausgeführt, der das '''gleiche Bewegungsmuster''' unterstützt (=[[Synergist|https://de.wikipedia.org/wiki/Synergist_(Muskel)]]) oder
+
+* mit dem nicht verkürzten Gegenmuskel (oder sogar nur mit einem Synergist der Gegenbewegung) ausgeführt, siehe auch [[Listiger Therapeut]]. 
+
 
 Siehe auch:
 
