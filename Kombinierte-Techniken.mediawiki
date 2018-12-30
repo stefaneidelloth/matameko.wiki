@@ -8,7 +8,7 @@
 * [[Medical Exercise Therapy]] (MET)
 * [[Neuromuskuläre Technik]] (NMT)
 
-== Übersicht ==
+== Übersicht & Kritik ==
 
 Eine '''Muskelkontraktion vor einer Dehnung''' kann dabei helfen, den Bewegungsspielraum zu erweitern. 
 
@@ -25,7 +25,7 @@ Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der v
 Die genaue Ursache für die Wirksamkeit kombinierter Techniken ist aber noch unklar. Früher wurden häufig die sogenannten [[Sherrington Prizipien]] (nach Uwe ) als Erklärungsmodell herangezogen.
 
 Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] sind [[Reziproke Hemmung]] und
-[[Autogene Hemmung]] nicht relevant. [[Sukzessive Induktion]] könnte eine Rolle spielen. 
+[[Autogene Hemmung]] nicht relevant: " Previous neurophysiological explanations for mechanisms of PNF stretching appear to be inadequate." [[Sukzessive Induktion]] könnte eine Rolle spielen.
 
 Nach [[Azevedo|https://www.sciencedirect.com/science/article/pii/S1466853X11000393]] reicht es auch aus, nichtinvolvierte Muskeln anzuspannen.  
 
@@ -33,26 +33,15 @@ Siehe auch:
 
 * https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
-
-
-== Sonstige ==
-
+* https://www.gesundheit.de/lexika/medizin-lexikon/mobilisationstechniken
 
 
 
 
 
-https://www.gesundheit.de/lexika/medizin-lexikon/mobilisationstechniken
 
 
-<blockquote>
-Proprioceptive neuromuscular facilitation (PNF) stretches are widely used in athletics and rehabilitation. Although it has been shown that they produce better range-of-motion (ROM) increases than the slow or static stretch, the mechanisms responsible remain an enigma. This study was conducted to determine whether the previously proposed neurophysiological mechanisms of reciprocal inhibition and autogenic inhibition are responsible for the success of PNF stretches. In addition, the authors assessed the existence of the phenomenon of successive induction because it is used to strengthen reciprocal inhibition.
 
-Results:
 
-Reciprocal inhibition was not evident. The results indicated an elevated rather than an inhibited EMG during the antagonist contraction, possibly representing cocontraction. The authors did confirm the presence of successive induction. Autogenic inhibition was also not evident, and the expected inhibition and therefore lower EMG values after muscle contraction were not observed; instead, they were higher than baseline.
-Conclusion:
 
-Previous neurophysiological explanations for mechanisms of PNF stretching appear to be inadequate. This study corroborates previous findings that a muscle’s tone increases during its antagonist’s contraction. Other explanations should be considered regarding the mechanism for the effectiveness of the CRAC and CR PNF techniques in a nonneurologically impaired population.
-</blockquote>
 
