@@ -1,5 +1,6 @@
 == Methoden & Techniken ==
 
+* [[Sherrington-Prinzipien]] (Sherrington I, Sherrington II)
 * [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF)
 * [[Muscle Energy Techniques]] (MET)
 * [[Postisometrische Relaxation]] (PIR)
@@ -32,32 +33,7 @@ Quelle: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
 == Sonstige ==
 
 
-==== Sherrington I ====
 
-Sherringtion I ist eine Dehntechnik über Ermüdung der Antagonisten: an die Anspannung des antagonistischen
- Muskels am Bewegungsende anschließende Entspannung, dann aktiv oder passiv weiter in die eingeschränkte 
- Richtung bewegen; dient der Bewegungserweiterung bei eingeschränkter Beweglichkeit.
-
-
-==== Sherringtion II ====
-
-Sherrington 2 ist eine Dehntechnik über Reziproke Hemmung: an die statische Anspannung des
- Agonisten am Bewegungsende anschließende Weiterbewegung in die gewünschte Richtung durch 
- nachlassenden Widerstand des Therapeuten; dient der Bewegungserweiterung durch Tonussenkung 
- der Antagonisten bei eingeschränkter Beweglichkeit.
-
-----
-
-Sherington 2 auch "Listiger Therapeut" genannt geht wie folgt:
-
-Patient spannt am Bewegungsende den Agonisten ca 20sec an in die Hand des Physios dann lässt der Physik mit Wid. nach OHNE das der Pat. was davon weiß, sodass Pat. immer noch denkt er spannt dagegen, zieht dabei aber in das Bewegungsausmaß.
-
-https://evidenzbasiertephysiotherapie.de/sherrington-gesetze-und-dehnen/
-
-https://en.wikipedia.org/wiki/Active_stretching Munrow, A. D. PURE AND APPLIED GYMNASTICS. London: Edward Arnold., 1962. 
-
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3273886/
 
 http://www.stretching-exercises-guide.com/pnf-stretching.html
 
