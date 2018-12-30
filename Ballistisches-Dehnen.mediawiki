@@ -1,6 +1,4 @@
-Beim ballistischen Dehnen führt man ein Körperteil zunächst an den '''Rand des Bewegungsspielraums'''. Dann werden schnelle kleine Bewegungen ("bouncing") ausgeführt. 
-
-Der Begriff intermittierendes Dehnen wird manchmal als Synonym für ballistisches Dehnen verwendet und manchmal auch anders definiert. 
+Beim ballistischen Dehnen führt man ein Körperteil zunächst an den '''Rand des Bewegungsspielraums'''. Dann werden schnelle kleine Feder- oder Wipp-Bewegungen ("bouncing") ausgeführt. 
 
 <blockquote>
 Lindel, "Muskeldehnung", 2011<br><br>
@@ -8,6 +6,9 @@ Vor einigen Jahren kontrovers diskutiert,erfährt es heute durchaus wieder seine
 Der Vorwurf,dass Verletzungen provoziert werden und die Effektivität durch das Auslösen eines Dehnungsreflexes
 aufgehoben wird, konnte wissenschaftlich nicht belegt werden.
 </blockquote>
+
+
+Der Begriff '''intermittierendes Dehnen''' wird manchmal als Synonym für dynamisches Dehnen, manchmal als Synonym für ballistisches Dehnen und manchmal auch noch [[anders definiert|https://www.fairplay-sporthandel-shop.de/fairplay-s-sport-blog/sportwissen/dehnmethoden-aktiv/passsiv/statisch/dynamisch]]. 
 
 ----
 * [[Dynamisches Dehnen]]
