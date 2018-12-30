@@ -1,11 +1,11 @@
 Nach Uwe Wegner, "Sportverletzungen: Symptome, Ursachen, Therapie", 2003
 
 <blockquote>
-Den im Sport verbreitetsten Dehntechniken liegen zwei neurophysiologische Prinzipien zugrunde:
+Den im Sport verbreitetsten Dehntechniken liegen zwei neurophysiologische Prinzipien zugrunde:<br><br>
 
-1. Sherrrington I: Postisometrische Dehnung, propriozeptive muskuläre Dehnung, Ermüdungs- oder Entspannungstechnik, CHRS (Contract-Hold-Relax_stretch). Bei dieser Technik wird der zu dehnende Muskel zunächst isometrisch kontrahiert. Im Anschluss an die Kontraktion, die für etwa 10 s beibehalten wird, folgt eine Relaxationsphase mit verminderter Spannung und dadurch verringertem reflektorischem Widerstand bei der Dehnung.
+1. Sherrrington I: Postisometrische Dehnung, propriozeptive muskuläre Dehnung, Ermüdungs- oder Entspannungstechnik, CHRS (Contract-Hold-Relax_stretch). Bei dieser Technik wird der zu dehnende Muskel zunächst isometrisch kontrahiert. Im Anschluss an die Kontraktion, die für etwa 10 s beibehalten wird, folgt eine Relaxationsphase mit verminderter Spannung und dadurch verringertem reflektorischem Widerstand bei der Dehnung.<br><br>
 
-2. Sherrington II: Antagonisten-Hemmung. (reziproke Inhibition (Hemmung)). Bei dieser Technik wird die neuromuskuläre Hemmung der Antagonisten bei Agonistenanspannung ausgenutzt. Das bedeutet, dass der zu dehnende Muskel auf dem Umweg über die Anspannung seines Gegenspielers gehemmt wird und nach der Kontraktion gedehnt werden kann. 
+2. Sherrington II: Antagonisten-Hemmung. (reziproke Inhibition (Hemmung)). Bei dieser Technik wird die neuromuskuläre Hemmung der Antagonisten bei Agonistenanspannung ausgenutzt. Das bedeutet, dass der zu dehnende Muskel auf dem Umweg über die Anspannung seines Gegenspielers gehemmt wird und nach der Kontraktion gedehnt werden kann.<br><br>
 
 Im Anschluss an diese mehr statischen Dehnungen kann der so gewonnene neue Bewegungsspielraum druch die dynamische Dehnung (aktive, weiche, rhythmische Bewegung nach der Toleranzgrenze) aktiv gesichert werden.
 </blockquote>
