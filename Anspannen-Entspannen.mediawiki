@@ -2,7 +2,7 @@ Contract Relax (CR) dient dazu, den '''passiven Bewegungsspielraum''' zu vergrö
 
 Auf eine bewegende ([[Konzentrische isotonische Kontraktion|konzentrisch isotonische]]), spiralförmige Kontraktion des verkürzten Muskels folgt eine Entspannung des verkürzten  Muskels und eine Bewegung in den erweiterten Bewegungsspielraum.
 
-Es gibt eine '''direkte''', eine '''indirekte''' und eine '''kombinierte''' Variante. 
+Es gibt eine '''direkte''', eine '''indirekte''' und eine '''kombinierte''' (CRAC) Variante. 
 
 Siehe auch:
 
@@ -29,11 +29,25 @@ Wenn die Anspannung des verkürzten Muskels zu schmerzvoll wäre oder der Muskel
 
 == Kombiniert ==
 
-Anspannung des verkürzten Muskels, während er eine spiralige Bewegung ausführt. Direkt danach Anspannung des Gegenmuskels, um den Zielmuskel zu dehnen.
+Der Bewegungsablauf bei Contract Relax - Agonist Contract (CRAC) startet wie bei CR:
 
-Der verkürzte Muskel wird bei PNF oft als Antagonist bezeichnet und sein Gegenmuskel als Agonist. Dann bezeichnet man diese kombinierte Technik als CRAC: '''C'''ontract '''R'''elax - '''A'''gonist Contract. 
+Anspannung des verkürzten Muskels, während er eine spiralige Bewegung ausführt. 
+Direkt danach erfolgt allerdings eine Anspannung des Gegenmuskels, wobei der Zielmuskel gedehnt wird.
 
-Wenn man Antagonist und Agonist anders herum definiert ist die Bezeichnung "Contract Relax Antagonist Contract". Die Abkürzung CRAC und der Inhalt der Übung bleiben gleich.
+Der verkürzte Muskel wird bei PNF oft als Antagonist bezeichnet und sein Gegenmuskel als Agonist. Dann bezeichnet man diese kombinierte Technik wie schon gesagt als '''C'''ontract '''R'''elax - '''A'''gonist '''C'''ontract (CRAC):. 
+
+Wenn man Antagonist und Agonist anders herum definiert, ist die Bezeichnung "Contract Relax Antagonist Contract". Die Abkürzung CRAC und der Inhalt der Übung bleiben gleich.
+
+Die Wirksamkeit der Technik wurde früher machmal so erklärt:
+
+<blockquote>
+Bei der ersten Anspannung (des Agonisten) werden die Golgi-Sehnenorgane des Agonisten erregt. Dadurch wird die Kontraktion des Agonisten gehemmt [[Autogene Hemmung]] und die Kontraktion des Antagonisten gebahnt [[Reziproke Verstärkung]].
+Nachdem die erste Anspannung beendet ist, wirkt die Erregung der Golgi-Sehnenorgane in Form von [[Sukzessiver Innervation]] noch nach: die Kontraktion des Antagonisten ist immer noch gebahnt und die Kontraktion des Agonisten gehemmt. 
+Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten zusätzlich durch [[Reziproke Hemmung]] gehemmt.
+Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
+<blockquote>
+
+Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen eine Rolle zu spielen. Lediglich die Sukzessive Innvervation konnte bestätigt werden.
 
 ----
 
