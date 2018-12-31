@@ -48,8 +48,10 @@ Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten
 Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
 </blockquote>
 
-Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen bei HR und HRAC eine Rolle zu spielen. Lediglich der Effekt der [[Sukzessive Induktion|Sukzessiver Induktion]] konnte bestätigt werden.
-In der Studie wurden für die Techniken die Bezeichnungen CR und CRAC verwendet, obwohl isometrische Kontraktionen eingesetzt wurden.  
+Die Untersuchungen von [[Etnyre|https://insights.ovid.com/crossref?an=00005768-198806000-00013]], 1988, unterstützen eine Erklärung andhand Reziproker Hemmung.
+
+Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]], 2009 konnte das allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen bei HR und HRAC eine Rolle zu spielen. Lediglich der Effekt der [[Sukzessive Induktion|Sukzessiver Induktion]] konnte bestätigt werden.
+(In der Studie wurden für die Techniken die Bezeichnungen CR und CRAC verwendet, obwohl isometrische Kontraktionen eingesetzt wurden.)  
 
 Siehe auch:
 
