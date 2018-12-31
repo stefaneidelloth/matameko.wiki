@@ -38,17 +38,6 @@ Der verkürzte Muskel wird bei PNF oft als Antagonist bezeichnet und sein Gegenm
 
 Wenn man Antagonist und Agonist anders herum definiert, ist die Bezeichnung "Contract Relax Antagonist Contract". Die Abkürzung CRAC und der Inhalt der Übung bleiben gleich.
 
-Die Wirksamkeit der Technik hätte man früher etwa so erklärt:
-
-<blockquote>
-Bei der ersten Anspannung (des Agonisten) werden die Golgi-Sehnenorgane des Agonisten erregt. Dadurch wird die Kontraktion des Agonisten gehemmt [[Autogene Hemmung]] und die Kontraktion des Antagonisten gebahnt [[Reziproke Verstärkung]].<br>
-Nachdem die erste Anspannung beendet ist, wirkt die Erregung der Golgi-Sehnenorgane in Form von [[Sukzessive Induktion|Sukzessiver Induktion]] noch nach: die Kontraktion des Antagonisten ist immer noch gebahnt und die Kontraktion des Agonisten gehemmt. 
-Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten zusätzlich durch [[Reziproke Hemmung]] gehemmt.<br>
-Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
-</blockquote>
-
-Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen bei CR und CRAC eine Rolle zu spielen. Lediglich der Effekt der [[Sukzessive Induktion|Sukzessiver Induktion]] konnte bestätigt werden.
-In der Studie wurde isometrische statt isotonische Kontraktion verwendet, obwohl die Methoden als CR bzw. CRAC bezeichnet wurden. 
 
 ----
 
