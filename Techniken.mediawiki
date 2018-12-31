@@ -13,17 +13,17 @@
 
 * [[Kombinierte Techniken]]
 ** [[Rhythmische Bewegungseinleitung]] (Rhytmic Initiation, RI)
-** [[Halten-Entspannen]] (Hold-Relax, HR)
-** [[Anspannen-Entspannen]] (Contract-Relax, CR)
-** [[Dynamische Umkehr]]
-** [[Stabilisierende Umkehr]]
-** [[Rhythmische Stabilisierung]]
-** [[Agonistische Umkehr]] (Combined Isotonics, CI)
-** [[Wiederholte Dehnung]] (Repeated Stretch, Repated Contraction)
-** [[Nachbildung]] (Replication)
-** [[Postisometrische Relaxation]] (PIR)
+** [[Halten-Entspannen]] (Hold Relax, HR, Sherrington I)
+** [[Anspannen-Entspannen]] (Contract Relax, CR)
+** [[Dynamische Umkehr]] (Dynamic Reversals, DR, Slow Reversals)
+** [[Stabilisierende Umkehr]] (Stabilizing Reversal, SR)
+** [[Rhythmische Stabilisierung]] (Rhythmic Stabilization, RS)
+** [[Agonistische Umkehr]] (Agonist Reversals, AR, Combined Isotonics, CI)
+** [[Wiederholte Dehnung]] (Repeated Stretch, Repeated Contractions, RC)
+** [[Nachbildung]] (Replication, Hold Relax Active Motion, HRA)
+** [[Postisometrische Relaxation]] (PIR, Sherrington I)
 ** [[Post-facilitation stretching]] (PFS)
-** [[Listiger Therapeut]]
+** [[Listiger Therapeut]] (Sherrington II)
 
 * Beispiele nach ausführendem Körperteil ("Tool")
 ** Handfläche, Ballen: Lymphtrainage, Greiftechnik bei Tuina
