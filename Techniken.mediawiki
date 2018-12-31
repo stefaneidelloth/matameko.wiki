@@ -13,7 +13,7 @@
 
 * [[Kombinierte Techniken]]
 ** [[Rhythmische Bewegungseinleitung]] (Rhytmic Initiation, RI)
-** [[Halten-Entspannen]] (Hold Relax, HR, [[Sherrington I|Sherrington Prinzipien]])
+** [[Halten-Entspannen]] (Hold Relax, HR, [[Sherrington Prinzipien|Sherrington I]])
 ** [[Anspannen-Entspannen]] (Contract Relax, CR)
 ** [[Dynamische Umkehr]] (Dynamic Reversals, DR, Slow Reversals)
 ** [[Stabilisierende Umkehr]] (Stabilizing Reversal, SR)
@@ -21,9 +21,9 @@
 ** [[Agonistische Umkehr]] (Agonist Reversals, AR, Combined Isotonics, CI)
 ** [[Wiederholte Dehnung]] (Repeated Stretch, Repeated Contractions, RC)
 ** [[Nachbildung]] (Replication, Hold Relax Active Motion, HRA)
-** [[Postisometrische Relaxation]] (PIR, Sherrington I)
+** [[Postisometrische Relaxation]] (PIR, [[Sherrington Prinzipien|Sherrington I]])
 ** [[Post-facilitation stretching]] (PFS)
-** [[Listiger Therapeut]] (Sherrington II)
+** [[Listiger Therapeut]] ([[Sherrington Prinzipien|Sherrington II]])
 
 * Beispiele nach ausführendem Körperteil ("Tool")
 ** Handfläche, Ballen: Lymphtrainage, Greiftechnik bei Tuina
