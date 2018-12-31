@@ -24,7 +24,7 @@ d) auf sonstige Strukturen
 
 3) Ein Beispiel für eine **örtliche Wirkung** ist die Hautrötung, die nach intensiver Streichung oder Reibung auftritt. Hautrötung ist eine Wirkung, die mit dem **System der Blutgefäße** zusammenhängt.
 
-4) Wenn ein verspannter **Muskel nach einer Massage lockerer** wird, sprechen wir auch von einer **örtlichen Wirkung**. Diese Wirkung, die sich auf den Kontraktionszustand / Tonus des Muskels bezieht, wird als verschieden von der Gefäßwirkung betrachtet. Siehe auch [[Kleine Regelkreise]].
+4) Wenn ein verspannter **Muskel nach einer Massage lockerer** wird, sprechen wir auch von einer **örtlichen Wirkung**. Diese Wirkung, die sich auf den Anspannungszustand des Muskels bezieht, wird als verschieden von der Gefäßwirkung betrachtet. Siehe auch [[Kleine Regelkreise]].
 
 Es ist nicht möglich, eine Wirkung **isoliert** zu erzielen. Es ist allerdings möglich, durch **geeignete Handgriffe eine Wirkung besonders zu betonen**. 
 
