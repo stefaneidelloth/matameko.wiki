@@ -11,14 +11,15 @@
 * [[Muskelkontraktion]]
 
 * [[Kombinierte Techniken]]
-** [[Rhythmische Bewegungseinleitung]]
+** [[Rhythmische Bewegungseinleitung]] (Rhytmic Initiation, RI)
 ** [[Halten-Entspannen]] (Hold-Relax, HR)
 ** [[Anspannen-Entspannen]] (Contract-Relax, CR)
 ** [[Antagonistische Umkehr]]
-** [[Agonistische Umkehr]]
-** [[Wiederholte Dehnung]]
-** [[Nachbildung]]
+** [[Agonistische Umkehr]] (Combined Isotonics, CI)
+** [[Wiederholte Dehnung]] (Repeated Stretch, Repated Contraction)
+** [[Nachbildung]] (Replication)
 ** [[Postisometrische Relaxation]] (PIR)
+** [[Post-facilitation stretching]] (PFS)
 
 
 Siehe auch folgende Technik-Übersichten:
