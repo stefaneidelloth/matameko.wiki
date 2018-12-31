@@ -47,7 +47,7 @@ Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten
 Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
 <blockquote>
 
-Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen eine Rolle zu spielen. Lediglich die Sukzessive Innvervation konnte bestätigt werden.
+Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen eine Rolle zu spielen. Lediglich die [[Sukzessive Induktion]] konnte bestätigt werden.
 
 ----
 
