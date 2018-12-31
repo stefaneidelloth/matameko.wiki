@@ -6,7 +6,7 @@ folgendes Zitat aus [[Hoffa, Gocht, Storck, Lüdke: "Technik der Massage"|http:/
 >Wir wollen aber dabei nie vergessen, dass der Erfolg der Massage von den vielfältigen unlösbar miteinander
 >verbundenen Wirkungen abhängt.
 
-Die Wirkungen der Massage lassen sich nach ihrer Lokalisation klassifizieren und es gibt auch bestimmte Mechanismen, wie sich Massagereize im Körper bemerkbar machen:
+Die Wirkungen der Massage lassen sich nach ihrer '''Lokalisation klassifizieren''' und es gibt auch bestimmte '''Mechanismen''', wie sich Massagereize im Körper bemerkbar machen:
 
 * [[Klassifizierung]]
 * [[Wirkmechanismen]]
