@@ -6,7 +6,7 @@ Neben dem neuralen Effekt der Reziproken Innervation gibt es auch den '''mechani
 
 Nach unserem '''bisherigen Modell''' würde dadurch im Strecker ein Dehungsreflex ausgelöst werden, der zur Kontraktion des Streckers führt. Das Muskelpaar aus Beuger und Strecker würde anfangen, hin und her zu zucken und wechselseitig Dehnungsreflexe auslösen. Das ist aber (normalerweise) nicht der Fall, weil es '''zusätzliche Mechanismen gibt, um unerwünschte Muskelaktivität zu hemmen'''.
 
-Um eine '''optimale Effizenz''' beim Beugen zu erreichen, wird die Kontraktion des Antagonisten (Trizeps) nicht nur heruntergefahren (Reziproke Innervation) sondern zusätzlich gehemmt ([[Reziproke Hemmung]]), während die Kontraktion des Bizeps angeregt wird.
+Um eine '''optimale Effizenz''' beim Beugen zu erreichen, wird die Kontraktion des Antagonisten (Trizeps) nicht nur heruntergefahren (Reziproke Innervation) sondern zusätzlich gehemmt ([[Reziproke Hemmung]]), während die Kontraktion des Agonisten (Bizeps) angeregt wird.
 
 ----
 
