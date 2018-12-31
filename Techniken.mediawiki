@@ -13,7 +13,7 @@
 
 * [[Kombinierte Techniken]]
 ** [[Rhythmische Bewegungseinleitung]] (Rhytmic Initiation, RI)
-** [[Halten-Entspannen]] (Hold Relax, HR, Sherrington I)
+** [[Halten-Entspannen]] (Hold Relax, HR, [[Sherrington I|Sherrington Prinzipien]])
 ** [[Anspannen-Entspannen]] (Contract Relax, CR)
 ** [[Dynamische Umkehr]] (Dynamic Reversals, DR, Slow Reversals)
 ** [[Stabilisierende Umkehr]] (Stabilizing Reversal, SR)
