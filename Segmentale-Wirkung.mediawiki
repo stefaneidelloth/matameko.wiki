@@ -8,7 +8,7 @@ Die Nerven, die aus bestimmten [[Rückenmarksegmenten|https://flexikon.doccheck.
 
 4. Bindegewebszonen können während einer Anwendungsfolge '''springen'''. Muschinski beschreibt mehrere Mechanismen, über die so ein Springen möglich ist. Im Rückenmark könnnen Signale, welche ein bestimmtes Segment erreichen, auf andere Segmente übertragen werden. Dadurch sind vielfältige Wechselwirkungen der  Segemente und ihrer zugehörigen Versorungsgebiete denkbar. An den Enden der Wirbelsäule könnten evtl. "Signalstaus" auftreten. So liese sich erklären, dass der Schulter-Nackenbereich bzw. der untere Rücken häufiger Schmerzen aufweist, die teilweise durch andere Segmente in der Mitte des Rückens ausgelöst werden.    
 
-<bockquote>
+<blockquote>
 Bernd Muschinsky, Massagelehre in Therie und Praxis<br><br>
 
 Der Massagereiz, der auf eine bestimmte Zone einwirkt, beeinflusst auf kuti-vizeralem Wege das segmental dazugehörige Organ. Der Reiz kann aber auch von anderen Zonen aufgenommen werden und auf nervalem Wege '''an anderen Organen ungewollte Wirkungen''' hervorrufen.<br>
@@ -19,4 +19,7 @@ Auch aus dieser Überlegung heraus '''bevorzugen wir die bindegewebige Ganzbehan
 '''Fazit''':
   
 Eine '''eindeutige Zuordnung ist nicht möglich'''. Die möglichen Wechselwirkungen zwischen Organen und Haut- bzw. Muskelzonen können also höchstens erste Indizien bei der Interpretation von Verspannungen geben. 
+
+----
+* [[]]
 
