@@ -2,7 +2,11 @@ Hold relax (HR) dient dazu, den '''passiven Bewegunsspielraum''' zu erweitern un
 
 Auf eine '''haltende''' ([[Isometrische Kontraktion|isometrische]]), rotierende Kontraktion des verkürzten oder schmerzenden Muskels folgt eine '''Entspannung''' des Muskels. 
 
-Es gibt eine '''direkte''' und eine '''indirekte''' Variante. Eine Spezialversion der indirekten Variante mit Anspannung des nicht verkürzten Gegenmuskels ist [[Listiger Therapeut]].
+Es gibt diverse Varianten von HR:
+* '''Direkt'''
+* '''Indirekt'''
+* '''Kombiniert''' (Holt Relax-Agonist Contract, HRAC)
+* [[Listiger Therapeut]].
 
 Die Technik ist auch sehr ähnlich zu [[Postisometrische Relaxation]] (PIR). Den einzigen Unterschied, den ich bisher finden konnte, ist, dass bei PIR tendenziell weniger Kraft bei der Muskelanspannung verwendet wird als bei HR.
 
@@ -24,6 +28,28 @@ Wenn die Anspannung des Zielmuskel '''zu schmerzhaft wäre''', kann er auch indi
 
 2. mit dem nicht verkürzten Gegenmuskel (siehe auch [[Listiger Therapeut]]) oder sogar nur mit einem Synergist des Gegenmuskels ausgeführt. 
 
+== Kombiniert ==
+
+Der Bewegungsablauf bei Hold Relax - Agonist Contract (HRAC) startet wie bei HR:
+
+Anspannung des verkürzten Muskels am Rand des Bewegungsspielraums, ohne das Körperteil zu bewegen.  
+Direkt danach erfolgt allerdings eine Anspannung des Gegenmuskels, wobei der Zielmuskel gedehnt wird.
+
+Der verkürzte Muskel wird bei PNF oft als Antagonist bezeichnet und sein Gegenmuskel als Agonist. Dann bezeichnet man diese kombinierte Technik wie schon gesagt als '''H'''old '''R'''elax - '''A'''gonist '''C'''ontract (HRAC):. 
+
+Wenn man Antagonist und Agonist anders herum definiert, ist die Bezeichnung "Hold Relax Antagonist Contract". Die Abkürzung HRAC und der Inhalt der Übung bleiben gleich.
+
+Die Wirksamkeit der Technik hätte man früher etwa so erklärt:
+
+<blockquote>
+Bei der ersten Anspannung (des Agonisten) werden die Golgi-Sehnenorgane des Agonisten erregt. Dadurch wird die Kontraktion des Agonisten gehemmt [[Autogene Hemmung]] und die Kontraktion des Antagonisten gebahnt [[Reziproke Verstärkung]].<br>
+Nachdem die erste Anspannung beendet ist, wirkt die Erregung der Golgi-Sehnenorgane in Form von [[Sukzessive Induktion|Sukzessiver Induktion]] noch nach: die Kontraktion des Antagonisten ist immer noch gebahnt und die Kontraktion des Agonisten gehemmt. 
+Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten zusätzlich durch [[Reziproke Hemmung]] gehemmt.<br>
+Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
+</blockquote>
+
+Nach [[Mitchell|https://journals.humankinetics.com/doi/10.1123/jsr.18.3.343]] konnte diese Erklärung allerings nicht experimentell bestätigt werden. Weder die Autogene Hemmung noch die Reziproke Hemmung scheinen bei HR und HRAC eine Rolle zu spielen. Lediglich der Effekt der [[Sukzessive Induktion|Sukzessiver Induktion]] konnte bestätigt werden.
+In der Studie wurden für die Techniken die Bezeichnungen CR und CRAC verwendet, obwohl isometrische Kontraktionen eingesetzt wurden.  
 
 Siehe auch:
 
