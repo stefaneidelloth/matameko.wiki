@@ -15,6 +15,8 @@
 ** [[Golgi-Sehnenorgan]]
 
 ** [[Regelkreise]]
+*** [[Kleine Regelkreise]]
+*** [[Große Regelkreise]]
 
 ** [[Beeinflussung der Muskelspannung]]
 
