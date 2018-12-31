@@ -42,7 +42,7 @@ Die Wirksamkeit der Technik wurde früher machmal so erklärt:
 
 <blockquote>
 Bei der ersten Anspannung (des Agonisten) werden die Golgi-Sehnenorgane des Agonisten erregt. Dadurch wird die Kontraktion des Agonisten gehemmt [[Autogene Hemmung]] und die Kontraktion des Antagonisten gebahnt [[Reziproke Verstärkung]].
-Nachdem die erste Anspannung beendet ist, wirkt die Erregung der Golgi-Sehnenorgane in Form von [[Sukzessive Innervation|Sukzessiver Innervation]] noch nach: die Kontraktion des Antagonisten ist immer noch gebahnt und die Kontraktion des Agonisten gehemmt. 
+Nachdem die erste Anspannung beendet ist, wirkt die Erregung der Golgi-Sehnenorgane in Form von [[Sukzessive Induktion|Sukzessiver Induktion]] noch nach: die Kontraktion des Antagonisten ist immer noch gebahnt und die Kontraktion des Agonisten gehemmt. 
 Bei der folgenden Anspannung des Antagonisten wird die Kontraktion des Agonisten zusätzlich durch [[Reziproke Hemmung]] gehemmt.
 Die Kontraktion des Agonisten ist sozusagen doppelt gehemmt und der Agonist kann daher besonders leicht gedehnt werden. 
 <blockquote>
