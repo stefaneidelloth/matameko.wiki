@@ -18,12 +18,12 @@ Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit
 
 * Start des Ablaufs am Ende, gegenüberligenden Ende oder einer mittleren Position innerhalb des Bewegungsspielraums
 * Dauer der Muskelkontraktion
-* [[Art der Muskelkontraktion|Kontraktionsarten]] (mit oder ohne Bewegung, stärker oder schwächer als eine äußere Kraft)
+* [[Kontraktionsarten|Art der Muskelkontraktion]] (mit oder ohne Bewegung, stärker oder schwächer als eine äußere Kraft)
 * Absolute Stärke der Muskelkontraktion
-* Beteiligung der Muskeln bei der ersten Kontrkation: Agonist, Antagonist, beide zusammen, ganze Muskelgruppen
+* Beteiligung der Muskeln bei der ersten Kontraktion: Agonist, Antagonist, beide zusammen, Synergist, ganze Muskelgruppen
 * Dauer, Art und Stärke einer (optionalen) Entspannungsphase
 * Dauer, Art und Stärke einer (optionalen) Dehnung
-* Dauer, Art und Stärke einer (optionalen) Anspannung des Agonisten ,Antagonisten, beider zusammen, ganzer Muskelgruppen
+* Dauer, Art und Stärke einer (optionalen) zusätzlichen Anspannung des Agonisten ,Antagonisten, beider zusammen, ganzer Muskelgruppen
 * ...
 
 Bei den Techniken der sogenannten [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF) und [[Post-facilitation stretching]] (PFS) werden oft starke Muskelkontraktionen (75...100 %) eingesetzt. Die Anspannung wird > 5 Sekunden gehalten. Dabei kann ein Übungspartner Widerstand geben oder z. B. auch ein elastisches Band genutzt werden.  
