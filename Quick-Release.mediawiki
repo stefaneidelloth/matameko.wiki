@@ -13,3 +13,4 @@ Siehe auch folgende ähnliche Techniken der PNF:
 ----
 * [[Lock In]]
 * [[Somatic Education]]
+* [[Techniken]]
