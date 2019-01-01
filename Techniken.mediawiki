@@ -30,7 +30,7 @@
 ** [[Wiederholte Dehnung]] (PNF, Repeated Stretch, Repeated Contractions, RC)
 ** [[Nachbildung]] (PNF, Replication, Hold Relax Active Motion, HRA)
 ** [[Quick Release]] (Somatics)
-** [[Golgi Release]]
+** [[Golgi Release]] (Golgi Tendon Organ Release, GTOR)
 ** [[Postisometrische Relaxation]] (PIR, [[Sherrington Prinzipien|Sherrington I]])
 ** [[Post-facilitation stretching]] (PFS)
 
