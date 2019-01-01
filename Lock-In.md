@@ -9,3 +9,4 @@ This process of assisted [[Pandiculation]] and Lock In allows the nervous system
 
 ----
 * [[Somatic Education]]
+* [[Techniken]]
