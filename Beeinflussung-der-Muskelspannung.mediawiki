@@ -14,7 +14,7 @@ Diesen Hinweise vorausgeschickt ist hier eine '''Liste mit denkbaren Einflussmö
 
 '''1.''' Beeinflussung der '''motorischen Steuersignale''', die von den  α-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
-'''2.''' Beeinflussung der [[Rückmeldung]] der Muskelspindeln des Agonisten zum α-Neuron des Agonisten ([[Dehnungsreflex]]). Übers α-Neuron erfolgt dann 1. 
+'''2.''' Beeinflussung der [[Rückmeldung]] der Muskelspindeln des Agonisten zum α-Neuron des Agonisten. Übers α-Neuron erfolgt dann 1 ([[Dehnungsreflex]]).
 
 '''3.''' Beeinflussung der Rückmeldung der Muskelspindeln des Antagonisten zum α-Neuron des Agonisten ([[Reziproke Hemmung]]). Übers α-Neuron erfolgt dann 1. 
 
