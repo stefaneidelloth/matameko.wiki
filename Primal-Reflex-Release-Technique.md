@@ -1,3 +1,4 @@
+Primal Reflex Release Technique (PRRT) ist eine Methode, die von Jon Iams entwickelt wurde. Sie macht sich Reflexe zunutze um die Beweglichkeit zu verbessern und Schmerzen zu mildern. Neben der Verwendung von bestimmten Körperhaltungen (siehe auch [[Positional Release]]) werden auch diverse Mobilisations- und Sehnen-Klopftechniken eingesetzt. Beispiel:
 
 1. Bringe den Partner in eine Position, in der der Gegenmuskel des Zielmuskels vorgespannt ist.
 
@@ -25,7 +26,7 @@ facilitated areas''' like the ones mentioned earlier. These techniques are quite
 Siehe auch:
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/
 * https://www.youtube.com/watch?v=xGPUj6bYVD8
-* https://www.youtube.com/watch?v=nnkfkMeErJM
+* https://www.youtube.com/watch?v=nnkfkMeErJM (Technik ab ca. 16:35)
 * https://www.youtube.com/watch?v=h1e6HdyD3I8
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Feb_2011_KNSD_PRRT.mp4
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Jay%20Schroeder%20Treatment.mp4
