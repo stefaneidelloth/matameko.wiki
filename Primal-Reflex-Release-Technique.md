@@ -3,7 +3,7 @@
 
 2. Tippe für etwa 12 Sekunden mit den Fingerspitzen immer wieder leicht gegen die Sehnen an den Enden des Gegenmuskels.
 
-Duch das Tippen auf die Sehnen wird der Muskel gedehnt. Die [[Muskelspindeln]] werden angeregt und über [[Reziproke Hemmung]] wird die Kontraktion des Zielmuskels gehämmt. 
+Ich vermute dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln]] werden angeregt und über [[Reziproke Hemmung]] wird die Kontraktion des Zielmuskels gehämmt. 
 
 <blockquote>
 John Iams, http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/<br><br>
