@@ -8,7 +8,7 @@ b) von "übergeordneten Ebenen" des Nervensystems überschrieben werden können
 Während ein Muskel angespannt ist sorgt der Mechanismus der [[Reziproke Hemmung|Reziproken Hemmung]] '''tendenziell''' dafür, dass der Gegenmuskel gehemmt wird. Wenn man aufhört den Muskel anzuspannen, lässt auch der Effekt der Reziproken Hemmung wieder nach (insofern er überhaupt zum Tragen gekommen ist). 
 Ich würde daher erwarten, dass eine Anleitung wie "Muskel anspannen, 5 s Pause machen, dann den Effekt der Reziproken Hemmung nutzen" nicht funktionieren würde. Es kann zwar sein, dass der Bewegungsablauf den gewünschten Effekt hat, aber eben '''nicht aufgrund der vorherigen Reziproken Hemmung'''. 
 
-Diesen Hinweise vorausgeschickt ist hier eine '''Liste mit denkbaren Einflussmöglichkeiten''', abgeleitet vom Modell der gekoppelten Regelkreise:
+Diesen Hinweise vorausgeschickt ist hier eine '''Liste mit denkbaren Einflussmöglichkeiten''' auf die Spannung eines Agonisten, abgeleitet vom Modell der gekoppelten Regelkreise:
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
