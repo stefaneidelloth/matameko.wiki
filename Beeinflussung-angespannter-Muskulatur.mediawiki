@@ -1,0 +1,39 @@
+=== Angespannte Muskulatur ===
+
+'''Bei Massage eines Muskels mit erhöhtem Tonus wird der Tonus herabgesetzt.'''<br><br> 
+1. Wir stellen uns vor, dass einer Muskelspindel ohne Willkührbewegung ständig Erregungen zufließen. Dies geschieht so häufig, dass die äußeren Bereiche der Muskelspindeln ständig maximal kontrahiert sind. Über den kleinen Regelkreis werden die Muskelfasern zu erhöhtem Muskeltonus veranlasst. Willkürbewegungen sind gehemmt. 
+Eine mögliche Erklärung für die Wirkung der Massage ist dann, dass passive Dehnung die Kontraktion der Muskelspindel durchbricht. Der innere Bereich der Muskelspindeln ist danach nicht mehr gedehnt. So wurde der Sollwert verändert und über den reduzierten Eigenreflex lässt die Muskelspannung plötzlich nach. Dies lässt sich z. B. auch bei einem Wadenkrampf beobachten. Er wird durch Dehnung plötzlich aufgelöst. Damit verschwindet auch die Hemmung von Willkürbewegungen.     
+
+2. Reize aus erkrankten Stellen des Körpers (z. B. Gelenk mit Arthrose) können Signale an  γ-Neuronen nicht nur hemmen sondern manchmal auch '''verstärken'''. Die Signale wirken so, dass sie insgesamt '''Bewegungsmuster hemmen''', die zu einer erhöhten Belasung führen würden. Bei einer Hüftarthrose steigt z. B. die Spannung der Muskeln die nach innen drehen und es sinkt die Spannung der Muskeln die nach außen drehen. Die Massage führt zu einer Mehrdurchblutung, die die Erregbarkeit senkt. Dadurch nehmen die Signale an die  γ-Neuronen ab und über den reduzierten Eigenreflex sinkt die Muskelspannung. Eine verbesserte Durchblutung kann auch mit Vibration des Muskels erreicht werden, die Kapilaren erweitert.
+
+3. Eine '''Vibration von Muskelansätzen''' erregt die Golgi-Sehnenorgane und kann den Muskeltonus über [[Autogene Hemmung]] senken.
+
+Das Senken des Tonus ist möglich durch rhythmische Dehnung der Muskelspindeln oder rhythmische
+Kompression. Des Weiteren trägt die Schmerzhemmung durch Massage zu einer Muskeltonussenkung
+bei. Über die Wirkung auf das limbische System und die Formatio reticularis setzt ein Gefühl der Entspannung
+ein.
+
+Wenn wir die Muskelspannung absenken möchten sind die oben genannten Möglichkeiten kontraproduktiv. Der schlimmste Fall wäre etwa, einen kalten Muskel bei den ersten Massagegriffen mit kräftiger Dehnung in Form von massiver Knetung oder Schlägen zu überfallen. Schon über die Sensibilität der Haut würde sich eher eine Abwehrspannung als die gewünschte Erschlaffung einstellen. 
+
+Zur Abseknkung der Muskelspannung tragen mehrere Faktoren bei, z. B. Hautfremdreflex, Muskeleigenreflex, Blutzirkulationsanregung und sich wiederholende Reize.
+
+Besonders zu Beginn einer Massage kann der ständige Wechsel zwischen zwei Reflexen zur Absenkung der Muskelspannung genutzt werden:
+
+* Hautfremdreflex
+* Muskeleigenreflex
+
+Manchmal ist schon der reine Hautreflex genug, um einen Muskelhartspann positiv zu beeinflussen. Das Ausstreichen ist bei hoher Muskelspannung besonders wichtig. Die Bindegewebsmassage macht sich auch gezielt den Hautfremdreflex zu nutze. Wenn zu Beginn der Massage das Ausstreichen ernst genommen wird, werden gegen Ende der Massage intensivere Knetgriffe zur Anregung der Blutzirkulation besser toleriert. 
+ 
+=== Muskelspindeln außerhalb ihres Messbereiches ===
+
+Beim [[Dehnungsreflex]] wurde bereits beschrieben, dass Muskelspindeln in dauerhaft angespannter Muskulatur aus ihren Messbereich gelangen können. Die Muskelspannung kann dann nicht über die Muskelspindeln beeinflusst werden und der Dehnungsreflex funktioniert nicht mehr. Die erhöhte Muskelspannung ist also durch Muskelspindeln zunächst nicht beeinflussbar. Nach Bernd Muschinsky wird folgendes Vorgehen empfohlen:
+
+1. Weiche Sehnendehnung, um über den Mechanismus der [[Autogene Hemmung|Autogenen Hemmung]] die übersteigerten Signale der α-Neurone zu blockieren.
+
+2. Beeinflussung des vegetativen Nervensystems durch Ausstreichungen, weiche Muskeldehnungen und Vibrationen. Eine Hemmung der α- und γ-Neuronen führt eine gewisse Muskelentspannung herbei (siehe auch [[Vagotonie|https://de.wikipedia.org/wiki/Vagotonie]]).
+
+3. Dehnung der Muskelspindeln durch dosiert verstärkte Handgriffe, insbesondere Fingerspitzenknetung und Klopfen. Dadurch Wiederaufnahme der Regulation der Muskelspannung über die γ-Neuronen. 
+
+Die Dosierung der Petrissage ist sowohl während einer einzelnen Massage als auch während einer Folge von Massagen zu variieren und langsam zu steigern. Oft kommt es nach der dritten oder vierten Massage zu einer Schmerzreaktion, die durchaus erwünscht sein kann, dem sogenannten Wohlweh. Unbedingt zu vermeiden sind jedoch Dauerschmerzen während einer Massage.
+
+Bei einem Muskelkrampf wird die Muskulatur zunächst in Entspannungs- und Dehnlage gebracht, also in Schonstellung. Dann wird sie mit Eis versorgt und vorsichtig in der Gegenrichtung des Krampfes passiv gedehnt. Durch die [[Autogene Hemmung]] lässt die Muskelkontraktion nach. Weiche Knetungen und Schüttelungen werden angeschlossen, um die Regulation der Muskelspannung zu aktivieren. 
