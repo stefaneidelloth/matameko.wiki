@@ -6,7 +6,7 @@ Es gibt diverse Varianten und verwandte Techniken:
 * '''Direkt'''
 * '''Indirekt'''
 * '''Kombiniert''' (Holt Relax-Agonist Contract, HRAC)
-* [[Listiger Therapeut]].
+* [[Listiger Therapeut]]
 * [[Pandiculation]] 
 
 Die Technik ist auch sehr ähnlich zu [[Postisometrische Relaxation]] (PIR). Den einzigen Unterschied, den ich bisher finden konnte, ist, dass bei PIR tendenziell weniger Kraft bei der Muskelanspannung verwendet wird als bei HR.
