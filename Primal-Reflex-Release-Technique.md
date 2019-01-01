@@ -27,7 +27,7 @@ Siehe auch:
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/
 * https://www.youtube.com/watch?v=xGPUj6bYVD8 (Anwendung von Techniken ab ca. 16:35, davor Diagnose)
 * https://www.youtube.com/watch?v=nnkfkMeErJM (Interview)
-* https://www.youtube.com/watch?v=h1e6HdyD3I8 (älteres Video, auf dem viele Techniken zu sehen sind)
+* https://www.youtube.com/watch?v=h1e6HdyD3I8 (älteres Video, auf dem diverse Klopftechniken zu sehen sind)
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Feb_2011_KNSD_PRRT.mp4
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Jay%20Schroeder%20Treatment.mp4
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Mar_2011_KSWB_PRRT_Heather.mp4
