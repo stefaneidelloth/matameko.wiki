@@ -24,14 +24,13 @@ facilitated areas''' like the ones mentioned earlier. These techniques are quite
 
 
 Siehe auch:
-* http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/
+* http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/ (Internetseite)
 * https://www.youtube.com/watch?v=xGPUj6bYVD8 (Anwendung von Techniken ab ca. 16:35, davor Diagnose)
 * https://www.youtube.com/watch?v=nnkfkMeErJM (Interview)
 * https://www.youtube.com/watch?v=h1e6HdyD3I8 (älteres Video, auf dem diverse Klopftechniken zu sehen sind)
-* http://theprrt.com/wp-content/themes/rambo-child/videos/Feb_2011_KNSD_PRRT.mp4 (PRRT on NBC News)
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Jay%20Schroeder%20Treatment.mp4 (Kopf-Nacken-Anwendung)
-* http://theprrt.com/wp-content/themes/rambo-child/videos/Mar_2011_KSWB_PRRT_Heather.mp4
-
+* http://theprrt.com/wp-content/themes/rambo-child/videos/Feb_2011_KNSD_PRRT.mp4 (PRRT on NBC News)
+* http://theprrt.com/wp-content/themes/rambo-child/videos/Mar_2011_KSWB_PRRT_Heather.mp4 (PRRT on Fox)
 
 ----
 * [[Kombinierte Techniken]]
