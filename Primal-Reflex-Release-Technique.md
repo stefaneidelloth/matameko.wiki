@@ -1,10 +1,10 @@
-Primal Reflex Release Technique (PRRT) ist eine Methode, die von Jon Iams entwickelt wurde. Sie macht sich Reflexe zunutze um die Beweglichkeit zu verbessern und Schmerzen zu mildern. Neben der Verwendung von bestimmten Körperhaltungen (siehe auch [[Positional Release]]) werden auch diverse Mobilisations- und Sehnen-Klopftechniken eingesetzt. Beispiel:
+Primal Reflex Release Technique (PRRT) ist eine Methode, die von Jon Iams entwickelt wurde. Sie macht sich Reflexe zunutze um die Beweglichkeit zu verbessern und Schmerzen zu mildern. Neben der Verwendung von bestimmten Körperhaltungen (siehe auch [[Positional Release]]) werden auch diverse Mobilisations- und Sehnen-Klopftechniken eingesetzt. Beispiel zur Entspannung der vorderen Oberschenkelmuskulatur (siehe auch erster Video-Link unten):
 
-1. Bringe den Partner in eine Position, in der der Gegenmuskel des Zielmuskels vorgespannt ist.
+1. Bringe den Partner in eine Position, in der der Gegenmuskel des Zielmuskels vorgespannt ist. (Partner liegt auf Rücken, mit angestelltem Bein. Bitte ihn, die hintere Oberschenkelmuskulatur etwas anzuspannen, indem die Zehen Richtung Körper gezogen werden.)
 
-2. Tippe für etwa 12 Sekunden mit den Fingerspitzen immer wieder leicht gegen die Sehnen an den Enden des Gegenmuskels.
+2. Klopfe etwa 12 Sekunden lang mit den Fingerspitzen leicht gegen die Sehnen an den Enden des Gegenmuskels. (Greife mit beiden Händen knapp oberhalb der Kniekehle um den Oberschenkel und klopfe von unten an die Sehnen.)
 
-Ich vermute, dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln|Muskelspindel]] werden angeregt und über [[Reziproke Hemmung]] wird die Kontraktion des Zielmuskels gehämmt. 
+Ich vermute, dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln|Muskelspindel]] könnten angeregt werden und über [[Reziproke Hemmung]] wird dann vermutlich die Kontraktion des Zielmuskels gehämmt. 
 
 <blockquote>
 John Iams, http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/<br><br>
@@ -24,8 +24,8 @@ facilitated areas''' like the ones mentioned earlier. These techniques are quite
 
 
 Siehe auch:
+* https://www.youtube.com/watch?v=xGPUj6bYVD8 (Obiges Beispiel ab ca. 18:48)
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/ (Internetseite)
-* https://www.youtube.com/watch?v=xGPUj6bYVD8 (Anwendung von Techniken ab ca. 16:35, davor Diagnose)
 * https://www.youtube.com/watch?v=nnkfkMeErJM (Interview)
 * https://www.youtube.com/watch?v=h1e6HdyD3I8 (älteres Video, auf dem diverse Klopftechniken zu sehen sind)
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Jay%20Schroeder%20Treatment.mp4 (Kopf-Nacken-Anwendung)
