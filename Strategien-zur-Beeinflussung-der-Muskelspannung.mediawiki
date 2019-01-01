@@ -4,7 +4,7 @@ a) nur von kurzer Dauer sind und
 b) von "übergeordneten Ebenen" des Nervensystems überschrieben werden können
 
 Während ein Muskel angespannt ist, sorgt der Mechanismus der [[Reziproke Hemmung|Reziproken Hemmung]] '''tendenziell''' dafür, dass der Gegenmuskel gehemmt wird. Wenn man aufhört, den Muskel anzuspannen, lässt auch der Effekt der Reziproken Hemmung wieder nach (insofern er überhaupt zum Tragen gekommen ist).
- 
+
 Ich würde daher erwarten, dass eine Anleitung wie "Muskel anspannen, 5 s Pause machen, dann den Effekt der Reziproken Hemmung nutzen" nicht funktionieren würde. Es kann zwar sein, dass der Bewegungsablauf den gewünschten Effekt hat, aber eben '''nicht aufgrund der vorherigen Reziproken Hemmung'''. 
 
 Hier entsteht eine '''Liste mit möglichen Strategien''', um  auf die Spannung eines bestimmten Muskels (Agonist)  Einfluss zu nehmen:
