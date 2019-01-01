@@ -10,6 +10,7 @@
 ** [[Mobilisieren]] (Bewegen, Schütteln, Wiegen, Wackeln, Rotieren, Verdrehen, Schnippen, Beugen, Strecken)
 ** [[Halten]] (Fixieren, Lagern, Umarmen)
 ** [[Muskelkontraktion]]
+** [[Approximation]]
 
 
 * [[Kombinierte Techniken]] (Übersicht, Kritik)
@@ -31,7 +32,7 @@
 ** [[Nachbildung]] (PNF, Replication, Hold Relax Active Motion, HRA)
 ** [[Quick Release]] (Somatics)
 ** [[Golgi Release]] (Golgi Tendon Organ Release, GTOR)
-** [[Origin and Insertion Technique]]
+** [[Origin and Insertion Technique]] (Applied Kinesiology)
 ** [[Postisometrische Relaxation]] (PIR, [[Sherrington Prinzipien|Sherrington I]])
 ** [[Post-facilitation stretching]] (PFS)
 
