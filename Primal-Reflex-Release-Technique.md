@@ -6,7 +6,7 @@ Primal Reflex Release Technique (PRRT) ist eine Methode, die von Jon Iams entwic
 
 Ich vermute, dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln|Muskelspindel]] könnten angeregt werden und über [[Reziproke Hemmung]] wird dann vermutlich die Kontraktion des Zielmuskels gehämmt. 
 
-Eine eher statische Technik, welche auch an den Sehnen angreift ist [[Golgi Release]] (Golgi Tendon Organ Release, GTOR).
+Eine weitere Technik, die an den Sehnen angreift ist [[Golgi Release]] (Golgi Tendon Organ Release, GTOR). Dabei werden die Sehnen des Agonisten anstatt des Antagonisten bearbeitet und die Technik ist im Vergleich zu PRRT eher statisch. 
 
 <blockquote>
 John Iams, http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/<br><br>
