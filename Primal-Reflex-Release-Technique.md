@@ -14,35 +14,18 @@ Unfortunately, these '''reflexes often persist in a state of hyper-readiness''' 
 </blockquote>
 
 <blockquote>
-John Iams, http://theprrt.com/wp-content/uploads/2018/02/when-reflexes-rule.pdf
+John Iams, http://theprrt.com/wp-content/uploads/2018/02/when-reflexes-rule.pdf<br><br>
 
 Treatment involves the Primal Reflex Release Technique™ (PRRT™) designed to down‐regulate the three
-reflexes. PRRT™ is performed using about 12 seconds of light stimulation
-to
-reflexively and
-reciprocally inhibit
-facilitated areas
-like the
-ones mentioned
-earlier. These
-techniques are
-quite unique.
-This causes
-no discomfort
-to the patient.
-Several techniques
-are usually
-performed
-before re
-‐ exam. Rescanning
-with one's fingers usually finds minimal tight, tender or thickened (three Ts) regions. What was previously a painful attempt to withdraw from the palpatory stimulus now only elicits a verbal description (three Ts vs. the three Gs previously).
+reflexes. PRRT™ is performed using about 12 seconds of light stimulation to reflexively and reciprocally inhibit
+facilitated areas like the ones mentioned earlier. These techniques are quite unique. This causes no discomfort to the patient. Several techniques are usually performed before re ‐ exam. Rescanning with one's fingers usually finds minimal tight, tender or thickened (three Ts) regions. What was previously a painful attempt to withdraw from the palpatory stimulus now only elicits a verbal description (three Ts vs. the three Gs previously).
 </blockquote>
 
 
 Siehe auch:
-* https://www.youtube.com/watch?v=nnkfkMeErJM
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/
 * https://www.youtube.com/watch?v=xGPUj6bYVD8
+* https://www.youtube.com/watch?v=nnkfkMeErJM
 * https://www.youtube.com/watch?v=h1e6HdyD3I8
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Feb_2011_KNSD_PRRT.mp4
 * http://theprrt.com/wp-content/themes/rambo-child/videos/Jay%20Schroeder%20Treatment.mp4
