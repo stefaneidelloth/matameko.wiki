@@ -1,6 +1,15 @@
 == Prinzipielle Möglichkeiten == 
 
-Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichkeiten, um die Muskelspannung zu beeinflussen''':
+Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichkeiten, um die Spannung eines Muskels zu beeinflussen'''. Dabei ist zu beachten, dass einige Effekte 
+
+a) nur von kurzer Dauer sind und 
+b) von "übergeordneten Ebenen" des Nervensystems überschrieben werden können
+
+Während ein Muskel angespannt ist sorgt der Mechanismus der [[Reziproken Hemmung]] '''tendenziell''' dafür, dass der Gegenmuskel gehemmt wird. Wenn man aufhört den Muskel anzuspannen, lässt auch der Effekt der Reziproken Hemmung wieder nach (insofern er überhaupt zum Tragen gekommen ist). Ich würde daher erwarten, dass eine Anleitung wie "Muskel anspannen, 5 s Pause machen, dann den Effekt der Reziproken Hemmung nutzen" nicht funktionieren würde. Es kann zwar sein, dass der Bewegungsablauf den gewünschten Effekt hat, aber eben nicht aufgrund der Reziproken Hemmung. 
+
+Diesen Hinweise vorausgeschickt ist hier eine Liste mit denkbaren Einflussmöglichkeiten, abgeleitet vom Modell der gekoppelten Regelkreise:
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
 '''1.''' Beeinflussung der '''motorischen Steuersignale''', die von den  α-Neuronen im Rückenmark an die Muskelfasern gesendet werden, um diese [[Muskelkontraktion|kontrahieren]] zu lassen.
 
@@ -22,7 +31,6 @@ Nach dem Modell der gekoppelten  [[Regelkreise]] haben wir mehrere '''Möglichke
 
 '''9.''' Beeinflussung der α-γ-Coaktivierung durch '''willkürliche Bewegungen'''. Darüber 2. und 1.
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
 
 == Abhängigkeit von Ruhespannung ==
@@ -120,6 +128,8 @@ https://www.youtube.com/watch?v=hQlbqdfbD7o
 == Gewöhnung von Sensoren ==
 
 Ein konstanter, gleichmäßig mechanisch ausgeübter Druck ruft eine Gewöhnung (Adaption) der Sensoren (Mechanorezeptoren) hervor. Wenn man das Nervensystem nicht nur kurze Zeit reizen möchte, sollten daher die Steilheit der Fingerstellung, die Intensität, die Geschwindigkeit, die zeitliche Dauer bzw. Frequenz und die Flächenausdehnung von Massagehandgriffen variiert werden.  
+
+
 
 
 ----
