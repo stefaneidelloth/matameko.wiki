@@ -1,4 +1,4 @@
-Thomas Hannah war ein Schüler von Moshe Feldenkrais und entwickelte die Methode "Hanna Somatic Education" (HSE), auch  "Clinical Somatic Education" (CSE) oder Somatische Erziehung genannt.
+Thomas Hannah war ein Schüler von Moshe Feldenkrais und entwickelte die Methode "'''H'''anna '''S'''omatic '''E'''ducation" (HSE), auch  "'''C'''linical '''S'''omatic '''E'''ducation" (CSE) oder Somatische Erziehung genannt.
 
 Die Haupttechniken der Somatic Education sind:
 
