@@ -9,7 +9,6 @@ Die Haupttechniken der Somatic Education sind:
 * [[Lock-in]]
 
 
-Means whereby, a technique created by F.M. Alexander, introduces basic awareness of movement. It is a passive technique, which aids us in assessing the range of motion of a specific set of muscles and where there might be muscular dysfunction.  The practitioner gently and slowly moves the targeted muscles through their range of motion in order to locate areas of SMA. SMA will show up as jerky, shaky or tight muscles that cannot relax.  This technique, a form of biofeedback, allows the client to begin noticing movement, or lack thereof, in their own muscles.
 
 
 
