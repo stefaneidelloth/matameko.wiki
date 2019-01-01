@@ -39,4 +39,5 @@ Hier entsteht eine '''Liste mit möglichen Strategien''', um  auf die Spannung e
 
 '''10.''' Nutzung von '''zeitlich länger andauernden Effekten''' wie der [[Sukzessive Induktion|Sukzessiven Induktion]]: Nach starker Erregung des Agonisten ist die Aktivierung des Antagonisten für längere Zeit (?) gebahnt. Eine verstärkte Kontraktion des Antagonisten kann dann ggf. bei einer Dehnung des Agonisten unterstützen.  
 
-
+----
+* [[Beeinflussung der Muskelspannung]]
