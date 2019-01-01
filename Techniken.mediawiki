@@ -31,6 +31,7 @@
 ** [[Nachbildung]] (PNF, Replication, Hold Relax Active Motion, HRA)
 ** [[Quick Release]] (Somatics)
 ** [[Golgi Release]] (Golgi Tendon Organ Release, GTOR)
+** [[Origin and Insertion Technique]]
 ** [[Postisometrische Relaxation]] (PIR, [[Sherrington Prinzipien|Sherrington I]])
 ** [[Post-facilitation stretching]] (PFS)
 
