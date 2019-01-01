@@ -8,5 +8,6 @@ Die Techniken oder Phasen der Somatic Education sind:
 * [[Quick Release]]
 * [[Lock In]]
 
-
+----
+* [[Kombinierte Techniken]]
 
