@@ -14,7 +14,16 @@
 
 Eine '''Muskelkontraktion vor einer Entspannung und/oder Dehnung''' kann dabei helfen, den Bewegungsspielraum zu erweitern. 
 
-Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit anschließender ''' Entspannung und/oder Dehnung kombiniert''' ([[Pandiculation]], "pre-contraction stretching"). Dabei gibt es '''viele unterschiedliche Varianten'''. Es tauchen auch sehr ähnliche Varianten auf, die unterschiedliche Bezeichnungen haben. Je nachdem, wo man nachschaut, werden manche Methoden teils unterschiedlich erklärt. Manche Abkürzungen (z. B. MET) haben mehrere Bedeutungen. Die Bedeutung mancher Begriffe hat sich über die Zeit vermutlich auch verändert.  Sprich, '''es gibt ein ziemliches Durcheinander'''. 
+Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit anschließender ''' Entspannung und/oder Dehnung kombiniert''' ([[Pandiculation]], "pre-contraction stretching"). Dabei gibt es '''viele unterschiedliche Varianten'''. Es tauchen auch sehr ähnliche Varianten auf, die unterschiedliche Bezeichnungen haben. Je nachdem, wo man nachschaut, werden manche Methoden teils unterschiedlich erklärt. Manche Abkürzungen (z. B. MET) haben mehrere Bedeutungen. Die Bedeutung mancher Begriffe hat sich über die Zeit vermutlich auch verändert.  Sprich, '''es gibt ein ziemliches Durcheinander'''. Die Vielfalt lässt sich aus den vielen Dingen erklären, die variiert werden können:
+
+* Start des Ablaufs am Ende, gegenüberligenden Ende oder einer mittleren Position innerhalb des Bewegungsspielraums
+* Dauer der Muskelkontraktion
+* Art der [[Muskelkontraktion]] (mit oder ohne Bewegung, stärker oder schwächer als eine äußere Kraft)
+* Absolute Stärke der Muskelkontraktion
+* Dauer, Art und Stärke einer (optionalen) Entspannungsphase
+* Dauer, Art und Stärke einer (optionalen) Dehnung
+* Dauer, Art und Stärke einer (optionalen) Anspannung des Antagonisten
+* ...
 
 Bei den Techniken der sogenannten [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF) und [[Post-facilitation stretching]] (PFS) werden oft starke Muskelkontraktionen (75...100 %) eingesetzt. Die Anspannung wird > 5 Sekunden gehalten. Dabei kann ein Übungspartner Widerstand geben oder z. B. auch ein elastisches Band genutzt werden.  
 
