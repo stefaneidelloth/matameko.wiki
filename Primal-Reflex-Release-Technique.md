@@ -13,6 +13,31 @@ PRRT is based on the premise that over-stimulation of the body’s '''primal ref
 Unfortunately, these '''reflexes often persist in a state of hyper-readiness''' long after the triggering event has passed. When sustained over time, activated reflex responses lead to patterns of pain that are reproduced, repeated, and maintained, interfering with healing and resisting therapeutic efforts to restore natural function.
 </blockquote>
 
+<blockquote>
+John Iams, http://theprrt.com/wp-content/uploads/2018/02/when-reflexes-rule.pdf
+
+Treatment involves the Primal Reflex Release Technique™ (PRRT™) designed to down‐regulate the three
+reflexes. PRRT™ is performed using about 12 seconds of light stimulation
+to
+reflexively and
+reciprocally inhibit
+facilitated areas
+like the
+ones mentioned
+earlier. These
+techniques are
+quite unique.
+This causes
+no discomfort
+to the patient.
+Several techniques
+are usually
+performed
+before re
+‐ exam. Rescanning
+with one's fingers usually finds minimal tight, tender or thickened (three Ts) regions. What was previously a painful attempt to withdraw from the palpatory stimulus now only elicits a verbal description (three Ts vs. the three Gs previously).
+</blockquote>
+
 
 Siehe auch:
 * https://www.youtube.com/watch?v=nnkfkMeErJM
