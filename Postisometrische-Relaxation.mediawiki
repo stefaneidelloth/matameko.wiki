@@ -18,6 +18,8 @@ Freiwald, "Optimales Dehnen"<br><br>
 Die isometrische Kontraktion der folgend gedehnten Muskulatur soll eine "postisometrische Inhibitation" der Muskulatur zur Folge haben. Dies ist aus physiologischer Sicher weder nachvollziehbar noch messbar.
 </blockquote>
 
+Die Messergebnisee von Freiwald waren von Person zu Person unterschiedlich, teilweise ohne und teilweise mit meuromuskulärer Aktivität bei der Dehnungsphase.
+
 Siehe auch: 
 * https://de.wikipedia.org/wiki/Postisometrische_Relaxation
 * https://www.physio-pedia.com/Muscle_Energy_Technique
