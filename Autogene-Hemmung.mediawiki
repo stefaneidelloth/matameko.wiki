@@ -8,15 +8,23 @@ Wenn '''sowohl die Muskelspindeln als auch die Golgi-Sehnenorgane aktiviert''' b
 Neben der Bezeichnung "Autogene Hemmung" werden auch noch folgende Begriffe in dem Zusammenhang verwendet: "Inverser Dehnungsreflex", "inverse myotatic reflex", [[autogenic inhibition reflex|https://en.wikipedia.org/wiki/Autogenic_inhibition_reflex]]", "autogenetic inhibition", [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]].     
 </blockquote>
 
-Im Beispiel wurde die von den Muselspindeln zu hemmende Aktivität während einer '''passiven Dehnung''' ausgelöst, durch eine starke Belastung von außen. Die autogene Hemmung setzt auch dann ein, wenn man den Muskel-Sehnenübergang  während einer '''aktiven Kontraktion''' willentlich anspannt. 
-
-In '''lebensbedrohlichen Situationen''' kann die Autogene Hemmung umgangen werden, um quasi Superkräfte zu entwickeln. Dann besteht allerdings auch akute Verletzungsgefahr (Sehnnenansatz wird z. B. aus Knochen gerissen). (Zur tatsächlichen [[Bedeutung der Augogenen Hemmung als Schutz vor Überlastungen|https://forums.t-nation.com/t/gto-inhibition-and-super-strength/94211/5]] gibt es unterschiedliche Meinungen.)
-
-In frühen Studien wurde angenommen, dass Golgi-Sehnenorgane nur bei hoher Belastung aktiviert werden. Inzwischen geht man davon aus, dass die Autogene Hemmung '''auch schon bei normalen Bewegungen''' involviert ist. Sie könnte für die gleichmäßige Verteilung der Belastung über mehrere Muskelfasern hinweg von Bedeutung sein, so dass alle "Motoreinheiten" effizient arbeiten können. Wenn einige Muskelfasern mehr Last übernehmen, werden ihre Golgi-Sehnenorgane aktiver sein. Das hemmt die Kontraktion dieser Muskelfasern. Als Ergebnis werden sich weniger aktive Muskelfasern mehr anstrengen müssen, um die Flaute in den Griff zu bekommen. So wird die '''Last effizienter verteilt'''. 
+In frühen Studien wurde angenommen, dass Golgi-Sehnenorgane nur bei hoher Belastung aktiviert werden. Inzwischen geht man davon aus, dass die Signale der Golgi-Sehnenorgane '''auch schon bei normalen Bewegungen''' involviert sind. Sie könnten z.B. für die gleichmäßige Verteilung der Belastung über mehrere Muskelfasern hinweg von Bedeutung sein, so dass alle "Motoreinheiten" effizient arbeiten können. Wenn einige Muskelfasern mehr Last übernehmen, werden ihre Golgi-Sehnenorgane aktiver sein. Das hemmt die Kontraktion dieser Muskelfasern. Als Ergebnis werden sich weniger aktive Muskelfasern mehr anstrengen müssen, um die Flaute in den Griff zu bekommen. So wird die '''Last effizienter verteilt'''. 
 
 Quelle: https://nba.uth.tmc.edu/neuroscience/s3/chapter02.html/#autogenic%20inhibition
 
-'''Merke: Eine Erregung der Golgi-Sehnenorgane wirkt hemmend und führt tendenziell zum (plötzlichen) Nachlassen der Muskelspannung.'''
+<blockquote>
+Freiwald, "Optimales Dehnen", 2013
+
+In biomechanischen Extrempositionen...kann die zu dehnende Muskulatur gehemmt werden.<br>
+...<br>
+Die vielfach postulierte '''Schutzwirkung der Golgi-Rezeptoren''' kann, wenn überhaupt, '''nur bei langsamem Aufbau von Dehunungsspannung''' im Muskel-Sehnensystem funktionieren. Für einen wirksamen Schutz unter funktionellen Bedingungen im Alltag und Sport sind die Nervenleitegewschwindigkeiten zu langsam und die Latenzzeiten zu lange- der Schaden an der Muskel-Sehneneinheit oder den Gelenken '''wäre schon längst eingetreten bevor die schützende Hemmung greifen würde'''.<br> 
+...<br>
+Es ist auch bekannt, dass die Golgi-Afferenzen vom zentralen Nervensystem '''sowohl hemmend als auch fördernd''' verschaltet werden können. Entscheidend für die zentralnervöse Verschaltung sind die '''Wahrnehmung der aktuellen Situation und die Erwartungen an künfige Situationen.'''
+</blockquote>
+
+Freiwald erwähnt als Beispiel, dass bei einem Sprint die Golgi-Rezeptoren zwar stark erregt werden, es aber trotzdem zu keiner Hemmung kommt. Das liegt daran, dass die '''Erwartungen''' des Ahtleten mit den erhaltenen Signalen übereinstimmen. Wenn der Athlet später beim Auslaufen unerwartet in ein Loch tritt, werden typische Schutzreflexe ausgelöst. In der unvorhergesehenen Situation gibt es eine Differenz zwischen den erwarteten und den tatsächlichen Signalen. 
+
+'''Merke: Eine unerwartete Erregung der Golgi-Sehnenorgane kann hemmend wirken und führt dann tendenziell zum (plötzlichen) Nachlassen der Muskelspannung.'''
 
 Bisher haben wir die Streckmuskulatur völlig vernachlässigt und die Regulation der Muskelspannung ist durch '''zusätzliche Effekte''' in der Realität noch "etwas komplexer...". Siehe dazu [[Muskelpaar]].
 
