@@ -2,10 +2,18 @@
 
 * [[Sherrington-Prinzipien]] (Sherrington I, Sherrington II)
 * [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF)
+** [[Rhythmische Bewegungseinleitung]]
+** [[Halten-Entspannen]]
+** [[Anspannen-Entspannen]]
+** [[Antagonistische Umkehr]]
+** [[Agonistische Umkehr]]
+** [[Wiederholte Dehnung]]
+** [[Nachbildung]]
 * [[Postisometrische Relaxation]] (PIR, Sherrington I)
 * [[Listiger Therapeut]] (Sherrington II)
 * [[Post-facilitation stretching]] (PFS)
 * [[Somatic Education]] (Hannah Somatic Education (HSE), Clinical Somatic Education (CSE), Somatische Erziehung)
+
 * [[Muscle Energy Techniques]] (Muskelenergietechnik, MET)
 * [[Medical Exercise Therapy]] (MET)
 * [[Neuromuskuläre Technik]] (NMT)
