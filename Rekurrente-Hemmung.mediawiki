@@ -8,7 +8,7 @@ Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wund
 
 Die rekurrente Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
 
-'''Merke: Inerneurone agieren als '''Verrechnungsstelle''' für eingehende Reize und können sowohl α- als auch g-Neurone aktivieren bzw. hemmen.'''
+'''Merke: Inerneurone agieren als Verrechnungsstelle für eingehende Reize und können sowohl α- als auch g-Neurone aktivieren bzw. hemmen.'''
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
