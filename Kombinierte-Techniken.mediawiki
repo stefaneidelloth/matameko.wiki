@@ -17,7 +17,9 @@
 
 Eine '''Muskelkontraktion vor einer Entspannung und/oder Dehnung''' kann dabei helfen, den Bewegungsspielraum zu erweitern. 
 
-Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit anschließender ''' Entspannung und/oder Dehnung kombiniert''' ([[Pandiculation]], "pre-contraction stretching"). Dabei gibt es '''viele unterschiedliche Varianten'''. Es tauchen auch sehr ähnliche Varianten auf, die unterschiedliche Bezeichnungen haben. Je nachdem, wo man nachschaut, werden manche Methoden teils unterschiedlich erklärt. Manche Abkürzungen (z. B. MET) haben mehrere Bedeutungen. Die Bedeutung mancher Begriffe hat sich über die Zeit vermutlich auch verändert.  Sprich, '''es gibt ein ziemliches Durcheinander'''. Die Vielfalt lässt sich aus den vielen Dingen erklären, die variiert werden können:
+Bei der Körperarbeit wird daher öfters eine aktive '''Muskelkontraktion''' mit anschließender ''' Entspannung und/oder Dehnung kombiniert''' ([[Pandiculation]], "pre-contraction stretching"). Dabei gibt es '''viele unterschiedliche Varianten'''. Es tauchen auch ähnliche Varianten auf, die aber unterschiedliche Bezeichnungen haben. Je nachdem, wo man nachschaut, werden manche Methoden teils unterschiedlich erklärt. Manche Abkürzungen haben mehrere Bedeutungen und die Bedeutung mancher Begriffe hat sich über die Zeit vermutlich auch verändert. Sprich, '''es gibt ein ziemliches Durcheinander'''. 
+
+Die vorhandene Vielfalt lässt sich aus den vielen Aspekten erklären, die variiert werden können:
 
 * Start des Ablaufs am Ende, gegenüberligenden Ende oder einer mittleren Position innerhalb des Bewegungsspielraums
 * Dauer der Muskelkontraktion
@@ -36,6 +38,14 @@ Nach [[Feland und Marin|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1724882/]] 
 Bei der sogenannten [[Postisometrische Relaxation|Postisometrischen Relaxation]] (PIR) wird weniger Muskelkraft eingesetzt als beim ähnlichen [[Halten Entspannen]] (Hold Relax, HR) der PNF. 
 
 Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der verbesserten Beweglichkeit '''beidseitig''' auftauchen, auch wenn '''nur auf einer Seite geübt''' wurde. Das ist ein Indiz dafür, dass die verbesserte Beweglichkeit durch kombinierte Techniken auf '''neurale Effekte''' beruht. 
+
+Klee hat 2003 [[fünf Dehnungsmethoden verglichen|https://docplayer.org/10670192-Methoden-und-wirkungen-des-dehnungstrainings.html]] und nach ihrer Effizienz sortiert:
+
+1. [[Halten-Entspannen#Kombiniert|Halten-Entspannen, Agonist Anspannen]] (HRAC bzw. CRAC)
+2. Agonist Anspannen (nur zweiter Teil von HRAC) (Agonist Contract, AC)
+3. [[Dynamisches Dehnen]] (Dynamic Stretching, DS)
+4. [[Halten Entspannen]] (Hold Relax, HR bzw. Contract Relax, CR)
+5. [[Statisches Dehnen]] (Static Stretching, SS)
 
 == Kritik ==
 
