@@ -50,6 +50,8 @@ Der Dehnungsreflex kann bei der Körperarbeit (absichtlich oder unabsichtlich) a
 
 '''Wenn ein Muskel verhärtet ist und deshalb die Muskelspindeln außerhalb ihres Messbereichs liegen, kann die Muskelspannung nicht über die Muskelspindeln beeinflusst werden.'''
 
+'''Dehnungen, welche die Ausganssignale der Muskelspindeln verändern, wirken nicht nur auf den gedehnten Muskel, sondern auch auf alle anderen an einer Gelenkfunktion beteiligten Muskeln.'''
+
 Um das [[Wie wir Bücher halten|Beispiel mit dem Buch]] weiter fortzusetzen... was geschieht, wenn jemand frech genug ist, um einen schweren Stabel Bücher auf deine Hand zu stellen? Siehe dazu [[Autogene Hemmung]].
 
 ----
