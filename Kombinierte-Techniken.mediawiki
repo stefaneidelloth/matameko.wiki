@@ -41,13 +41,13 @@ Bei der sogenannten [[Postisometrische Relaxation|Postisometrischen Relaxation]]
 
 Nach [[Markos|https://www.ncbi.nlm.nih.gov/pubmed/493351]] kann der Effekt der verbesserten Beweglichkeit '''beidseitig''' auftauchen, auch wenn '''nur auf einer Seite geübt''' wurde. Das ist ein Indiz dafür, dass die verbesserte Beweglichkeit durch kombinierte Techniken auf '''neurale Effekte''' beruht. 
 
-[[Klee|https://docplayer.org/10670192-Methoden-und-wirkungen-des-dehnungstrainings.html]] hat fünf Dehnungsmethoden verglichen und nach ihrer Effizienz sortiert:
+[[Klee|https://docplayer.org/10670192-Methoden-und-wirkungen-des-dehnungstrainings.html]] hat fünf Dehnungsmethoden verglichen und nach ihrer Effizienz sortiert:<br><br>
 
-1. [[Halten-Entspannen#Kombiniert|Halten-Entspannen, Agonist Anspannen]] (HRAC bzw. CRAC)
-2. Agonist Anspannen (nur zweiter Teil von HRAC) (Agonist Contract, AC)
-3. [[Dynamisches Dehnen]] (Dynamic Stretching, DS)
-4. [[Halten Entspannen]] (Hold Relax, HR bzw. Contract Relax, CR)
-5. [[Statisches Dehnen]] (Static Stretching, SS)
+1. [[Halten-Entspannen#Kombiniert|Halten-Entspannen, Agonist Anspannen]] (HRAC bzw. CRAC)<br>
+2. Agonist Anspannen (nur zweiter Teil von HRAC) (Agonist Contract, AC)<br>
+3. [[Dynamisches Dehnen]] (Dynamic Stretching, DS)<br>
+4. [[Halten Entspannen]] (Hold Relax, HR bzw. Contract Relax, CR)<br>
+5. [[Statisches Dehnen]] (Static Stretching, SS)<br><br>
 
 Die kombinierte Technik HRAC ist demnach effizienter als Einzeltechniken wie Dynamisches Dehnen oder Statisches Dehnen.
 
