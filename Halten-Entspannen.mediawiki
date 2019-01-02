@@ -11,6 +11,10 @@ Es gibt diverse Varianten und verwandte Techniken:
 
 Die Technik ist auch sehr ähnlich zu [[Postisometrische Relaxation]] (PIR). Den einzigen Unterschied, den ich bisher finden konnte, ist, dass bei PIR tendenziell weniger Kraft bei der Muskelanspannung verwendet wird als bei HR.
 
+<blochquote>
+In manchen Büchern und Artikeln wird diese Technik mit ([[Isometrische Kontraktion|Isometrischer Kontraktion]]) auch als Contract Relax (CR) bezeichnet, z.B. in Freiwald, "Optimales Dehnen", 2013. Die Bezeichung Hold Relax orientiert sich am Buch "PNF in Practice" von Adler, Beckers, Buck. 
+</blockquote>
+
 == Direkt ==
 
 Du bewegst das Gelenk oder Körperteil ans '''Ende des passiven Bewegungsspielraums'''. Wenn die Übungspartnerin die Bewegung '''selbst ausführen''' kann, ist das noch besser. Dabei im '''schmerzfreien''' Bereich bleiben. Wenn es nicht weh tut, darfst du bei der Bewegung etwas '''Widerstand''' geben. 
