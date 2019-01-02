@@ -1,4 +1,4 @@
-Dem erweitertem Schema wurden beispielhaft einige hemmende [[rückwärtshemmende Interneuronen|https://de.wikipedia.org/wiki/Interneuron]] hinzugefügt, auch [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] genannt.
+Dem erweitertem Schema wurden beispielhaft einige [[rückwärtshemmende Interneuronen|https://de.wikipedia.org/wiki/Interneuron]] hinzugefügt, auch [[Renshaw-Zellen|https://en.wikipedia.org/wiki/Renshaw_cell]] genannt.
 
 Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine '''Rückwärtshemmung''', eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle dient dazu, eine '''überschießende Antwort auf einen Reiz zu verhindern''' und die Feuerfrequenz des α-Neurons zu stabilisieren. 
 
