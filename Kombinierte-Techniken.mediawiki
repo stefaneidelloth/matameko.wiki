@@ -2,27 +2,33 @@
 
 * [[Sherrington-Prinzipien]] (Sherrington I, Sherrington II)
 * [[Propriozeptive Neuromuskuläre Faszilitation]] (PNF)
-** [[Rhythmische Bewegungseinleitung]]
-** [[Halten-Entspannen]]
-** [[Anspannen-Entspannen]]
+** [[Rhythmische Bewegungseinleitung]] (Rhytmic Initiation, RI)
+** [[Halten-Entspannen]] (Hold Relax, HR, [[Sherrington Prinzipien|Sherrington I]], [[Sherrington Prinzipien|Sherrington II]])
+** [[Halten-Entspannen#Kombiniert|Halten-Entspannen, Agonist Anspannen]] (Halten-Entspannen-Dehnen, HED, Hold Relax-Agonist Contract, HRAC)
+** [[Anspannen-Entspannen]] (Contract Relax, CR)
+** [[Anspannen-Entspannen#Kombiniert|Anspannen-Entspannen, Agonist Anspannen]] (Contract Relax-Agonist Contract, CRAC)
 ** [[Antagonistische Umkehr]]
-** [[Agonistische Umkehr]]
-** [[Wiederholte Dehnung]]
-** [[Nachbildung]]
+*** [[Dynamische Umkehr]] (Antagonist Reversals, Dynamic Reversals, DR, Slow Reversals)
+*** [[Stabilisierende Umkehr]] (Antagonist Reversals,Stabilizing Reversal, SR)
+*** [[Rhythmische Stabilisierung]] (Antagonist Reversals, Rhythmic Stabilization, RS)
+** [[Agonistische Umkehr]] (Agonist Reversals, AR, Combined Isotonics, CI)
+** [[Wiederholte Dehnung]] (Repeated Stretch, Repeated Contractions, RC)
+** [[Nachbildung]] (Replication, Hold Relax Active Motion, HRA)
 * [[Postisometrische Relaxation]] (PIR, Sherrington I)
 * [[Listiger Therapeut]] (Sherrington II)
 * [[Post-facilitation stretching]] (PFS)
 * [[Somatic Education]] (Hannah Somatic Education (HSE), Clinical Somatic Education (CSE), Somatische Erziehung)
 ** [[Means Whereby]]
 ** [[Kinetic Mirroring]]
-** [[Pandiculation]]
+** [[Pandiculation]] ("Katzentechnik", "Recken und Strecken")
 ** [[Quick Release]]
-** [[Lock In]]
+** [[Lock In]] (Reciprocal Inhibition, RI)
 * [[Muscle Energy Techniques]] (Muskelenergietechnik, MET)
 * [[Medical Exercise Therapy]] (MET)
 * [[Neuromuskuläre Technik]] (NMT)
 * [[Positional Release]] (Positional Release Therapy, PRT, Strain and Counterstrain, SCS)
 * [[Golgi Release]] (Golgi Tendon Organ Release, GTOR)
+* [[Origin and Insertion Technique]] (Applied Kinesiology)
 * [[Primal Reflex Release Technique]] (PRRT)
 
 == Übersicht ==
