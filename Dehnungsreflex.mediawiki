@@ -32,6 +32,8 @@ Die größere Belastung wird nicht nur durch die Muskelspindeln sondern auch dur
 
 Im stark vereinfachten Schema oben ist noch nicht enthalten, dass Reflexe '''durch übergeordnete Bereiche des Nervensystems beeinflusst''' werden können. Willentliche Beeinflussung kann die Bewegung sowohl hemmen als auch verstärken. Ein zu stark oder zu schwach ausgepräger Reflex kann auch ein Indikator für Schädigungen des übergeordneten Nervensystems sein. 
 
+Der Dehnungsreflex findet nur dann statt, wenn due deine Muskellänge gegene eine äußere, '''nicht vorhersehbare Störung''' konstant halten möchtest. Anders ausgedrückt: nur wenn bei einer Längenänderung die tatsächlichen Signale nicht zur Bewegungsplanung passen, kommt es zum Reflex. Wenn du selbst eine Dehnübung durchführst, besteht keine Abweichung zwischen der "Erwartung deines zentralen Nervensystems" und den tatsächlichen festgestellten Längen- und Spannungsänderungen.
+
 Wenn man Reflexe gezielt einsetzen möchte, braucht es geeignete Voraussetzungen. Um willentliche Interkation zu vermeiden, kann die Person z. B. mit dem [[Jendrassik-Handgriff|https://de.wikipedia.org/wiki/Jendrassik-Handgriff]] (im Englischen [[Jenndrassik Manoever|https://jcphysiotherapy.com/blog/the-jendrassik-maneuver/]], JM) abgelenkt werden.
 
 Bei '''Säuglingen''' sind Reflexe am besten zu beobachten, weil bei ihnen das '''Reflexverhalten im Vergleich zur Großhirnkontrolle''' noch überwiegt.
@@ -46,7 +48,7 @@ Der Dehnungsreflex kann bei der Körperarbeit (absichtlich oder unabsichtlich) a
 
 == Zusammenfassung ==
 
-'''Merke: Eine Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt tendenziell zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
+'''Merke: Eine unerwartete Erregung der Muskelspindeln (z. B. durch Klopfen, Hacken, Kneten) wirkt verstärkend und führt tendenziell zu erhöhter Muskelspannung des bearbeiteten Muskels!''' 
 
 '''Wenn ein Muskel verhärtet ist und deshalb die Muskelspindeln außerhalb ihres Messbereichs liegen, kann die Muskelspannung nicht über die Muskelspindeln beeinflusst werden.'''
 
