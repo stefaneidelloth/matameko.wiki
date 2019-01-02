@@ -1,4 +1,4 @@
-Eine '''Muskelspindel''' ist ein Dehnungssensor, der in ([[extrafusale|https://en.wikipedia.org/wiki/Extrafusal_muscle_fiber]]) Muskelfasern eingebettet ist und selbst spezielle ([[intrafusale|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Muskelfasern enthält. Die '''Muskelfasern in der Muskelspindel''' bestehen aus '''drei Bereichen'''. 
+Eine '''Muskelspindel''' ist ein Dehnungssensor, der in ([[extrafusale|https://en.wikipedia.org/wiki/Extrafusal_muscle_fiber]]) Muskelfasern eingebettet ist und selbst spezielle ([[intrafusale|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Muskelfasern enthält. Muskelspindeln sind wenige Millimeter groß. Die '''Muskelfasern in der Muskelspindel''' bestehen aus '''drei Bereichen'''. 
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Muskelspindel.png"><br>
 
