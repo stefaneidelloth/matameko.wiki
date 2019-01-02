@@ -24,7 +24,13 @@ In älteren Quellen wird vor allem beschrieben, dass die Golgi-Sehnenorgane die 
 
 Aktuellere Veröffentlichungen beschreiben, dass Golgi-Sehnenorgane auch eine Rolle bei normalen Bewegungungen spielen könnten. Es wird vermutet, dass ihre Signale zur '''gleichmäßigen Lastverlagerung''' über mehrere Muskelfasern hinweg verwendet werden.
 
-Zur '''Verschaltung''' der Signale der Golgi-Sehnenorgane siehe [[Kleine Regelkreise#Golgi-Sehnenorgan|Kleine Regelkreise]] 
+<blockquote>
+Freiwald, "Optimales Dehnen", 2013<br><br>
+Die Erregung einzelner Rezeptoren führen jedenfalls nicht-im Sinne eines längst überkommenen Behaviorismus-zu gesetzmäßig definierten Reaktionen. Immer wieder wird berichtet, dass z. B. die Erregung vom Golgi-Organen zur Hemmung der Muskulatur führt. Das ist falsch.<br>
+Die Aktivierung der Golgi-Organe kann sowohl zur Erregung als auch zur Hemmung der Muskulatur führen. Entscheidend für die Art und Weise der Verschaltungen sind u. a. die künftigen Bewegungshandlungen und deren Bedeutung für das Individuum. 
+</blockquote>
+
+Zur '''Verschaltung''' der Signale der Golgi-Sehnenorgane siehe auch [[Kleine Regelkreise#Golgi-Sehnenorgan|Kleine Regelkreise]] 
 
 Auch die Golgi-Sehnenorgane lassen sich '''durch Körperarbeit beeinflussen''', siehe [[Beeinflussung der Muskelspannung]]. 
 
