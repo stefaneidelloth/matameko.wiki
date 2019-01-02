@@ -18,7 +18,7 @@ Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''D
 Tatsächlich erfolgt die Rückmeldung der Muskelspindeln über zwei verschiedene Arten von Fasern, die unterschiedlich verschaltet sind. 
 
 <blockquote>
-Freiwald, "Optimale Dehnung", 2013<br<br>
+Freiwald, "Optimale Dehnung", 2013<br><br>
 
 Die Gruppe II-Affernzen besitzen ebenfalls erregende Wirkung auf homonyme Motoneurone, jedoch ist ihre Wirkung nicht nur auf einen einzelnen Muskel beschränkt. Gruppe II-Afferenzen wirken auf alle Muskeln, die funktionell zusammenarbeiten. Sie ähneln Afferenzen, die den sogenannten Flexorreflex hervorrufen können. <br>
 Sie wirken unabhängig vom Ursprungsmuskel auf alle Flexoren einer Extremität fördernd und auf alle Extensoren hemmend. Insofern greifen die Muskelspindeln in die Steuerung der gesamten Extremität ein. 
