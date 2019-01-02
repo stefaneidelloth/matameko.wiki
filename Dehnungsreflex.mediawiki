@@ -15,13 +15,13 @@ Dies geschieht "automatisch" und sehr schnell übers Rückenmark, ohne dass du m
 Da dieser Reflex durch Dehnung ausgelöst wird, bezeichnet man ihn auch als '''Dehnungsreflex''' oder kurz "Dehnreflex". Da jeweils nur ein Neuron beteiligt ist, zählt der Reflex zu den sogenannten [[monosynaptischen Reflexen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]]. Der Effekt des Reflexes wird im selben Organ (=Muskel) hervorgerufen, das zuvor gereizt wurde. Daher zählt er auch zu den [[Eigenreflexen|https://de.wikipedia.org/wiki/Eigenreflex]]. Er wird auch als "direkter Reflex" oder "short reflex" bezeichnet. Im Englischen sind auch noch die Bezeichnungen "stretch reflex" und "myotatic reflex" (nach Sir William Richard Gowers, griechisch τᾰτικός=gedehnt) verwendet. Eine weitere Bezeichnung ist [[Liddell-Sherrington Reflex|http://www.whonamedit.com/synd.cfm/2783.html]]. Ein Muskel kann durch einen Schlag auf seine Sehne gedehnt werden. In dem Zusammenhang wird der (tatsächlich durch die Muskelspindeln ausgelöste) Reflex in frühen Veröffentlichungen (Heinrich Erb, Carl Westphal) auch als [[Sehnenreflex|https://flexikon.doccheck.com/de/Sehnenreflex]] oder "deep tendon reflex" bezeichnet. Der beschriebene "Regelkreis" wird häufig als (Myostatischer) [[Reflexbogen|https://de.wikipedia.org/wiki/Reflexbogen_(Physiologie)]] bezeichnet. Zum "Unterschied" zwischen '''myotatic''' und '''myostatisch''' siehe auch noch folgender Beitrag zur [[Historie der Begriffe|http://www.physiowissen.de/forums/topic/10000935-unterschied-zwischen-eigenreflex-und-myostatischen-reflex/]]
 </blockquote>
 
-Tatsächlich erfolgt die Rückmeldung der Muskelspindeln über zwei verschiedene Arten von Fasern, die unterschiedlich verschaltet sind. 
+Tatsächlich erfolgt die Rückmeldung der Muskelspindeln über zwei verschiedene Arten von Fasern, die unterschiedlich verschaltet sind: 
 
 <blockquote>
 Freiwald, "Optimale Dehnung", 2013<br><br>
 
-Die Gruppe II-Affernzen besitzen ebenfalls erregende Wirkung auf homonyme Motoneurone, jedoch ist ihre Wirkung nicht nur auf einen einzelnen Muskel beschränkt. Gruppe II-Afferenzen wirken auf alle Muskeln, die funktionell zusammenarbeiten. Sie ähneln Afferenzen, die den sogenannten Flexorreflex hervorrufen können. <br>
-Sie wirken unabhängig vom Ursprungsmuskel auf alle Flexoren einer Extremität fördernd und auf alle Extensoren hemmend. Insofern greifen die Muskelspindeln in die Steuerung der gesamten Extremität ein. 
+Die Gruppe II-Affernzen besitzen ebenfalls erregende Wirkung auf homonyme Motoneurone, jedoch ist ihre Wirkung nicht nur auf einen einzelnen Muskel beschränkt. Gruppe II-Afferenzen '''wirken auf alle Muskeln, die funktionell zusammenarbeiten'''. Sie ähneln Afferenzen, die den sogenannten Flexorreflex hervorrufen können. <br>
+Sie wirken unabhängig vom Ursprungsmuskel auf alle Flexoren einer Extremität fördernd und auf alle Extensoren hemmend. Insofern '''greifen die Muskelspindeln in die Steuerung der gesamten Extremität ein'''. 
 </blockquote>
 
 == Einfluss der Golgi-Sehnenorgane ==
