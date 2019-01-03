@@ -19,6 +19,10 @@
 *** [[Große Regelkreise]]
 
 ** [[Beeinflussung der Muskelspannung]]
+*** [[Beeinflussung normotoner Muskulatur]]
+*** [[Beeinflussung schlaffer Muskulatur]]
+*** [[Beeinflussung angespannter Muskulatur]]
+*** [[Strategien zur Beeinflussung der Muskelspannung]]
 
 * [[Techniken]]
 ** [[Techniken|Einzelne Techniken]]
