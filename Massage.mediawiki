@@ -7,6 +7,9 @@
 * [[Muskelspannung]]
 
 ** [[Muskelkontraktion]]
+*** [[Kontraktion einzelner Muskelfasern]]
+*** [[Kontraktion mehrerer Muskelfasern]]
+*** [[Kontraktionsarten]]
 
 ** [[Rückmeldung]]
 
