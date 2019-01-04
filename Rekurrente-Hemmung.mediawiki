@@ -21,6 +21,8 @@ Eine '''verallgemeinerte Aussage''' wie "Eine höhere Frequenz am Eingang A füh
 
 '''Merke: Die Erregung einzelner Sensoren führt nicht zu gesetzmäßigen, immer gleichen Reaktionen. Ein Ergebnis hängt meistens von mehreren Quellen ab und vermutlich auch noch vom zeitlichen Verlauf der Ereignisse (der geplanten Bewegungshandlung).'''
 
+Je "höher" ein Lebewesen entwickelt ist, desto komplexer sind wohl die Verschaltungen. Das Reflexverhalten bei Tieren oder Säuglingen lässt sich daher nur begrenzt auf erwachsene Menschen übertragen.
+
 ----
 * [[Sukzessive Induktion]]
 * [[Kleine Regelkreise]]
