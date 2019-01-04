@@ -19,7 +19,7 @@ Stelle dir ein Interneuron vor, dass mit einem α-Neuron verschaltet ist und vie
 
 Eine '''verallgemeinerte Aussage''' wie "Eine höhere Frequenz am Eingang A führt immer zu einer niedrigeren Frequenz am Ausgang." ist dann '''mit Vorsicht zu genießen'''. Das Ausgangssignal hängt auch noch von den anderen Eingangssignalen ab. Je nachdem, wie diese in einer bestimmten Situation ausgeprägt sind, haben Änderungen des Eingangssingals A '''vielleicht überhaupt gar keinen Effekt'''. Durch kompliziertere Verschaltungen könnte es sogar sein, dass ein Eingangssignal einmal einen verstärkenden und ein andermal einen abschwächenden Effekt hat.  
 
-'''Merke: Die Erregung einzelner Sensoren führt nicht zu gesetzmäßigen, immer gleichen Reaktionen. Das Ergebnis hängt von der jeweiligen Gesamtsituation und vermutlich auch oft von ihrem zeitlichen Verlauf (der geplanten Bewegungshandlung) ab.'''
+'''Merke: Die Erregung einzelner Sensoren führt nicht zu gesetzmäßigen, immer gleichen Reaktionen. Das Ergebnis hängt von der jeweiligen Gesamtsituation und vermutlich auch von ihrem zeitlichen Verlauf (der geplanten Bewegungshandlung) ab.'''
 
 ----
 * [[Sukzessive Induktion]]
