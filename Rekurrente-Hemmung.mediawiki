@@ -2,6 +2,9 @@ Dem erweitertem Schema wurden beispielhaft einige [[rückwärtshemmende Interneu
 
 Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine Hemmung des α-Neurons. Die Hemmung  hängt vor allem vom Signal des α-Neurons selbst ab. Dadurch entsteht eine '''Rückwärtshemmung''', eine Dämpfung des Eingangssignals der Muskelfasern. Die Renshaw-Zelle dient dazu, eine '''überschießende Antwort auf einen Reiz zu verhindern''' und die Feuerfrequenz des α-Neurons zu stabilisieren. 
 
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
+
 Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich. Über diesen Weg können z. B. Informationen aus entzündeten Gelenken zu Veränderungen der neuromuskulären Regulierung führen.  
 
 Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
@@ -10,7 +13,12 @@ Die rekurrente Renshaw Hemmung ermöglicht vermutlich auch eine feine Abstimmung
 
 '''Merke: Inerneurone agieren als Verrechnungsstelle für eingehende Reize und können sowohl α- als auch γ-Neuronen aktivieren bzw. hemmen.'''
 
-<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
+Stelle dir ein Interneuron vor, dass mit einem α-Neuron vorgeschaltet ist und viele Eingangssignale verarbeitet:
+
+<img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Interneuron.png">
+
+Eine '''verallgemeinerte Aussage''' "Eine Erhöhung des Eingangssignals A führt zu einer Erniedrigung des Ausgangssignales" ist dann '''mit Vorsicht zu genießen'''. Das Ausgangssignal hängt auch noch von den anderen Eingangssignalen ab. Je nachdem, wie diese in einer bestimmten Situation ausgeprägt sind, haben Änderungen des Eingangssingals A vielleicht überhaupt gar keinen Effekt. Durch kompliziertere Verschaltungen könnte es sogar sein, dass ein Eingangssignal einmal einen verstärkenden und ein andermal einen abschwächenden Effekt hat.  
+
 
 ----
 * [[Sukzessive Induktion]]
