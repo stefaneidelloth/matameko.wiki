@@ -6,7 +6,7 @@ Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle si
 
 Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
 
-Die rekurrente Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion.
+Die rekurrente Renshaw Hemmung ermöglicht vermutlich auch eine feine Abstimmung der Muskelkontraktion und der Muskelsteifheit für filigrane Arbeiten.
 
 '''Merke: Inerneurone agieren als Verrechnungsstelle für eingehende Reize und können sowohl α- als auch γ-Neuronen aktivieren bzw. hemmen.'''
 
