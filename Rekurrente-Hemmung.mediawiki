@@ -5,11 +5,11 @@ Die [[Renshaw-Zelle|https://en.wikipedia.org/wiki/Renshaw_cell]] bewirkt eine He
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/BeugerStrecker.png">
 
-Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich. Über diesen Weg können z. B. Informationen aus entzündeten Gelenken zu Veränderungen der neuromuskulären Regulierung führen.  
+Die Renshaw-Zelle erhält auch noch weitere Eingangssignale. An dieser Stelle sind also weitere [[hemmende Effekte|https://en.wikipedia.org/wiki/Renshaw_cell]] möglich. Über diesen Weg könnten z. B. Informationen aus entzündeten Gelenken zu Veränderungen der Regulierung der Muskelspannung führen.  
 
 Ein Ausschalten der Renshaw Hemmung, z. B. durch eine Tetanus-Erkrankung (= Wundstarrkrampf) führt zu erhöhter motorischer Aktivitätsbereitschaft. Überschießende Reflexe, z. B. Kieferklemme ([[Trismus|https://de.wikipedia.org/wiki/Kieferklemme]]) oder eine Überstreckung des Rumpfes ([[Opisthotonus|https://de.wikipedia.org/wiki/Opisthotonus]]), können dann schon bei kleinen Reizen auftreten.
 
-Die rekurrente Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion und der Muskelsteifheit für filigrane Arbeiten.
+Die rekurrente Renshaw Hemmung ermöglicht eine feine Abstimmung der Muskelkontraktion und der Muskelsteifheit bei filigranen Arbeiten.
 
 '''Merke: Interneurone agieren als Verrechnungsstelle für eingehende Reize und können sowohl α- als auch γ-Neuronen aktivieren bzw. hemmen.'''
 
