@@ -1,6 +1,6 @@
 Das Prinzipe der "successive induction" nach [[Sherrington|https://de.wikipedia.org/wiki/Charles_Scott_Sherrington]] beschreibt folgendes:
 
-Nachdem ein Reflex (z. B. Beugung) stattgefunden hat, ist die Aktivierungsschwelle für einen gegensätzlichen Reflex (Streckung) geringer und die Wirkung des nachfolgenden Reflexes hält länger an. Der Effekt lässt mit der Zeit nach und kann bis zu 5 Minuten andauern:  
+Nachdem (bei einem Tier) ein Reflex (z. B. Beugung) stattgefunden hat, ist die Aktivierungsschwelle für einen gegensätzlichen Reflex (Streckung) geringer und die Wirkung des nachfolgenden Reflexes hält länger an. Der Effekt lässt mit der Zeit nach und kann bis zu 5 Minuten andauern:  
 
 <blockquote>
 Sherringtion, "The interative action of the nervous system"<br><br>
@@ -14,9 +14,9 @@ The '''successive induction''' will tend to induce a compensatory reflex, which 
 
 Mit anderen Worten:
 
-Maximale Kontraktion eines Muskels hemmt die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt, verschwindet die Hemmung wieder. '''Nach der Entspannung ist die Kontraktion des Gegenmuskels gebahnt/verstärkt'''. 
+Maximale Kontraktion eines Muskels hemmt tendenziell die Kontraktion des Gegenmuskel (=[[Reziproke Hemmung]]). Wenn der Muskel entspannt, verschwindet die Hemmung wieder. Durch den Effekt der sukzessiven Induktion ist tendenziell '''nach der Entspannung die Kontraktion des Gegenmuskels noch für eine Weile gebahnt/verstärkt'''. 
 
-Manchmal wird mit "successive induction" auch nur eine '''Bewegungssquenz''' beschrieben:
+Manchmal wird mit "successive induction" auch '''nur eine Bewegungssquenz''' beschrieben:
 
 Einer Kontraktion eines Muskels folgt die Kontraktion des Gegenmuskels.
 
