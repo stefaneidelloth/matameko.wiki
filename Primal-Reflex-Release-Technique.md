@@ -27,6 +27,7 @@ facilitated areas''' like the ones mentioned earlier. These techniques are quite
 
 Siehe auch:
 * https://www.youtube.com/watch?v=xGPUj6bYVD8 (Obiges Beispiel ab ca. 18:48)
+* https://www.youtube.com/watch?v=SB_AJSVR5gk
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/ (Internetseite)
 * https://www.youtube.com/watch?v=nnkfkMeErJM (Interview)
 * https://www.youtube.com/watch?v=h1e6HdyD3I8 (älteres Video, auf dem diverse Klopftechniken zu sehen sind)
