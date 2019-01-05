@@ -28,6 +28,8 @@ facilitated areas''' like the ones mentioned earlier. These techniques are quite
 Siehe auch:
 * https://www.youtube.com/watch?v=xGPUj6bYVD8 (Obiges Beispiel ab ca. 18:48)
 * https://www.youtube.com/watch?v=SB_AJSVR5gk (SCM release)
+* https://vimeo.com/64263929 (Digastric-Mylohyoid Tap)
+* https://vimeo.com/64918202 (Eractor spinae release)
 * https://www.youtube.com/channel/UCmhQZJ7MngV8SoNn_dakA-Q (YouTube Channel von PRRT) 
 * http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/ (Internetseite)
 * https://www.youtube.com/watch?v=nnkfkMeErJM (Interview)
