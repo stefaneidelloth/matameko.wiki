@@ -6,9 +6,11 @@ Eine '''Muskelspindel''' ist ein Dehnungssensor, der in ([[extrafusale|https://e
 
 Die beiden '''äußeren''' Bereiche der Muskelspindel sind kontrahierbar. Sie werden durch '''Eingangsnerven''' angesteuert ([[efferent, motorische A-Gamma-Fasern|https://flexikon.doccheck.com/de/Klassifikation_nach_Erlanger_und_Gasser]]). 
 
-Am Spindel-Eingang liegt ein Signal an, dass den '''Sollwert''' für die Dehnung vorgibt. Je stärker das Signal ist (je höher seine Frequenz ist), desto geringer ist die gewünschte Dehnung bzw. desto stärker ist die gewünschte Kontraktion. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche der Spindel zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. Bei sich '''verändernter Lage''' des Muskels während einer Bewegung kann der Sollwert der Muskelspindel '''nachjustiert''' werden.
+Am Spindel-Eingang liegt ein Signal an, dass den '''Sollwert''' für die Dehnung vorgibt. Je stärker das Signal ist (je höher seine Frequenz ist), desto geringer ist die gewünschte Dehnung bzw. desto stärker ist die gewünschte Kontraktion. Durch ein einkommendes Signal ziehen sich die äußeren Bereiche der Spindel zusammen und der mittlere Bereich wird (zusätzlich) gedehnt. Bei sich '''verändernter Lage''' des Muskels während einer Bewegung kann so der Sollwert der Muskelspindel '''nachjustiert''' werden.
 
+<blockquote>
 Die Muskelfasern in der Muskelspindel verhalten sich in Bezug auf Reize anders als die umliegenden ([[extrafusalen|https://en.wikipedia.org/wiki/]]) Muskelfasern. Die ([[intrafusalen|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Fasern unterliegt nicht dem Alles- oder Nichts-Gesetzt. Stattdessen kann sich die  Muskelfaser '''stufenweise kontrahieren''', je nach Frequenz der ankommenden Nervensignale. So kann der Sollwert der Muskelspindel sehr fein eingestellt werden. Etwa ein '''drittel''' aller motorischen Nerven steuert diese '''speziellen Muskelfasern'''. 
+</blockquote>
 
 === Dehnbarer Bereich ===
 
@@ -22,7 +24,7 @@ Wenn der '''umliegende Muskel''' arbeitet und sich '''kontrahiert''', erfährt d
 
 Wenn sich die '''äußeren Bereiche''' der Muskelspindel '''kontrahieren''', erfährt der mittlere Teil der Muskelspindel '''mehr Dehnung'''.
 
-Die Muskelspindel vergleicht den Sollwert mit der vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven.
+Die Muskelspindel '''vergleicht''' den Sollwert mit der vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven.
 
 Muskelspindeln werden bei Zug erregt und ihre Aktivität erlischt bei aktiver Kontraktion. Die Frequenz des erzeugten Signals hängt sowohl vom '''absoluten Längenzuwachs''' als auch von der '''Geschwindigkeit''' der Längenänderung ab. Eine '''schnelle Längenänderung auf kurzer Strecke''' (z. B. bei einem Schlag mit einem Reflexhammer) kann daher auch schon starke Signale auslösen.
 
