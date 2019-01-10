@@ -1,12 +1,15 @@
-Primal Reflex Release Technique (PRRT) ist eine Methode, die von Jon Iams entwickelt wurde. Sie macht sich Reflexe zunutze um die Beweglichkeit zu verbessern und Schmerzen zu mildern. Neben der Verwendung von bestimmten Körperhaltungen (siehe auch [[Positional Release]]) werden auch diverse Mobilisations- und Sehnen-Klopftechniken eingesetzt. Beispiel zur Entspannung der vorderen Oberschenkelmuskulatur (siehe auch erster Video-Link unten):
+Primal Reflex Release Technique (PRRT) ist eine empirische Methode, die von John Iams entwickelt wurde. PRRT macht sich Reflexe zunutze, um die Beweglichkeit zu verbessern und Schmerzen zu mildern. Neben der Verwendung von bestimmten Körperhaltungen (siehe auch [[Positional Release]]) werden auch diverse Mobilisations- und Sehnen-Klopftechniken eingesetzt. Seine Erfahrungen zu häufig vorkommenden Verspannungs- und Scherzmustern hat John Iams in eine schnelle und systematische Bestandsaufnahme einfließen lassen ("1 Minute Nocioceptive Examination"). 
+
+Beispiel einer Klopftechnik zur Entspannung der vorderen Oberschenkelmuskulatur (siehe auch erster Video-Link unten):
 
 1. Bringe den Partner in eine Position, in der der Gegenmuskel des Zielmuskels vorgespannt ist. (Partner liegt auf Rücken, mit angestelltem Bein. Bitte ihn, die hintere Oberschenkelmuskulatur etwas anzuspannen, indem die Zehen Richtung Körper gezogen werden.)
 
 2. Klopfe etwa 12 Sekunden lang mit den Fingerspitzen leicht gegen die Sehnen an den Enden des Gegenmuskels. (Greife mit beiden Händen knapp oberhalb der Kniekehle um den Oberschenkel und klopfe von unten an die Sehnen.)
 
-Ich vermute, dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln|Muskelspindel]] könnten angeregt werden und über [[Reziproke Hemmung]] wird dann vermutlich die Kontraktion des Zielmuskels gehämmt. 
+Auf die Frage, wie PRRT genau funktioniert antwortet Join Iams in einem Video: "I don't know."
+Ich vermute, dass durch das Tippen auf die Sehnen der Muskel gedehnt wird. Die [[Muskelspindeln|Muskelspindel]] werden angeregt und über [[Reziproke Hemmung]] wird dann vielleicht die Kontraktion des Zielmuskels gehämmt. 
 
-Eine weitere Technik, die an den Sehnen angreift ist [[Golgi Release]] (Golgi Tendon Organ Release, GTOR). Dabei werden die Sehnen des verspannten Muskels anstatt der Sehnen des Gegenmuskels bearbeitet und die Technik ist im Vergleich zu PRRT eher statisch. 
+Eine andere Technik (gehört nicht zu PRRT), die an den Sehnen angreift, ist [[Golgi Release]] (Golgi Tendon Organ Release, GTOR). Dabei werden die Sehnen des verspannten Muskels anstatt der Sehnen des Gegenmuskels bearbeitet und die Technik ist im Vergleich zu der PRRT Klopftechnik eher statisch. 
 
 <blockquote>
 John Iams, http://theprrt.com/what-is-the-primal-reflex-release-technique-for-pain-relief/<br><br>
