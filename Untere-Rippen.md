@@ -12,7 +12,6 @@ Um die unteren Rippen der rechten Seite zu mobilisieren kannst du so vorgehen:
 
 Siehe auch:
 * https://en.wikipedia.org/wiki/Rib_cage
-* https://www.youtube.com/watch?v=7EMUOpqWgvc
 * https://www.youtube.com/watch?v=Hr1nJLLtCU4
 
 ----
