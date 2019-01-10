@@ -1,18 +1,19 @@
-Untere Rippen. Um die rechte erste Rippe zu mobilisieren kannst du z. B. so vorgehen:
+Um die unteren Rippen der rechten Seite zu mobilisieren kannst du so vorgehen:
 
-* Taste deine erste Rippe ab um zu fühlen wie beweglich sie ist. 
+* Lege dich hin und taste deine unteren Rippen ab, um zu fühlen wie beweglich sie sind. 
 
-* Lege dich hin, hebe deinen Kopf an, drehe ihn etwas nach rechts und führen ihn etwas zur Schulter. Dabei kannst du deinen Kopf mit der linken Hand unterstützen wenn du magst. 
+* Drehe deinen Kopf zur linken Seite 
 
 * Führe den rechten Arm an deiner Seite ausgestreckt in Richtung Füße
 
 * Huste ein paar Mal
 
-* Taste deine Rippe erneut ab um zu fühlen ob sich etwas verändert hat
+* Taste deine Rippen erneut ab um zu fühlen ob sich etwas verändert hat
 
 Siehe auch:
-* https://www.youtube.com/watch?v=zwDO_VXOItM (Palpation of 1th rib)
-* https://www.youtube.com/watch?v=YXagQ0eTvxs (Muscle Energy Techniques for 1th rib)
+* https://en.wikipedia.org/wiki/Rib_cage
+* https://www.youtube.com/watch?v=7EMUOpqWgvc
+* https://www.youtube.com/watch?v=Hr1nJLLtCU4
 
 ----
 * [[ADEMA Anleitungen]]
