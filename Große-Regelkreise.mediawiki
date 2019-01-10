@@ -20,7 +20,10 @@ Nach Hoffa, Gocht, Storck, Lüdke, "Technik der Masssage", ist die Hauptaufgabe 
 
 == Fremdreflexe ==
 
-Bei Reizung der Haut kann über den sogenannten '''Hautreflex''' die Muskulatur beeinflusst werden. Da der Reiz von der Haut ausgeht und auf den Muskel wirkt, wird der '''Hautreflex''' zu den '''Fremdreflexen''' gezählt. Die Neuronen können durch die Sensoren in der Haut manchmal so stark erregt werden, dass eine sichtbare Muskelkontraktion erfolgt.
+Bei Reizung der Haut kann über den sogenannten '''Hautreflex''' die Muskulatur beeinflusst werden. Da der Reiz von der Haut ausgeht und auf den Muskel wirkt, wird der '''Hautreflex''' zu den '''Fremdreflexen''' gezählt. Die Neuronen können durch die Sensoren in der Haut manchmal so stark erregt werden, dass eine sichtbare Muskelkontraktion erfolgt:
+
+https://upload.wikimedia.org/wikipedia/commons/0/01/Scratch_reflex_demonstrated_by_Irish_Wolfhound_mix.webm
+
 
 Beim '''Eigenreflex/Dehungsreflex''' werden die Neuronen '''gegensinnig''' angesteuert: das α-Neuron wird aktiviert und das γ-Neuron gehemmt.
 
