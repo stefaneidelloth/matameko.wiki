@@ -18,6 +18,7 @@ __TOC__
 ** [[Nachbildung]] (Replication, Hold Relax Active Motion, HRA)
 * [[Postisometrische Relaxation]] (PIR, Sherrington I)
 * [[Listiger Therapeut]] (Sherrington II)
+* [[Verankern & Dehnen]] (anchor and stretch)
 * [[Post-facilitation stretching]] (PFS)
 * [[Somatic Education]] (Hannah Somatic Education (HSE), Clinical Somatic Education (CSE), Somatische Erziehung)
 ** [[Means Whereby]]
