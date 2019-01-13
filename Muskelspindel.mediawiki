@@ -1,6 +1,6 @@
 Eine '''Muskelspindel''' ist ein Dehnungssensor, der in ([[extrafusale|https://en.wikipedia.org/wiki/Extrafusal_muscle_fiber]]) Muskelfasern eingebettet ist und selbst spezielle ([[intrafusale|https://en.wikipedia.org/wiki/Intrafusal_muscle_fiber]]) Muskelfasern enthält. Muskelspindeln sind wenige Millimeter groß. Die '''Muskelfasern in der Muskelspindel''' bestehen aus '''drei Bereichen'''.
 
-Die Muskelspindel '''vergleicht''' eine gewünschte Spannung (=Sollwert) mit der tatsächlich vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven und meldet so die zu hohe Spannung ans Rückenmark.
+Die Muskelspindel '''vergleicht''' eine gewünschte Dehnung (=Sollwert) mit der tatsächlich vorhandenen Muskeldehnung. Wenn die Dehnung des mittleren Spindelbereichs größer als die Soll-Dehnung ist, erzeugt die Muskelspindel Signale in den Ausgangsnerven. So wird eine zu hohe Muskelspannung ans Rückenmark gemeldet.
 
 <img src="https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Muskelspindel.png"><br>
 
