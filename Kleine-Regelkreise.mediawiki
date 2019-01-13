@@ -1,4 +1,4 @@
-Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel mit Fokus auf die '''Beugemuskulatur''', siehe: 
+Um die Verschaltung der [[Muskelspindel|Muskelspindeln]] und der [[Golgi-Sehnenorgan|Golgi-Sehnenorgane]] mit den Neuronen im Rückenmark zu verstehen, betrachten wir ein stark vereinfachtes Beispiel mit Fokus auf die '''Beugemuskulatur''': 
 
 * [[Wie wir Bücher halten]]
 * [[Dehnungsreflex]]
