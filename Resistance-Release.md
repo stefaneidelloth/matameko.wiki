@@ -5,7 +5,11 @@ Resistance/Release work is designed to re-coordinate our musculature as a whole 
 </blockquote>
 
 Siehe auch:
-https://www.jobsbody.com/resistance-release-work-with-jane/
+
+* https://www.jobsbody.com/resistance-release-work-with-jane
+* https://www.jobsbody.com/resistance-release-work-with-mike
+* https://www.jobsbody.com/resistance-release-work-with-mike-face/
+* https://www.jobsbody.com/videos/
 
 ----
 * [[Kombinierte Techniken]]
