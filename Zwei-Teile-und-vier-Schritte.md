@@ -12,11 +12,6 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 * Bedürfnis
 * Bitte
 
-<img  src="https://github.com/stefaneidelloth/matameko/blob/master/images/Zwei_Teile.png">
-
-<br>
-<br>
-
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
 
 
