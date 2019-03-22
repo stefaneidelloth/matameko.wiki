@@ -2,9 +2,9 @@
 
 * Bitten geschehen im Hier und Jetzt, sind erfüllbar und beobachtbar/prüfbar.
 
-<div style="background-color: red; border-style: dotted;">
+<blockquote style="background-color: red; border-style: dotted;">
 Gegenwart
-</div>
+</blockquote >
 
 <pre>Gegenwart / Zukunft</pre>   <q>Bitte / Wunch</q>  <q>tun / sein,glauben,fühlen</q> 
 
