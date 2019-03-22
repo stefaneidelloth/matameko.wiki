@@ -1,6 +1,6 @@
 Manchmal fehlen uns in einer Situation die passenden Worte um uns auszudrücken. Hier entsteh eine Sammlung von Strategien um damit umzugehen. 
 
-# Auf die Meta-Ebene wechseln
+h3. Auf die Meta-Ebene wechseln
 * Vorstellen, dass eine Giraffe mit langem Hals die Situation von außen betrachtet und beschreiben was die Giraffe wahrnehmen würde
 * Die Sprachlosigkeit in Worte fassen, z. B. 
 * ** "Ich würde gerne auch etwas zum Gespräch beitragen. Leider fällt mir gerade nichts ein was ich erzählen könnte."
