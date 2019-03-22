@@ -2,6 +2,10 @@
 
 * Bitten geschehen im Hier und Jetzt, sind erfüllbar und beobachtbar/prüfbar.
 
+<div style="background-color: #ddf5eb; border-style: dotted;">
+Gegenwart
+</div>
+
 <pre>Gegenwart / Zukunft</pre>   <q>Bitte / Wunch</q>  <q>tun / sein,glauben,fühlen</q> 
 
 * Bitte als Frage formulieren oder Frage anschließen.
