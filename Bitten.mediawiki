@@ -2,7 +2,7 @@
 
 * Bitten geschehen im Hier und Jetzt, sind erfüllbar und beobachtbar/prüfbar.
 
-<div style="background-color: #ddf5eb; border-style: dotted;">
+<div style="background-color: red; border-style: dotted;">
 Gegenwart
 </div>
 
