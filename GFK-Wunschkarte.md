@@ -9,7 +9,7 @@ Quelle für den Text: Audio-CD der Corona2000 Serie von Marshall Rosenberg
 
 Forderungen haben ihren Preis
 * Man kann niemanden dazu bringen etwas zu tun. Mann nur jemanden dazu bringen, sich zu wünschen, etwas getan zu haben. 
-* Resultiertende unagenehme Erfahrungen (z. B. von Schuld oder Scham) werden mit Person assoziiert, die Forderung stellt. => Langfristiger Effekt einer kurzfristigen "Lösung". 
+* Resultiertende unagenehme Erfahrungen (z. B. von Schuld oder Scham) werden mit Person assoziiert, die Forderung stellt. => Forderung hat oft unerwünschten, langfristigen Effekt bei kurzfristiger "Lösung". 
 
 
 ----
