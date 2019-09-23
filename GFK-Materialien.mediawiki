@@ -28,6 +28,36 @@ Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auc
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf Symbol-Karten_4.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg Symbol-Karten_4.svg]
 |}
 
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beobachtung.pdf Beobachtung.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Beobachtung.svg Beobachtung.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehl.pdf Gefuehl.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehl.svg Gefuehl.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnis.pdf Beduerfnis.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Beduerfnis.svg Beduerfnis.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Bitte.pdf Bitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Bitte.svg Bitte.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/VerbindungsBitte.pdf VerbindungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/VerbindungsBitte.svg VerbindungsBitte.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/LoesungsBitte.pdf LoesungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/LoesungsBitte.svg LoesungsBitte.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wolfsshow.pdf Wolfsshow.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wolfsshow.svg Wolfsshow.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Erzieherin.pdf Erzieherin.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Erzieherin.svg Erzieherin.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Entscheiderin.pdf Entscheiderin.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Entscheiderin.svg Entscheiderin.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Scham.pdf Scham.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Scham.svg Scham.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Schuld.pdf Schuld.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Schuld.svg Schuld.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/DuWeilDu.pdf DuWeilDu.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/DuWeilDu.svg DuWeilDu.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/IchWeilIch.pdf IchWeilIch.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/IchWeilIch.svg IchWeilIch.svg]
+|}
+
+
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Bedürfniskarten ==
