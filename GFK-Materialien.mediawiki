@@ -26,6 +26,8 @@ Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auc
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_3.pdf Symbol-Karten_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_3.svg Symbol-Karten_3.svg]
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf Symbol-Karten_4.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg Symbol-Karten_4.svg]
+|-
+| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_5.pdf Symbol-Karten_5.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_5.svg Symbol-Karten_5.svg]
 |}
 
 {| class="wikitable"
