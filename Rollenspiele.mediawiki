@@ -1,9 +1,4 @@
-Mit dem folgenden Spielfeld lässt sich ein komplettes Rollenspiel zwischen zwei Personen abbilden. Es beinhalted zweimal den sogenannten "13-Schritte" Tanz. 
-
-Siehe auch:<br>
-http://www.life-resources-shop.com/products_de.html<br>
-* Die DVD 13-Schritte-Tanz für den Dialog 
-* Das GfK Tanzparkett: Handbuch für TrainerInnen und ÜbungsleiterInnen
+Mit dem folgenden Spielfeld lässt sich ein komplettes Rollenspiel zwischen zwei Personen abbilden. 
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_A.png]]<br>
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_B.png]]
