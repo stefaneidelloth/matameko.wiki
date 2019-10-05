@@ -17,6 +17,9 @@ Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auc
 
 == Symbolkarten ==
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
+
+Spielkarten klein
+
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf Symbol-Karten_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg Symbol-Karten_1.svg]
@@ -29,6 +32,8 @@ Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auc
 |-
 | [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_5.pdf Symbol-Karten_5.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_5.svg Symbol-Karten_5.svg]
 |}
+
+Spielkarten A4
 
 {| class="wikitable"
 |-
