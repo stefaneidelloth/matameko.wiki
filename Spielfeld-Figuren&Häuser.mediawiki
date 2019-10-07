@@ -8,3 +8,6 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.svg Figuren&Haeuser.svg]
 |-
 |}
+
+----
+[[Werte--Entwicklungs-Quadrate]]
