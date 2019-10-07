@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Gruppe überlegt sich eine Bitte an eine Einzelperson.
