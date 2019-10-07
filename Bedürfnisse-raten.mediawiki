@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]] 
+| Materialien || [[Bedürfniskarten]] 
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Beduerfnisse.png">
 * Jeder Spieler zieht verdeckt eine Bedürfniskarte (oder auch mehrere, von denen dann eine Lieblingskarte gewählt wird).
