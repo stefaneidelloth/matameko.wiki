@@ -1,4 +1,6 @@
+[[GFK-Materialien]]
 
+----
 
 Startplätze für Spielfiguren und Spielhütchen:<br>
 {| class="wikitable"
