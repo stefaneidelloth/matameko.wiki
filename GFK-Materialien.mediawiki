@@ -1,4 +1,4 @@
-# Inhalt
+= Inhalt =
 
 * [[Symbolkarten]]
 
@@ -24,6 +24,7 @@
 
 * [[Werte-/Entwicklungs-Quadrate]]
 
+= Hinweise zu Materialien ==
 
 * Die Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
 * Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
@@ -44,16 +45,7 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Bedürfniskarten ==
-{| class="wikitable"
-|-
-| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_1.pdf Beduerfnisse_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.pdf Beduerfnisse_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Beduerfnisse_Grundwortschatz_1.svg Beduerfnisse_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.svg Beduerfnisse_Grundwortschatz_2.svg]
-|-
-| Erweiterung 
-|}
-[[GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen|Tabelle: Wortschatz Bedürfnisse]]<br>
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Gefühlskarten ==
 {| class="wikitable"
