@@ -1,5 +1,0 @@
-
-
-----
-[[Spielfeld-Figuren&Häuser]]
-

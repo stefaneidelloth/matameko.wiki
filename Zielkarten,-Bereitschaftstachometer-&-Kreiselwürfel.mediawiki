@@ -1,0 +1,10 @@
+
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.svg Zielkarten&Wuerfel.svg]
+|-
+|}
+
+----
+[[Spielfeld-Figuren&Häuser]]
+
