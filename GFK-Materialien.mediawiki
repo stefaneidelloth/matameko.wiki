@@ -44,29 +44,3 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 * [https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]
 * [https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]
 * [https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
-
-
-
-
-
-
-
-
-
-== Werte-/Entwicklungs-Quadrate ==
-(Nach Schulz von Thun, "Miteinander reden:2")<br>
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_2.pdf Wertequadrate_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_2.svg Wertequadrate_2.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_3.pdf Wertequadrate_3.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_3.svg Wertequadrate_3.svg]
-|-
-|}
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
-
-
-
