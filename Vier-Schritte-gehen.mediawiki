@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 * Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
