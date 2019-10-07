@@ -50,14 +50,6 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Zielkarten, Bereitschaftstachometer & Kreiselwürfel ==
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.pdf Zielkarten&Wuerfel.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Zielkarten%26Wuerfel.svg Zielkarten&Wuerfel.svg]
-|-
-|}
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielfeld-Figuren&Häuser ==
 Startplätze für Spielfiguren und Spielhütchen:<br>
