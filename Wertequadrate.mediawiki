@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Werte-/Entwicklungs-Quadrate|Werte-/Entwicklungs-Quadrate]], Schreibzeug
+| Materialien || [[Werte-/Entwicklungs-Quadrate]], Schreibzeug
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
 * Es wird eine Bedürfniskarte gezogen oder jemand schlägt ein Bedürfnis/einen Wert vor.
