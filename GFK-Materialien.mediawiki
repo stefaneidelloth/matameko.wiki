@@ -16,52 +16,52 @@ Unten findest du Beschreibungen zu den jeweiligen Materialien. Du kannst sie auc
 * [https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
 
 == Symbolkarten ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Vier_Schritte_gehen.png">
 
 Symbolkarten klein
 
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_1.pdf Symbol-Karten_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_1.svg Symbol-Karten_1.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_1.pdf Symbol-Karten_1.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_1.svg Symbol-Karten_1.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_2.pdf Symbol-Karten_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_2.svg Symbol-Karten_2.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_2.pdf Symbol-Karten_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_2.svg Symbol-Karten_2.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_3.pdf Symbol-Karten_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_3.svg Symbol-Karten_3.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_3.pdf Symbol-Karten_3.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_3.svg Symbol-Karten_3.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_4.pdf Symbol-Karten_4.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_4.svg Symbol-Karten_4.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_4.pdf Symbol-Karten_4.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_4.svg Symbol-Karten_4.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Symbol-Karten_5.pdf Symbol-Karten_5.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Symbol-Karten_5.svg Symbol-Karten_5.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_5.pdf Symbol-Karten_5.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_5.svg Symbol-Karten_5.svg]
 |}
 
 Symbolkarten A4
 
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beobachtung.pdf Beobachtung.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Beobachtung.svg Beobachtung.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beobachtung.pdf Beobachtung.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Beobachtung.svg Beobachtung.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehl.pdf Gefuehl.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehl.svg Gefuehl.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehl.pdf Gefuehl.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehl.svg Gefuehl.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnis.pdf Beduerfnis.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Beduerfnis.svg Beduerfnis.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnis.pdf Beduerfnis.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Beduerfnis.svg Beduerfnis.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Bitte.pdf Bitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Bitte.svg Bitte.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Bitte.pdf Bitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Bitte.svg Bitte.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/VerbindungsBitte.pdf VerbindungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/VerbindungsBitte.svg VerbindungsBitte.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/VerbindungsBitte.pdf VerbindungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/VerbindungsBitte.svg VerbindungsBitte.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/LoesungsBitte.pdf LoesungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/LoesungsBitte.svg LoesungsBitte.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/LoesungsBitte.pdf LoesungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/LoesungsBitte.svg LoesungsBitte.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wolfsshow.pdf Wolfsshow.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wolfsshow.svg Wolfsshow.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wolfsshow.pdf Wolfsshow.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wolfsshow.svg Wolfsshow.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Erzieherin.pdf Erzieherin.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Erzieherin.svg Erzieherin.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Erzieherin.pdf Erzieherin.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Erzieherin.svg Erzieherin.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Entscheiderin.pdf Entscheiderin.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Entscheiderin.svg Entscheiderin.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entscheiderin.pdf Entscheiderin.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entscheiderin.svg Entscheiderin.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Scham.pdf Scham.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Scham.svg Scham.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Scham.pdf Scham.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Scham.svg Scham.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Schuld.pdf Schuld.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Schuld.svg Schuld.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Schuld.pdf Schuld.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Schuld.svg Schuld.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/DuWeilDu.pdf DuWeilDu.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/DuWeilDu.svg DuWeilDu.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/DuWeilDu.pdf DuWeilDu.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/DuWeilDu.svg DuWeilDu.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/IchWeilIch.pdf IchWeilIch.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/IchWeilIch.svg IchWeilIch.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/IchWeilIch.pdf IchWeilIch.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/IchWeilIch.svg IchWeilIch.svg]
 |}
 
 
@@ -70,7 +70,7 @@ Symbolkarten A4
 == Bedürfniskarten ==
 {| class="wikitable"
 |-
-| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_1.pdf Beduerfnisse_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_2.pdf Beduerfnisse_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Beduerfnisse_Grundwortschatz_1.svg Beduerfnisse_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Beduerfnisse_Grundwortschatz_2.svg Beduerfnisse_Grundwortschatz_2.svg]
+| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_1.pdf Beduerfnisse_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.pdf Beduerfnisse_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Beduerfnisse_Grundwortschatz_1.svg Beduerfnisse_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.svg Beduerfnisse_Grundwortschatz_2.svg]
 |-
 | Erweiterung 
 |}
@@ -81,7 +81,7 @@ Symbolkarten A4
 == Gefühlskarten ==
 {| class="wikitable"
 |-
-| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_1.pdf Gefuehle_erfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.pdf Gefuehle_erfuellt_Grundwortschatz_2.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_1.pdf Gefuehle_unerfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.pdf Gefuehle_unerfuellt_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_erfuellt_Grundwortschatz_1.svg Gefuehle_erfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.svg Gefuehle_erfuellt_Grundwortschatz_2.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_unerfuellt_Grundwortschatz_1.svg Gefuehle_unerfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.svg Gefuehle_unerfuellt_Grundwortschatz_2.svg]
+| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_1.pdf Gefuehle_erfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.pdf Gefuehle_erfuellt_Grundwortschatz_2.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_1.pdf Gefuehle_unerfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.pdf Gefuehle_unerfuellt_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehle_erfuellt_Grundwortschatz_1.svg Gefuehle_erfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.svg Gefuehle_erfuellt_Grundwortschatz_2.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehle_unerfuellt_Grundwortschatz_1.svg Gefuehle_unerfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.svg Gefuehle_unerfuellt_Grundwortschatz_2.svg]
 |-
 | Erweiterung
 |-
@@ -95,7 +95,7 @@ Symbolkarten A4
 Die folgende Vorlage kannst du ausdrucken und darin Gefühle einzeichnen oder eine Spielfigur darauf bewegen.
 Links ist die Vorderseite und rechts die Rückseite dargestellt. 
 
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Koerperkarte_114px.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Koerperkarte_114px.png">
 
 Siehe auch:
 * [http://www.aalto.fi/en/current/news/view/2013-12-31/ Finnish research team reveals how emotions are mapped in the body]
@@ -104,7 +104,7 @@ Siehe auch:
 * [[Gefühle wahrnehmen]]
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_lokalisieren.pdf Gefuehle_lokalisieren.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehle_lokalisieren.svg Gefuehle_lokalisieren.svg]
 |-
 |}
 
@@ -115,7 +115,7 @@ Siehe auch:
 == Diagnosekarten ==
 {| class="wikitable"
 |- 
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
+[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
 |-
 | Erweiterung
 |-
@@ -125,47 +125,47 @@ Siehe auch:
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Abläufe ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Ablaeufe_120px.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Ablaeufe_120px.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Ablaeufe.pdf Ablaeufe.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Ablaeufe.svg Ablaeufe.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Ablaeufe.pdf Ablaeufe.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Ablaeufe.svg Ablaeufe.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielfeld ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeld-gesamt.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielfeld-gesamt.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielfeld.pdf Spielfeld.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielfeld.svg Spielfeld.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeld.pdf Spielfeld.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Spielfeld.svg Spielfeld.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielkarten ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielkarten_100px.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielkarten_100px.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielkarten.pdf Spielkarten.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielkarten.svg Spielkarten.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielkarten.pdf Spielkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Spielkarten.svg Spielkarten.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielmarken ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielmarken.png" width="42">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielmarken.png" width="42">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Spielmarken.pdf Spielmarken.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Spielmarken.svg Spielmarken.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielmarken.pdf Spielmarken.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Spielmarken.svg Spielmarken.svg]
 |-
 |}
 
 [[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielfeld-Karten ==
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Spielfeldkarten.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielfeldkarten.png">
 {| class="wikitable"
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.svg]
@@ -195,14 +195,14 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 
 == Werte-/Entwicklungs-Quadrate ==
 (Nach Schulz von Thun, "Miteinander reden:2")<br>
-<img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Wertequadrat.png">
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png">
 {| class="wikitable"
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_1.pdf Wertequadrate_1.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_1.svg Wertequadrate_1.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_2.pdf Wertequadrate_2.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_2.svg Wertequadrate_2.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_2.pdf Wertequadrate_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_2.svg Wertequadrate_2.svg]
 |-
-| [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Wertequadrate_3.pdf Wertequadrate_3.pdf] || [https://github.com/stefaneidelloth/matameko/blob/master/svg/Wertequadrate_3.svg Wertequadrate_3.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrate_3.pdf Wertequadrate_3.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrate_3.svg Wertequadrate_3.svg]
 |-
 |}
 
