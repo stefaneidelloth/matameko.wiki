@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler überlegt sich eine Strategie/Handlung, z.B. jeden Tag zur Arbeit zu gehen.
