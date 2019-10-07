@@ -1,0 +1,15 @@
+[[GFK-Materialien]]
+
+----
+
+{| class="wikitable"
+|-
+| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_1.pdf Beduerfnisse_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.pdf Beduerfnisse_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Beduerfnisse_Grundwortschatz_1.svg Beduerfnisse_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Beduerfnisse_Grundwortschatz_2.svg Beduerfnisse_Grundwortschatz_2.svg]
+|-
+| Erweiterung 
+|}
+[[GFK#wortschatz-f%C3%BCr-den-ausdruck-von-bed%C3%BCrfnissen|Tabelle: Wortschatz Bedürfnisse]]<br>
+
+----
+
+[[Gefühlskarten]]
