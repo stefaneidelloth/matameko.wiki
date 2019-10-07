@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Bedürfniskarten]]
 |-
 | Anleitung || 
 * Dieses Spiel durfte ich bei einem Seminar von Georgis Heinz kennenlernen.
