@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Bedürfniskarten]]
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis in dem er gerne baden möchte.
