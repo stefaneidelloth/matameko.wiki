@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
+| Materialien || [[Bedürfniskarten]], [[Gefühlskarten]]
 |-
 | Anleitung || 
 * In diesem Spiel geht es darum Roboter für eine Weltraummission zu entwickeln:
