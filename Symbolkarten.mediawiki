@@ -1,9 +1,9 @@
 [[GFK-Materialien]]
 ----
 
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Vier_Schritte_gehen.png">
-
 = Symbolkarten klein =
+
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Vier_Schritte_gehen.png">
 
 {| class="wikitable"
 |-
@@ -18,7 +18,9 @@
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Symbol-Karten_5.pdf Symbol-Karten_5.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Symbol-Karten_5.svg Symbol-Karten_5.svg]
 |}
 
-# Symbolkarten A4 - Serien
+= Symbolkarten A4 = 
+
+== Serien == 
 
 {| class="wikitable"
 |-
@@ -31,7 +33,7 @@
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Vier_Ohren.pdf Vier_Ohren.pdf] 
 |}
 
-# Symbolkarten A4 - einzeln
+== Einzelkarten ==
 
 {| class="wikitable"
 |-
