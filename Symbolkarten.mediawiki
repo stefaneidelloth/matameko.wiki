@@ -30,7 +30,6 @@
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Vier_Ohren.pdf Vier_Ohren.pdf] 
 |-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Vier_Ohren.pdf Vier_Ohren.pdf] 
 |}
 
 == Einzelkarten ==
@@ -76,28 +75,98 @@
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entwicklungsphasen.pdf Entwicklungsphasen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entwicklungsphasen.svg Entwicklungsphasen.svg]
 
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/ErzieherIn.pdf ErzieherIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/ErzieherIn.svg ErzieherIn.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Forderung.pdf Forderung.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Forderung.svg Forderung.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Fuellstand.pdf Fuellstand.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Fuellstand.svg Fuellstand.svg]
 
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehl.pdf Gefuehl.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehl.svg Gefuehl.svg]
 
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Giraffenohren_außen.pdf Giraffenohren_außen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Giraffenohren_außen.svg Giraffenohren_außen.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Giraffenohren_innen.pdf Giraffenohren_innen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Giraffenohren_innen.svg Giraffenohren_innen.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Haupt-Glaubenssatz.pdf Haupt-Glaubenssatz.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Haupt-Glaubenssatz.svg Haupt-Glaubenssatz.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Herzlichkeit.pdf Herzlichkeit.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Herzlichkeit.svg Herzlichkeit.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Ich_weil_ich.pdf Ich_weil_ich.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Ich_weil_ich.svg Ich_weil_ich.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Innere_Eltern.pdf Innere_Eltern.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Innere_Eltern.svg Innere_Eltern.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/InnereR_ErwachseneR.pdf InnereR_ErwachseneR.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/InnereR_ErwachseneR.svg InnereR_ErwachseneR.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Inneres_Kind.pdf Inneres_Kind.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Inneres_Kind.svg Inneres_Kind.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Loesungsbitte.pdf Loesungsbitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Loesungsbitte.svg Loesungsbitte.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Mediator.pdf Mediator.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Mediator.svg Mediator.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Naehe-Distanz.pdf Naehe-Distanz.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Naehe-Distanz.svg Naehe-Distanz.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Neben-Glaubenssatz.pdf Neben-Glaubenssatz.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Neben-Glaubenssatz.svg Neben-Glaubenssatz.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Pfeile.pdf Pfeile.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Pfeile.svg Pfeile.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Realitatspruefung.pdf Realitatspruefung.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Realitatspruefung.svg Realitatspruefung.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Schaumbad.pdf Schaumbad.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Schaumbad.svg Schaumbad.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Selbstausdruck.pdf Selbstausdruck.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Selbstausdruck.svg Selbstausdruck.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Selbstempathie.pdf Selbstempathie.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Selbstempathie.svg Selbstempathie.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Sexualitaet.pdf Sexualitaet.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Sexualitaet.svg Sexualitaet.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Strategie.pdf Strategie.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Strategie.svg Strategie.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Treteimer.pdf Treteimer.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Treteimer.svg Treteimer.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/UebersetzerIn.pdf UebersetzerIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/UebersetzerIn.svg UebersetzerIn.svg]
 
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/VerbindungsBitte.pdf VerbindungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/VerbindungsBitte.svg VerbindungsBitte.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/LoesungsBitte.pdf LoesungsBitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/LoesungsBitte.svg LoesungsBitte.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wolfsshow.pdf Wolfsshow.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wolfsshow.svg Wolfsshow.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Erzieherin.pdf Erzieherin.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Erzieherin.svg Erzieherin.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entscheiderin.pdf Entscheiderin.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entscheiderin.svg Entscheiderin.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Scham.pdf Scham.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Scham.svg Scham.svg]
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Schuld.pdf Schuld.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Schuld.svg Schuld.svg]
 
 |-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/IchWeilIch.pdf IchWeilIch.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/IchWeilIch.svg IchWeilIch.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wertequadrat.pdf Wertequadrat.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wertequadrat.svg Wertequadrat.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wolfsohren_außen.pdf Wolfsohren_außen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wolfsohren_außen.svg Wolfsohren_außen.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wolfsohren_innen.pdf Wolfsohren_innen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wolfsohren_innen.svg Wolfsohren_innen.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Wolfsshow.pdf Wolfsshow.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Wolfsshow.svg Wolfsshow.svg]
+
+|-
+
 |}
 
 ----
