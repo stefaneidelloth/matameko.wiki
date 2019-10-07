@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], Flipcharts/Schreibzeug
+| Materialien || [[Bedürfniskarten]], Flipcharts/Schreibzeug
 |-
 | Anleitung || 
 * Jeder Mitspieler zieht eine Bedürfniskarte oder überlegt sich selbst ein Bedürfnis das er gerne erfüllen möchte.
