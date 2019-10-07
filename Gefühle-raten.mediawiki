@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Gefhlskarten|Gefühlskarten]]
+| Materialien || [[Gefühlskarten]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Gefuehle.png">
 * (Siehe auch Anleitung [[GFK-Materialien#Bedürfnisse raten|Bedürfnisse raten]])
