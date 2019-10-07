@@ -51,15 +51,7 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Spielfeld-Figuren&Häuser ==
-Startplätze für Spielfiguren und Spielhütchen:<br>
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.pdf Figuren&Haeuser.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Figuren%26Haeuser.svg Figuren&Haeuser.svg]
-|-
-|}
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Werte-/Entwicklungs-Quadrate ==
 (Nach Schulz von Thun, "Miteinander reden:2")<br>
