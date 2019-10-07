@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Bedürfniskarten]]
 |-
 | Anleitung || 
 * Diese Anleitung stammt in leicht abgewandelter Form von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de&limitstart=4 hier].
