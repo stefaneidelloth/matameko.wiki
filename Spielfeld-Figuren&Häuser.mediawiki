@@ -10,4 +10,4 @@ Startplätze für Spielfiguren und Spielhütchen:<br>
 |}
 
 ----
-[[Werte--Entwicklungs--Quadrate|Werte/Entwicklungs-Quadrate]]
+[[Werte-/Entwicklungs-Quadrate]]
