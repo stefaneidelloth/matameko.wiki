@@ -60,16 +60,6 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Spielkarten ==
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielkarten_100px.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielkarten.pdf Spielkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Spielkarten.svg Spielkarten.svg]
-|-
-|}
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
-
 == Spielmarken ==
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielmarken.png" width="42">
 {| class="wikitable"
