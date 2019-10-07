@@ -12,6 +12,8 @@
 
 * [[Abläufe]]
 
+* [[Spielfeld]]
+
 * [[Spielkarten]]
 
 * [[Spielmarken]]
@@ -56,15 +58,7 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Abläufe ==
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Ablaeufe_120px.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Ablaeufe.pdf Ablaeufe.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Ablaeufe.svg Ablaeufe.svg]
-|-
-|}
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Spielfeld ==
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielfeld-gesamt.png">
