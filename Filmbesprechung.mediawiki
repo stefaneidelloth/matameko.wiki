@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
+| Materialien || [[Bedürfniskarten]], [[Gefühlskarten]], Fernsehr/Computer oder Buch/Zeitung
 |-
 | Anleitung || 
 * Die Gruppe schaut zusammen einen Film / Filmausschnitt oder jemand liest eine Geschichte vor.
