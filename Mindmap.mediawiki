@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien ||  [[GFK-Materialien#Symbolkarten|Symbolkarten]]
+| Materialien ||  [[Symbolkarten]]
 |-
 | Anleitung || 
 Aufbau
