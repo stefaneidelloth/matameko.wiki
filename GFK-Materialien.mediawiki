@@ -1,3 +1,17 @@
+
+        Gefühlskarten
+        Körperkarte zur Lokalisierung von Gefühlen
+        Diagnosekarten
+        Abläufe
+        Spielfeld
+        Spielkarten
+        Spielmarken
+        Spielfeld-Karten
+        Zielkarten, Bereitschaftstachometer & Kreiselwürfel
+        Spielfeld-Figuren&Häuser
+        Werte-/Entwicklungs-Quadrate
+
+
 * Die Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
 * Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
 * Gib bei Verwendung der Materialien oder Anleitungen bitte [http://www.matameko.de www.matameko.de] als Quelle an. 
