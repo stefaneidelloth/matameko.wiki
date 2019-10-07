@@ -2,6 +2,15 @@
 
 ----
 
+{| class="wikitable"
+|- 
+[https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_1.pdf Diagnosen_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_2.pdf Diagnosen_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Diagnosen_Grundwortschatz_1.svg Diagnosen_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Diagnosen_Grundwortschatz_2.svg Diagnosen_Grundwortschatz_2.svg]
+|-
+| Erweiterung
+|-
+|}
+[[GFK#diagnosen-interpretationen-und-urteile-die-mit-gef%C3%BChlen-verwechselt-werden|Tabelle: Diagnosen]]<br>
+
 ----
 
 [[Abläufe]]
