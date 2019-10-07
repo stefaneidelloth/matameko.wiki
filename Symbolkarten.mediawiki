@@ -3,7 +3,7 @@
 
 <img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Vier_Schritte_gehen.png">
 
-# Symbolkarten klein
+= Symbolkarten klein =
 
 {| class="wikitable"
 |-
