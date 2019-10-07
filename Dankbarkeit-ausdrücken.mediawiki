@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Symbolkarten|Symbolkarten]], [[GFK-Materialien#Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Dankbarkeit.png">
 * Dieses Spiel ist eine Abwandlung von [[Vier Schritte gehen]]. Die Bitte ist nicht ubedingt nötig, kann bei Bedarf aber gerne hinzugefügt werden, etwa um eine Rückmeldung zu erhalten: "Wie fühlst du dich jetzt nachdem du das gehört hast?" 
