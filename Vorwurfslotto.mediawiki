@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Symbolkarten|Symbolkarten]]
+| Materialien || [[Diagnosekarten]], [[Symbolkarten]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vorwurfslotto.PNG">
 * Die obigen Symbolkarten werden zufällig an fünf Mitspieler verteilt. Die Person die die "Bewertung & Beschuldigung"-Karte zieht ist die "Vorwurfsfee".
