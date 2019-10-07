@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], Liste mit 'Pempathie-Möglichkeiten'
+| Materialien || [[Bedürfniskarten]], [[Gefühlskarten]], Liste mit 'Pempathie-Möglichkeiten'
 |-
 | Anleitung || 
 
