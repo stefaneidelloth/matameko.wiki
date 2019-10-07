@@ -50,26 +50,6 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-
-
-
-
-
-
-
-
-
-
-== Spielfeld-Karten ==
-<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielfeldkarten.png">
-{| class="wikitable"
-|-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.svg]
-|-
-|}
-
-[[GFK-Materialien|Inhaltsverzeichnis]]
-
 == Zielkarten, Bereitschaftstachometer & Kreiselwürfel ==
 {| class="wikitable"
 |-
