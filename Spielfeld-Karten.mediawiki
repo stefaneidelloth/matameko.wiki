@@ -2,6 +2,13 @@
 
 ----
 
+<img src="https://github.com/stefaneidelloth/matameko/raw/master/images/Spielfeldkarten.png">
+{| class="wikitable"
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Spielfeldkarten.svg]
+|-
+|}
+
 ----
 
 [[Zielkarten, Bereitschaftstachometer & Kreiselwürfel]]
