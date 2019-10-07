@@ -1,4 +1,4 @@
-= Inhalt =
+== Inhalt ==
 
 * [[Symbolkarten]]
 
@@ -24,7 +24,7 @@
 
 * [[Werte-/Entwicklungs-Quadrate]]
 
-= Hinweise zu Materialien ==
+== Hinweise zu Materialien ==
 
 * Die Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
 * Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
@@ -47,17 +47,7 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 
 
 
-== Gefühlskarten ==
-{| class="wikitable"
-|-
-| Grundwortschatz || [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_1.pdf Gefuehle_erfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.pdf Gefuehle_erfuellt_Grundwortschatz_2.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_1.pdf Gefuehle_unerfuellt_Grundwortschatz_1.pdf] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.pdf Gefuehle_unerfuellt_Grundwortschatz_2.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehle_erfuellt_Grundwortschatz_1.svg Gefuehle_erfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_erfuellt_Grundwortschatz_2.svg Gefuehle_erfuellt_Grundwortschatz_2.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/svg/Gefuehle_unerfuellt_Grundwortschatz_1.svg Gefuehle_unerfuellt_Grundwortschatz_1.svg] <br> [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Gefuehle_unerfuellt_Grundwortschatz_2.svg Gefuehle_unerfuellt_Grundwortschatz_2.svg]
-|-
-| Erweiterung
-|-
-|}
-[[GFK#wortschatz-f%C3%BCr-den-ausdruck-von-gef%C3%BChlen-bei-unerf%C3%BCllten-bed%C3%BCrfnissen|Tabellen: Wortschatz Gefühle]]<br>
 
-[[GFK-Materialien|Inhaltsverzeichnis]]
 
 == Körperkarte zur Lokalisierung von Gefühlen ==
 
