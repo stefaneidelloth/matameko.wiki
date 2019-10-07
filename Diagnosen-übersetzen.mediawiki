@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Diagnosekarten|Diagnosekarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Diagnosekarten]], [[Gefühlskarten]], [[Bedürfniskarten]]
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Uebersetzen.png">
 * Die Gefühlskarten und Bedürfniskarten werden unter den Mitspielern aufgeteilt.
