@@ -26,6 +26,14 @@
 
 * [[Werte-/Entwicklungs-Quadrate]]
 
+Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern finden:
+
+[https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]
+
+[https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]
+
+[https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
+
 == Hinweise zu Materialien ==
 
 * Die Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
@@ -42,7 +50,3 @@
 
 * Die Bedürfnis- und Gefühlskarten kann man zur leichteren Unterscheidung auf farbiges Tonpapier drucken.
 
-Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern finden:
-[https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]
-[https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]
-[https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
