@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], symbolischer Gegenstand
+| Materialien || [[Bedürfniskarten]], [[Gefühlskarten]], symbolischer Gegenstand
 |-
 | Anleitung || 
 * Dieses Spiel ist dazu gedacht die Freude am Schenken zu feiern.
