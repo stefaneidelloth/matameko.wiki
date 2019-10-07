@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]], [[GFK-Materialien#Gefhlskarten|Gefühlskarten]], Schreibzeug
+| Materialien || [[Bedürfniskarten]], [[Gefühlskarten]], Schreibzeug
 |-
 | Anleitung || 
 * Hier geht es wieder um ein Rollenspiel.
