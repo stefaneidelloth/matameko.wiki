@@ -1,6 +1,6 @@
 {| class="wikitable"
 |-
-| Materialien || [[GFK-Materialien#Bedrfniskarten|Bedürfniskarten]]
+| Materialien || [[Bedürfniskarten]]
 |-
 | Anleitung || 
 * Die Spielanleitung für dieses Spiel stammt von [http://worldempathy.org/index.php?option=com_content&view=category&layout=blog&id=18&Itemid=33&lang=de hier] (Ein etwas gekürzter Beitrag von Kathleen Macferran)
