@@ -29,13 +29,23 @@
 == Hinweise zu Materialien ==
 
 * Die Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
+
 * Die Vorlagen können beliebig vervielfältigt und den eigenen Bedürfnissen angepasst werden.
+
 * Gib bei Verwendung der Materialien oder Anleitungen bitte [http://www.matameko.de www.matameko.de] als Quelle an. 
+
 * Sehr schöne Ergebnisse lassen sich durch Ausdruck auf etwas dickeres Papier (z. B. 160 g/m^2) und Lamination erreichen.
+
 * Die laminierten Blätter können anschließend zerschnitten werden, so dass haltbare Spielkarten entstehen. 
+
 * Die Lamination ist natürlich kein "muss", sondern nur ein Tipp für jene, die so ein Gerät zur Verfügung haben.
+
 * Die Bedürfnis- und Gefühlskarten kann man zur leichteren Unterscheidung auf farbiges Tonpapier drucken.
+
 * Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern finden:
+
   * [https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]
+
   * [https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]
+
   * [https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
