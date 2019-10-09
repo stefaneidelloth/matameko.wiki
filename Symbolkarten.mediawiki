@@ -73,7 +73,13 @@
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/EntscheiderIn.pdf EntscheiderIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/EntscheiderIn.svg EntscheiderIn.svg]
 
 |-
-| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entwicklungsphasen.pdf Entwicklungsphasen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entwicklungsphasen.svg Entwicklungsphasen.svg]
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/EntscheiderIn.pdf EntscheiderIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/EntscheiderIn.svg EntscheiderIn.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entscheidungsmuenze.pdf Entscheidungsmuenze.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entscheidungsmuenze.svg Entscheidungsmuenze.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entscheidungsmuenze_basteln.pdf Entscheidungsmuenze_basteln.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entscheidungsmuenze_basteln.svg Entscheidungsmuenze_basteln.svg]
 
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/ErzieherIn.pdf ErzieherIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/ErzieherIn.svg ErzieherIn.svg]
