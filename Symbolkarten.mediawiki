@@ -82,6 +82,9 @@
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entscheidungsmuenze_basteln.pdf Entscheidungsmuenze_basteln.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entscheidungsmuenze_basteln.svg Entscheidungsmuenze_basteln.svg]
 
 |-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Entwicklungsphasen.pdf Entwicklungsphasen.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Entwicklungsphasen.svg Entwicklungsphasen.svg]
+
+|-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/ErzieherIn.pdf ErzieherIn.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/ErzieherIn.svg ErzieherIn.svg]
 
 |-
@@ -116,6 +119,12 @@
 
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Inneres_Kind.pdf Inneres_Kind.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Inneres_Kind.svg Inneres_Kind.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Inselmodell.pdf Inselmodell.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Inselmodell.svg Inselmodell.svg]
+
+|-
+| [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Kommunikationsentwickung.pdf Kommunikationsentwickung.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Kommunikationsentwickung.svg Kommunikationsentwickung.svg]
 
 |-
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Loesungsbitte.pdf Loesungsbitte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Loesungsbitte.svg Loesungsbitte.svg]
