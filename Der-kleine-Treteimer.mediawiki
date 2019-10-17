@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Nach dem Treteimer-Modell können im Alltag nicht alle '''Erlebnisse verarbeitet''' werden. Unangenehme '''Erfahrungen
 sammeln sich in einem kleinen Treteimer an''', den wir ständig mit uns herumtragen. Darin werden die Erinnerungen
 an die unerfüllten Bedürfnisse '''feinsäuberlich aufgestabelt und konserviert'''. Dadurch können wir im Alltag manche Erfahrungen besser wegstecken und wir '''funktionieren''' in der Situation.
@@ -28,5 +31,4 @@ Siehe auch:
 * Shadow work nach Jung: https://youtu.be/SZ90jN2R9n8
 
 ----
-* [[Prozessarbeit]]
-* [[Innere Landkarten]]
+[[Innere Landkarten]]
