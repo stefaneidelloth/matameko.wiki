@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Das Modell der Meridiane (es gibt mehrere Modelle, was hier aber keine Rolle spielt) stellt eine Art Landkarte auf unserem Körper zur Verfügung. Damit bietet es einen Standard um über Erlebnisse und Empfindungen bei der Körperarbeit sprechen zu können, z.B. "Mein Magenmeridian fühlt sich ganz verspannt an". Gleichzeitig ist es eine Art Erweitung zum Modell der fünf Elemente. Das Feuerelement wird in "Absolutes Feuer" und "Ergänzendes Feuer" aufgeteilt und jeder der sechs Kategorien werden zwei Meridiane zugeordnet. Zu jedem Meridianpaar gehört eine Hauptfunktion: 
 
 * Metall (Lu & Di): Aufnehmen und Abgeben durch Körpergrenze
@@ -22,6 +25,5 @@ Ich biete hier frei verfügbare Meridiankarten und Merkhilfen an:
 |}
  
 ----
-* [[Prozessarbeit]]
-* [[Sieben Chakren]]
+[[Sieben Chakren]]
 
