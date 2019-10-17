@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Manfred Spitzer nutzt in seiner Sendung [http://www.br.de/mediathek/video/sendungen/geist-und-gehirn/gedaechtnisspuren-100.html Geist & Gehirn] das Bild eines  Parks, der früh morgens
 '''mit tiefem Schnee bedeckt''' ist. Nach und nach gehen Menschen durch den Park
 und '''hinterlassen Spuren im Schnee'''. Erst geschieht das '''eher zufällig'''. Später werden jene Pfade,
@@ -18,5 +21,4 @@ Es ist auch ein Symbol dafür, wie '''festgefahren''' wir manchmal in unseren Ei
 '''Wahlmöglichkeiten''' uns gleichtzeitig offen stehen.
 
 ----
-* [[Prozessarbeit]]
-* [[Auslöser innerer Prozesse]]
+[[Auslöser innerer Prozesse]]
