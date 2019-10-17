@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Das Modell der vierdimensionalen Botschaften oder '''Kommunikationsquadrat''' nach Friedemann Schulz von Thun kann auch dabei unterstützen, sich '''differenziert auszudrücken''' und anderen (oder sich selbst) '''zuzuhören'''.  
 Je nachdem auf welchen Aspekt du deine Aufmerksamkeit beim Zuhören richtest, kannst du folgendes hören:
 
@@ -15,6 +18,5 @@ Bildquelle: Friedmann Schulz von Thun<br>
 http://www.schulz-von-thun.de/mod-komquad.html<br>
 
 ----
-* [[Prozessarbeit]]
-* [[Vier Schritte]]
+[[Vier Schritte]]
 
