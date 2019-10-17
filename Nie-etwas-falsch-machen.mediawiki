@@ -1,3 +1,7 @@
+[[GFK-Spiele]]<br>
+[[Das Tanzparkett]]
+----
+
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
 
 * Bei der Beobachtungskarte wird beschrieben um welches '''Ereignis''' es geht.
@@ -26,7 +30,5 @@ bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn,
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_B.png]]
 
 ----
-* [[Das Tanzparkett]]
-* [[GFK-Spiele]]
-* [[Rollenspiele]]
+[[Rollenspiele]]
 
