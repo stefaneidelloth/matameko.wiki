@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Bei der Vegeto-Therapie nach [https://de.wikipedia.org/wiki/Wilhelm_Reich Wilhelm Reich] spielen der Atem und die '''Segmentarbeit''' eine zentrale Rolle. Reich unterteilt die '''Muskelpanzerung''' funktionell in sieben Segmente:
 
 * Augen (z. B. Lebens-Freude/-Angst, Scheu gesehen zu werden)
@@ -32,7 +35,6 @@ Siehe auch:
 * http://www.lifechangehealthinstitute.ie/body-armoring/
 
 ----
-* [[Prozessarbeit]]
 * [[Entwicklungsphasen und Entwicklungsrichtungen]]
 * [[Carl Rogers / Gesprächstherapie]]
 
