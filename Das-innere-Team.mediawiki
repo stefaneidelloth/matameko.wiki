@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 == Teammitglieder ==
 
 * [[ÜbersetzerIn / MediatorIn]]
@@ -43,5 +46,4 @@ Weitere Modelle:
 * Shadow vs. Ego, siehe Schattenarbeit nach Jung: https://youtu.be/SZ90jN2R9n8
 
 ----
-* [[Prozessarbeit]]
-* [[Das äußere Team]] 
+[[Das äußere Team]] 
