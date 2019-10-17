@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Das Modell der '''Werte- und Entwicklungsquadrate''' nach Nicolai Hartmann und Friedemann Schulz von Thun kann bei Konfliktsituationen als '''Visualisierung''' dienen, wenn zwei Konfliktpartner auf ihre jeweiligen Werte beharren.
 
 Ein Wert/Bedürfnis kann nur dann zu seiner '''konstruktiven Wirkung''' gelangen, wenn er in '''Balance''' zu einem positivem '''Geschwisterwert''' steht. Ohne diese Balance verkommt der Wert zu einer '''entwertenten Übertreibung'''.
@@ -14,5 +17,4 @@ Siehe auch:
 [[https://github.com/stefaneidelloth/matameko/raw/master/images/Wertequadrat.png]]
 
 ----
-* [[Prozessarbeit]]  
-* [[Bindeseil und Abstandspuffer]]
+[[Bindeseil und Abstandspuffer]]
