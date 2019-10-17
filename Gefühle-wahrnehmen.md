@@ -1,3 +1,7 @@
+[[GFK]]
+[[Prozessarbeit]]
+----
+
 Ein Gefühl ist etwas dass sich meistens "körperlich wahrnehmen" lässt. Welche Gefühle sich an welcher Körperstelle wie bemerkbar machen, kann von Mensch zu Mensch unterschiedlich sein. Hier einige Beispiele, wie sich Gefühle bemerkbar machen können:<br>
 * Trauer im Rücken oder/und Herzen
 * Wut im Hals (Kloß im Hals)
@@ -13,6 +17,4 @@ Um solche Prozesse auszudrücken/darzustellen kann es z. B. Helfen einen Spielst
 Zur **Identifikation von Gefühlen** kann auch eine ausgedruckte Liste von Gefühlen herangezogen werden. Dabei werden die Wörter nach und nach durchgelesen und nachgespürt, wann der eigene **Körper eine Resonanz zeigt**.
 
 ----
-* [[GFK]]
-* [[Prozessarbeit]]
-* [[Der Beziehungsschal]]
+[[Der Beziehungsschal]]
