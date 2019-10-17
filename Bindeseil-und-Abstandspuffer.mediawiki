@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Beide Partner in einer Beziehung haben jeweils ein Bedürfnis nach '''Nähe''' und '''nach Distanz/Freiheit'''. Diese Bedürfnisse können allerdings unterschiedlich ausgeprägt sein. Friedemann Schulz von Thun beschreibt dazu in seinem Buch Miteinander Reden ein "Mechanisches Vorstellungsmodell von Anziehung und Abstoßung bei einem '''Nähepartner''' und einem '''Distanzpartner'''. 
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Naehe-Distanz.png]]<br>
@@ -15,5 +18,4 @@ Die '''Situation ändert sich''' wenn das Bindeseil des Nähepartners plötzlich
 Der Bedarf nach Nähe und Distanz eines Menschen verändert sich machmal, sowohl innerhalb einer Beziehung als auch von Beziegung zu Beziehung. Das lässt sich laut Schulz von Thun nicht vollständig durch Persönlichkeitsmerkmale erklären sondern hängt auch von der Beziehungsdynamik ab.    
 
 ----
-* [[Prozessarbeit]]
 * [[Schaumbad & Fernbedienung]]
