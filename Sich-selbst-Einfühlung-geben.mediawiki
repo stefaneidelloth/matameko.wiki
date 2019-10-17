@@ -1,3 +1,7 @@
+[[GFK-Spiele]]<br>
+[[Das Tanzparkett]]
+----
+
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Selbsteinfuehlung.png]]
 
 Dieser "Tanz" ist eine Abwandlung von [[Vier Schritte gehen]]. Es beinhaltet die Wolfsshow und betrachtet die Bitte differenzierter. 
@@ -16,6 +20,4 @@ Dieser "Tanz" ist eine Abwandlung von [[Vier Schritte gehen]]. Es beinhaltet die
 * Eventuell von vorne anfangen, wenn am Ende noch Urteile auftauchen oder sich im Körper noch keine Entspannung zeigt.
 
 ----
-* [[Das Tanzparkett]]
-* [[GFK-Spiele]]
-* [[Ärger/Scham Tanz]]
+[[Ärger/Scham Tanz]]
