@@ -1,3 +1,7 @@
+[[GFK-Spiele]]<br>
+[[Das Tanzparkett]]
+----
+
 {| class="wikitable"
 |-
 | Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]
@@ -15,8 +19,6 @@ Siehe auch [[Dankbarkeit]]
 |}
 
 ----
-* [[Das Tanzparkett]]
-* [[GFK-Spiele]]
 * [[Sich selbst Einfühlung geben]]
 
 
