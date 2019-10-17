@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Es gibt diverse Modelle für '''Entwicklungs-Phasen''' die ein Mensch während seines inneren Wachstums durchläuft.
 Die Modelle '''unterscheiden sich''' in der Anzahl und der Bezeichnung der '''Phasen/Ebenen/Weltsichten'''. Ein (vereinfachtes) Stufenmodell nach Graves:
 
@@ -45,5 +48,4 @@ Siehe auch:
 * https://en.wikipedia.org/wiki/Robert_Kegan#The_Evolving_Self
 
 ----
-* [[Prozessarbeit]]
-* [[Das Tanzparkett]]
+[[Das Tanzparkett]]
