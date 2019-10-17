@@ -15,8 +15,8 @@ Siehe auch:
 
 * Projection
 ** [[http://bjoern83.blogspot.de/2014/06/projektion-i.html]]
-** http://bjoern83.blogspot.de/2014/06/projektion-ii.html
-** https://de.wikipedia.org/wiki/Projektion_(Psychologie)
-* Introjection: https://de.wikipedia.org/wiki/Introjektion
-* Übertragung: https://de.wikipedia.org/wiki/%C3%9Cbertragung_(Psychoanalyse)
-* Shadow work: https://www.youtube.com/channel/UCvW2U2-szAK2lBzUYOw0DwA
+** [[http://bjoern83.blogspot.de/2014/06/projektion-ii.html]]
+** [[https://de.wikipedia.org/wiki/Projektion_(Psychologie)]]
+* Introjection: [[https://de.wikipedia.org/wiki/Introjektion]]
+* Übertragung: [[https://de.wikipedia.org/wiki/%C3%9Cbertragung_(Psychoanalyse)]]
+* Shadow work: [[https://www.youtube.com/channel/UCvW2U2-szAK2lBzUYOw0DwA]]
