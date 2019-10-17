@@ -1,3 +1,6 @@
+[[Prozessarbeit]]
+----
+
 Bei der [[GFK]] wird angenommen/definiert dass die '''Ursache''' oder '''Quelle''' eigener Gefühlen immer die eigenen Bedürfnisse sind. Ein '''eigenes Bedürfnis''' wird erfüllt oder nicht erfüllt und '''deshalb treten Gefühle auf'''. Wenn ich keine Bedürfnisse hätte, dann hätte ich auch keine Gefühle (und wäre nicht mehr am Leben...). '''Die Ursache für ein Gefühl liegt demnach immer in mir selbst'''. (Aus einem anderen Blickwinkel betrachtet kann man diese Erklärung auch als eine Definition des Begriffes "Bedürfnis" in der GFK betrachten.)
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/SlotMachine.png]]<br>
@@ -31,6 +34,5 @@ Bei der Vorstellung dieses Modells kommt es manchmal zu Diskussionen über '''So
 Unabhängig davon welche Begriffe (Gefühl, Emotion, Ursache, Wirkung, Auslöser, Anlass, Verantworung, ...) für dich stimmig sind hoffe ich dass der Unterschied und die Schönheit des Modells klar geworden sind.    
 
 ----
-* [[Prozessarbeit]]
-* [[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
+[[GFK#gef%C3%BChle-wahrnehmen|Gefühle wahrnehmen]]
 
