@@ -1,9 +1,11 @@
+[[GFK-Spiele]]<br>
+[[Das Tanzparkett]]
+----
+
 Mit dem folgenden Spielfeld lässt sich ein komplettes Rollenspiel zwischen zwei Personen abbilden. 
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_A.png]]<br>
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Rollenspiel_Person_B.png]]
 
 ----
-* [[Das Tanzparkett]]
-* [[GFK-Spiele]]
-* [[Glaubenssätze Tanz]]
+[[Glaubenssätze Tanz]]
