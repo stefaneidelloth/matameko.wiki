@@ -2,9 +2,9 @@
 [[GFK-Spiele]]
 ----
 
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Sechs-Stuehle.odp?raw=true Sechs-Stuehle.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/Sechs-Stuehle.odp?raw=true Sechs-Stuehle.odp]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pptx/Sechs-Stuehle.pptx?raw=true Sechs-Stuehle.pptx]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Sechs-Stuehle.pdf?raw=true Sechs-Stuehle.pdf]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Sechs-Stuehle.pdf?raw=true Sechs-Stuehle.pdf]<br>
 
 Für das Sechs-Stühle-Modell nach Klaus Karstädt sitzen sich in einem Raum zwei Personen gegenüber. 
 Jede Person hat eine eigene Stuhlreihen aus jeweils drei Stühlen zur Verfügung. Die Personen können
