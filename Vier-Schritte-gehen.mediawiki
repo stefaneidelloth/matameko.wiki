@@ -4,9 +4,7 @@
 
 
 
-[https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Wolf.odp?raw=true Vier-Schritte-Wolf.odp]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Wolf.pptx?raw=true Vier-Schritte-Wolf.pptx]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Schritte-Wolf.pdf?raw=true Vier-Schritte-Wolf.pdf]<br>
+
 
 {| class="wikitable"
 |-
@@ -14,6 +12,10 @@
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Giraffe.odp?raw=true Vier-Schritte-Giraffe.odp]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Giraffe.pptx?raw=true Vier-Schritte-Giraffe.pptx]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Schritte-Giraffe.pdf?raw=true Vier-Schritte-Giraffe.pdf]<br>
+<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Wolf.odp?raw=true Vier-Schritte-Wolf.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Wolf.pptx?raw=true Vier-Schritte-Wolf.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Schritte-Wolf.pdf?raw=true Vier-Schritte-Wolf.pdf]<br>
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 * Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
@@ -22,6 +24,7 @@
 * Bei der Formulierung der vier Schritte wird die Spielfigur von Karte zu Karte bewegt.
 * Dies kann dabei helfen, die einzelnen Schritte zu formulieren: Der Prozess wird visualisiert und dadurch "greifbar".
 * Von diesem Spiel gibt es viele Abwandlungen. Siehe auch die nächsten Spiele, [[Das Tanzparkett]] und http://nvcdancefloors.com.
+* Als Variante kann man auch die vier Wolfs-Schritte gehen und sie mit den Giraffen-Schritten vergleichen. 
 |}
 
 ----
