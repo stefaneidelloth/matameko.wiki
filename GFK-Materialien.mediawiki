@@ -30,9 +30,9 @@
 
 Jetzt gibt es auch '''Präsentationsfolien''' mit einer Auswahl der Materialien:
 
-[https://github.com/stefaneidelloth/matameko/blob/master/zip/GFK-Materialien.odp?raw=true GFK-Materialien.odp]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/zip/GFK-Materialien.pptx?raw=true GFK-Materialien.pptx]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/zip/GFK-Materialien.pdf?raw=true GFK-Materialien.pdf]
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/GFK-Materialien.odp?raw=true GFK-Materialien.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/GFK-Materialien.pptx?raw=true GFK-Materialien.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/GFK-Materialien.pdf?raw=true GFK-Materialien.pdf]
 
 Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern finden:<br>
 [https://github.com/stefaneidelloth/matameko/tree/master/pdf PDF-Dokumente *.pdf]<br>
