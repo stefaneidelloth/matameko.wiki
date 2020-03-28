@@ -32,6 +32,7 @@
 Hier ist noch ein alternatives Spielfeld, bei dem die Bedürfnisse etwas detaillierter dargestellt sind. Es kann für
 bis zu drei Spieler genutzt werden, die dann die jeweilige Rolle (EntschiederIn, ErzieherIn, MediatorIn) übernehmen. 
 
+
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Nie-etwas-falsch-machen_B.odp?raw=true Nie-etwas-falsch-machen_B.odp]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pptx/Nie-etwas-falsch-machen_B.pptx?raw=true Nie-etwas-falsch-machen_B.pptx]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Nie-etwas-falsch-machen_B.pdf?raw=true Nie-etwas-falsch-machen_B.pdf]<br>
