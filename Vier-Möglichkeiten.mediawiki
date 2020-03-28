@@ -6,6 +6,10 @@ In der Gewaltfreien Kommunikation (GFK) gibt es das Modell der '''Giraffenohren'
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Ohren.png]]
 
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Ohren.odp?raw=true Vier-Ohren.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Ohren.pptx?raw=true Vier-Ohren.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Ohren.pdf?raw=true Vier-Ohren.pdf]<br>
+
 * Sich selbst beschuldigen ('''Wolfsohren nach innen''')
 * Den anderen beschuldigen ('''Wolfsohren nach außen''')
 * Sich selbst Einfühlung geben ('''Giraffenohren nach innen''')
