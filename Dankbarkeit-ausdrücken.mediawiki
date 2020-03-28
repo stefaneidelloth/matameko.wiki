@@ -2,6 +2,10 @@
 [[Das Tanzparkett]]
 ----
 
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/Dankbarkeit.odp?raw=true Dankbarkeit.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Dankbarkeit.pptx?raw=true Dankbarkeit.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Dankbarkeit.pdf?raw=true Dankbarkeit.pdf]<br>
+
 {| class="wikitable"
 |-
 | Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]
