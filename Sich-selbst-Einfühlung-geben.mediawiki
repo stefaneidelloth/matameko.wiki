@@ -4,7 +4,7 @@
 
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Selbstempathie.odp?raw=true Selbstempathie.odp]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pptx/Selbstempathie.pptx?raw=true Selbstempathie.pptx]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Selbstempathie.pdf?raw=true Selbstempathie.pdf]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Selbstempathie-Folien.pdf?raw=true Selbstempathie-Folien.pdf]<br>
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Selbsteinfuehlung.png]]
 
