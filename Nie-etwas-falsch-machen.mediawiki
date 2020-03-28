@@ -4,11 +4,11 @@
 
 
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Nie-etwas-falsch-machen_A.odp?raw=true Nie-etwas-falsch-machen_A.odp]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Nie-etwas-falsch-machen_A?raw=true Nie-etwas-falsch-machen_A.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Nie-etwas-falsch-machen_A.pptx?raw=true Nie-etwas-falsch-machen_A.pptx]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Nie-etwas-falsch-machen_A.pdf?raw=true Nie-etwas-falsch-machen_A.pdf]<br>
 
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Nie-etwas-falsch-machen_B.odp?raw=true Nie-etwas-falsch-machen_B.odp]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Nie-etwas-falsch-machen_B?raw=true Nie-etwas-falsch-machen_B.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Nie-etwas-falsch-machen_B.pptx?raw=true Nie-etwas-falsch-machen_B.pptx]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pdf/Nie-etwas-falsch-machen_B.pdf?raw=true Nie-etwas-falsch-machen_B.pdf]<br>
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Entscheider_und_Erzieher_A.png]]
