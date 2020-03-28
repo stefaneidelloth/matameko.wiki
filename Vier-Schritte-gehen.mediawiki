@@ -2,9 +2,7 @@
 [[Das Tanzparkett]]
 ----
 
-[https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Giraffe.odp?raw=true Vier-Schritte-Giraffe.odp]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Giraffe.pptx?raw=true Vier-Schritte-Giraffe.pptx]<br>
-[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Schritte-Giraffe.pdf?raw=true Vier-Schritte-Giraffe.pdf]<br>
+
 
 [https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Wolf.odp?raw=true Vier-Schritte-Wolf.odp]<br>
 [https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Wolf.pptx?raw=true Vier-Schritte-Wolf.pptx]<br>
@@ -12,7 +10,10 @@
 
 {| class="wikitable"
 |-
-| Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]
+| Materialien || [[Symbolkarten]], [[Spielfeld-Figuren&Häuser|Spielfigur]]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/odp/Vier-Schritte-Giraffe.odp?raw=true Vier-Schritte-Giraffe.odp]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pptx/Vier-Schritte-Giraffe.pptx?raw=true Vier-Schritte-Giraffe.pptx]<br>
+[https://github.com/stefaneidelloth/matameko/blob/master/pdf/Vier-Schritte-Giraffe.pdf?raw=true Vier-Schritte-Giraffe.pdf]<br>
 |-
 | Anleitung || <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/Vier_Schritte_gehen.png">
 * Die Symbolkarten für Beobachtung, Gefühl, Bedürfnis und Bitte werden in einer Reihe auf den Tisch gelegt.
