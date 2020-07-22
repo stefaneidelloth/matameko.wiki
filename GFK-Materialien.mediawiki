@@ -39,6 +39,12 @@ Du kannst die Materialien auch sortiert nach ihrem Dateityp in folgenden Ordnern
 [https://github.com/stefaneidelloth/matameko/tree/master/svg Vektorgrafiken *.svg]<br>
 [https://github.com/stefaneidelloth/matameko/tree/master/images Bilder *.png]
 
+'''Neu:'''
+
+Inzwischen bieten auch noch andere Seiten kostenlose Materialien zur GFK.
+Siehe z.B. https://www.gewaltfrei-101uebungen.de/kostenloser-downloadbereich/
+
+
 == Hinweise zu Materialien ==
 
 * Die (*.svg) Vorlagen wurden mit dem frei verfügbaren Programm [http://www.inkscape.org Inkscape] erstellt.
