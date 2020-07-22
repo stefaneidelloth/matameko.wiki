@@ -20,7 +20,7 @@ Drucken ist über das Menü "File => Print" möglich.
 Weiter unten gibt es Listen mit vielen weiteren Wörtern, aus denen du deinen eigenen Lieblings-Wortschatz zusammen stellen kannst.
 
 Tabelle als Online-Spreadsheet:<br>
-https://docs.zoho.eu/sheet/published.do?rid=8hh4g5567229bdc62457fbe12a3c6d0e5445f
+https://docs.zoho.eu/sheet/published.do?rid=4gpyq07f4e2abe724462384cd3600ce9a7762
 {|
 !|Bedürfnisse   
 !|wenn Bedürfnisse erfüllt werden bin ich 
