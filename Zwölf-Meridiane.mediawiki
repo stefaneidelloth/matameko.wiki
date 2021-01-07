@@ -23,7 +23,7 @@ Hier gibt es frei verfügbare Meridiankarten und Merkhilfen dazu:
 | [https://github.com/stefaneidelloth/matameko/raw/master/pdf/Mu%26Shu-Punkte.pdf Mu&Shu-Punkte.pdf] || [https://github.com/stefaneidelloth/matameko/raw/master/svg/Mu%26Shu-Punkte.svg Mu&Shu-Punkte.svg]
 |-
 |}
- 
+
 ----
 [[Sieben Chakren]]
 
