@@ -1,7 +1,7 @@
 [[Prozessarbeit]]
 ----
 
-Das Modell der Meridiane (es gibt mehrere Modelle, was hier aber keine Rolle spielt) stellt eine Art Landkarte auf unserem Körper zur Verfügung. Damit bietet es einen Standard um über Erlebnisse und Empfindungen bei der Körperarbeit sprechen zu können, z.B. "Mein Magenmeridian fühlt sich ganz verspannt an". Gleichzeitig ist es eine Art Erweitung zum Modell der fünf Elemente. Das Feuerelement wird in "Absolutes Feuer" und "Ergänzendes Feuer" aufgeteilt und jeder der sechs Kategorien werden zwei Meridiane zugeordnet. Zu jedem Meridianpaar gehört eine Hauptfunktion: 
+Das Modell der Meridiane (es gibt mehrere Modelle, was hier aber keine Rolle spielt) stellt eine Art Landkarte auf unserem Körper zur Verfügung. Damit bietet es u.a. eine Basis, um über Erlebnisse und Empfindungen bei der Körperarbeit sprechen zu können, z.B. "Mein Magenmeridian fühlt sich ganz verspannt an". Gleichzeitig ist es eine Art Erweitung zum Modell der fünf Elemente. Das Feuerelement wird in "Absolutes Feuer" und "Ergänzendes Feuer" aufgeteilt und jeder der sechs Kategorien werden zwei Meridiane zugeordnet. Zu jedem Meridianpaar gehört eine Hauptfunktion: 
 
 * Metall (Lu & Di): Aufnehmen und Abgeben durch Körpergrenze
 * Erde (Ma & Mi): Nahrungsbeschaffung und Verdauung
@@ -12,7 +12,7 @@ Das Modell der Meridiane (es gibt mehrere Modelle, was hier aber keine Rolle spi
 
 Das Modell der Meridiane kann daher auch im Sinne einer differenzierten Wahrnehmung und inneren Landkarte für die Prozessarbeit nützlich sein. 
 
-Ich biete hier frei verfügbare Meridiankarten und Merkhilfen an:
+Hier gibt es frei verfügbare Meridiankarten und Merkhilfen dazu:
 
 [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Meridiankarten.png]] [[https://raw.githubusercontent.com/stefaneidelloth/matameko/master/images/Merkhilfe.png]]
 
