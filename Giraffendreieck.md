@@ -73,3 +73,6 @@ Ermutigt die andere Person und stellt gleichzeitig dar, dass es nicht seine Aufg
 ** akzeptiert ein Nein als Antwort
 
 * Die **Aufgabe** des Herausforderers ist es ggf. einen Zeitplan zu verfolgen. Das Gegenüber hat vielleicht manchmal keine Zeit oder ist noch nicht bereit. Dennoch gibt es Bedarf, gewisse Themen von Zeit zu Zeit anzusprechen. Wie könnte man sonst langfristig größere Ziele verfolgen?  
+
+----
+[[Vier Möglichkeiten]]
