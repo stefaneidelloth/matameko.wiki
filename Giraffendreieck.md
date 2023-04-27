@@ -78,5 +78,20 @@ Ermutigt die andere Person und stellt gleichzeitig dar, dass es nicht seine Aufg
 
 * Die **Aufgabe** des Herausforderers ist es ggf. einen Zeitplan zu verfolgen. Das Gegenüber hat vielleicht manchmal keine Zeit oder ist noch nicht bereit. Dennoch gibt es Bedarf, gewisse Themen von Zeit zu Zeit anzusprechen. Wie könnte man sonst langfristig größere Ziele verfolgen?  
 
+
+# Übungen
+
+Wir betrachten die Rollenwechsel des Retters: 
+
+A. Wann sind wir kurz davor, als RetterIn die Rolle zu wechseln (und dennoch im Dreieck zu bleiben)? Welche Alternativen haben wir in diesem kritischen Moment?
+
+B. Was könnte uns dabei unterstützen, das Dramadreieck zu verlassen und vom Retter zum Coach zu werden?
+
+C. Was gefährdet uns, zurück in die Rolle des Retters und damit zurück ins Dramadreieck zu rutschen?
+ 
+
+![image](https://user-images.githubusercontent.com/12675339/234937207-219f15e1-b67b-4a37-bb18-bc5c2a52aaef.png)
+
+
 ----
 [[Vier Möglichkeiten]]
