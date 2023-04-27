@@ -24,8 +24,6 @@ https://www.karpmandramatriangle.com/copyright.html
 
 https://karpmandramatriangle.com/pdf/thenewdramatriangles.pdf
 
-
-
 Buchempfehlung:
 
 http://margalistherapy.com/product/stop-caretaking-the-borderline-or-narcissist-how-to-end-the-drama-and-get-on-with-life/
@@ -33,6 +31,17 @@ http://margalistherapy.com/product/stop-caretaking-the-borderline-or-narcissist-
 Folien:
 
 https://github.com/stefaneidelloth/matameko/blob/master/pptx/GFK-%C3%9Cbungsabend_Dramadreieck.pptx?raw=true
+
+In einem Beziehungsgeflecht (z.B. Familie) gibt es manchmal drei Personen die die Plätze/Rollen besetzen, etwa Vater, Mutter und Kind. 
+
+Es kommt allerdings auch häufig vor, dass nur zwei Personen die Rollen besetzen und dann zwischen den Plätzen/Rollen hin und her wechseln. 
+
+Selbst eine einzelne Person kann mit ihren unterschiedlichen Persönlichkeitsanteilen alle drei Rollen ausfüllen. 
+
+Das Problem im Dramadreieck ist folgendes: wenn jemand mit seiner Rolle unzufrieden ist, hat er nur genau zwei andere Rollen, zwischen denen er wählen darf. Die Spielregeln in einem dysfunktionalen System können sehr streng und rigide sein. 
+
+Wenn jemand von außen dazu kommt und die Rolle des "Retters" einnimmt, bewegt er sich im gleichen Dreieck und stabilisiert sogar noch diese ungünstige Dynamik. Daher geht es darum, die Spielregeln in Frage zu stellen und das Dramadreieck möglichst zu verlassen.
+
 
 # Rollen/Plätze
 
