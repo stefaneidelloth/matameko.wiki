@@ -28,6 +28,10 @@ David Emerald, Enpowerment Triangle
 
 https://powerofted.com/empowerment-triangle/
 
+Youtube Video zum Dramadreieck (auf Englisch):
+
+https://m.youtube.com/watch?v=E_XSeUYa0-8
+
 # Rollen
 
 ## Coach
