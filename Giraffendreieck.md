@@ -57,7 +57,9 @@ https://m.youtube.com/watch?v=E_XSeUYa0-8
 * Alternative **Bezeichnungen**: Bedarfsformulierer, Überlebende, Überlebenskünstler, Problemlöser, empfindsam, Vulnerable
 
 * **Einstellung**: Denkt wie ein Problemlöser:
+
 ** Was möchte ich?
+
 ** Welche Schritte kann ich gehen um zu bekommen was ich möchte?
 
 * Führt sich **positive** Dinge vor Augen, die er erlebt, z. B. indem er ein Tagebuch dazu führt. "Was sind drei Dinge, für die ich heute dankbar bin?" "Was habe ich diese Woche alles erreicht?"
