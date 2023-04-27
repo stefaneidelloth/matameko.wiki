@@ -176,3 +176,6 @@ In Situationen in denen Orange ein Theaterstück aufführen würde, verwendet Bl
 Aufgrund der inneren emotionalen Ähnlichkeiten und der Verwendung gleicher Verteidigungsmuster in zwischenmenschlichen und intimen Beziehungen werden enge Familienmitglieder von blauen und orangen Charakteren oft mit den gleichen Verhaltensweisen konfrontiert. Die zugrundeliegenden Ängste und Bedürfnisse sind sehr ähnlich.
 
 Beide brauchen einen grünen Charakter als Gegenstück, der sie mit externer Bestätigung versorgt, der ihnen die Kontrolle über die Beziehung überlässt und pausenlos Aufmerksamkeit schenkt. Jemand, der sie beruhigt und immer wieder versichert, dass in der Beziehung beide die gleichen Gedanken, Gefühle und Überzeugungen haben.
+
+----
+[[Giraffendreieck]]
