@@ -22,11 +22,7 @@ Buchempfehlung:
 
 http://margalistherapy.com/product/stop-caretaking-the-borderline-or-narcissist-how-to-end-the-drama-and-get-on-with-life/
 
-Siehe auch: [[Giraffendreieck]]
-
-![image](https://user-images.githubusercontent.com/12675339/234901963-90d6d222-188e-4a20-953a-51d3e76fdfbb.png)
-
-
+Als Alternative siehe auch: [[Giraffendreieck]]
 
 # Rollen
 
