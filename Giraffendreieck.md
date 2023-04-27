@@ -1,4 +1,4 @@
-[Prozessarbeit](https://github.com/stefaneidelloth/matameko/wiki/Prozessarbeit)
+[[Prozessarbeit]]
 
 ----
 
