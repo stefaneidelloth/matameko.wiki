@@ -10,6 +10,10 @@ Das Dramadreick ist ein Modell nach Stephen Karpman mit drei Rollen:
 * Hilflose Person
 * SchurkIn
 
+Youtube Video zum Dramadreieck (auf Englisch):
+
+https://m.youtube.com/watch?v=E_XSeUYa0-8
+
 Als konstruktive Alternative siehe auch: [[Giraffendreieck]]
 
 ![image](https://user-images.githubusercontent.com/12675339/234897421-1976a0da-3d4d-4879-92ef-238b12a1069d.png)
@@ -20,9 +24,7 @@ https://www.karpmandramatriangle.com/copyright.html
 
 https://karpmandramatriangle.com/pdf/thenewdramatriangles.pdf
 
-Youtube Video zum Dramadreieck (auf Englisch):
 
-https://m.youtube.com/watch?v=E_XSeUYa0-8
 
 Buchempfehlung:
 
