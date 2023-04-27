@@ -10,6 +10,16 @@ Das Dramadreick ist ein Modell nach Stephen Karpman mit drei Rollen:
 * Hilflose Person
 * SchurkIn
 
+In einem Beziehungsgeflecht (z.B. Familie) gibt es manchmal drei Personen die jeweils eine Rolle im Dramadreieck besetzen, etwa Vater, Mutter und Kind. 
+
+Es kommt allerdings auch häufig vor, dass nur zwei Personen die Rollen besetzen und dann zwischen den Plätzen/Rollen hin und her wechseln. 
+
+Selbst eine einzelne Person kann mit ihren unterschiedlichen Persönlichkeitsanteilen alle drei Rollen ausfüllen. 
+
+Das Problem im Dramadreieck ist folgendes: wenn jemand mit seiner Rolle unzufrieden ist, hat er nur genau zwei andere Rollen, zwischen denen er wählen darf. Die Spielregeln in einem dysfunktionalen System können sehr streng und rigide sein. 
+
+Wenn jemand von außen dazu kommt und die Rolle des "Retters" einnimmt, bewegt er sich immernoch im gleichen Dreieck und stabilisiert sogar noch diese ungünstige Dynamik. Daher geht es darum, die Spielregeln in Frage zu stellen und das Dramadreieck möglichst zu verlassen.
+
 Youtube Video zum Dramadreieck (auf Englisch):
 
 https://m.youtube.com/watch?v=E_XSeUYa0-8
@@ -31,17 +41,6 @@ http://margalistherapy.com/product/stop-caretaking-the-borderline-or-narcissist-
 Folien:
 
 https://github.com/stefaneidelloth/matameko/blob/master/pptx/GFK-%C3%9Cbungsabend_Dramadreieck.pptx?raw=true
-
-In einem Beziehungsgeflecht (z.B. Familie) gibt es manchmal drei Personen die die Plätze/Rollen besetzen, etwa Vater, Mutter und Kind. 
-
-Es kommt allerdings auch häufig vor, dass nur zwei Personen die Rollen besetzen und dann zwischen den Plätzen/Rollen hin und her wechseln. 
-
-Selbst eine einzelne Person kann mit ihren unterschiedlichen Persönlichkeitsanteilen alle drei Rollen ausfüllen. 
-
-Das Problem im Dramadreieck ist folgendes: wenn jemand mit seiner Rolle unzufrieden ist, hat er nur genau zwei andere Rollen, zwischen denen er wählen darf. Die Spielregeln in einem dysfunktionalen System können sehr streng und rigide sein. 
-
-Wenn jemand von außen dazu kommt und die Rolle des "Retters" einnimmt, bewegt er sich im gleichen Dreieck und stabilisiert sogar noch diese ungünstige Dynamik. Daher geht es darum, die Spielregeln in Frage zu stellen und das Dramadreieck möglichst zu verlassen.
-
 
 # Rollen/Plätze
 
@@ -191,6 +190,91 @@ In Situationen in denen Orange ein Theaterstück aufführen würde, verwendet Bl
 Aufgrund der inneren emotionalen Ähnlichkeiten und der Verwendung gleicher Verteidigungsmuster in zwischenmenschlichen und intimen Beziehungen werden enge Familienmitglieder von blauen und orangen Charakteren oft mit den gleichen Verhaltensweisen konfrontiert. Die zugrundeliegenden Ängste und Bedürfnisse sind sehr ähnlich.
 
 Beide brauchen einen grünen Charakter als Gegenstück, der sie mit externer Bestätigung versorgt, der ihnen die Kontrolle über die Beziehung überlässt und pausenlos Aufmerksamkeit schenkt. Jemand, der sie beruhigt und immer wieder versichert, dass in der Beziehung beide die gleichen Gedanken, Gefühle und Überzeugungen haben.
+
+# Entwicklungsrichtungen
+
+Ein erster Schritt ist zu erkennen, ob man Teil eines Dramadreiecks ist. 
+„Der Kopf sagt ja und die Intuition sagt nein?“ 
+
+=> Selbstempathie um „Lage zu checken“. In welcher Rolle befindest du dich gerade?
+
+=> Versuchen ins [[Giraffendreieck]] zu wechseln:
+
+## RetterIn
+
+Als RetterIn der eigenen Bedürfnisse bewusst werden. Energiehaushalt im Blick haben und nicht über eigene Grenzen gehen. Nichts tun was man nicht möchte und auf respektvolle Weise Nein sagen. Ehrlich Anteil nehmen und fürsorglich sein, aber keine Grenzen überschreiten und Probleme anderer lösen: Verantwortung zugestehen. Die Fähigkeit anderer respektieren, selbst zu denken, zu fühlen und Bedürfnisse auszudrücken. 
+
+## SchurkIn
+
+Als SchurkIn der eigenen Gefühle bewusst werden. Um das bitten was man möchte, ohne andere zu bestrafen, zu beschämen oder schlecht zu machen. Eine positiv bestimmte Haltung einnehmen. 
+
+## Hilflose Person
+
+Als Hilflose Person die Selbstwahrnehmung verbessern.
+
+* Sich bewusst sein, dass man eine schwere Zeit durchmacht und verletzlich ist. 
+
+* Gleichzeitig die eigenen Fähigkeiten nicht herabsetzen; darauf vertrauen, sich im guten Kontakt zu sich selbst Klarheit zu verschaffen, wie der weitere Weg aussehen könnte. 
+
+* Bewusst sein, dass man nach Hilfe fragen darf. Wenn dann jemand Nein sagt ist das OK.  
+
+* Zum kreativen Erschaffer werden, zielorientiert statt problemorientiert agieren. Bei Veränderungen im Leben Verantwortung für die daraufhin getroffenen Entscheidungen/Reaktionen übernehmen. 
+
+* Inkrementelle Schritte in Richtung eines Ziels gehen und so die “dynamische Spannung” reduzieren (Unterschied zwischen aktueller Realität und angestrebtem Ziel). 
+
+* Schurken als Herausforderer sehen – eine Person (oder Situation) die dich dazu antreibt, Klarheit über deine Bedürfnisse zu erlangen, dazuzulernen und zu wachsen. 
+
+* Keinen Retter sondern einen Coach „einstellen“.  Ein Coach sieht, dass du selbst Entscheidungen treffen und Probleme lösen kannst. Ein Coach stellt Fragen, die dich befähigen, konstruktive Strategien zu erkennen und zu handeln. 
+
+* „Ich erzähle dir von mir, wenn du bereit bist zuzuhören und mich  nicht zu belächeln. Ich brauche die Gewissheit, dass du meinen Schmerz hören kannst ohne mir Ratschläge zu geben oder selbst ins Erzählen zu kommen.“ 
+
+
+# Übungen
+
+## Rollen erarbeiten
+
+Erarbeitet in Kleingruppen eine der Rollen, um sie nachher in der Gruppe vorzustellen.
+
+Fragen, die in den Kleingruppen z.B. aufgegriffen werden können:
+
+* Fallen dir Filme, Märchen etc. zur Rolle ein? Sonstige Assoziationen?
+
+* Hast du jemand im Bekanntenkreis, der diese Rolle öfters einnimmt?
+
+* In welchen Situationen hast du dich selbst in dieser Rolle erlebt?
+
+* Was ist deine Einstellung/Motto/Gedanken wenn du diese Rolle wahrnimmst?
+
+* Wie fühlst du dich in der Rolle?
+
+* Wie würdest du deine Beziehungen zu den anderen Rollen im Dreieck beschreiben? Wie lautet eurer „Vertrag“? 
+
+* Was wünscht du dir/erwartest du von den anderen Rollen?
+
+* Was übersiehst du in dieser Rolle?
+
+* Was geschieht mit dir wenn du längere Zeit in der Rolle verweilst?
+
+* Was könnte ein Auslöser sein, die Rolle zu wechseln und auf welchen Platz im Dramadreieck wechselst du dann vermutlich?
+
+* Kannst du deine Rolle verlassen, ohne in einer der anderen beiden Rollen zu landen?
+ 
+## Rollenspiel
+
+Wir greifen eine Situation aus dem Alltag auf und erforschen in einem Rollenspiel, wie sich die Personen in der Situation verhalten. 
+ 
+
+## Fokus auf Bedürfnisse
+
+Wir gehen zusammen nochmal die einzelnen Rollen durch, mit Fokus auf die Bedürfnisse:
+
+* Welche Bedürfnisse werden durch die Rolle erfüllt?
+
+* Welche Bedürfnisse sind durch die Rolle im Mangel?
+
+* Unterscheide dabei ggf. ob du 
+** Gerade frisch in die Rolle eingestiegen bist oder
+** Dort schon etwas länger verweilst 
 
 ----
 [[Giraffendreieck]]
