@@ -113,7 +113,7 @@ Der **Vertrag **zwischen dem Schurken und dem Retter ist:
 
 "Werde zu dem was ich möchte. Dann werde ich dich lieben."
 
-# Charakterfarben
+# Charakterfarben/Spielfiguren
 
 Je nach Charakter/Lebenserfahrung/Prägung haben wir oft einen bestimmten "**Startplatz**/Lieblingsplatz/Eingangstor" im Dramadreieck.
 Folgende Charakterfarben sind absichtlich etwas überzogen dargestellt. Kommen dir die unterschiedichen Aspekte bekannt vor?
