@@ -25,6 +25,7 @@ Buchempfehlung:
 http://margalistherapy.com/product/stop-caretaking-the-borderline-or-narcissist-how-to-end-the-drama-and-get-on-with-life/
 
 Folien:
+
 https://github.com/stefaneidelloth/matameko/blob/master/pptx/GFK-%C3%9Cbungsabend_Dramadreieck.pptx?raw=true
 
 # Rollen
