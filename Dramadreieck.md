@@ -10,7 +10,7 @@ Das Dramadreick ist ein Modell nach Stephen Karpman mit drei Rollen:
 * Hilflose Person
 * SchurkIn
 
-Als Alternative siehe auch: [[Giraffendreieck]]
+Als konstruktive Alternative siehe auch: [[Giraffendreieck]]
 
 ![image](https://user-images.githubusercontent.com/12675339/234897421-1976a0da-3d4d-4879-92ef-238b12a1069d.png)
 
