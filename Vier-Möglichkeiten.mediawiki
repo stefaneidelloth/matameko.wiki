@@ -38,9 +38,9 @@ Manchmal kann das Ohrenmodell zu Verwirrrung führen. Manche Menschen meinen mit
 
 Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiedergegeben.  
 
-
+'''Giraffe'''
 {| class="wikitable" style="margin:auto"
-|+ Giraffe
+|+ 
 |-
 !         !! Nach innen orientiert !! Nach außen orientiert
 |-
@@ -50,8 +50,9 @@ Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiederg
 
 |}
 
+'''Wolf'''
 {| class="wikitable" style="margin:auto"
-|+ Wolf
+|+ 
 |-
 !         !! Nach innen orientiert !! Nach außen orientiert
 |-
