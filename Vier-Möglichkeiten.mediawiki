@@ -37,6 +37,19 @@ Ich schreie dich an, weil du das einfach verdient hast!<br>
 Ein Ohr steht nicht nur fürs Hören, sondern kann auch fürs Sprechen stehen. Es representiert sozusagen die Richtung der Aufmerksamkeit.
 Eine alternative Darstellungsweise ist die folgende Matrix, die es sowowhl für Wölfe als auch für Giraffen gibt. 
 
+
+{| class="wikitable" style="margin:auto"
+|+ Caption text
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
+
 |                      |Nach innen orientiert   |   Nach außen orientiert   |
 |----------------------|------------------------|---------------------------|
 |Ausdrücken, sprechen  |„Sprechen (nach) innen“ |   „Sprechen nach außen“   |
