@@ -39,26 +39,16 @@ Eine alternative Darstellungsweise ist die folgende Matrix, die es sowowhl für 
 
 
 {| class="wikitable" style="margin:auto"
-|+ Caption text
+|+ 
 |-
-! Header text !! Header text !! Header text
+!         !! Nach innen orientiert !! Nach außen orientiert
 |-
-| Example || Example || Example
+| Ausdrücken, sprechen || a) Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand b) Mich selbst ansprechen, z. B. vor dem Spiegel|| „Sprechen nach außen“ Ausdrücken, was in mir lebendig ist.
 |-
-| Example || Example || Example
-|-
-| Example || Example || Example
+| Aufnehmen, zuhören || „Ohren nach innen“ Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. || „Ohren nach außen“ Aufnehmen, was im Gegenüber lebendig ist.
+
 |}
 
-|                      |Nach innen orientiert   |   Nach außen orientiert   |
-|----------------------|------------------------|---------------------------|
-|Ausdrücken, sprechen  |„Sprechen (nach) innen“ |   „Sprechen nach außen“   |
-|                      |* „Sein“: Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand | Ausdrücken, was in mir lebendig ist. |
-|                      |* Mich selbst ansprechen, z. B. vor dem Spiegel	                     |                                      |
-|----------------------|---------------------------------------------------------------------|--------------------------------------|
-| Aufnehmen, zuhören   | „Ohren nach innen“ Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. |„Ohren nach außen“ Aufnehmen, was im Gegenüber lebendig ist.|
-
-	
 
 	
 
