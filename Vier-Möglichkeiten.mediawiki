@@ -43,7 +43,7 @@ Eine alternative Darstellungsweise ist die folgende Matrix, die es sowowhl für 
 |-
 !         !! Nach innen orientiert !! Nach außen orientiert
 |-
-| Ausdrücken, sprechen || a) Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand b) Mich selbst ansprechen, z. B. vor dem Spiegel|| „Sprechen nach außen“ Ausdrücken, was in mir lebendig ist.
+| Ausdrücken, sprechen || a) Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand<br> b) Mich selbst ansprechen, z. B. vor dem Spiegel|| „Sprechen nach außen“ Ausdrücken, was in mir lebendig ist.
 |-
 | Aufnehmen, zuhören || „Ohren nach innen“ Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. || „Ohren nach außen“ Aufnehmen, was im Gegenüber lebendig ist.
 
