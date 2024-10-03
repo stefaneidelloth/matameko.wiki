@@ -34,20 +34,33 @@ Ich schreie dich an, weil du das einfach verdient hast!<br>
 
 # Anmerkungen 
 
-Ein Ohr steht nicht nur fürs Hören, sondern kann auch fürs Sprechen stehen. Es representiert sozusagen die Richtung der Aufmerksamkeit.
-Eine alternative Darstellungsweise ist die folgende Matrix, die es sowowhl für Wölfe als auch für Giraffen gibt. 
+Manchmal kann das Ohrenmodell zu Verwirrrung führen. Manche Menschen meinen mit dem Ohr nich nur den Prozess des Hörens, sondern auch das nach außen gerichtete Sprechen. Ein Ohr representiert sozusagen die **Richtung der Aufmerksamkeit**.
+
+Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiedergegeben.  
 
 
 {| class="wikitable" style="margin:auto"
-|+ 
+|+ Giraffe
 |-
 !         !! Nach innen orientiert !! Nach außen orientiert
 |-
-| Ausdrücken, sprechen || "Sprechen (nach) innen"<br>a) Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand<br> b) Mich selbst ansprechen, z. B. vor dem Spiegel|| „Sprechen nach außen“<br> a) Ausdrücken, was in mir lebendig ist.<b>b) Laut vermuten, was im Gegenüber lebendig ist. 
+| **Ausdrücken, sprechen** || "Sprechen (nach) innen"<br>a) Mein innerer Sprachfluss, innere Gefühlswelt, Seinszustand<br> b) Mich selbst ansprechen, z. B. vor dem Spiegel|| „Sprechen nach außen“<br> a) Ausdrücken, was in mir lebendig ist.<b>b) Laut vermuten, was im Gegenüber lebendig ist. 
 |-
-| Aufnehmen, zuhören || „Ohren nach innen“ Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. || „Ohren nach außen“ Aufnehmen, was im Gegenüber lebendig ist.
+| **Aufnehmen, zuhören** || „Ohren nach innen“ Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. || „Ohren nach außen“ Aufnehmen, was im Gegenüber lebendig ist.
 
 |}
+
+{| class="wikitable" style="margin:auto"
+|+ Wolf
+|-
+!         !! Nach innen orientiert !! Nach außen orientiert
+|-
+| **Ausdrücken, sprechen** || "Sprechen (nach) innen"<br>a) Meine bewertenden Gedankenfluss b) Mich selbst verurteilen, z. B. vor dem Spiegel|| „Sprechen nach außen“<br> a) Ausdrücken, was ich vom Gegenüber halte.<b>b) Laut unterstellen, was im Gegenüber vor sich geht. 
+|-
+| **Aufnehmen, zuhören** || „Ohren nach innen“<br> Meinen Selbsturteile hören und verinnerlichen. || „Ohren nach außen“<br>Aufnehmen, was andere von mir denken und dabei vom Schlimmsten ausgehen.
+
+|}
+
 
 
 	
