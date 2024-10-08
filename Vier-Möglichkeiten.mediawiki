@@ -42,7 +42,7 @@ Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiederg
 {| class="wikitable" style="margin:auto"
 |+ 
 |-
-!         !! Nach innen orientiert !! Nach außen orientiert
+!         !! Aufmerksamkeite nach innen orientiert !! Aufmerksamkeit nach außen orientiert
 |-
 | '''Aufnehmen, zuhören''' || „Ohren nach innen“<br>Aufnehmen, was in mir lebendig ist. Mit mir selbst verbinden. || „Ohren nach außen“<br>a) Passiv aufnehmen, was im Gegenüber lebendig ist, während Gegenüber kommuniziert.<br>b) In einem inneren Prozess vermuten, was im Gegenüber lebendig war/ist/sein wird(="Selbstklärung" über andere Person). 
 |-
@@ -54,7 +54,7 @@ Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiederg
 {| class="wikitable" style="margin:auto"
 |+ 
 |-
-!         !! Nach innen orientiert !! Nach außen orientiert
+!         !! Aufmerksamkeit nach innen orientiert !! Aufmerksamkeit nach außen orientiert
 |-
 | '''Aufnehmen, zuhören''' || „Ohren nach innen“<br> Meine Selbsturteile verinnerlichen. || „Ohren nach außen“<br>Aufnehmen, was andere von mir denken und dabei vom Schlimmsten ausgehen.
 |-
