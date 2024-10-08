@@ -34,7 +34,12 @@ Ich schreie dich an, weil du das einfach verdient hast!<br>
 
 = Anmerkungen = 
 
-Manchmal kann das Ohrenmodell zu Verwirrrung führen. Manche Menschen meinen mit dem Ohr nich nur den Prozess des Hörens, sondern auch das nach außen gerichtete Sprechen. Ein Ohr representiert sozusagen die **Richtung der Aufmerksamkeit**.
+Manchmal kann das Ohrenmodell zu Verwirrrung führen. Manchmmal repreäsentieren die Ohr nich nur 
+* den Prozess des Hörens, sondern auch 
+* das nach außen gerichtete Sprechen bzw. 
+* einen Dialog/Austausch mit Feedback-Schleife. 
+
+Anders ausgedrückt: ein Ohr representiert die **Richtung der Aufmerksamkeit**.
 
 Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiedergegeben.  
 
