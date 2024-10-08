@@ -39,7 +39,7 @@ Manchmal kann das Ohrenmodell zu Verwirrrung führen. Manchmmal repreäsentieren
 * das nach außen gerichtete Sprechen bzw. 
 * einen Dialog/Austausch mit Feedback-Schleife. 
 
-Anders ausgedrückt: ein Ohr representiert die **Richtung der Aufmerksamkeit**.
+Anders ausgedrückt: ein Ohr representiert die '''Richtung der Aufmerksamkeit'''.
 
 Eine differerenzierte Darstellungsweise wird duch die folgenden Tabellen wiedergegeben.  
 
