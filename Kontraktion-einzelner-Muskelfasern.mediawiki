@@ -1,6 +1,6 @@
 Muskelzellen enthalten Elemente, die sich zusammenziehen (=kontrahieren) können: sogenannte [[Myofibrillen|https://de.wikipedia.org/wiki/Muskelfibrille]].
 
-Wenn eine Muskelfaser von einem (motorischen) Nerv Impulse erhält, erfolgt eine Kontaktion. Es gibt unterschiedliche Sorten von Muskelfasern. Der Großteil der Muskelfaßern unterliegt einem '''Alles- oder Nichts-Gesetz''' (zu Ausnahme siehe z. B. [[Muskelspindel]]). Gelangt ein Reiz an die dazugehörigen Muskelfasern, so kontrahiert sich diese Muskelfaser so stark sie kann. Die Stärke der Kontraktion ist nicht abhängig von der Stärke des Reizes. Es gibt entweder eine maximale Kontraktion, oder gar keine. 
+Wenn eine Muskelfaser von einem (motorischen) Nerv Impulse erhält, erfolgt eine Kontraktion. Es gibt unterschiedliche Sorten von Muskelfasern. Der Großteil der Muskelfaßern unterliegt einem '''Alles- oder Nichts-Gesetz''' (zu Ausnahme siehe z. B. [[Muskelspindel]]). Gelangt ein Reiz an die dazugehörigen Muskelfasern, so kontrahiert sich diese Muskelfaser so stark sie kann. Die Stärke der Kontraktion ist nicht abhängig von der Stärke des Reizes. Es gibt entweder eine maximale Kontraktion, oder gar keine. 
 
 Nach einer Kontraktion ist eine Muskelfaster '''für kurze Zeit unempfindlich gegenüber neuen Reizen''' ([[Refraktärzeit|https://de.wikipedia.org/wiki/Refrakt%C3%]]). Erst nach einer Erschlaffung kann sie sich erneut kontrahieren. '''Eine Dauerkontraktion einer einzelnen Muskelfaser gibt es nicht'''. 
 
