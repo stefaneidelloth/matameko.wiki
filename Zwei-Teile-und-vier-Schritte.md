@@ -15,6 +15,7 @@ Die GFK ist eine Grundeinstellung/Lebenshaltung. Es ist möglich die Werkzeuge d
 <img src="https://github.com/stefaneidelloth/matameko/blob/master/images/VierSchritte.png">
 
 
+
 ----
 * [[GFK]] 
 * [[Grammatik der GFK]]
